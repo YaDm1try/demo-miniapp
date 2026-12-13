@@ -1,0 +1,338 @@
+{
+  "slug": "afr-8k4m2p",
+  "brand": "AFR",
+  "subtitle": "ORIGINAL & CUSTOM",
+  "title": "AFR — магазин кроссовок",
+  "demoBanner": "Демо-витрина для AFR · не официальный магазин",
+  "manager": "airforcerussia_tg",
+  "vk": "https://vk.com/airforcerussia_ru",
+  "promo": "Оригинальные Force, Dunk, Jordan — на 30–40% дешевле · Доставка по РФ",
+  "logo": "afr/logo.jpg",
+  "brandSvg": "afr/brand.svg",
+  "lines": [
+    "Air Force 1",
+    "Air Jordan",
+    "Nike Dunk",
+    "Кастом"
+  ],
+  "products": [
+    {
+      "id": "4682",
+      "name": "Nike Air Force 1 ’07",
+      "color": "Triple White",
+      "line": "Air Force 1",
+      "sku": "CW2288-111",
+      "price": 9990,
+      "old": 17990,
+      "sizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "description": "Белые форсы в тон от шнурков до подошвы.",
+      "photos": [
+        "afr/4682-0.jpg",
+        "afr/4682-1.jpg",
+        "afr/4682-2.jpg"
+      ],
+      "source": "https://t.me/airforcerussia/4682",
+      "badge": "",
+      "hidden": false,
+      "preorder": false,
+      "since": 4682
+    },
+    {
+      "id": "4171",
+      "name": "Air Jordan 1 Mid",
+      "color": "Gym Red Panda",
+      "line": "Air Jordan",
+      "sku": "BQ6472-061",
+      "price": 9990,
+      "old": 24990,
+      "sizes": [
+        40.5,
+        42.5,
+        43,
+        44,
+        44.5
+      ],
+      "description": "Чёрно-белая пара с красным воротником и вышитым Jumpman.",
+      "photos": [
+        "afr/4171-0.jpg",
+        "afr/4171-1.jpg",
+        "afr/4171-2.jpg"
+      ],
+      "source": "https://t.me/airforcerussia/4171",
+      "badge": "",
+      "hidden": false,
+      "preorder": false,
+      "since": 4171
+    },
+    {
+      "id": "5055",
+      "name": "Nike Dunk Low",
+      "color": "University Blue",
+      "line": "Nike Dunk",
+      "sku": "",
+      "price": 6100,
+      "old": 20990,
+      "sizes": [
+        37.5,
+        38,
+        39,
+        40,
+        41
+      ],
+      "description": "Бело-голубая расцветка. Цена из праздничной подборки, уточните её у менеджера.",
+      "photos": [
+        "afr/5055-1.jpg"
+      ],
+      "source": "https://t.me/airforcerussia/5055",
+      "badge": "",
+      "hidden": false,
+      "preorder": false,
+      "since": 5055
+    },
+    {
+      "id": "3975",
+      "name": "Nike Dunk Low",
+      "color": "Retro Panda",
+      "line": "Nike Dunk",
+      "sku": "DD1391-100",
+      "price": 9990,
+      "old": 20990,
+      "sizes": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "description": "Классические чёрно-белые данки с низким силуэтом.",
+      "photos": [
+        "afr/3975-0.jpg",
+        "afr/3975-1.jpg",
+        "afr/3975-2.jpg"
+      ],
+      "source": "https://t.me/airforcerussia/3975",
+      "badge": "",
+      "hidden": false,
+      "preorder": false,
+      "since": 3975
+    },
+    {
+      "id": "4718",
+      "name": "Air Force 1 Custom",
+      "color": "Dripping Paint",
+      "line": "Кастом",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "sizes": [],
+      "description": "Пример AFR «Old School». Розы и чёрные подтёки на белой паре. Опишите свою идею ниже.",
+      "photos": [
+        "afr/4718-0.jpg"
+      ],
+      "source": "https://t.me/airforcerussia/4718",
+      "badge": "",
+      "hidden": false,
+      "preorder": true,
+      "since": 4718
+    },
+    {
+      "id": "4657",
+      "name": "Nike Air Force 1 ’07",
+      "color": "Triple Black",
+      "line": "Air Force 1",
+      "sku": "CW2288-001",
+      "price": 9990,
+      "old": 17990,
+      "sizes": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "description": "Полностью чёрные Air Force 1 с низкой посадкой.",
+      "photos": [
+        "afr/4657-0.jpg",
+        "afr/4657-1.jpg",
+        "afr/4657-2.jpg"
+      ],
+      "source": "https://t.me/airforcerussia/4657",
+      "badge": "",
+      "hidden": false,
+      "preorder": false,
+      "since": 4657
+    },
+    {
+      "id": "4722",
+      "name": "Air Jordan 1 Mid",
+      "color": "Light Smoke Grey",
+      "line": "Air Jordan",
+      "sku": "554724-092",
+      "price": 9990,
+      "old": 24990,
+      "sizes": [
+        41,
+        44.5,
+        45,
+        46
+      ],
+      "description": "Светло-серые накладки, чёрные шнурки и контрастный свуш.",
+      "photos": [
+        "afr/4722-0.jpg",
+        "afr/4722-1.jpg",
+        "afr/4722-2.jpg"
+      ],
+      "source": "https://t.me/airforcerussia/4722",
+      "badge": "",
+      "hidden": false,
+      "preorder": false,
+      "since": 4722
+    },
+    {
+      "id": "3999",
+      "name": "Nike Dunk Low",
+      "color": "Grey Fog",
+      "line": "Nike Dunk",
+      "sku": "DD1391-103",
+      "price": 9990,
+      "old": 20990,
+      "sizes": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "description": "Серый на белом. Мягкий контраст на низких данках.",
+      "photos": [
+        "afr/3999-0.jpg",
+        "afr/3999-1.jpg",
+        "afr/3999-2.jpg"
+      ],
+      "source": "https://t.me/airforcerussia/3999",
+      "badge": "",
+      "hidden": false,
+      "preorder": false,
+      "since": 3999
+    },
+    {
+      "id": "3888",
+      "name": "Air Force 1 Custom",
+      "color": "Monochrome Sketch",
+      "line": "Кастом",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "sizes": [],
+      "description": "Пример AFR «Alexander the Great». Монохромная роспись в серых тонах. Сюжет можно предложить свой.",
+      "photos": [
+        "afr/3888-0.jpg"
+      ],
+      "source": "https://t.me/airforcerussia/3888",
+      "badge": "",
+      "hidden": false,
+      "preorder": true,
+      "since": 3888
+    },
+    {
+      "id": "4183",
+      "name": "Air Jordan 1 Mid",
+      "color": "Panda",
+      "line": "Air Jordan",
+      "sku": "DV0991-101",
+      "price": 9990,
+      "old": 24990,
+      "sizes": [
+        38,
+        39,
+        40,
+        42.5,
+        44.5,
+        45,
+        46
+      ],
+      "description": "Чёрно-белый Jordan с посадкой Mid.",
+      "photos": [
+        "afr/4183-0.jpg",
+        "afr/4183-1.jpg",
+        "afr/4183-2.jpg"
+      ],
+      "source": "https://t.me/airforcerussia/4183",
+      "badge": "",
+      "hidden": false,
+      "preorder": false,
+      "since": 4183
+    },
+    {
+      "id": "4050",
+      "name": "Air Jordan 4 Retro",
+      "color": "University Blue",
+      "line": "Air Jordan",
+      "sku": "CT8527-400",
+      "price": 15990,
+      "old": 30990,
+      "sizes": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "description": "Голубые четвёрки с серыми деталями в крапинку.",
+      "photos": [
+        "afr/4050-0.jpg",
+        "afr/4050-1.jpg",
+        "afr/4050-2.jpg"
+      ],
+      "source": "https://t.me/airforcerussia/4050",
+      "badge": "",
+      "hidden": false,
+      "preorder": false,
+      "since": 4050
+    },
+    {
+      "id": "4663",
+      "name": "Air Force 1 Custom",
+      "color": "Infrared Splash",
+      "line": "Кастом",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "sizes": [],
+      "description": "Пример AFR с красными брызгами и плавным переходом в белый. Выберите цвет и опишите рисунок.",
+      "photos": [
+        "afr/4663-0.jpg"
+      ],
+      "source": "https://t.me/airforcerussia/4663",
+      "badge": "",
+      "hidden": false,
+      "preorder": true,
+      "since": 4663
+    }
+  ]
+}
