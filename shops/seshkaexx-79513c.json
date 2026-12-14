@@ -1,119 +1,58 @@
 {
   "slug": "seshkaexx-79513c",
-  "brand": "seshkaexx секонд хенд одежда К",
-  "subtitle": "КАЗАНЬ",
-  "title": "seshkaexx секонд хенд одежда К — витрина",
-  "demoBanner": "Демо-витрина для seshkaexx секонд хенд одежда К · не официальный магазин",
+  "brand": "Seshkaexx",
+  "subtitle": "СЕКОНД-ХЕНД · КАЗАНЬ",
+  "title": "Seshkaexx — витрина",
+  "demoBanner": "Демо-витрина для Seshkaexx · не официальный магазин",
   "lines": [
-    "Каталог",
-    "Верхняя одежда"
+    "Верхняя одежда",
+    "Обувь",
+    "Аксессуары"
   ],
-  "theme": "noir-luxury",
+  "theme": "thrift-zine",
   "sizeSystem": "unique",
   "manager": "dunaisino",
   "vk": "https://vk.com/seshkaex",
-  "promo": "seshkaexx секонд хенд одежда К · Казань · Заказ через Telegram",
+  "promo": "",
   "layout": {
-    "gridStyle": "featured",
-    "headerStyle": "centered",
-    "heroStyle": "editorial",
-    "cardAspect": "portrait",
-    "cover": "shop-media/seshkaexx/993-0.jpg",
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "4:5",
+    "cover": "shop-media/seshkaexx/962-0.jpg",
     "city": "Казань"
   },
   "info": {
-    "title": "seshkaexx секонд хенд одежда К",
-    "about": "🌸МАГАЗИН ОФЛАЙН: \nг.Казань ул.Московская 31 - цоколь, офис 020\nОткрыты:\nЕжедневно с 12:00-20:00\n🌸В цену вещи HE включена цена за доставку, она рассчитывается индивидуально (озон, авито)\n💟Вк с удобной товарной сеткой:",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Seshkaexx",
+    "about": "Офлайн секонд-хенд в центре Казани с отборной верхней одеждой, обувью и аксессуарами в единственном экземпляре.",
+    "delivery": "Стоимость доставки не включена в цену вещи и рассчитывается индивидуально (Ozon, Авито).",
+    "showroom": "Ежедневно с 12:00 до 20:00",
+    "address": "г. Казань, ул. Московская, 31, цоколь, офис 020",
+    "terms": "Покупка и дополнительные фото по запросу через @dunaisino.",
+    "trust": "Ежедневная примерка в офлайн-магазине в Казани и подробное описание состояния каждой вещи.",
     "telegram": "https://t.me/seshkaexx",
     "channelLabel": "@seshkaexx",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Самовывоз в Казани",
+      "Авито Доставка",
+      "Ozon Доставка"
+    ]
   },
   "products": [
     {
-      "id": "993",
-      "name": "11.12",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "11.12\n\nЦена:150₽ шт.\n\nв наличии только 1 шт номер 2\n\nНа линзах много заметных микроцарапин. Носить можно, при ярком солнечном свете возможно будет не так комфортно, нужно проверять \n\nдоп.фото в комм.\n\n✅писать:@dunaisino",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/seshkaexx/993-0.jpg",
-        "shop-media/seshkaexx/993-1.jpg"
-      ],
-      "source": "https://t.me/seshkaexx/993",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 993,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "979",
-      "name": "Подборочка 9871",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Подборочка 9871\n\n1-1780\n2-1230(бронь)\n3-950(бронь)\n4-850\n5-1500\n\n✅в наличии,писать:@dunaisino",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/seshkaexx/979-0.jpg",
-        "shop-media/seshkaexx/979-1.jpg"
-      ],
-      "source": "https://t.me/seshkaexx/979",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 979,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "971",
-      "name": "Дубленка Divapelle",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 3000,
-      "old": 0,
-      "description": "Дубленка Divapelle \n\nРазмер:S\nСостояние:хорошее,на меховой отделке пояса рукавах имеются местами потёртости (доп. фото в комм.)\nСостав:ворот- нат. мех енота, подклад-овчина с лазерной обработкой замши, меховые вставки-то",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/seshkaexx/971-0.jpg",
-        "shop-media/seshkaexx/971-1.jpg"
-      ],
-      "source": "https://t.me/seshkaexx/971",
-      "sizes": [
-        "S"
-      ],
-      "since": 971,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "962",
-      "name": "Дубленка Casab",
+      "name": "Дублёнка Casab из стриженого мутона",
       "line": "Верхняя одежда",
       "color": "",
       "sku": "",
       "price": 5500,
       "old": 0,
-      "description": "Дубленка Casab\n\nРазмер: s\nСостояние: отличное \nСостав: нат мех, предположительно мутон стриженый, на вороте также. Очень красивый блестящий материал\nЦена:5500₽\n\n✅писать:@dunaisino",
+      "description": "Дублёнка из натурального стриженого мутона с меховым воротом и выразительным блеском. Отличное состояние, размер S.",
       "badge": "1 шт.",
       "photos": [
         "shop-media/seshkaexx/962-0.jpg",
-        "shop-media/seshkaexx/962-1.jpg"
+        "shop-media/seshkaexx/962-1.jpg",
+        "shop-media/seshkaexx/962-2.jpg"
       ],
       "source": "https://t.me/seshkaexx/962",
       "sizes": [
@@ -124,71 +63,76 @@
       "preorder": false
     },
     {
-      "id": "954",
-      "name": "Шуба Chentai",
+      "id": "936",
+      "name": "Дублёнка Assos с принтом питона",
       "line": "Верхняя одежда",
-      "color": "",
+      "color": "Питон",
       "sku": "",
-      "price": 2650,
+      "price": 2500,
       "old": 0,
-      "description": "Шуба Chentai\n\nРазмер:S\nСостояние:Хорошее(некоторые стразы на креплении капюшона выпали,подклад шубки в небольших зацепках в районе плеч, фото приложили-в остальном состояние отличное.)\nСостав:ворот- похож на нат мех лисы",
+      "description": "Верх из искусственной кожи, подклад из овчины, воротник из меха лисы; есть потёртости на рукаве и у кармана. В этой же подборке доступны шуба из мутона с песцом (S/M, 4500 ₽) и дублёнка Imperio (S/M).",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/seshkaexx/954-0.jpg",
-        "shop-media/seshkaexx/954-1.jpg"
+        "shop-media/seshkaexx/936-0.jpg",
+        "shop-media/seshkaexx/936-1.jpg",
+        "shop-media/seshkaexx/936-2.jpg"
       ],
-      "source": "https://t.me/seshkaexx/954",
+      "source": "https://t.me/seshkaexx/936",
       "sizes": [
         "S"
       ],
-      "since": 954,
+      "since": 936,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "949",
-      "name": "Дубленка AS FROS PELLE",
-      "line": "Верхняя одежда",
+      "id": "930",
+      "name": "Замшевая обувь MARA (Италия)",
+      "line": "Обувь",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 3150,
       "old": 0,
-      "description": "Дубленка AS FROS PELLE\n\nРазмер: s~\nСостав:нат замша, ворт мех лисы, подклад овечка \nСостояние:хорошее, доп фото в комм\n❌ПРОДАНО",
+      "description": "Демисезонная пара итальянского бренда MARA из натуральной замши в отличном состоянии, размер 38. В посте также в наличии Romanelli (EU 40, 1900 ₽), Noto Collection (EU 39, 3590 ₽) и IDENTITY (EU 40, 750 ₽).",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/seshkaexx/949-0.jpg",
-        "shop-media/seshkaexx/949-1.jpg"
+        "shop-media/seshkaexx/930-0.jpg",
+        "shop-media/seshkaexx/930-1.jpg",
+        "shop-media/seshkaexx/930-2.jpg"
       ],
-      "source": "https://t.me/seshkaexx/949",
+      "source": "https://t.me/seshkaexx/930",
       "sizes": [
-        "S"
+        "EU 38"
       ],
-      "since": 949,
+      "since": 930,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "942",
-      "name": "Шуба Ba-O-sa",
-      "line": "Верхняя одежда",
+      "id": "993",
+      "name": "Солнцезащитные очки №2",
+      "line": "Аксессуары",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 150,
       "old": 0,
-      "description": "Шуба Ba-O-sa \n\nРазмер: s/m~\nСостав:мех кролика основа, ворот лисичка \nСостояние:отличное,есть небольшие нюансы, доп фото в комм\n❌ПРОДАНО",
+      "description": "В наличии остался один экземпляр (позиция №2). На линзах есть заметные микроцарапины — рекомендуется проверка при ярком свете.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/seshkaexx/942-0.jpg",
-        "shop-media/seshkaexx/942-1.jpg"
+        "shop-media/seshkaexx/993-0.jpg",
+        "shop-media/seshkaexx/993-1.jpg",
+        "shop-media/seshkaexx/993-2.jpg"
       ],
-      "source": "https://t.me/seshkaexx/942",
+      "source": "https://t.me/seshkaexx/993",
       "sizes": [
-        "S"
+        "1 шт."
       ],
-      "since": 942,
+      "since": 993,
       "hidden": false,
       "preorder": false
     }
   ],
-  "logo": "shop-media/seshkaexx/logo.jpg"
+  "logo": "shop-media/seshkaexx/logo.jpg",
+  "accent": "#7C3AED",
+  "radius": 4
 }

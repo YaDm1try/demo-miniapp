@@ -1,55 +1,103 @@
 {
   "slug": "alerose_boutique-16bf2a",
-  "brand": "Alerose: Vintage Boutique",
-  "subtitle": "TELEGRAM STORE",
-  "title": "Alerose: Vintage Boutique — витрина",
-  "demoBanner": "Демо-витрина для Alerose: Vintage Boutique · не официальный магазин",
+  "brand": "Alerose",
+  "subtitle": "СЕЛЕКТИВНЫЙ ВИНТАЖ",
+  "title": "Alerose — витрина",
+  "demoBanner": "Демо-витрина для Alerose · не официальный магазин",
   "lines": [
-    "Платья и костюмы",
-    "Кроссовки и обувь",
-    "Худи и трикотаж",
-    "Верхняя одежда"
+    "Верхняя одежда",
+    "Юбки и сарафаны",
+    "Трикотаж",
+    "Корсеты"
   ],
   "theme": "vintage-archive",
   "sizeSystem": "unique",
   "manager": "ann_alero",
   "vk": "",
-  "promo": "Alerose: Vintage Boutique · Доставка по РФ",
+  "promo": "",
   "layout": {
     "gridStyle": "2col",
     "headerStyle": "left",
     "heroStyle": "editorial",
     "cardAspect": "portrait",
-    "cover": "shop-media/alerose_boutique/3421-0.jpg",
+    "cover": "shop-media/alerose_boutique/3417-0.jpg",
     "city": ""
   },
   "info": {
-    "title": "Alerose: Vintage Boutique",
-    "about": "Селективный онлайн-секонд\n🧺\n✶ Редкий винтаж со всего света\n✶ Натуральные материалы\n✶ Брендовые находки\n💌\nДоставка по России\nПо всем вопросам:\n@ann_alero\nКанал с отзывами:\n@alerose_review",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Alerose",
+    "about": "Селективный онлайн-секонд с редким винтажем со всего света: натуральные материалы и штучные брендовые находки.",
+    "delivery": "Доставка по всей России. Для заказа и уточнения стоимости напишите @ann_alero.",
+    "showroom": "",
+    "address": "",
+    "terms": "Все вещи представлены в единственном экземпляре. По всем вопросам и для заказа: @ann_alero.",
+    "trust": "Канал с реальными отзывами покупателей: @alerose_review",
     "telegram": "https://t.me/alerose_boutique",
     "channelLabel": "@alerose_boutique",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Доставка по России"
+    ]
   },
   "products": [
     {
-      "id": "3421",
-      "name": "Винтажный килт из 100% шерсти в классический тартан Roya",
-      "line": "Платья и костюмы",
-      "color": "",
+      "id": "3417",
+      "name": "Винтажное шерстяное пальто в пол",
+      "line": "Верхняя одежда",
+      "color": "Угольно-чёрный",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "🌟🌟🌟🌟🌟🌟🌟\n\nВинтажный килт из 100% шерсти в классический тартан Royal Stewart от бренда Gor-Ray ❤️\n\nGor-Ray — британский производитель женской одежды, основанный в 1920–1930-х годах. Сейчас бренд уже не существует, но его ш",
+      "description": "Строгое длинное пальто из 80% шерсти на ацетатной подкладке с двумя карманами и съёмным хлястиком сзади. Идеальное состояние, плечи 42 см, рекомендуется на рост от 168 см.",
       "badge": "1 шт.",
       "photos": [
+        "shop-media/alerose_boutique/3417-0.jpg",
+        "shop-media/alerose_boutique/3417-1.jpg",
+        "shop-media/alerose_boutique/3417-2.jpg"
+      ],
+      "source": "https://t.me/alerose_boutique/3417",
+      "sizes": [
+        "RU 44 / M"
+      ],
+      "since": 3417,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "3405",
+      "name": "Бархатный плащ Baruch с меховым капором",
+      "line": "Верхняя одежда",
+      "color": "Тёмный бархат",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Винтажный плащ A-силуэта из 100% хлопкового бархата со съёмной накидкой-капором с оторочкой из натурального меха. Прекрасное состояние без потёртостей.",
+      "badge": "Винтаж",
+      "photos": [
+        "shop-media/alerose_boutique/3405-0.jpg",
+        "shop-media/alerose_boutique/3405-1.jpg",
+        "shop-media/alerose_boutique/3405-2.jpg"
+      ],
+      "source": "https://t.me/alerose_boutique/3405",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 3405,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "3421",
+      "name": "Шерстяной килт Gor-Ray Royal Stewart",
+      "line": "Юбки и сарафаны",
+      "color": "Тартан Royal Stewart",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Классический британский килт в клетку Royal Stewart из 100% натуральной шерсти. Коллекционная находка от исторической марки Gor-Ray.",
+      "badge": "Винтаж",
+      "photos": [
         "shop-media/alerose_boutique/3421-0.jpg",
-        "shop-media/alerose_boutique/3421-1.jpg"
+        "shop-media/alerose_boutique/3421-1.jpg",
+        "shop-media/alerose_boutique/3421-2.jpg"
       ],
       "source": "https://t.me/alerose_boutique/3421",
       "sizes": [
@@ -60,159 +108,117 @@
       "preorder": false
     },
     {
-      "id": "3417",
-      "name": "Винтажное угольно-черное шерстяное пальто в пол",
-      "line": "Кроссовки и обувь",
-      "color": "",
-      "sku": "",
-      "price": 7000,
-      "old": 0,
-      "description": "💙💙💙💙💙💙💙💙\n\nВинтажное угольно-черное шерстяное пальто в пол🤩\n\n🧺Ооочень нравится то, насколько строгим оно выглядит! Четкие линии, сдержанный крой и минимум декоративных деталей\n\n🧺Два больших, удобных кармана. Сзади хлястик",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/alerose_boutique/3417-0.jpg",
-        "shop-media/alerose_boutique/3417-1.jpg"
-      ],
-      "source": "https://t.me/alerose_boutique/3417",
-      "sizes": [
-        "M"
-      ],
-      "since": 3417,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "3409",
-      "name": "Молочный шерстяной свитер с косами от немецкого бренда F",
-      "line": "Худи и трикотаж",
-      "color": "",
+      "id": "3384",
+      "name": "Тирольский сарафан с замшевым лифом",
+      "line": "Юбки и сарафаны",
+      "color": "Замша",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "🌟🌟🌟🌟🌟🌟🌟\n\nМолочный шерстяной свитер с косами от немецкого бренда Frankonia 🐑",
+      "description": "Аутентичный сарафан с лифом из натуральной замши, юбкой из смесовой вискозы, хлопка и льна и фигурными пуговицами. Длина до 132 см, маломерит в груди (подойдёт на обхват до 85 см).",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/alerose_boutique/3409-0.jpg",
-        "shop-media/alerose_boutique/3409-1.jpg"
+        "shop-media/alerose_boutique/3384-0.jpg",
+        "shop-media/alerose_boutique/3384-1.jpg"
       ],
-      "source": "https://t.me/alerose_boutique/3409",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 3409,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "3405",
-      "name": "Фэнтезийный бархатный плащ Baruch со съёмным капюшоном-к",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 7400,
-      "old": 0,
-      "description": "💙💙💙💙💙💙💙💙\n\nФэнтезийный бархатный плащ Baruch со съёмным капюшоном-капором, отделанным натуральным мехом 🕸\n\n🧺Роскошный винтажный плащ A-силуэта (к низу заметно расширяется) выполненный из 100% хлопкового бархата. В комплек",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/alerose_boutique/3405-0.jpg",
-        "shop-media/alerose_boutique/3405-1.jpg"
-      ],
-      "source": "https://t.me/alerose_boutique/3405",
+      "source": "https://t.me/alerose_boutique/3384",
       "sizes": [
         "RU 44"
       ],
-      "since": 3405,
+      "since": 3384,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "3402",
-      "name": "️ ️ ⭐️ ️",
+      "id": "3380",
+      "name": "Шерстяное пончо песочного цвета",
       "line": "Верхняя одежда",
-      "color": "",
+      "color": "Песочный",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "🖼️🖼️                     ⭐️ 🗝️\n🖼️🖼️     Завтра в обновлении:\n🖼️🖼️                     ⭐️ 🌺                                  \n\nБудет старинный бархатный плащ, английский килт, идеальное чёрное пальто в пол и уютный свитер",
+      "description": "Пончо из драпа (50% шерсть, 50% полиэстер) с прорезями под ремень шириной до 4 см — можно носить в двух вариантах. По крою подходит на размеры 40–56 (ремень в комплект не входит).",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/alerose_boutique/3402-0.jpg",
-        "shop-media/alerose_boutique/3402-1.jpg"
+        "shop-media/alerose_boutique/3380-0.jpg",
+        "shop-media/alerose_boutique/3380-1.jpg"
       ],
-      "source": "https://t.me/alerose_boutique/3402",
+      "source": "https://t.me/alerose_boutique/3380",
       "sizes": [
-        "1 шт."
+        "One Size"
       ],
-      "since": 3402,
+      "since": 3380,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "3393",
-      "name": "Винтажные вещички",
+      "id": "3368",
+      "name": "Шерстяной свитер «Геральдика»",
+      "line": "Трикотаж",
+      "color": "С принтом",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Тонкий неколючий свитер из 100% мягкой шерсти с абстрактным геральдическим принтом. Отличное винтажное состояние, свободная посадка примерно на L–XL.",
+      "badge": "Винтаж",
+      "photos": [
+        "shop-media/alerose_boutique/3368-0.jpg",
+        "shop-media/alerose_boutique/3368-1.jpg"
+      ],
+      "source": "https://t.me/alerose_boutique/3368",
+      "sizes": [
+        "L–XL"
+      ],
+      "since": 3368,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "3348",
+      "name": "Бархатный плащ с мраморным окрасом",
       "line": "Верхняя одежда",
-      "color": "",
+      "color": "Тёмно-графитовый",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "🤩🤩    Винтажные вещички\n🤩🤩      в наличии! 🙂 👠\n🤩🤩  Доступны для заказа:\n\n🌟сливовый свитер❌забрали\n🌟свитер с абстрактным принтом \n🌟синий свитер❌забрали\n🌟шерстяное песочное пончо\n🌟бархатный мраморный плащ\n🌟средневековый са",
+      "description": "Длинный плащ из плотного коротковорсового бархата с неоднородным мраморным переливом, на подкладке и с двумя карманами. Отличное состояние, есть небольшие сколы на паре пуговиц.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/alerose_boutique/3393-0.jpg",
-        "shop-media/alerose_boutique/3393-1.jpg"
+        "shop-media/alerose_boutique/3348-0.jpg",
+        "shop-media/alerose_boutique/3348-1.jpg"
       ],
-      "source": "https://t.me/alerose_boutique/3393",
+      "source": "https://t.me/alerose_boutique/3348",
       "sizes": [
-        "1 шт."
+        "M"
       ],
-      "since": 3393,
+      "since": 3348,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "3389",
-      "name": "Обожаю ваши фото-отзывы",
-      "line": "Худи и трикотаж",
-      "color": "",
+      "id": "3350",
+      "name": "Баварский замшевый корсет с подвесками",
+      "line": "Корсеты",
+      "color": "Светло-коричневый",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Обожаю ваши фото-отзывы! 🙏 \n\nКрасотка покупательница и\nчудесный аранский свитерок 🤩",
-      "badge": "1 шт.",
+      "description": "Корсет из мягкой натуральной замши с растительной вышивкой и металлическими подвесками на цепочке (эдельвейс, сердечко, монетка, листочек). Хорошая сохранность без дефектов.",
+      "badge": "Винтаж",
       "photos": [
-        "shop-media/alerose_boutique/3389-0.jpg",
-        "shop-media/alerose_boutique/3389-1.jpg"
+        "shop-media/alerose_boutique/3350-0.jpg",
+        "shop-media/alerose_boutique/3350-1.jpg"
       ],
-      "source": "https://t.me/alerose_boutique/3389",
+      "source": "https://t.me/alerose_boutique/3350",
       "sizes": [
-        "1 шт."
+        "RU 44"
       ],
-      "since": 3389,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "3386",
-      "name": "Бархатный жакет сложного коричнево-оливкового цвета ️",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "🌟🌟🌟🌟🌟🌟🌟\n\nБархатный жакет сложного коричнево-оливкового цвета ⚜️",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/alerose_boutique/3386-0.jpg",
-        "shop-media/alerose_boutique/3386-1.jpg"
-      ],
-      "source": "https://t.me/alerose_boutique/3386",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 3386,
+      "since": 3350,
       "hidden": false,
       "preorder": false
     }
   ],
-  "logo": "shop-media/alerose_boutique/logo.jpg"
+  "logo": "shop-media/alerose_boutique/logo.jpg",
+  "accent": "#7A3542",
+  "radius": 4
 }

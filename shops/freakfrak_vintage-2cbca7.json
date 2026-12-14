@@ -1,120 +1,81 @@
 {
   "slug": "freakfrak_vintage-2cbca7",
-  "brand": "Фрик Фрак Винтаж",
-  "subtitle": "TELEGRAM STORE",
-  "title": "Фрик Фрак Винтаж — витрина",
-  "demoBanner": "Демо-витрина для Фрик Фрак Винтаж · не официальный магазин",
+  "brand": "Фрик Фрак",
+  "subtitle": "КУЛЬТОВЫЙ ВИНТАЖ · С 1997",
+  "title": "Фрик Фрак — витрина",
+  "demoBanner": "Демо-витрина для Фрик Фрак · не официальный магазин",
   "lines": [
-    "Верхняя одежда",
-    "Платья и костюмы",
-    "Каталог"
+    "Платья",
+    "Пиджаки",
+    "Образы",
+    "Костюмы"
   ],
-  "theme": "noir-luxury",
+  "theme": "thrift-zine",
   "sizeSystem": "unique",
   "manager": "r89262515278",
   "vk": "",
-  "promo": "Фрик Фрак Винтаж · Заказ через Telegram",
+  "promo": "",
   "layout": {
-    "gridStyle": "featured",
-    "headerStyle": "centered",
-    "heroStyle": "editorial",
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
     "cardAspect": "portrait",
-    "cover": "shop-media/freakfrak_vintage/13670-0.jpg",
-    "city": ""
+    "cover": "shop-media/freakfrak_vintage/13624-0.jpg",
+    "city": "Москва"
   },
   "info": {
-    "title": "Фрик Фрак Винтаж",
-    "about": "Культовый магазин винтажной одежды. В Москве с 1997 года.\n\nАдрес: Шаболовка 25к1\nГрафик работы: с 13:00 до 20:30, каждый день\nПо всем вопросам писать @r89262515278\n+7 926 251 52 78",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Фрик Фрак",
+    "about": "Культовый магазин винтажной одежды в Москве, работающий с 1997 года. Архивные платья, классические пиджаки и эффектные образы 70–00-х годов.",
+    "delivery": "Примерка и покупка в магазине на Шаболовке, уточнение наличия и бронирование через менеджера.",
+    "showroom": "Ежедневно 13:00–20:30",
+    "address": "Москва, ул. Шаболовка, 25к1",
+    "terms": "По всем вопросам пишите @r89262515278 или звоните +7 926 251 52 78",
+    "trust": "Культовый винтажный магазин в Москве с 1997 года",
     "telegram": "https://t.me/freakfrak_vintage",
     "channelLabel": "@freakfrak_vintage",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Магазин на Шаболовке",
+      "Бронирование через Telegram"
+    ]
   },
   "products": [
     {
-      "id": "13670",
-      "name": "Винтажный двубортный пиджак — классика, которая никогда",
-      "line": "Верхняя одежда",
-      "color": "",
+      "id": "13624",
+      "name": "Вечернее бархатное платье с кружевом",
+      "line": "Платья",
+      "color": "Бордово-фиолетовый",
       "sku": "",
-      "price": 16500,
+      "price": 6500,
       "old": 0,
-      "description": "Винтажный двубортный пиджак — классика, которая никогда не выходит из моды.\n\nПодобный силуэт и сейчас присутствует в подиумных коллекциях, его выбирают для светских мероприятий, когда смокинг уже надоел, а нужно выглядет",
-      "badge": "1 шт.",
+      "description": "Вечернее платье в пол из бархата глубокого бордово-фиолетового оттенка с ажурными кружевными рукавами ¾ и двумя бантиками на лифе.",
+      "badge": "Винтаж",
       "photos": [
-        "shop-media/freakfrak_vintage/13670-0.jpg",
-        "shop-media/freakfrak_vintage/13670-1.jpg"
+        "shop-media/freakfrak_vintage/13624-0.jpg",
+        "shop-media/freakfrak_vintage/13624-1.jpg",
+        "shop-media/freakfrak_vintage/13624-2.jpg"
       ],
-      "source": "https://t.me/freakfrak_vintage/13670",
+      "source": "https://t.me/freakfrak_vintage/13624",
       "sizes": [
-        "RU 52"
+        "RU 46–48"
       ],
-      "since": 13670,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "13664",
-      "name": "Наши традиционные платья пинап . Как-то давно не постили",
-      "line": "Платья и костюмы",
-      "color": "",
-      "sku": "",
-      "price": 4000,
-      "old": 0,
-      "description": "Наши традиционные платья пинап . Как-то давно  не постили . А они есть у нас в магазине. И пользуются спросом. Особенно перед НГ. Обновили коллекцию. Подвезли подъюбники и аксессуары. И самое приятное для покупателей! Ос",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/freakfrak_vintage/13664-0.jpg",
-        "shop-media/freakfrak_vintage/13664-1.jpg"
-      ],
-      "source": "https://t.me/freakfrak_vintage/13664",
-      "sizes": [
-        "EU 38"
-      ],
-      "since": 13664,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "13659",
-      "name": "В этом сезоне твид - явный фаворит мужской классики. Пид",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "В этом сезоне твид - явный фаворит мужской классики.  Пиджаков твидовых у нас не то, что много. Их очень много. Вот примеры больших размеров.",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/freakfrak_vintage/13659-0.jpg",
-        "shop-media/freakfrak_vintage/13659-1.jpg"
-      ],
-      "source": "https://t.me/freakfrak_vintage/13659",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 13659,
+      "since": 13624,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "13656",
-      "name": "Находка из эпохи нулевых: медное платье с юбкой-баллоном",
-      "line": "Платья и костюмы",
-      "color": "",
+      "name": "Медное платье из тафты с юбкой-баллоном",
+      "line": "Платья",
+      "color": "Медный",
       "sku": "",
       "price": 5000,
       "old": 0,
-      "description": "Находка из эпохи нулевых: медное платье с юбкой-баллоном 🤎\nМинималистичный крой и магия ткани. Плотная переливающаяся тафта создаёт эффект «хамелеона» — ткань мягко перетекает из сияющего золотого в благородный бордовый",
-      "badge": "1 шт.",
+      "description": "Находка эпохи нулевых из плотной переливающейся тафты с эффектом хамелеона — от золотого к бордовому. Силуэт дополнен юбкой-баллоном.",
+      "badge": "Винтаж 00-х",
       "photos": [
         "shop-media/freakfrak_vintage/13656-0.jpg",
-        "shop-media/freakfrak_vintage/13656-1.jpg"
+        "shop-media/freakfrak_vintage/13656-1.jpg",
+        "shop-media/freakfrak_vintage/13656-2.jpg"
       ],
       "source": "https://t.me/freakfrak_vintage/13656",
       "sizes": [
@@ -125,79 +86,107 @@
       "preorder": false
     },
     {
-      "id": "13655",
-      "name": "Одна из популярных тем для новогодних вечеринок это — 90",
-      "line": "Платья и костюмы",
+      "id": "13664",
+      "name": "Платье в стиле пинап",
+      "line": "Платья",
+      "color": "",
+      "sku": "",
+      "price": 3000,
+      "old": 0,
+      "description": "Традиционное платье в стиле пинап из обновлённой коллекции (отдельно платье 3 000 ₽). Доступен полный комплект с подъюбником и поясом за 4 000 ₽.",
+      "badge": "Хит",
+      "photos": [
+        "shop-media/freakfrak_vintage/13664-0.jpg",
+        "shop-media/freakfrak_vintage/13664-1.jpg",
+        "shop-media/freakfrak_vintage/13664-2.jpg"
+      ],
+      "source": "https://t.me/freakfrak_vintage/13664",
+      "sizes": [
+        "RU 38–56"
+      ],
+      "since": 13664,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "13643",
+      "name": "Двубортный жакет Power Suit",
+      "line": "Пиджаки",
+      "color": "Тёмно-синий",
+      "sku": "",
+      "price": 4500,
+      "old": 0,
+      "description": "Классический приталенный двубортный жакет с золотыми пуговицами. Образ можно дополнить белой блузой с бантом (4 000 ₽) и брюками (2 500 ₽).",
+      "badge": "Винтаж",
+      "photos": [
+        "shop-media/freakfrak_vintage/13643-0.jpg",
+        "shop-media/freakfrak_vintage/13643-1.jpg"
+      ],
+      "source": "https://t.me/freakfrak_vintage/13643",
+      "sizes": [
+        "RU 42"
+      ],
+      "since": 13643,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "13618",
+      "name": "Вечернее платье в чёрных пайетках",
+      "line": "Платья",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Винтажное платье по фигуре, полностью расшитое чёрными пайетками для вечеринок и праздничных выходов в духе 80–90-х.",
+      "badge": "80–90-е",
+      "photos": [
+        "shop-media/freakfrak_vintage/13618-0.jpg",
+        "shop-media/freakfrak_vintage/13618-1.jpg",
+        "shop-media/freakfrak_vintage/13618-2.jpg"
+      ],
+      "source": "https://t.me/freakfrak_vintage/13618",
+      "sizes": [
+        "RU 42"
+      ],
+      "since": 13618,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "13670",
+      "name": "Винтажный двубортный пиджак",
+      "line": "Пиджаки",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Одна из популярных тем для новогодних вечеринок это — 90е. Одели нашу покупательницу в яркую плечистую блузку с характерным дизайном тех лет и мини юбку с золотыми цепями.",
-      "badge": "1 шт.",
+      "description": "Классический винтажный двубортный пиджак с чётким силуэтом для светских мероприятий и дерзких образов в эстетике 90-х.",
+      "badge": "90-е",
       "photos": [
-        "shop-media/freakfrak_vintage/13655-0.jpg"
+        "shop-media/freakfrak_vintage/13670-0.jpg",
+        "shop-media/freakfrak_vintage/13670-1.jpg",
+        "shop-media/freakfrak_vintage/13670-2.jpg"
       ],
-      "source": "https://t.me/freakfrak_vintage/13655",
+      "source": "https://t.me/freakfrak_vintage/13670",
       "sizes": [
         "1 шт."
       ],
-      "since": 13655,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "13654",
-      "name": "Шляпы! Много шляп",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 2000,
-      "old": 0,
-      "description": "Шляпы! Много шляп! \nОчень много шляп! 🎩👒\n\nГоловной убор — это финальный штрих, который превращает просто одежду в настоящий стиль.\n\nНа любые случаи жизни: повседневный образ, поход в театр, свадьба или яркий корпоратив —",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/freakfrak_vintage/13654-0.jpg"
-      ],
-      "source": "https://t.me/freakfrak_vintage/13654",
-      "sizes": [
-        "S"
-      ],
-      "since": 13654,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "13651",
-      "name": "Мужские серебряные штаны в маленьком размере — те самые",
-      "line": "Платья и костюмы",
-      "color": "",
-      "sku": "",
-      "price": 4400,
-      "old": 0,
-      "description": "Мужские серебряные штаны в маленьком размере — те самые, которые идеально садятся на девушек. Блестящая, почти зеркальная ткань ловит каждый луч света и добавляет образу дерзости.\n\nПоверх — «кольчужка», густо усыпанная к",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/freakfrak_vintage/13651-0.jpg",
-        "shop-media/freakfrak_vintage/13651-1.jpg"
-      ],
-      "source": "https://t.me/freakfrak_vintage/13651",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 13651,
+      "since": 13670,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "13649",
-      "name": "Винтажный халат из искусственного шёлка — главная звезда",
-      "line": "Платья и костюмы",
-      "color": "",
+      "name": "Винтажный шёлковый халат с цветами",
+      "line": "Образы",
+      "color": "Горчичный",
       "sku": "",
-      "price": 4500,
+      "price": 0,
       "old": 0,
-      "description": "Винтажный халат из искусственного шёлка — главная звезда этого образа.\n\nГорчичный фон, крупные цветы в оттенках крема, розового и коричневого, мягкий блеск ткани, широкие рукава и пояс, который собирает силуэт.\n\nПоверх м",
-      "badge": "1 шт.",
+      "description": "Халат из искусственного шёлка с мягким блеском, широкими рукавами и поясом: крупные кремовые, розовые и коричневые цветы на горчичном фоне.",
+      "badge": "Винтаж",
       "photos": [
         "shop-media/freakfrak_vintage/13649-0.jpg",
         "shop-media/freakfrak_vintage/13649-1.jpg"
@@ -209,7 +198,31 @@
       "since": 13649,
       "hidden": false,
       "preorder": false
+    },
+    {
+      "id": "13615",
+      "name": "Горнолыжный костюм 80-х",
+      "line": "Костюмы",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Винтажный горнолыжный костюм эпохи 1980-х с объёмной курткой, акцентом на талии и удобными карманами — в солнечно-жёлтом и бирюзово-фуксиевом цветах.",
+      "badge": "80-е",
+      "photos": [
+        "shop-media/freakfrak_vintage/13615-0.jpg",
+        "shop-media/freakfrak_vintage/13615-1.jpg"
+      ],
+      "source": "https://t.me/freakfrak_vintage/13615",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 13615,
+      "hidden": false,
+      "preorder": false
     }
   ],
-  "logo": "shop-media/freakfrak_vintage/logo.jpg"
+  "logo": "shop-media/freakfrak_vintage/logo.jpg",
+  "accent": "#C1292E",
+  "radius": 2
 }

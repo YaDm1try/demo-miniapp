@@ -1,162 +1,184 @@
 {
   "slug": "tochkapoizon-01a0fa",
-  "brand": "ТОЧКА POIZON",
-  "subtitle": "TELEGRAM STORE",
-  "title": "ТОЧКА POIZON — витрина",
-  "demoBanner": "Демо-витрина для ТОЧКА POIZON · не официальный магазин",
+  "brand": "Точка Poizon",
+  "subtitle": "КРОССОВКИ И БАЙЕР · ХАБАРОВСК",
+  "title": "Точка Poizon — витрина",
+  "demoBanner": "Демо-витрина для Точка Poizon · не официальный магазин",
   "lines": [
-    "Каталог",
-    "Кроссовки и обувь"
+    "Зимняя обувь",
+    "Кроссовки",
+    "Ботинки",
+    "Парфюмерия"
   ],
   "theme": "streetwear-light",
   "sizeSystem": "eu",
   "manager": "zakaz_p0iz0n",
   "vk": "",
-  "promo": "ТОЧКА POIZON · Заказ через Telegram",
+  "promo": "200+ пар в наличии · Выкуп с Poizon и Taobao",
   "layout": {
     "gridStyle": "2col",
     "headerStyle": "left",
     "heroStyle": "banner",
     "cardAspect": "square",
-    "cover": "shop-media/tochkapoizon/5818-0.jpg",
-    "city": ""
+    "cover": "shop-media/tochkapoizon/5798-0.jpg",
+    "city": "Хабаровск"
   },
   "info": {
-    "title": "ТОЧКА POIZON",
-    "about": "ТОЧКА ПОЙЗОН\n👋\nСЕРВИС ДОСТАВКИ ТОВАРОВ ИЗ КИТАЯ\n🇨🇳\n✅\nБолее +1000 выполненных заказов\n✅\nОффлайн магазин\n📍\nХабаровск, ул.Карла Маркса 72а\n👌\nБолее 200 пар уже в наличии\n🔎\nНАЙДЕМ ТОВАР ПО ФОТО\n🛒\nВЫКУПИМ С POIZON/TAOBAO и др.",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Точка Poizon",
+    "about": "Оффлайн-магазин кроссовок в Хабаровске и сервис выкупа оригинальных товаров из Китая с Poizon, Taobao и других площадок. Поиск товара по фото.",
+    "delivery": "Самовывоз из магазина в Хабаровске (ул. Карла Маркса, 72а) или выкуп и доставка товаров из Китая под заказ.",
+    "showroom": "",
+    "address": "г. Хабаровск, ул. Карла Маркса, 72а",
+    "terms": "Оформление покупки, брони и расчёт доставки под заказ — через менеджера канала.",
+    "trust": "Более 1 000 выполненных заказов · Более 200 пар в наличии",
     "telegram": "https://t.me/tochkapoizon",
     "channelLabel": "@tochkapoizon",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Самовывоз в Хабаровске",
+      "Выкуп с Poizon / Taobao"
+    ]
   },
   "products": [
     {
-      "id": "5818",
-      "name": "BALENCIAGA DISCOVERY BOX",
-      "line": "Каталог",
+      "id": "5793",
+      "name": "Луноходы Moon Boot",
+      "line": "Зимняя обувь",
+      "color": "Разные расцветки",
+      "sku": "",
+      "price": 12900,
+      "old": 0,
+      "description": "Зимние луноходы Moon Boot в наличии в магазине в Хабаровске (ул. Карла Маркса, 72а), размерный ряд от 35 до 42. Количество ограничено, цена 12 900–13 500 ₽.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/tochkapoizon/5793-0.jpg",
+        "shop-media/tochkapoizon/5793-1.jpg",
+        "shop-media/tochkapoizon/5793-2.jpg"
+      ],
+      "source": "https://t.me/tochkapoizon/5793",
+      "sizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "since": 5793,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "5798",
+      "name": "Air Jordan 1 SE Black and Gum",
+      "line": "Кроссовки",
+      "color": "Black / Gum",
+      "sku": "",
+      "price": 10185,
+      "old": 0,
+      "description": "Классический силуэт Air Jordan 1 SE в контрастном сочетании чёрного верха и каучуковой подошвы Gum. Доступны к выкупу под заказ.",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/tochkapoizon/5798-0.jpg",
+        "shop-media/tochkapoizon/5798-1.jpg",
+        "shop-media/tochkapoizon/5798-2.jpg"
+      ],
+      "source": "https://t.me/tochkapoizon/5798",
+      "sizes": [],
+      "since": 5798,
+      "hidden": false,
+      "preorder": true,
+      "priceFrom": true
+    },
+    {
+      "id": "5803",
+      "name": "Кроссовки PANE Snake Print",
+      "line": "Кроссовки",
+      "color": "Viper / Rose Mist / Aspis",
+      "sku": "",
+      "price": 14770,
+      "old": 0,
+      "description": "Новые расцветки кроссовок PANE с эффектными вставками с принтом змеиной кожи: Viper, Rose Mist и Aspis. Привозим под заказ.",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/tochkapoizon/5803-0.jpg",
+        "shop-media/tochkapoizon/5803-1.jpg",
+        "shop-media/tochkapoizon/5803-2.jpg"
+      ],
+      "source": "https://t.me/tochkapoizon/5803",
+      "sizes": [],
+      "since": 5803,
+      "hidden": false,
+      "preorder": true,
+      "priceFrom": true
+    },
+    {
+      "id": "5772",
+      "name": "Nike Air Force 1 × Travis Scott × GTA 6",
+      "line": "Кроссовки",
       "color": "",
       "sku": "",
-      "price": 8500,
+      "price": 22750,
       "old": 0,
-      "description": "🖤 BALENCIAGA DISCOVERY BOX\n\n10 ароматов Balenciaga в одном наборе - отличный способ познакомиться с парфюмерной коллекцией бренда или найти свой новый любимый аромат.\n\nВнутри - 10 миниатюр по 2 мл:\n▪️ Le Dix\n▪️ No Commen",
+      "description": "Коллаборационная пара Nike Air Force 1 в стилистике Travis Scott и GTA 6: розовые денежные ленты на носке, шесть звёзд на подошве и символика Cactus Jack и Rockstar Games.",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/tochkapoizon/5772-0.jpg",
+        "shop-media/tochkapoizon/5772-1.jpg",
+        "shop-media/tochkapoizon/5772-2.jpg"
+      ],
+      "source": "https://t.me/tochkapoizon/5772",
+      "sizes": [],
+      "since": 5772,
+      "hidden": false,
+      "preorder": true,
+      "priceFrom": true
+    },
+    {
+      "id": "5766",
+      "name": "Ботинки DC Shoes Kryssa Edge",
+      "line": "Ботинки",
+      "color": "Пшеничный / Шоколадный / Оливковый",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Ботинки из фактурной замши с винтажным эффектом, массивной подошвой с глубоким протектором и откидным язычком с логотипом DC. Несколько расцветок под заказ.",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/tochkapoizon/5766-0.jpg",
+        "shop-media/tochkapoizon/5766-1.jpg",
+        "shop-media/tochkapoizon/5766-2.jpg"
+      ],
+      "source": "https://t.me/tochkapoizon/5766",
+      "sizes": [],
+      "since": 5766,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "5818",
+      "name": "Набор ароматов Balenciaga Discovery Box",
+      "line": "Парфюмерия",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Фирменный парфюмерный сет Balenciaga из 10 миниатюр по 2 мл: Le Dix, No Comment, Getaria, Twenty Four Seven, To Be Confirmed, Muscara, 100%, Extra, Cristóbal и Incense Perfumum.",
       "badge": "Под заказ",
       "photos": [
         "shop-media/tochkapoizon/5818-0.jpg",
-        "shop-media/tochkapoizon/5818-1.jpg"
+        "shop-media/tochkapoizon/5818-1.jpg",
+        "shop-media/tochkapoizon/5818-2.jpg"
       ],
       "source": "https://t.me/tochkapoizon/5818",
       "sizes": [],
       "since": 5818,
       "hidden": false,
       "preorder": true
-    },
-    {
-      "id": "5809",
-      "name": "Небольшая подборка заказов",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Небольшая подборка заказов 📦\n\nУже выбрали, что заказать? 👀\n\nНапоминаем: привезём практически любую хотелку ..\n\nУвидел - захотел - прислал нам. Наши контакты 👇\n\n👉МЕНЕДЖЕР",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/tochkapoizon/5809-0.jpg",
-        "shop-media/tochkapoizon/5809-1.jpg"
-      ],
-      "source": "https://t.me/tochkapoizon/5809",
-      "sizes": [],
-      "since": 5809,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "5803",
-      "name": "Новые расцветки PANE с эффектными принтами змеиной кожи",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 14770,
-      "old": 0,
-      "description": "Новые расцветки PANE с эффектными принтами змеиной кожи 🐍\n\n🟢 Под заказ  \n\n- VIPER\n- ROSE MIST\n- ASPIS\n\nСтоимость: от 14770 руб\n\nДЛЯ ЗАКАЗА ПИШИ 👇\n\n👉МЕНЕДЖЕР",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/tochkapoizon/5803-0.jpg",
-        "shop-media/tochkapoizon/5803-1.jpg"
-      ],
-      "source": "https://t.me/tochkapoizon/5803",
-      "sizes": [],
-      "since": 5803,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "5798",
-      "name": "Под заказ",
-      "line": "Кроссовки и обувь",
-      "color": "",
-      "sku": "",
-      "price": 10185,
-      "old": 0,
-      "description": "🟢 Под заказ  \n\n🔘Jordan Air Jordan 1 se \"black and gum\"\n\nСтоимость: от 10185 руб\n\nДЛЯ ЗАКАЗА ПИШИ 👇\n\n👉МЕНЕДЖЕР",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/tochkapoizon/5798-0.jpg",
-        "shop-media/tochkapoizon/5798-1.jpg"
-      ],
-      "source": "https://t.me/tochkapoizon/5798",
-      "sizes": [],
-      "since": 5798,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "5793",
-      "name": "ЛУНОХОДЫ СНОВА В НАЛИЧИИ",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 13500,
-      "old": 0,
-      "description": "ЛУНОХОДЫ СНОВА В НАЛИЧИИ 🥳🌛\n\n✅ В НАЛИЧИИ \n\nMOON BOOT в разных расцветках \nРазмеры: от 35 до 42\n*КОЛИЧЕСТВО ОГРАНИЧЕНО \n\nСтоимость: 12900-13500руб\n\n📍г.Хабаровск,ул.Карла Макса 72а \n\n💬 ДЛЯ ПОКУПКИ/БРОНИРОВАНИЯ НАПИШИТЕ НАМ",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/tochkapoizon/5793-0.jpg",
-        "shop-media/tochkapoizon/5793-1.jpg"
-      ],
-      "source": "https://t.me/tochkapoizon/5793",
-      "sizes": [
-        42
-      ],
-      "since": 5793,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "5781",
-      "name": "Почему у нас мало зимней обуви в наличии",
-      "line": "Кроссовки и обувь",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Почему у нас мало зимней обуви в наличии 🤔?!\n\nТАК ЖЕ ВАШИ ЗАКАЗЫ ЗИМОЙ: 👀\n\n👉МЕНЕДЖЕР",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/tochkapoizon/5781-0.jpg",
-        "shop-media/tochkapoizon/5781-1.jpg"
-      ],
-      "source": "https://t.me/tochkapoizon/5781",
-      "sizes": [],
-      "since": 5781,
-      "hidden": false,
-      "preorder": true
     }
   ],
-  "logo": "shop-media/tochkapoizon/logo.jpg"
+  "logo": "shop-media/tochkapoizon/logo.jpg",
+  "accent": "#008564",
+  "radius": 12
 }

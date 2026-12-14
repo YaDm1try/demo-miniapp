@@ -1,93 +1,60 @@
 {
   "slug": "galereya_obuvi-fc5bc0",
   "brand": "Галерея Обуви",
-  "subtitle": "TELEGRAM STORE",
+  "subtitle": "ОБУВЬ И СУМКИ · ИВАНОВО",
   "title": "Галерея Обуви — витрина",
   "demoBanner": "Демо-витрина для Галерея Обуви · не официальный магазин",
   "lines": [
-    "Сумки и аксессуары",
-    "Каталог",
-    "Кроссовки и обувь"
+    "Ботильоны",
+    "Туфли",
+    "Балетки",
+    "Зимняя обувь",
+    "Сумки"
   ],
-  "theme": "classic-tailor",
-  "sizeSystem": "numeric",
+  "theme": "editorial-boutique",
+  "sizeSystem": "eu",
   "manager": "golubeva_i",
   "vk": "",
-  "promo": "Галерея Обуви · Доставка по РФ",
+  "promo": "Скидка 20% на все сапоги",
   "layout": {
     "gridStyle": "2col",
     "headerStyle": "centered",
     "heroStyle": "editorial",
     "cardAspect": "portrait",
-    "cover": "shop-media/galereya_obuvi/9106-0.jpg",
-    "city": ""
+    "cover": "shop-media/galereya_obuvi/9099-0.jpg",
+    "city": "Иваново"
   },
   "info": {
     "title": "Галерея Обуви",
-    "about": "Добро пожаловать на канал магазина женской обуви и сумок «Галерея Обуви»\n- Доставка по всей России! \n- Для оформления заказа/уточнения наличия размеров пишите @golubeva_i\n- магазины в Иваново: ТРЦ «Серебряный город» и ТЦ",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Магазин женской обуви и сумок в Иваново. Натуральная кожа и замша, вечерние туфли, ботильоны, зимние модели и сумки.",
+    "delivery": "Доставка по всей России и самовывоз из двух магазинов в Иваново.",
+    "showroom": "",
+    "address": "Иваново: ТРЦ «Серебряный город» и ТЦ «Воздвиженка»",
+    "terms": "Для оформления заказа и уточнения наличия размеров пишите @golubeva_i",
+    "trust": "Два офлайн-магазина в Иваново и доставка по всей России",
     "telegram": "https://t.me/galereya_obuvi",
     "channelLabel": "@galereya_obuvi",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "ТРЦ «Серебряный город»",
+      "ТЦ «Воздвиженка»",
+      "Доставка по всей России"
+    ]
   },
   "products": [
     {
-      "id": "9106",
-      "name": "Сумки, которые получили в повторе",
-      "line": "Сумки и аксессуары",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Сумки, которые получили в повторе🔥",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/galereya_obuvi/9106-0.jpg",
-        "shop-media/galereya_obuvi/9106-1.jpg"
-      ],
-      "source": "https://t.me/galereya_obuvi/9106",
-      "sizes": [],
-      "since": 9106,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "9103",
-      "name": "Почти закончились! Полностью натуральные, зимняя коллекц",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Почти закончились! Полностью натуральные, зимняя коллекция ❄️",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/galereya_obuvi/9103-0.jpg"
-      ],
-      "source": "https://t.me/galereya_obuvi/9103",
-      "sizes": [],
-      "since": 9103,
-      "hidden": false,
-      "preorder": true
-    },
-    {
       "id": "9099",
-      "name": "Получили очень эффектные ботильоны из натуральной замши",
-      "line": "Каталог",
+      "name": "Ботильоны из натуральной замши",
+      "line": "Ботильоны",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Получили очень эффектные ботильоны из натуральной замши для выхода в ресторан, в гости, на корпоратив. 💃🏻",
-      "badge": "Под заказ",
+      "description": "Эффектные женские ботильоны из натуральной замши для выходов в ресторан, на праздничные встречи и корпоративы.",
+      "badge": "Новинка",
       "photos": [
         "shop-media/galereya_obuvi/9099-0.jpg",
-        "shop-media/galereya_obuvi/9099-1.jpg"
+        "shop-media/galereya_obuvi/9099-1.jpg",
+        "shop-media/galereya_obuvi/9099-2.jpg"
       ],
       "source": "https://t.me/galereya_obuvi/9099",
       "sizes": [],
@@ -96,18 +63,38 @@
       "preorder": true
     },
     {
-      "id": "9095",
-      "name": "Новинка! Туфли для особого случая ️",
-      "line": "Кроссовки и обувь",
+      "id": "9063",
+      "name": "Замшевые ботильоны на байке",
+      "line": "Ботильоны",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Новинка! Туфли для особого случая❤️",
-      "badge": "Под заказ",
+      "description": "Удобная модель женских ботильонов из натуральной замши с тёплой подкладкой на байке внутри.",
+      "badge": "",
+      "photos": [
+        "shop-media/galereya_obuvi/9063-0.jpg"
+      ],
+      "source": "https://t.me/galereya_obuvi/9063",
+      "sizes": [],
+      "since": 9063,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "9095",
+      "name": "Туфли для особого случая",
+      "line": "Туфли",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Элегантные женские туфли из нового поступления для торжественных и вечерних образов.",
+      "badge": "Новинка",
       "photos": [
         "shop-media/galereya_obuvi/9095-0.jpg",
-        "shop-media/galereya_obuvi/9095-1.jpg"
+        "shop-media/galereya_obuvi/9095-1.jpg",
+        "shop-media/galereya_obuvi/9095-2.jpg"
       ],
       "source": "https://t.me/galereya_obuvi/9095",
       "sizes": [],
@@ -116,35 +103,15 @@
       "preorder": true
     },
     {
-      "id": "9093",
-      "name": "АКЦИЯ",
-      "line": "Кроссовки и обувь",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "АКЦИЯ!!!\nСкидка 20% на все САПОГИ🔥",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/galereya_obuvi/9093-0.jpg",
-        "shop-media/galereya_obuvi/9093-1.jpg"
-      ],
-      "source": "https://t.me/galereya_obuvi/9093",
-      "sizes": [],
-      "since": 9093,
-      "hidden": false,
-      "preorder": true
-    },
-    {
       "id": "9087",
-      "name": "Трендовая модель туфель на очень удобной колодке ️",
-      "line": "Каталог",
+      "name": "Трендовые туфли на удобной колодке",
+      "line": "Туфли",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Трендовая модель туфель на очень удобной колодке❤️",
-      "badge": "Под заказ",
+      "description": "Трендовая модель женских туфель с комфортной колодкой на каждый день и для особых выходов.",
+      "badge": "",
       "photos": [
         "shop-media/galereya_obuvi/9087-0.jpg",
         "shop-media/galereya_obuvi/9087-1.jpg"
@@ -156,15 +123,34 @@
       "preorder": true
     },
     {
-      "id": "9085",
-      "name": "Угги - классика зимних образов ️ ️ ️",
-      "line": "Кроссовки и обувь",
+      "id": "9049",
+      "name": "Балетки из натуральной кожи",
+      "line": "Балетки",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Угги - классика зимних образов❄️❄️❄️\n\nЕще больше вариантов моделей на зиму представлено в нашей ленте выше ⬆️",
-      "badge": "Под заказ",
+      "description": "Удобные женские балетки из натуральной кожи из нового поступления магазина.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/galereya_obuvi/9049-0.jpg"
+      ],
+      "source": "https://t.me/galereya_obuvi/9049",
+      "sizes": [],
+      "since": 9049,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "9085",
+      "name": "Зимние угги",
+      "line": "Зимняя обувь",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Классические зимние угги для тёплых и практичных повседневных образов в холодную погоду.",
+      "badge": "",
       "photos": [
         "shop-media/galereya_obuvi/9085-0.jpg"
       ],
@@ -175,25 +161,28 @@
       "preorder": true
     },
     {
-      "id": "9079",
-      "name": "У нас всегда представлены самые актуальные и трендовые м",
-      "line": "Каталог",
+      "id": "9106",
+      "name": "Сумка из повторного поступления",
+      "line": "Сумки",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "У нас всегда представлены самые актуальные и трендовые модели❤️👌",
-      "badge": "Под заказ",
+      "description": "Популярная модель женской сумки, вернувшаяся в ассортимент в повторном поступлении.",
+      "badge": "Повтор",
       "photos": [
-        "shop-media/galereya_obuvi/9079-0.jpg",
-        "shop-media/galereya_obuvi/9079-1.jpg"
+        "shop-media/galereya_obuvi/9106-0.jpg",
+        "shop-media/galereya_obuvi/9106-1.jpg",
+        "shop-media/galereya_obuvi/9106-2.jpg"
       ],
-      "source": "https://t.me/galereya_obuvi/9079",
+      "source": "https://t.me/galereya_obuvi/9106",
       "sizes": [],
-      "since": 9079,
+      "since": 9106,
       "hidden": false,
       "preorder": true
     }
   ],
-  "logo": "shop-media/galereya_obuvi/logo.jpg"
+  "logo": "shop-media/galereya_obuvi/logo.jpg",
+  "accent": "#6B4423",
+  "radius": 8
 }

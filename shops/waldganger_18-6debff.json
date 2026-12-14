@@ -1,76 +1,56 @@
 {
   "slug": "waldganger_18-6debff",
-  "brand": "WALDGANGER_18",
-  "subtitle": "TELEGRAM STORE",
-  "title": "WALDGANGER_18 — витрина",
-  "demoBanner": "Демо-витрина для WALDGANGER_18 · не официальный магазин",
+  "brand": "Waldganger",
+  "subtitle": "АНДЕРГРАУНД СТРИТВИР",
+  "title": "Waldganger — витрина",
+  "demoBanner": "Демо-витрина для Waldganger · не официальный магазин",
   "lines": [
-    "Каталог",
-    "Худи и трикотаж",
+    "Худи",
+    "Свитшоты",
     "Футболки"
   ],
-  "theme": "minimal-mono",
+  "theme": "streetwear-dark",
   "sizeSystem": "clothing",
   "manager": "gunther_todes",
   "vk": "https://vk.com/waldganger_18",
-  "promo": "WALDGANGER_18 · Заказ через Telegram",
+  "promo": "",
   "layout": {
     "gridStyle": "2col",
     "headerStyle": "left",
-    "heroStyle": "minimal",
+    "heroStyle": "banner",
     "cardAspect": "4:5",
-    "cover": "shop-media/waldganger_18/2214-0.jpg",
+    "cover": "shop-media/waldganger_18/2151-0.jpg",
     "city": ""
   },
   "info": {
-    "title": "WALDGANGER_18",
-    "about": "✖️𝔯𝔲𝔰𝔰𝔩𝔞𝔫𝔡 𝔲𝔫𝔡𝔢𝔯𝔤𝔯𝔬𝔲𝔫𝔡 𝔡𝔦𝔰𝔱𝔯𝔬✖️\n__________________________\nКонтакт для связи/ link for communication  ➡️ @Gunther_todes",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Waldganger",
+    "about": "Российский андерграундный бренд одежды собственного пошива. Худи, свитшоты из плотного футера и футболки с шелкографией.",
+    "delivery": "Оформление заказа и уточнение наличия размеров и доставки — через @Gunther_todes.",
+    "showroom": "",
+    "address": "",
+    "terms": "Наличие нужного размера уточняйте перед заказом в Telegram.",
+    "trust": "Официальный контакт бренда: @Gunther_todes, группа ВКонтакте: vk.com/waldganger_18.",
     "telegram": "https://t.me/Waldganger_18",
     "channelLabel": "@Waldganger_18",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Заказ через @Gunther_todes"
+    ]
   },
   "products": [
     {
-      "id": "2214",
-      "name": "Размеры только S и XXXL",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 1600,
-      "old": 0,
-      "description": "Размеры только S и XXXL \nСветоотражающая печать!\nЦена -1600",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/waldganger_18/2214-0.jpg",
-        "shop-media/waldganger_18/2214-1.jpg"
-      ],
-      "source": "https://t.me/Waldganger_18/2214",
-      "sizes": [
-        "S"
-      ],
-      "since": 2214,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "2205",
-      "name": "Hoodie",
-      "line": "Каталог",
+      "name": "Худи Riots, Russian Style",
+      "line": "Худи",
       "color": "",
       "sku": "",
       "price": 5500,
       "old": 0,
-      "description": "Hoodie \n“Riots, Russian Style”\n\nДалее переносимся в Москву начала нулевых.\n\nФутбол и беспорядки . Разбитые витрины, перевёрнутые машины и улицы, на несколько часов потерявшие привычный порядок.\n\nМосква. 9 июня 2002 года.",
-      "badge": "В наличии",
+      "description": "Худи из архивной линейки с графикой, посвящённой городской хронике Москвы июня 2002 года.",
+      "badge": "Архив",
       "photos": [
         "shop-media/waldganger_18/2205-0.jpg",
-        "shop-media/waldganger_18/2205-1.jpg"
+        "shop-media/waldganger_18/2205-1.jpg",
+        "shop-media/waldganger_18/2205-2.jpg"
       ],
       "source": "https://t.me/Waldganger_18/2205",
       "sizes": [
@@ -81,133 +61,88 @@
       "preorder": false
     },
     {
-      "id": "2201",
-      "name": "Плотная 100% хлопковая ткань - 240 гр/м изображение -выш",
-      "line": "Каталог",
+      "id": "2151",
+      "name": "Свитшот Rebel Company Biostone Wash",
+      "line": "Свитшоты",
       "color": "",
       "sku": "",
-      "price": 2300,
+      "price": 4900,
       "old": 0,
-      "description": "Плотная 100% хлопковая ткань - 240 гр/м изображение -вышивка. \nСвободный крой. \nFrom Russland.\nS, XL и XXXL размеры в наличии.\nЦена 2300₽",
-      "badge": "В наличии",
+      "description": "Свитшот с классическим дизайном бренда, выполненный в технологии варки Biostone Wash.",
+      "badge": "Biostone",
       "photos": [
-        "shop-media/waldganger_18/2201-0.jpg",
-        "shop-media/waldganger_18/2201-1.jpg"
+        "shop-media/waldganger_18/2151-0.jpg",
+        "shop-media/waldganger_18/2151-1.jpg",
+        "shop-media/waldganger_18/2151-2.jpg"
       ],
-      "source": "https://t.me/Waldganger_18/2201",
-      "sizes": [
-        "S",
-        "XL"
-      ],
-      "since": 2201,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "2198",
-      "name": "Hoodie",
-      "line": "Худи и трикотаж",
-      "color": "",
-      "sku": "",
-      "price": 5500,
-      "old": 0,
-      "description": "Hoodie\n«Democracy, Russian-Style»\n\nПродолжая архивную линейку, погружаемся в историю — в самое начало русской демократии.\n\nКак у нас принято: дыма без огня не бывает. А огня — без бунта.\n\nМосква. Октябрь 1993 года.\nБелый",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/waldganger_18/2198-0.jpg",
-        "shop-media/waldganger_18/2198-1.jpg"
-      ],
-      "source": "https://t.me/Waldganger_18/2198",
+      "source": "https://t.me/Waldganger_18/2151",
       "sizes": [
         "One Size"
       ],
-      "since": 2198,
+      "since": 2151,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "2194",
-      "name": "Футболка “Years and Kilometers”",
-      "line": "Футболки",
+      "id": "2170",
+      "name": "Свитшот Gedächtnis des Waldes",
+      "line": "Свитшоты",
       "color": "",
       "sku": "",
-      "price": 2500,
+      "price": 4000,
       "old": 0,
-      "description": "Футболка “Years and Kilometers”\n\nОставляем за собой след дружбы, верности и свободы. \nПуть — не просто дорога, а история, написанная ветром и временем.\n\nКлассические лекала \n100% хлопок \n\nЦена 2500₽",
-      "badge": "В наличии",
+      "description": "Свитшот из петельчатого футера плотностью 350 г/м² по переработанным лекалам с обновлённой горловиной. Нанесение — шелкография.",
+      "badge": "",
       "photos": [
-        "shop-media/waldganger_18/2194-0.jpg",
-        "shop-media/waldganger_18/2194-1.jpg"
+        "shop-media/waldganger_18/2170-0.jpg",
+        "shop-media/waldganger_18/2170-1.jpg",
+        "shop-media/waldganger_18/2170-2.jpg"
       ],
-      "source": "https://t.me/Waldganger_18/2194",
+      "source": "https://t.me/Waldganger_18/2170",
       "sizes": [
         "One Size"
       ],
-      "since": 2194,
+      "since": 2170,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "2191",
-      "name": "Осталось немного футболок с мероприятия, стоимость -2300",
-      "line": "Каталог",
+      "id": "2155",
+      "name": "Свитшот WIP",
+      "line": "Свитшоты",
       "color": "",
       "sku": "",
-      "price": 2300,
+      "price": 4000,
       "old": 0,
-      "description": "Осталось немного футболок с мероприятия, стоимость -2300.",
-      "badge": "В наличии",
+      "description": "Свитшот из петельчатого футера плотностью 350 г/м² с переработанными лекалами и горловиной. Принт выполнен шелкографией.",
+      "badge": "",
       "photos": [
-        "shop-media/waldganger_18/2191-0.jpg",
-        "shop-media/waldganger_18/2191-1.jpg"
+        "shop-media/waldganger_18/2155-0.jpg",
+        "shop-media/waldganger_18/2155-1.jpg",
+        "shop-media/waldganger_18/2155-2.jpg"
       ],
-      "source": "https://t.me/Waldganger_18/2191",
+      "source": "https://t.me/Waldganger_18/2155",
       "sizes": [
         "One Size"
       ],
-      "since": 2191,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "2188",
-      "name": "Ремейк классического дизайна! В наличии S,M,L, XL, XXL",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 2800,
-      "old": 0,
-      "description": "Ремейк классического дизайна! В наличии S,M,L, XL, XXL, XXXL размеры! Стоимость 2800.",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/waldganger_18/2188-0.jpg",
-        "shop-media/waldganger_18/2188-1.jpg"
-      ],
-      "source": "https://t.me/Waldganger_18/2188",
-      "sizes": [
-        "S",
-        "M",
-        "L",
-        "XL",
-        "XXL"
-      ],
-      "since": 2188,
+      "since": 2155,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "2185",
-      "name": "Футболка ”Hard Trek”",
+      "name": "Футболка Hard Trek",
       "line": "Футболки",
       "color": "",
       "sku": "",
       "price": 2700,
       "old": 0,
-      "description": "Футболка ”Hard Trek”\n\nПуть в горы — это путь внутрь себя. Каждый шаг вверх — борьба со слабостью, каждый вдох — напоминание, что вершины существуют лишь для тех, кто не останавливается\n\nКлассические лекала\n100% хлопок",
-      "badge": "В наличии",
+      "description": "Футболка классического кроя из 100% хлопка с графическим принтом.",
+      "badge": "",
       "photos": [
         "shop-media/waldganger_18/2185-0.jpg",
-        "shop-media/waldganger_18/2185-1.jpg"
+        "shop-media/waldganger_18/2185-1.jpg",
+        "shop-media/waldganger_18/2185-2.jpg"
       ],
       "source": "https://t.me/Waldganger_18/2185",
       "sizes": [
@@ -216,7 +151,78 @@
       "since": 2185,
       "hidden": false,
       "preorder": false
+    },
+    {
+      "id": "2182",
+      "name": "Футболка StKY",
+      "line": "Футболки",
+      "color": "",
+      "sku": "",
+      "price": 2600,
+      "old": 0,
+      "description": "Футболка собственного пошива по свободным европейским лекалам. Хлопок 200 г/м², долговечная шелкография.",
+      "badge": "",
+      "photos": [
+        "shop-media/waldganger_18/2182-0.jpg",
+        "shop-media/waldganger_18/2182-1.jpg",
+        "shop-media/waldganger_18/2182-2.jpg"
+      ],
+      "source": "https://t.me/Waldganger_18/2182",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 2182,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2158",
+      "name": "Футболка Scandinavian Storm",
+      "line": "Футболки",
+      "color": "",
+      "sku": "",
+      "price": 2600,
+      "old": 0,
+      "description": "Футболка с историческим графическим принтом, выполненным шелкографией. Состав ткани: 90% хлопок, 10% лайкра.",
+      "badge": "",
+      "photos": [
+        "shop-media/waldganger_18/2158-0.jpg",
+        "shop-media/waldganger_18/2158-1.jpg",
+        "shop-media/waldganger_18/2158-2.jpg"
+      ],
+      "source": "https://t.me/Waldganger_18/2158",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 2158,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2194",
+      "name": "Футболка Years and Kilometers",
+      "line": "Футболки",
+      "color": "",
+      "sku": "",
+      "price": 2500,
+      "old": 0,
+      "description": "Футболка классического кроя из 100% хлопка с фирменной графикой бренда.",
+      "badge": "",
+      "photos": [
+        "shop-media/waldganger_18/2194-0.jpg",
+        "shop-media/waldganger_18/2194-1.jpg",
+        "shop-media/waldganger_18/2194-2.jpg"
+      ],
+      "source": "https://t.me/Waldganger_18/2194",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 2194,
+      "hidden": false,
+      "preorder": false
     }
   ],
-  "logo": "shop-media/waldganger_18/logo.jpg"
+  "logo": "shop-media/waldganger_18/logo.jpg",
+  "accent": "#7FA67E",
+  "radius": 4
 }

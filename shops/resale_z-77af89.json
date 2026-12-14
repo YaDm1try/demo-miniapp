@@ -1,208 +1,227 @@
 {
   "slug": "resale_z-77af89",
   "brand": "re:sale",
-  "subtitle": "TELEGRAM STORE",
+  "subtitle": "ЛЮКСОВЫЙ РЕСЕЙЛ",
   "title": "re:sale — витрина",
   "demoBanner": "Демо-витрина для re:sale · не официальный магазин",
   "lines": [
-    "Верхняя одежда",
-    "Платья и костюмы",
-    "Кроссовки и обувь",
-    "Каталог"
+    "Одежда",
+    "Обувь",
+    "Косметика"
   ],
-  "theme": "streetwear-light",
-  "sizeSystem": "eu",
+  "theme": "editorial-boutique",
+  "sizeSystem": "unique",
   "manager": "madinakhoon23",
   "vk": "",
-  "promo": "re:sale · Заказ через Telegram",
+  "promo": "Люксовые новинки с бирками и архивные лоты",
   "layout": {
     "gridStyle": "2col",
-    "headerStyle": "left",
-    "heroStyle": "banner",
-    "cardAspect": "square",
-    "cover": "shop-media/resale_z/31744-0.jpg",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/resale_z/31741-0.jpg",
     "city": ""
   },
   "info": {
     "title": "re:sale",
-    "about": "УСЛОВИЯ В ЗАКРЕПЕ\n📌\nПо всем вопросам:\n@resale_zz",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Ресейл-площадка люксовой одежды, обуви и косметики: новые позиции с бирками и проверенные вещи в идеальном состоянии от Dior, Louis Vuitton, Self-Portrait и Charlotte Tilbury.",
+    "delivery": "Условия передачи и доставки уточняются в личных сообщениях.",
+    "showroom": "",
+    "address": "",
+    "terms": "Актуальная стоимость в рублях и условия выкупа — по запросу у @resale_zz. По отдельным позициям возможен торг.",
+    "trust": "Оригинальные позиции с бирками и полной комплектацией",
     "telegram": "https://t.me/resale_z",
     "channelLabel": "@resale_z",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Оформление через @resale_zz",
+      "Проверка состояния и комплектации"
+    ]
   },
   "products": [
     {
-      "id": "31744",
-      "name": "Новое ‼️",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 350,
-      "old": 0,
-      "description": "Новое ‼️\nПлатье-жакет Self-Portrait 🤍\n\nКомплект из жакета и  плиссированной юбки с кружевной отделкой ✨\n\nБирки имеются ✅\nРазмер: UK 14\n\nЦена: 350$ ❤️‍🔥❤️‍🔥❤️‍🔥",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/resale_z/31744-0.jpg",
-        "shop-media/resale_z/31744-1.jpg"
-      ],
-      "source": "https://t.me/resale_z/31744",
-      "sizes": [],
-      "since": 31744,
-      "hidden": false,
-      "preorder": true
-    },
-    {
       "id": "31741",
-      "name": "Костюм Christian Dior",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 4200,
-      "old": 0,
-      "description": "Костюм Christian Dior 🤍\n\nРоскошный жакет с изысканным золотистым цветочным узором и юбка в молочном оттенке 😍\n\nОдин выход 👌🏻\nРазмер: UK 16 \n\nПервоначальная стоимость: 4 200$\n\nЦена: 1600$ 🔥🔥🔥\nТорг уместен ✅",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/resale_z/31741-0.jpg",
-        "shop-media/resale_z/31741-1.jpg"
-      ],
-      "source": "https://t.me/resale_z/31741",
-      "sizes": [],
-      "since": 31741,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "31735",
-      "name": "Новое‼️",
-      "line": "Платья и костюмы",
-      "color": "",
-      "sku": "",
-      "price": 280,
-      "old": 0,
-      "description": "Новое‼️\nПлатье Self-Portrait 🖤\n\nЧёрное платье с пайетками и изящными бантиками со стразами✨\n\nБирки имеются ✅\nРазмер: UK 6\n\nЦена: 280$ ❤️‍🔥❤️‍🔥❤️‍🔥\nПисать: @IM2409",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/resale_z/31735-0.jpg",
-        "shop-media/resale_z/31735-1.jpg"
-      ],
-      "source": "https://t.me/resale_z/31735",
-      "sizes": [],
-      "since": 31735,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "31731",
-      "name": "Новые‼️",
-      "line": "Кроссовки и обувь",
-      "color": "",
+      "name": "Костюм Christian Dior с цветочным узором",
+      "line": "Одежда",
+      "color": "Молочный",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Новые‼️ \nСапоги Vivian Royal 🖤\n\nОчень теплые и стильные ✨\n\nПыльник имеется ✅\nРазмер: 38–38,5\n\nЦена: 150$ 🔥🔥🔥",
-      "badge": "В наличии",
+      "description": "Жакет с золотистым цветочным узором и юбка в молочном оттенке. Один аккуратный выход, размер UK 16, возможен торг.",
+      "badge": "1 шт.",
       "photos": [
-        "shop-media/resale_z/31731-0.jpg",
-        "shop-media/resale_z/31731-1.jpg"
+        "shop-media/resale_z/31741-0.jpg",
+        "shop-media/resale_z/31741-1.jpg",
+        "shop-media/resale_z/31741-2.jpg"
       ],
-      "source": "https://t.me/resale_z/31731",
+      "source": "https://t.me/resale_z/31741",
       "sizes": [
-        38,
-        38.5
+        "UK 16"
       ],
-      "since": 31731,
+      "since": 31741,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "31723",
-      "name": "Новые ‼️",
-      "line": "Кроссовки и обувь",
-      "color": "",
+      "id": "31744",
+      "name": "Платье-жакет Self-Portrait с кружевом",
+      "line": "Одежда",
+      "color": "Белый",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Новые ‼️\nКроссовки Adidas 🖤 \n\nУниверсальная классика, которая отлично дополнит повседневные образы 👌🏻\n\nРазмер: 40\nПолный комплект: коробка, бирки имеются ✅\n\nЦена: 45$ ❤️‍🔥❤️‍🔥❤️‍🔥\nПисать: @madinakhoon23",
-      "badge": "В наличии",
+      "description": "Новый комплект из жакета и плиссированной юбки с кружевной отделкой. С оригинальными бирками, размер UK 14.",
+      "badge": "Новое",
       "photos": [
-        "shop-media/resale_z/31723-0.jpg",
-        "shop-media/resale_z/31723-1.jpg"
+        "shop-media/resale_z/31744-0.jpg",
+        "shop-media/resale_z/31744-1.jpg",
+        "shop-media/resale_z/31744-2.jpg"
       ],
-      "source": "https://t.me/resale_z/31723",
+      "source": "https://t.me/resale_z/31744",
       "sizes": [
-        40,
-        45
+        "UK 14"
       ],
-      "since": 31723,
+      "since": 31744,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "31735",
+      "name": "Платье Self-Portrait с пайетками",
+      "line": "Одежда",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новое вечернее чёрное платье с пайетками и бантиками со стразами. Оригинальные бирки сохранены, размер UK 6.",
+      "badge": "Новое",
+      "photos": [
+        "shop-media/resale_z/31735-0.jpg",
+        "shop-media/resale_z/31735-1.jpg",
+        "shop-media/resale_z/31735-2.jpg"
+      ],
+      "source": "https://t.me/resale_z/31735",
+      "sizes": [
+        "UK 6"
+      ],
+      "since": 31735,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "31695",
+      "name": "Макси-платье Self-Portrait с вышивкой",
+      "line": "Одежда",
+      "color": "Белый",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Макси-платье с кружевной вышивкой, объёмными рукавами и многоярусной юбкой, приобреталось в Podium. Отличное состояние, два выхода, размер UK 6.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/resale_z/31695-0.jpg",
+        "shop-media/resale_z/31695-1.jpg",
+        "shop-media/resale_z/31695-2.jpg"
+      ],
+      "source": "https://t.me/resale_z/31695",
+      "sizes": [
+        "UK 6"
+      ],
+      "since": 31695,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "31705",
+      "name": "Лоферы Louis Vuitton",
+      "line": "Обувь",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Классические лоферы после одного выхода, приобретались в Милане. Полный комплект: оригинальная коробка, пыльник и фирменный буклет, возможен торг.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/resale_z/31705-0.jpg",
+        "shop-media/resale_z/31705-1.jpg",
+        "shop-media/resale_z/31705-2.jpg"
+      ],
+      "source": "https://t.me/resale_z/31705",
+      "sizes": [
+        "EU 37"
+      ],
+      "since": 31705,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "31687",
+      "name": "Замшевые ботильоны Tendance",
+      "line": "Обувь",
+      "color": "Бордовый",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новые замшевые ботильоны глубокого бордового оттенка с острым носком и тонким каблуком. Полная комплектация, размер 38–39.",
+      "badge": "Новое",
+      "photos": [
+        "shop-media/resale_z/31687-0.jpg",
+        "shop-media/resale_z/31687-1.jpg",
+        "shop-media/resale_z/31687-2.jpg"
+      ],
+      "source": "https://t.me/resale_z/31687",
+      "sizes": [
+        "EU 38–39"
+      ],
+      "since": 31687,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "31709",
+      "name": "Набор Charlotte Tilbury Pillow Talk",
+      "line": "Косметика",
+      "color": "Pillow Talk",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Абсолютно новый набор в культовом оттенке Pillow Talk. В комплекте жидкие тени, карандаш, помада и фирменное зеркало.",
+      "badge": "Новое",
+      "photos": [
+        "shop-media/resale_z/31709-0.jpg",
+        "shop-media/resale_z/31709-1.jpg"
+      ],
+      "source": "https://t.me/resale_z/31709",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 31709,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "31721",
-      "name": "Новый‼️",
-      "line": "Каталог",
+      "name": "Очищающий гель для лица Elemis",
+      "line": "Косметика",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Новый‼️\nОчищающий гель для лица ELEMIS 🤍\n\nГель деликатно очищает кожу от загрязнений и излишков себума, мягко отшелушивает ороговевшие клетки, способствует обновлению кожи и улучшению её текстуры. Помогает сделать кожу б",
-      "badge": "Под заказ",
+      "description": "Новый очищающий гель для лица, деликатно удаляет загрязнения и мягко отшелушивает без нарушения защитного барьера кожи. Объём флакона — 200 мл.",
+      "badge": "Новое",
       "photos": [
         "shop-media/resale_z/31721-0.jpg",
         "shop-media/resale_z/31721-1.jpg"
       ],
       "source": "https://t.me/resale_z/31721",
-      "sizes": [],
+      "sizes": [
+        "200 мл"
+      ],
       "since": 31721,
       "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "31718",
-      "name": "Новый‼️",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Новый‼️\nНовогодний комплект Story Loris ❤️\n\nОчень милый и праздничный комплект для малыша!\n\nБирки имеются ✅\nРазмер: 3 месяца\n\nПервоначальная цена: 180 £\n\nЦена: 100$❤️‍🔥❤️‍🔥❤️‍🔥\nПисать: @zulish99",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/resale_z/31718-0.jpg",
-        "shop-media/resale_z/31718-1.jpg"
-      ],
-      "source": "https://t.me/resale_z/31718",
-      "sizes": [],
-      "since": 31718,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "31714",
-      "name": "Новый ‼️",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Новый ‼️\nПиджак Lime 🖤\n\nОтлично дополнит как повседневные, так и более строгие образы.\n\nБирки имеются ✅\nРазмер: S\n\nЦена: 150$ ❤️‍🔥❤️‍🔥",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/resale_z/31714-0.jpg",
-        "shop-media/resale_z/31714-1.jpg"
-      ],
-      "source": "https://t.me/resale_z/31714",
-      "sizes": [],
-      "since": 31714,
-      "hidden": false,
-      "preorder": true
+      "preorder": false
     }
   ],
-  "logo": "shop-media/resale_z/logo.jpg"
+  "logo": "shop-media/resale_z/logo.jpg",
+  "accent": "#6E2B3A",
+  "radius": 8
 }

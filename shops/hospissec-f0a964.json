@@ -1,212 +1,215 @@
 {
   "slug": "hospissec-f0a964",
   "brand": "хоспис",
-  "subtitle": "TELEGRAM STORE",
+  "subtitle": "АВАНГАРДНЫЙ ДЕНИМ",
   "title": "хоспис — витрина",
   "demoBanner": "Демо-витрина для хоспис · не официальный магазин",
   "lines": [
-    "Каталог",
-    "Сумки и аксессуары"
+    "Bootcut",
+    "Skinny",
+    "Flared",
+    "Аксессуары"
   ],
-  "theme": "minimal-mono",
+  "theme": "noir-luxury",
   "sizeSystem": "clothing",
   "manager": "hospsissup",
   "vk": "",
-  "promo": "хоспис · Заказ через Telegram",
+  "promo": "Индивидуальный пошив по параметрам и лимитированные тиражи",
   "layout": {
-    "gridStyle": "2col",
-    "headerStyle": "left",
-    "heroStyle": "minimal",
-    "cardAspect": "4:5",
-    "cover": "shop-media/hospissec/378-0.jpg",
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/hospissec/352-0.jpg",
     "city": ""
   },
   "info": {
     "title": "хоспис",
-    "about": "хо́спис\nМужской род\nЛечебное учреждение, клиника для безнадёжных (онкологических) больных, где созданы условия, облегчающие их страдания.\nМенеджер -\n@hospsissup",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Авторский авангардный деним и изделия ручной работы: восковые и акриловые покрытия, пэчворк из натуральной кожи, техника боро и индивидуальный пошив по параметрам.",
+    "delivery": "Заказ готовых позиций и индивидуального пошива по меркам через менеджера @hospsissup.",
+    "showroom": "",
+    "address": "",
+    "terms": "Сроки пошива предзаказных позиций составляют 2–5 недель. Связь с менеджером: @hospsissup.",
+    "trust": "Натуральная кожа коровы и овчины, плотный хлопок, ручная отделка и лимитированные тиражи.",
     "telegram": "https://t.me/hospissec",
     "channelLabel": "@hospissec",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Индивидуальный пошив по меркам",
+      "Готовые экземпляры"
+    ]
   },
   "products": [
     {
-      "id": "378",
-      "name": "Birki",
-      "line": "Каталог",
+      "id": "352",
+      "name": "Patchwork Leather Bootcut",
+      "line": "Bootcut",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 25000,
       "old": 0,
-      "description": "Birki \n\nНа счет упаковок все еще думаю \n\n. . .",
-      "badge": "В наличии",
+      "description": "Буткат-брюки с пэчворком из натуральной кожи коровы и овчины и деталями с имитацией хирургического шва. Полупояс 38, бёдра 46, длина 110, выход 26 см; в наличии в шоуруме Reminiscence (МСК), доступен пошив под параметры.",
+      "badge": "В шоуруме",
       "photos": [
-        "shop-media/hospissec/378-0.jpg"
+        "shop-media/hospissec/352-0.jpg",
+        "shop-media/hospissec/352-1.jpg",
+        "shop-media/hospissec/352-2.jpg"
       ],
-      "source": "https://t.me/hospissec/378",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 378,
+      "source": "https://t.me/hospissec/352",
+      "sizes": [],
+      "since": 352,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
-      "id": "376",
-      "name": "Disstressed flared jeans",
-      "line": "Каталог",
+      "id": "358",
+      "name": "Skinny Waxed Jeans Sheepskin",
+      "line": "Skinny",
       "color": "",
       "sku": "",
       "price": 11000,
       "old": 0,
-      "description": "Disstressed flared jeans\n\nГлянцевое покрытие\nВставка из натурально кожи\nДистресс с подкладом\nПодвеска из натуральной кожи\n\nPrice - 11.000₽\n\nДоступен пошив под ваши параметры \nЗаказать - @hospsissup",
-      "badge": "В наличии",
+      "description": "Джинсы скинни с глянцевым восковым покрытием и вставками из натуральной кожи овчины. В наличии в шоуруме Reminiscence (МСК), доступен пошив по параметрам.",
+      "badge": "В шоуруме",
       "photos": [
-        "shop-media/hospissec/376-0.jpg"
+        "shop-media/hospissec/358-0.jpg",
+        "shop-media/hospissec/358-1.jpg",
+        "shop-media/hospissec/358-2.jpg"
       ],
-      "source": "https://t.me/hospissec/376",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 376,
+      "source": "https://t.me/hospissec/358",
+      "sizes": [],
+      "since": 358,
       "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "375",
-      "name": "Muslin flared waxed jeans",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 10000,
-      "old": 0,
-      "description": "Muslin flared waxed jeans\n\nГлянцевое покрытие \nВ наличи в шоуруме Reminiscence (МСК)\n\nPrice - 10.000₽\n\nДоступен пошив под ваши параметры \n\nЗаказать - @hospsissup",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/hospissec/375-0.jpg"
-      ],
-      "source": "https://t.me/hospissec/375",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 375,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "373",
-      "name": "Khaki multi-pocket flared jeans",
-      "line": "Сумки и аксессуары",
-      "color": "",
-      "sku": "",
-      "price": 11000,
-      "old": 0,
-      "description": "Khaki multi-pocket flared jeans\n\nРемни с регулировкой\n\nПолупояс - 43\nБедра - 56\nДлина - 110\nВыход - 30\n\nPrice - 11.000₽\n\nДоступен пошив под ваши параметры \nЗаказать - @hospsissup",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/hospissec/373-0.jpg",
-        "shop-media/hospissec/373-1.jpg"
-      ],
-      "source": "https://t.me/hospissec/373",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 373,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "372",
-      "name": "Skinny waxed jeans",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 8000,
-      "old": 0,
-      "description": "Skinny waxed jeans\n\nАкриловое покрытие\nПодклад под дистрессом\n\nПолупояс - 36\nБедра - 44\nДлина - 110\nВыход - 17\n\nPrice - 8.000₽\n\nДоступен пошив под ваши параметры\nЗаказать - @hospsissup",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/hospissec/372-0.jpg"
-      ],
-      "source": "https://t.me/hospissec/372",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 372,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "370",
-      "name": "Slim boro jeans",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 15000,
-      "old": 0,
-      "description": "Slim boro jeans\n\n1/1\nПолупояс - 41\nБедра - 51\nДлина - 106\nВыход - 16\n\nPrice - 15.000₽\n\nЗаказать - @hospsissup",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/hospissec/370-0.jpg",
-        "shop-media/hospissec/370-1.jpg"
-      ],
-      "source": "https://t.me/hospissec/370",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 370,
-      "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "368",
-      "name": "Flared patchwork jeans",
-      "line": "Каталог",
+      "name": "Flared Patchwork Jeans",
+      "line": "Flared",
       "color": "",
       "sku": "",
       "price": 11000,
       "old": 0,
-      "description": "Flared patchwork jeans\n\nГлянцевое покрытие\nИспользуется кожа овчины и коровы\nПодвеска из натуральной кожи\n\nPrice - 11.000₽\n\nДоступен пошив под ваши параметры \nЗаказать - @hospsissup",
-      "badge": "В наличии",
+      "description": "Расклешённые джинсы с глянцевым покрытием, пэчворком из кожи овчины и коровы и подвеской из натуральной кожи. Доступен пошив под ваши параметры.",
+      "badge": "Пошив",
       "photos": [
         "shop-media/hospissec/368-0.jpg",
         "shop-media/hospissec/368-1.jpg"
       ],
       "source": "https://t.me/hospissec/368",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 368,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "373",
+      "name": "Khaki Multi-Pocket Flared Jeans",
+      "line": "Flared",
+      "color": "Хаки",
+      "sku": "",
+      "price": 11000,
+      "old": 0,
+      "description": "Расклешённые джинсы цвета хаки с множеством карманов и регулируемыми ремнями. Замеры: полупояс 43, бёдра 56, длина 110, выход 30 см; доступен пошив по параметрам.",
+      "badge": "Пошив",
+      "photos": [
+        "shop-media/hospissec/373-0.jpg",
+        "shop-media/hospissec/373-1.jpg"
+      ],
+      "source": "https://t.me/hospissec/373",
+      "sizes": [],
+      "since": 373,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "328",
+      "name": "Object 1 Bootcut Muslin Jeans",
+      "line": "Bootcut",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 8200,
+      "old": 0,
+      "description": "Чёрные буткат-джинсы Object 1 с отстёгивающимися деталями из муслина. Доступен индивидуальный пошив под ваши параметры.",
+      "badge": "Пошив",
+      "photos": [
+        "shop-media/hospissec/328-0.jpg",
+        "shop-media/hospissec/328-1.jpg",
+        "shop-media/hospissec/328-2.jpg"
+      ],
+      "source": "https://t.me/hospissec/328",
+      "sizes": [],
+      "since": 328,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "317",
+      "name": "Acrylic Bootcut Jeans",
+      "line": "Bootcut",
+      "color": "",
+      "sku": "",
+      "price": 9200,
+      "old": 0,
+      "description": "Буткат-джинсы с акриловым покрытием из плотного 100% хлопка 360 г/м². Доступны в размерной сетке XS–L.",
+      "badge": "",
+      "photos": [
+        "shop-media/hospissec/317-0.jpg",
+        "shop-media/hospissec/317-1.jpg",
+        "shop-media/hospissec/317-2.jpg"
+      ],
+      "source": "https://t.me/hospissec/317",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "since": 317,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "362",
-      "name": "Skinny waxed jeans",
-      "line": "Каталог",
+      "id": "347",
+      "name": "Object 6 Boro Bootcut Jeans",
+      "line": "Bootcut",
       "color": "",
       "sku": "",
-      "price": 9000,
+      "price": 15000,
       "old": 0,
-      "description": "Skinny waxed jeans\n\nГлянцевое покрытие\n\nПодвеска из натуральной кожи\n\nPrice - 9.000₽\n\nДоступен пошив под ваши параметры \nЗаказать - @hospsissup",
-      "badge": "В наличии",
+      "description": "Лимитированные буткат-джинсы Object 6 (тираж 3/10) с акриловым покрытием, техникой боро со льном и вставками из кожи овчины. Срок пошива — 5 недель.",
+      "badge": "3/10",
       "photos": [
-        "shop-media/hospissec/362-0.jpg",
-        "shop-media/hospissec/362-1.jpg"
+        "shop-media/hospissec/347-0.jpg"
       ],
-      "source": "https://t.me/hospissec/362",
+      "source": "https://t.me/hospissec/347",
+      "sizes": [],
+      "since": 347,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "346",
+      "name": "Object 5 Acrylic Backpack",
+      "line": "Аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 4600,
+      "old": 0,
+      "description": "Рюкзак Object 5 с фирменным акриловым покрытием. Изготовление под заказ — срок пошива 2 недели.",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/hospissec/346-0.jpg"
+      ],
+      "source": "https://t.me/hospissec/346",
       "sizes": [
         "One Size"
       ],
-      "since": 362,
+      "since": 346,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     }
   ],
-  "logo": "shop-media/hospissec/logo.jpg"
+  "logo": "shop-media/hospissec/logo.jpg",
+  "accent": "#C8BFB0",
+  "radius": 0
 }

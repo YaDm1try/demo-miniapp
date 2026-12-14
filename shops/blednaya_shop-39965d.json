@@ -1,214 +1,212 @@
 {
   "slug": "blednaya_shop-39965d",
   "brand": "Магазин от Бледной",
-  "subtitle": "TELEGRAM STORE",
+  "subtitle": "БАЙЕР · МЕРЧ ИЗ КИТАЯ",
   "title": "Магазин от Бледной — витрина",
   "demoBanner": "Демо-витрина для Магазин от Бледной · не официальный магазин",
   "lines": [
-    "Каталог",
-    "Худи и трикотаж",
-    "Сумки и аксессуары"
+    "Фигурки",
+    "Сумки и чехлы",
+    "Коллекции"
   ],
-  "theme": "classic-tailor",
+  "theme": "streetwear-dark",
   "sizeSystem": "clothing",
   "manager": "blednaya_manager",
   "vk": "",
-  "promo": "Магазин от Бледной · Заказ через Telegram",
+  "promo": "Предзаказ официального мерча из Китая",
   "layout": {
     "gridStyle": "2col",
-    "headerStyle": "centered",
-    "heroStyle": "editorial",
-    "cardAspect": "4:5",
-    "cover": "shop-media/blednaya_shop/18565-0.jpg",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "square",
+    "cover": "shop-media/blednaya_shop/18556-0.jpg",
     "city": ""
   },
   "info": {
     "title": "Магазин от Бледной",
-    "about": "🛒\n🪄\nДоставляем официальный и авторский мерча из Китая\n• Владелица —\n@blednayagirl\n[не отвечает в лс, специально закрыто звездами]\n• Помощница [оформить предзаказ] —\n@blednaya_manager\n№ 6001097373",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Байер-сервис официального и авторского мерча из Китая: коллекционные фигурки Good Smile Company, боксы карт и лимитированные аксессуары.",
+    "delivery": "Выкуп и доставка официального мерча из Китая с последующей отправкой по РФ.",
+    "showroom": "",
+    "address": "",
+    "terms": "Оформление предзаказов через менеджера @blednaya_manager. Итоговая стоимость и сроки доставки уточняются при заказе.",
+    "trust": "Официальный и авторский мерч · Регистрация № 6001097373",
     "telegram": "https://t.me/blednaya_shop",
     "channelLabel": "@blednaya_shop",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Доставка из Китая",
+      "Отправка по РФ"
+    ]
   },
   "products": [
     {
-      "id": "18565",
-      "name": "Ранний анонс мерча по ззз",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Ранний анонс мерча по ззз",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/blednaya_shop/18565-0.jpg",
-        "shop-media/blednaya_shop/18565-1.jpg"
-      ],
-      "source": "https://t.me/blednaya_shop/18565",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 18565,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "18564",
-      "name": "Ищем человека или небольшую команду для разовой отправки",
-      "line": "Худи и трикотаж",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Ищем человека или небольшую команду для разовой отправки мерча клиентам — только Сочи или Краснодар\n\nЧто нам надо?\n• Для нашего байер-сервиса нужен исполнитель на оплачиваемый разовый проект: разобрать уже поступивший ме",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/blednaya_shop/18564-0.jpg"
-      ],
-      "source": "https://t.me/blednaya_shop/18564",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 18564,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "18563",
-      "name": "Предзаказ • Промокод на планер, новую именную карточку и",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 1600,
-      "old": 0,
-      "description": "Предзаказ • Промокод на планер, новую именную карточку и рецепт\nЦифровой мерч | Геншин Импакт х McDonald’s в Японии\n\nЧто дает промокод?\n• ⭐ • «Планер безмятежной встречи» х1\n• ⭐ • Именная карточка «Изысканное лакомство»",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/blednaya_shop/18563-0.jpg"
-      ],
-      "source": "https://t.me/blednaya_shop/18563",
-      "sizes": [
-        "S"
-      ],
-      "since": 18563,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "18562",
-      "name": "Ранний анонс четвертой волны кудзи-гачи по ХСР",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Ранний анонс четвертой волны кудзи-гачи по ХСР",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/blednaya_shop/18562-0.jpg"
-      ],
-      "source": "https://t.me/blednaya_shop/18562",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 18562,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "18556",
-      "name": "Предзаказ • Нендороид Леон С. Кеннеди",
-      "line": "Каталог",
+      "name": "Нендороид Леон С. Кеннеди (Resident Evil 4)",
+      "line": "Фигурки",
       "color": "",
       "sku": "",
-      "price": 7100,
+      "price": 0,
       "old": 0,
-      "description": "Предзаказ • Нендороид Леон С. Кеннеди\nResident Evil 4 | Официальный мерч | Ререлиз\n\nПерсонаж\n• 🌟 • Леон С. Кеннеди\n\nДата релиза\n⭐ | Июнь 2027\n\n• Дата релиза — это ориентировочный срок, когда мерч изготовят и подготовят к",
-      "badge": "В наличии",
+      "description": "Официальный ререлиз фигурки Леона С. Кеннеди по Resident Evil 4 от Good Smile Company. Ориентировочный релиз — июнь 2027 года.",
+      "badge": "Под заказ",
       "photos": [
         "shop-media/blednaya_shop/18556-0.jpg",
-        "shop-media/blednaya_shop/18556-1.jpg"
+        "shop-media/blednaya_shop/18556-1.jpg",
+        "shop-media/blednaya_shop/18556-2.jpg"
       ],
       "source": "https://t.me/blednaya_shop/18556",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 18556,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "18551",
-      "name": "Предзаказ • Нендороид Гилберта",
-      "line": "Каталог",
+      "name": "Нендороид Гилберта (Arknights: Endfield)",
+      "line": "Фигурки",
       "color": "",
       "sku": "",
-      "price": 7300,
+      "price": 0,
       "old": 0,
-      "description": "Предзаказ • Нендороид Гилберта\nArknights: Endfield | Официальный мерч\n\nПерсонаж\n• ❤️ • Гилберта\n\nДата релиза\n⭐ | Июль 2027\n\n• Дата релиза — это ориентировочный срок, когда мерч изготовят и подготовят к отправке по домам",
-      "badge": "В наличии",
+      "description": "Официальная фигурка Гилберты по Arknights: Endfield от Good Smile Company. Ориентировочный релиз — июль 2027 года, в качестве бонуса за предзаказ идёт дополнительная деталь.",
+      "badge": "Под заказ",
       "photos": [
         "shop-media/blednaya_shop/18551-0.jpg",
-        "shop-media/blednaya_shop/18551-1.jpg"
+        "shop-media/blednaya_shop/18551-1.jpg",
+        "shop-media/blednaya_shop/18551-2.jpg"
       ],
       "source": "https://t.me/blednaya_shop/18551",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 18551,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
-      "id": "18541",
-      "name": "Предзаказ • Бокс коллекционных карточек VOL.3",
-      "line": "Сумки и аксессуары",
+      "id": "18510",
+      "name": "Сумка-итабэг Reverse: 1999 UTTU",
+      "line": "Сумки и чехлы",
       "color": "",
       "sku": "",
-      "price": 3100,
+      "price": 0,
       "old": 0,
-      "description": "Предзаказ • Бокс коллекционных карточек VOL.3\nРеверс: 1999 х Shining Soul | Официальный мерч \n\nПродаем только целыми боксами! Также, к этим карточкам можно докупить аксессуары, смотрите посты выше \n\nИгра \n• 😎 • Reverse:",
-      "badge": "В наличии",
+      "description": "Официальная сумка-итабэг из коллаборации Reverse: 1999 × Shining Soul, оформленная в стиле художественной галереи для коллекционных карт UTTU.",
+      "badge": "Под заказ",
       "photos": [
-        "shop-media/blednaya_shop/18541-0.jpg",
-        "shop-media/blednaya_shop/18541-1.jpg"
+        "shop-media/blednaya_shop/18510-0.jpg",
+        "shop-media/blednaya_shop/18510-1.jpg",
+        "shop-media/blednaya_shop/18510-2.jpg"
       ],
-      "source": "https://t.me/blednaya_shop/18541",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 18541,
+      "source": "https://t.me/blednaya_shop/18510",
+      "sizes": [],
+      "since": 18510,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "18533",
-      "name": "Предзаказ • Акриловые чехлы-рамки для коллекционной карт",
-      "line": "Сумки и аксессуары",
+      "name": "Акриловые чехлы-рамки Reverse: 1999 UTTU",
+      "line": "Сумки и чехлы",
       "color": "",
       "sku": "",
-      "price": 1000,
+      "price": 0,
       "old": 0,
-      "description": "Предзаказ • Акриловые чехлы-рамки для коллекционной карточки UTTU и значка в стиле персонажей\nРеверс: 1999 x Shining Soul | Официальный мерч\n\nПерсонаж\n• 😎 • Вертин\n• 😎 • Сонетто\n• 🌟 • Наутика\n• 🌟 • Энигма\n\nДата релиза\n⭐",
-      "badge": "В наличии",
+      "description": "Акриловые чехлы-рамки для коллекционной карточки UTTU и значка из официального мерча Reverse: 1999 × Shining Soul. Доступны варианты с Вертин, Сонетто, Наутикой и Энигмой.",
+      "badge": "Под заказ",
       "photos": [
         "shop-media/blednaya_shop/18533-0.jpg",
-        "shop-media/blednaya_shop/18533-1.jpg"
+        "shop-media/blednaya_shop/18533-1.jpg",
+        "shop-media/blednaya_shop/18533-2.jpg"
       ],
       "source": "https://t.me/blednaya_shop/18533",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 18533,
       "hidden": false,
-      "preorder": false
+      "preorder": true
+    },
+    {
+      "id": "18518",
+      "name": "Чехол-бирка для карты Reverse: 1999 UTTU",
+      "line": "Сумки и чехлы",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Официальный чехол-бирка Reverse: 1999 × Shining Soul в эстетике художественной галереи для хранения коллекционной карточки UTTU.",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/blednaya_shop/18518-0.jpg",
+        "shop-media/blednaya_shop/18518-1.jpg",
+        "shop-media/blednaya_shop/18518-2.jpg"
+      ],
+      "source": "https://t.me/blednaya_shop/18518",
+      "sizes": [],
+      "since": 18518,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "18541",
+      "name": "Бокс коллекционных карточек Reverse: 1999 VOL.3",
+      "line": "Коллекции",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Официальный коллекционный бокс карт VOL.3 по коллаборации Reverse: 1999 × Shining Soul. Позиция уже в релизе и продаётся целым боксом.",
+      "badge": "В релизе",
+      "photos": [
+        "shop-media/blednaya_shop/18541-0.jpg",
+        "shop-media/blednaya_shop/18541-1.jpg",
+        "shop-media/blednaya_shop/18541-2.jpg"
+      ],
+      "source": "https://t.me/blednaya_shop/18541",
+      "sizes": [],
+      "since": 18541,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "18525",
+      "name": "Картина Вертин «Девушка в шляпе»",
+      "line": "Коллекции",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Официальная коллекционная картина с персонажем Вертин «Девушка в шляпе» из линейки Reverse: 1999 × Shining Soul.",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/blednaya_shop/18525-0.jpg",
+        "shop-media/blednaya_shop/18525-1.jpg",
+        "shop-media/blednaya_shop/18525-2.jpg"
+      ],
+      "source": "https://t.me/blednaya_shop/18525",
+      "sizes": [],
+      "since": 18525,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "18508",
+      "name": "Альбом Вертин для карт UTTU",
+      "line": "Коллекции",
+      "color": "Белый",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Белый коллекционный альбом с персонажем Вертин для хранения карт UTTU из официальной линейки Reverse: 1999 × Shining Soul.",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/blednaya_shop/18508-0.jpg",
+        "shop-media/blednaya_shop/18508-1.jpg"
+      ],
+      "source": "https://t.me/blednaya_shop/18508",
+      "sizes": [],
+      "since": 18508,
+      "hidden": false,
+      "preorder": true
     }
   ],
-  "logo": "shop-media/blednaya_shop/logo.jpg"
+  "logo": "shop-media/blednaya_shop/logo.jpg",
+  "accent": "#A78BFA",
+  "radius": 14
 }

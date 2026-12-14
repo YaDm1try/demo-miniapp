@@ -1,182 +1,209 @@
 {
   "slug": "nicedunks-f8f1fc",
   "brand": "NiceDunks",
-  "subtitle": "TELEGRAM STORE",
+  "subtitle": "РЕДКИЕ КРОССОВКИ · МОСКВА",
   "title": "NiceDunks — витрина",
   "demoBanner": "Демо-витрина для NiceDunks · не официальный магазин",
   "lines": [
-    "Худи и трикотаж",
-    "Верхняя одежда",
-    "Каталог",
-    "Кроссовки и обувь"
+    "Кроссовки",
+    "Футболки",
+    "Деним",
+    "Пуховики"
   ],
   "theme": "streetwear-dark",
-  "sizeSystem": "eu",
+  "sizeSystem": "clothing",
   "manager": "nicedunksmanager",
   "vk": "",
-  "promo": "NiceDunks · Заказ через Telegram",
+  "promo": "Личная коллекция · В наличии в Москве и отправка по РФ",
   "layout": {
     "gridStyle": "2col",
     "headerStyle": "left",
     "heroStyle": "banner",
     "cardAspect": "square",
-    "cover": "shop-media/nicedunks/21373-0.jpg",
-    "city": ""
+    "cover": "shop-media/nicedunks/21326-0.jpg",
+    "city": "Москва"
   },
   "info": {
     "title": "NiceDunks",
-    "about": "Продаю интересные кроссовки и пишу об историях, которые стоят за их созданием.\nЧитайте закреплённые посты!\nПо всем вопросам пишите лично мне:\n@goba38\nВсе товары из личной коллекции.",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Редкие кроссовки, архивный стритвир и коллекционная одежда из личной коллекции в Москве. Каждая позиция отобрана вручную.",
+    "delivery": "Встреча в Москве или отправка по всей России.",
+    "showroom": "",
+    "address": "",
+    "terms": "Все товары из личной коллекции. По замерам и заказу пишите лично @goba38.",
+    "trust": "Личная коллекция · честная оценка состояния и истории релизов",
     "telegram": "https://t.me/NiceDunks",
     "channelLabel": "@NiceDunks",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Встреча в Москве",
+      "Отправка по РФ"
+    ]
   },
   "products": [
     {
-      "id": "21373",
-      "name": "Подборка красивых худи из наличия в Москве",
-      "line": "Худи и трикотаж",
-      "color": "",
+      "id": "21326",
+      "name": "Nike SB x Paul Rodriguez P-Rod 1 Blue Cement",
+      "line": "Кроссовки",
+      "color": "Blue Cement",
       "sku": "",
-      "price": 4000,
-      "old": 0,
-      "description": "Подборка красивых худи из наличия в Москве \n\nНа какие-то из них, возможно, смогу сделать дополнительную скидочку 🤭\n\nСвязь: @goba38 \n\n1. Зелёный зип стоника M-L🧭 \n\n2. Приятный кавчик M 🇯🇵 \n\n3. Фрагмент Дизайн х Трэвис х Д",
-      "badge": "Под заказ",
+      "price": 17990,
+      "old": 20490,
+      "description": "Релиз 2009 года, вдохновлённый коллаборацией SB Dunk x Supreme. Размер 9.5 US / 43 EUR (фактически 8.5–9 US), состояние 8/10 после переклейки, полностью носибельны.",
+      "badge": "Скидка",
       "photos": [
-        "shop-media/nicedunks/21373-0.jpg",
-        "shop-media/nicedunks/21373-1.jpg"
+        "shop-media/nicedunks/21326-0.jpg",
+        "shop-media/nicedunks/21326-1.jpg",
+        "shop-media/nicedunks/21326-2.jpg"
       ],
-      "source": "https://t.me/NiceDunks/21373",
-      "sizes": [],
-      "since": 21373,
+      "source": "https://t.me/nicedunks/21326",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 21326,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
-      "id": "21367",
-      "name": "FPA Down Jacket 800 “Black” L size 18 000 ₽ Новый Москва",
-      "line": "Верхняя одежда",
-      "color": "",
+      "id": "21333",
+      "name": "Jordan 1 Retro High OG Court Purple 1.0",
+      "line": "Кроссовки",
+      "color": "Court Purple 1.0",
       "sku": "",
-      "price": 18000,
+      "price": 3000,
       "old": 0,
-      "description": "FPA Down Jacket 800 “Black”  L size  18 000 ₽  Новый Москва / Отправка   Тёплый и лёгкий пуховик от Китайского бренда Future Pattern Archieve с водоотталкивающей и ветрозащитной тканью, утиным пухом 95%, и 800 показателе",
-      "badge": "Под заказ",
+      "description": "Релиз 2018 года, полностью выполнены из мягкой кожи. В наличии две пары: 9.5 US (состояние 6/10) — 3 000 ₽ и 11.5 US (9/10) — 16 000 ₽.",
+      "badge": "Архив 2018",
       "photos": [
-        "shop-media/nicedunks/21367-0.jpg",
-        "shop-media/nicedunks/21367-1.jpg"
+        "shop-media/nicedunks/21333-0.jpg",
+        "shop-media/nicedunks/21333-1.jpg",
+        "shop-media/nicedunks/21333-2.jpg"
       ],
-      "source": "https://t.me/NiceDunks/21367",
-      "sizes": [],
-      "since": 21367,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "21361",
-      "name": "FPA Down Jacket 800 “Blue” XL size 18 000 ₽ Новый Москва",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 18000,
-      "old": 0,
-      "description": "FPA Down Jacket 800 “Blue”  XL size  18 000 ₽  Новый Москва / Отправка   Тёплый и лёгкий пуховик от Китайского бренда Future Pattern Archieve с водоотталкивающей и ветрозащитной тканью, утиным пухом 95%, и 800 показателе",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/nicedunks/21361-0.jpg",
-        "shop-media/nicedunks/21361-1.jpg"
+      "source": "https://t.me/nicedunks/21333",
+      "sizes": [
+        "One Size"
       ],
-      "source": "https://t.me/NiceDunks/21361",
-      "sizes": [],
-      "since": 21361,
+      "since": 21333,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
       "id": "21356",
-      "name": "Supreme x MF Doom Tee (FW23) Black - M White - XL 9.990₽",
-      "line": "Каталог",
-      "color": "",
+      "name": "Футболка Supreme x MF Doom FW23",
+      "line": "Футболки",
+      "color": "Black / White",
       "sku": "",
       "price": 9990,
       "old": 0,
-      "description": "Supreme x MF Doom Tee (FW23) Black - M White - XL  9.990₽ 10/10, новое Москва / Отправка  Посмертный трибьют одному из самых самобытных рэперов этого века - MF Doom.  Сам Рэпер удостоился даже своей собственной расцветки",
-      "badge": "Под заказ",
+      "description": "Футболка FW23 — посмертный трибьют рэперу MF Doom, состояние 10/10 (новая). В наличии чёрная (M) и белая (XL).",
+      "badge": "Новинка",
       "photos": [
         "shop-media/nicedunks/21356-0.jpg",
-        "shop-media/nicedunks/21356-1.jpg"
+        "shop-media/nicedunks/21356-1.jpg",
+        "shop-media/nicedunks/21356-2.jpg"
       ],
-      "source": "https://t.me/NiceDunks/21356",
-      "sizes": [],
+      "source": "https://t.me/nicedunks/21356",
+      "sizes": [
+        "M",
+        "XL"
+      ],
       "since": 21356,
       "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "21351",
-      "name": "FPA Down Jacket 800 “Purple” M ; L size 18 000 ₽ Новые с",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 18000,
-      "old": 0,
-      "description": "FPA Down Jacket 800 “Purple”  M ; L size  18 000 ₽  Новые с бирками  Москва / Отправка   Тёплый и лёгкий пуховик от Китайского бренда Future Pattern Archieve с водоотталкивающей и ветрозащитной тканью, утиным пухом 95%,",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/nicedunks/21351-0.jpg",
-        "shop-media/nicedunks/21351-1.jpg"
-      ],
-      "source": "https://t.me/NiceDunks/21351",
-      "sizes": [],
-      "since": 21351,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "21344",
-      "name": "FPA Down Jacket 800 “Purple”",
-      "line": "Кроссовки и обувь",
-      "color": "",
-      "sku": "",
-      "price": 18000,
-      "old": 0,
-      "description": "FPA Down Jacket 800 “Purple” \nM ; L size \n18 000 ₽ \nНовые с бирками \nМосква / Отправка \n\nТёплый и лёгкий пуховик от Китайского бренда Future Pattern Archieve с водоотталкивающей и ветрозащитной тканью, утиным пухом 95%,",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/nicedunks/21344-0.jpg",
-        "shop-media/nicedunks/21344-1.jpg"
-      ],
-      "source": "https://t.me/NiceDunks/21344",
-      "sizes": [],
-      "since": 21344,
-      "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
       "id": "21339",
-      "name": "Levi’s Vintage Clothing 501 1954 33х32 36х32 10 000 ₽",
-      "line": "Каталог",
-      "color": "",
+      "name": "Джинсы Levi’s Vintage Clothing 501 1954",
+      "line": "Деним",
+      "color": "Индиго",
       "sku": "",
       "price": 10000,
       "old": 0,
-      "description": "Levi’s Vintage Clothing 501  1954 33х32 36х32   10 000 ₽ , ритейл 300$ Новые Москва / Отправка Артикул: PC9-50154-0098  Замеры обязательно уточняйте @goba38  Премиальный плотный селвидж деним, крой 1954 года. Патч красив",
-      "badge": "Под заказ",
+      "description": "Плотный премиальный селвидж-деним кроя 1954 года с затёртым патчем, арт. PC9-50154-0098. Новые, в наличии размеры 33×32 и 36×32.",
+      "badge": "Селвидж",
       "photos": [
         "shop-media/nicedunks/21339-0.jpg",
-        "shop-media/nicedunks/21339-1.jpg"
+        "shop-media/nicedunks/21339-1.jpg",
+        "shop-media/nicedunks/21339-2.jpg"
       ],
-      "source": "https://t.me/NiceDunks/21339",
-      "sizes": [],
+      "source": "https://t.me/nicedunks/21339",
+      "sizes": [
+        "One Size"
+      ],
       "since": 21339,
       "hidden": false,
-      "preorder": true
+      "preorder": false
+    },
+    {
+      "id": "21367",
+      "name": "Пуховик FPA Down Jacket 800 Black",
+      "line": "Пуховики",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 18000,
+      "old": 0,
+      "description": "Лёгкий и тёплый пуховик Future Pattern Archive: 95% утиный пух, 800 Fill Power, ветро- и водоотталкивающая ткань. Новый, в наличии в Москве.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/nicedunks/21367-0.jpg",
+        "shop-media/nicedunks/21367-1.jpg",
+        "shop-media/nicedunks/21367-2.jpg"
+      ],
+      "source": "https://t.me/nicedunks/21367",
+      "sizes": [
+        "L"
+      ],
+      "since": 21367,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "21344",
+      "name": "Пуховик FPA Down Jacket 800 Purple",
+      "line": "Пуховики",
+      "color": "Фиолетовый",
+      "sku": "",
+      "price": 18000,
+      "old": 0,
+      "description": "Пуховик Future Pattern Archive с 95% утиным пухом (800 Fill Power) и защитной мембраной, новый с бирками. Может маломерить на 0,5–1 размер.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/nicedunks/21344-0.jpg",
+        "shop-media/nicedunks/21344-1.jpg",
+        "shop-media/nicedunks/21344-2.jpg"
+      ],
+      "source": "https://t.me/nicedunks/21344",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "since": 21344,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "21361",
+      "name": "Пуховик FPA Down Jacket 800 Blue",
+      "line": "Пуховики",
+      "color": "Глубокий синий",
+      "sku": "",
+      "price": 18000,
+      "old": 0,
+      "description": "Лёгкий пуховик Future Pattern Archive с 95% утиным пухом и показателем 800 Fill Power, водоотталкивающая и ветрозащитная ткань. Новый.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/nicedunks/21361-0.jpg",
+        "shop-media/nicedunks/21361-1.jpg",
+        "shop-media/nicedunks/21361-2.jpg"
+      ],
+      "source": "https://t.me/nicedunks/21361",
+      "sizes": [
+        "XL"
+      ],
+      "since": 21361,
+      "hidden": false,
+      "preorder": false
     }
   ],
-  "logo": "shop-media/nicedunks/logo.jpg"
+  "logo": "shop-media/nicedunks/logo.jpg",
+  "accent": "#FF5C35",
+  "radius": 10
 }

@@ -1,211 +1,225 @@
 {
   "slug": "kingsofdenim-595611",
-  "brand": "KINGS OF DENIM",
-  "subtitle": "TELEGRAM STORE",
-  "title": "KINGS OF DENIM — витрина",
-  "demoBanner": "Демо-витрина для KINGS OF DENIM · не официальный магазин",
+  "brand": "Kings of Denim",
+  "subtitle": "АРХИВНЫЙ ДЕНИМ · МОСКВА",
+  "title": "Kings of Denim — витрина",
+  "demoBanner": "Демо-витрина для Kings of Denim · не официальный магазин",
   "lines": [
-    "Каталог"
+    "Деним",
+    "Верхняя одежда",
+    "Трикотаж и рубашки",
+    "Аксессуары"
   ],
-  "theme": "nordic-linen",
-  "sizeSystem": "clothing",
+  "theme": "heritage-denim",
+  "sizeSystem": "unique",
   "manager": "novik_valya",
   "vk": "",
-  "promo": "KINGS OF DENIM · Заказ через Telegram",
+  "promo": "Архивный деним и Americana · Покровский б-р 16/10",
   "layout": {
-    "gridStyle": "2col",
+    "gridStyle": "featured",
     "headerStyle": "left",
     "heroStyle": "banner",
-    "cardAspect": "portrait",
-    "cover": "shop-media/kingsofdenim/6149-0.jpg",
-    "city": ""
+    "cardAspect": "4:5",
+    "cover": "shop-media/kingsofdenim/6123-0.jpg",
+    "city": "Москва"
   },
   "info": {
-    "title": "KINGS OF DENIM",
-    "about": "Покровский бульвар 16/10 стр 1\n8-968-879-39-22\n8-903-011-19-43\nПо всем вопросам пишите\n@mikikin",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Kings of Denim",
+    "about": "Архивный американский деним, рабочая одежда 60–90-х годов и украшения ручной работы в эстетике Americana.",
+    "delivery": "Самовывоз из магазина на Покровском бульваре и отправка по согласованию. По вопросам покупки пишите @mikikin или @novik_valya.",
+    "showroom": "",
+    "address": "Покровский бульвар 16/10 стр 1",
+    "terms": "Телефоны магазина: 8-968-879-39-22, 8-903-011-19-43.",
+    "trust": "Оригинальный винтаж Made in USA и Canada в единичных экземплярах.",
     "telegram": "https://t.me/kingsofdenim",
     "channelLabel": "@kingsofdenim",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Самовывоз из магазина",
+      "Доставка по согласованию"
+    ]
   },
   "products": [
     {
-      "id": "6149",
-      "name": "Ring with old mirror",
-      "line": "Каталог",
+      "id": "6123",
+      "name": "Комбинезон Lee Overalls 70–80s",
+      "line": "Деним",
       "color": "",
       "sku": "",
-      "price": 9000,
+      "price": 9500,
       "old": 0,
-      "description": "Ring with old mirror\n \n-hand crafted\n-size ~20mm\n-Price 9.000₽\n\nКупить / Спросить @novik_valya",
-      "badge": "В наличии",
+      "description": "Архивный джинсовый комбинезон Lee 1976–1980-х годов производства США с профсоюзной биркой United Garment Workers of America. Размер W27 L34.",
+      "badge": "Винтаж",
       "photos": [
-        "shop-media/kingsofdenim/6149-0.jpg",
-        "shop-media/kingsofdenim/6149-1.jpg"
+        "shop-media/kingsofdenim/6123-0.jpg",
+        "shop-media/kingsofdenim/6123-1.jpg",
+        "shop-media/kingsofdenim/6123-2.jpg"
       ],
-      "source": "https://t.me/kingsofdenim/6149",
+      "source": "https://t.me/kingsofdenim/6123",
       "sizes": [
-        "One Size"
+        "W27 L34"
       ],
-      "since": 6149,
+      "since": 6123,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6121",
+      "name": "Шерстяная куртка Woolrich 70–80s",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 15500,
+      "old": 0,
+      "description": "Винтажная шерстяная куртка Woolrich 70–80-х годов, произведена в США. Состав: 85% шерсть, 15% нейлон.",
+      "badge": "Винтаж",
+      "photos": [
+        "shop-media/kingsofdenim/6121-0.jpg",
+        "shop-media/kingsofdenim/6121-1.jpg"
+      ],
+      "source": "https://t.me/kingsofdenim/6121",
+      "sizes": [
+        "M"
+      ],
+      "since": 6121,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6114",
+      "name": "Свитер Cowichan 60–70s из шерсти",
+      "line": "Трикотаж и рубашки",
+      "color": "",
+      "sku": "",
+      "price": 20500,
+      "old": 0,
+      "description": "Редкий свитер Cowichan 60–70-х годов производства Канады из 100% натуральной шерсти.",
+      "badge": "Архив",
+      "photos": [
+        "shop-media/kingsofdenim/6114-0.jpg",
+        "shop-media/kingsofdenim/6114-1.jpg",
+        "shop-media/kingsofdenim/6114-2.jpg"
+      ],
+      "source": "https://t.me/kingsofdenim/6114",
+      "sizes": [
+        "XS"
+      ],
+      "since": 6114,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6087",
+      "name": "Джинсы Sasson Bootcut 80s",
+      "line": "Деним",
+      "color": "",
+      "sku": "",
+      "price": 12500,
+      "old": 0,
+      "description": "Винтажные джинсы Sasson силуэта bootcut 80-х годов производства США с фурнитурой Scovill. Размер W31 L36.",
+      "badge": "Винтаж",
+      "photos": [
+        "shop-media/kingsofdenim/6087-0.jpg",
+        "shop-media/kingsofdenim/6087-1.jpg"
+      ],
+      "source": "https://t.me/kingsofdenim/6087",
+      "sizes": [
+        "W31 L36"
+      ],
+      "since": 6087,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6098",
+      "name": "Куртка Speedline 80s Made in USA",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 15000,
+      "old": 0,
+      "description": "Винтажная куртка Speedline 1980-х годов, произведена в США. Посадка соответствует размеру M–L.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/kingsofdenim/6098-0.jpg",
+        "shop-media/kingsofdenim/6098-1.jpg",
+        "shop-media/kingsofdenim/6098-2.jpg"
+      ],
+      "source": "https://t.me/kingsofdenim/6098",
+      "sizes": [
+        "M-L"
+      ],
+      "since": 6098,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6091",
+      "name": "Шерстяная рубашка Pendleton 70s",
+      "line": "Трикотаж и рубашки",
+      "color": "",
+      "sku": "",
+      "price": 7500,
+      "old": 0,
+      "description": "Шерстяная рубашка Pendleton 70-х годов производства США с естественным винтажным износом (distressed condition).",
+      "badge": "Винтаж",
+      "photos": [
+        "shop-media/kingsofdenim/6091-0.jpg",
+        "shop-media/kingsofdenim/6091-1.jpg"
+      ],
+      "source": "https://t.me/kingsofdenim/6091",
+      "sizes": [
+        "M"
+      ],
+      "since": 6091,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6117",
+      "name": "Шерстяной свитер Patagonia",
+      "line": "Трикотаж и рубашки",
+      "color": "",
+      "sku": "",
+      "price": 6500,
+      "old": 0,
+      "description": "Тёплый свитер Patagonia с высоким содержанием шерсти (61% wool).",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/kingsofdenim/6117-0.jpg",
+        "shop-media/kingsofdenim/6117-1.jpg"
+      ],
+      "source": "https://t.me/kingsofdenim/6117",
+      "sizes": [
+        "S"
+      ],
+      "since": 6117,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "6147",
-      "name": "Navajo style Pendant",
-      "line": "Каталог",
+      "name": "Серебряная подвеска Navajo Style",
+      "line": "Аксессуары",
       "color": "",
       "sku": "",
       "price": 14000,
       "old": 0,
-      "description": "Navajo style Pendant \n\n-made of silver with turquoise agate and red jasper\n-hand crafted\n-Price 14.000₽\n\nКупить / Спросить @novik_valya",
-      "badge": "В наличии",
+      "description": "Подвеска ручной работы в стиле Навахо из серебра со вставками бирюзового агата и красной яшмы.",
+      "badge": "Ручная работа",
       "photos": [
         "shop-media/kingsofdenim/6147-0.jpg",
         "shop-media/kingsofdenim/6147-1.jpg"
       ],
       "source": "https://t.me/kingsofdenim/6147",
       "sizes": [
-        "One Size"
+        "1 шт."
       ],
       "since": 6147,
       "hidden": false,
       "preorder": false
-    },
-    {
-      "id": "6145",
-      "name": "Navajo style beads",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 4000,
-      "old": 0,
-      "description": "Navajo style beads \n\n-made of vintage bead\n-Price 4.000₽\n-длина ~71см\n\nКупить / Спросить @novik_valya",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/kingsofdenim/6145-0.jpg",
-        "shop-media/kingsofdenim/6145-1.jpg"
-      ],
-      "source": "https://t.me/kingsofdenim/6145",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 6145,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "6143",
-      "name": "OPEN TODAY 14.00-18.00",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "OPEN TODAY 14.00-18.00\n\nПо всем вопросам звоните 🫶",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/kingsofdenim/6143-0.jpg"
-      ],
-      "source": "https://t.me/kingsofdenim/6143",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 6143,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "6137",
-      "name": "HELLO, WE ARE OPEN",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "HELLO, WE ARE OPEN \n\nПо всем вопросам звоните 🫶",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/kingsofdenim/6137-0.jpg"
-      ],
-      "source": "https://t.me/kingsofdenim/6137",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 6137,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "6136",
-      "name": "HELLO, WE ARE OPEN",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "HELLO, WE ARE OPEN \n\nПо всем вопросам звоните 🫶",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/kingsofdenim/6136-0.jpg"
-      ],
-      "source": "https://t.me/kingsofdenim/6136",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 6136,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "6133",
-      "name": "DENIM",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 4900,
-      "old": 0,
-      "description": "DENIM\n\n-W24-W44\n-Любая пара с фото 4.900₽\n\nКупить / Спросить @novik_valya",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/kingsofdenim/6133-0.jpg"
-      ],
-      "source": "https://t.me/kingsofdenim/6133",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 6133,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "6127",
-      "name": "ESPECIALLY FOR KIDS",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 3500,
-      "old": 0,
-      "description": "ESPECIALLY FOR KIDS\n\n-Wrangler Cowboy shirt 90’ size 5 years\nprice 3.500₽\n-Wrangler western shirt 6years\nprice 2.500₽\n-Wrangler denim shirt size 6 years\n price 2.500₽\n-Navajo shirt 80’ size 12 years\nprice 3.000₽\n-Big Mac",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/kingsofdenim/6127-0.jpg",
-        "shop-media/kingsofdenim/6127-1.jpg"
-      ],
-      "source": "https://t.me/kingsofdenim/6127",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 6127,
-      "hidden": false,
-      "preorder": false
     }
   ],
-  "logo": "shop-media/kingsofdenim/logo.jpg"
+  "logo": "shop-media/kingsofdenim/logo.jpg",
+  "accent": "#B45309",
+  "radius": 4
 }

@@ -1,115 +1,116 @@
 {
   "slug": "leshyonline-623bc8",
   "brand": "Леший.онлайн",
-  "subtitle": "НОВОСИБИРСК",
+  "subtitle": "ТАКТИКА И СНАРЯЖЕНИЕ · НСК",
   "title": "Леший.онлайн — витрина",
   "demoBanner": "Демо-витрина для Леший.онлайн · не официальный магазин",
   "lines": [
-    "Худи и трикотаж",
-    "Верхняя одежда",
-    "Сумки и аксессуары",
-    "Каталог"
+    "Одежда",
+    "Рюкзаки и сумки",
+    "Аксессуары"
   ],
-  "theme": "classic-tailor",
+  "theme": "streetwear-dark",
   "sizeSystem": "clothing",
   "manager": "misha_borov",
   "vk": "",
-  "promo": "Леший.онлайн · Новосибирск · Заказ через Telegram",
+  "promo": "Предзаказ на куртки Zaslon Полюс по спеццене 6 500 ₽ до 20 декабря",
   "layout": {
     "gridStyle": "2col",
-    "headerStyle": "centered",
-    "heroStyle": "editorial",
+    "headerStyle": "left",
+    "heroStyle": "banner",
     "cardAspect": "4:5",
-    "cover": "shop-media/leshyonline/4962-0.jpg",
+    "cover": "shop-media/leshyonline/4960-0.jpg",
     "city": "Новосибирск"
   },
   "info": {
     "title": "Леший.онлайн",
-    "about": "Тактическая одежда и снаряжение.\nАдрес шоурума - Новосибирск, Демьяна Бедного 58а\n+7(383)212-78-77\n+79538810010",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Магазин тактической одежды, рюкзаков и снаряжения в Новосибирске. Модели Helikon-Tex, 5.11 Tactical, Mechanix, Emerson Gear, Zaslon и собственного производства.",
+    "delivery": "Самовывоз из шоурума в Новосибирске и отправка заказов по России.",
+    "showroom": "",
+    "address": "г. Новосибирск, ул. Демьяна Бедного, 58а",
+    "terms": "Наличие размеров и актуальные цены на модели без ценника уточняйте у менеджера.",
+    "trust": "1 330+ подписчиков · Шоурум на Демьяна Бедного, 58а",
     "telegram": "https://t.me/leshyonline",
     "channelLabel": "@leshyonline",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Шоурум в Новосибирске",
+      "Доставка по России"
+    ]
   },
   "products": [
     {
-      "id": "4962",
-      "name": "УСТАЛИ ОТ ТАКТИКУЛЬЩИНЫ? ЕСТЬ ЧТО-ТО ПОМОЩНЕЕ",
-      "line": "Худи и трикотаж",
-      "color": "",
-      "sku": "",
-      "price": 4200,
-      "old": 0,
-      "description": "🔥 УСТАЛИ ОТ ТАКТИКУЛЬЩИНЫ? ЕСТЬ ЧТО-ТО ПОМОЩНЕЕ!\n\nИногда хочется просто надеть удобный, тёплый и добротный спортивный костюм. Без камуфляжа, лишних карманов и прочей экипировочной романтики.\n\nБренд АТАМ из Новосибирска п",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/leshyonline/4962-0.jpg"
-      ],
-      "source": "https://t.me/leshyonline/4962",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 4962,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "4961",
-      "name": "Тактическая сумка через плечо Helikon-Tex Bushcraft Satc",
-      "line": "Худи и трикотаж",
-      "color": "",
-      "sku": "",
-      "price": 8200,
-      "old": 0,
-      "description": "Тактическая сумка через плечо Helikon-Tex Bushcraft Satchel Bag 17L TB-BST-CD.\n\nУниверсальная функциональная сумка через плечо объемом 17 литров, сшитая из прочной и износостойкой ткани Cordura®. Эргономичный дизайн в со",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/leshyonline/4961-0.jpg"
-      ],
-      "source": "https://t.me/leshyonline/4961",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 4961,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "4960",
-      "name": "Новинка этого сезона - куртки Полюс от Zaslon",
-      "line": "Верхняя одежда",
+      "name": "Зимняя куртка Zaslon Полюс",
+      "line": "Одежда",
       "color": "",
       "sku": "",
-      "price": 7900,
-      "old": 0,
-      "description": "Новинка этого сезона - куртки Полюс от Zaslon.\n\nЭто дополненная и улучшенная версия прошлогодней Level 7 Premium.\n\nДобавлены внутренние карманы, велкро-панели остались только на мультикаме.\n\nА так - всё тот же утеплитель",
-      "badge": "В наличии",
+      "price": 6500,
+      "old": 7900,
+      "description": "Обновлённая зимняя куртка с утеплителем Fellex 250 г/м² в крое Level 7 и дополнительными внутренними карманами. Розничная цена 7 900 ₽, по предзаказу до 20 декабря — 6 500 ₽.",
+      "badge": "Предзаказ",
       "photos": [
         "shop-media/leshyonline/4960-0.jpg"
       ],
       "source": "https://t.me/leshyonline/4960",
+      "sizes": [],
+      "since": 4960,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "4924",
+      "name": "Куртка Helikon-Tex Level 7 Winter Jacket",
+      "line": "Одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Внешний утепляющий слой стандарта ECWCS Gen III из ткани Nylon Ripstop с водоотталкивающей пропиткой. Синтетический утеплитель Climashield Apex 100 г/м² сохраняет тепло даже во влажном состоянии.",
+      "badge": "Зима",
+      "photos": [
+        "shop-media/leshyonline/4924-0.jpg"
+      ],
+      "source": "https://t.me/leshyonline/4924",
       "sizes": [
         "One Size"
       ],
-      "since": 4960,
+      "since": 4924,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4900",
+      "name": "Термобельё Emerson Gear Breathable Warm Suit",
+      "line": "Одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Эластичный комплект термобелья с гладким износостойким внешним плетением и мягким тёплым ворсом внутри. Эффективно отводит влагу и подходит для туризма, зимнего спорта и активного отдыха.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/leshyonline/4900-0.jpg",
+        "shop-media/leshyonline/4900-1.jpg",
+        "shop-media/leshyonline/4900-2.jpg"
+      ],
+      "source": "https://t.me/leshyonline/4900",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 4900,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "4959",
-      "name": "Helikon-Tex Bergen Backpack — компактный рюкзак из линей",
-      "line": "Сумки и аксессуары",
+      "name": "Рюкзак Helikon-Tex Bergen Backpack 25L",
+      "line": "Рюкзаки и сумки",
       "color": "",
       "sku": "",
-      "price": 12300,
+      "price": 0,
       "old": 0,
-      "description": "Helikon-Tex Bergen Backpack — компактный рюкзак из линейки Bushcraft объёмом 25 л (основной отсек — 18,7 л). Он создан для однодневных выходов, бушкрафта, коротких походов и повседневного ношения.\nОсновные характеристики",
-      "badge": "В наличии",
+      "description": "Компактный рюкзак линейки Bushcraft объёмом 25 л (основной отсек 18,7 л, вес 1,43 кг) для походов и города. Выполнен из износостойкой ткани Cordura 500D с водоотталкивающей пропиткой DWR.",
+      "badge": "Cordura",
       "photos": [
         "shop-media/leshyonline/4959-0.jpg"
       ],
@@ -122,56 +123,37 @@
       "preorder": false
     },
     {
-      "id": "4958",
-      "name": "Helikon-Tex Urban Courier Bag. Это классическая городска",
-      "line": "Сумки и аксессуары",
+      "id": "4910",
+      "name": "Рюкзак 5.11 Tactical Moab 8",
+      "line": "Рюкзаки и сумки",
       "color": "",
       "sku": "",
-      "price": 9200,
+      "price": 0,
       "old": 0,
-      "description": "Helikon-Tex Urban Courier Bag. Это классическая городская сумка курьерского типа, но с возможностью организовать внутреннее пространство под повседневные вещи и снаряжение.\n\nГлавная фишка модели — она не просто вместител",
-      "badge": "В наличии",
+      "description": "Компактный однолямочный тактический рюкзак для города с переставным плечевым ремнём на левую или правую сторону. Оснащён смягчающими элементами на передней панели и выходом под гидратор.",
+      "badge": "Городской",
       "photos": [
-        "shop-media/leshyonline/4958-0.jpg"
+        "shop-media/leshyonline/4910-0.jpg",
+        "shop-media/leshyonline/4910-1.jpg",
+        "shop-media/leshyonline/4910-2.jpg"
       ],
-      "source": "https://t.me/leshyonline/4958",
+      "source": "https://t.me/leshyonline/4910",
       "sizes": [
         "One Size"
       ],
-      "since": 4958,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "4955",
-      "name": "АТАМ: твой второй слой для города, дачи и леса",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 4500,
-      "old": 0,
-      "description": "🌲 АТАМ: твой второй слой для города, дачи и леса\n\nЗабудьте про тонкую спортивку, в которой дует в поясницу. Костюм АТАМ — это плотный мужской флис, который создан для реальной жизни за пределами офиса. \n\nЭто униформа для",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/leshyonline/4955-0.jpg"
-      ],
-      "source": "https://t.me/leshyonline/4955",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 4955,
+      "since": 4910,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "4954",
-      "name": "Зимние модели Mechanix в наличии",
-      "line": "Каталог",
+      "name": "Зимние перчатки Mechanix",
+      "line": "Аксессуары",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 4200,
       "old": 0,
-      "description": "Зимние модели Mechanix в наличии\n\n❄️Работа с сенсором телефона\n❄️Надёжная фиксация даже в мокром и замёрзшие состоянии\n❄️Отличный уровень сохранения тепла\n\nЦена от 4.200, количество ограничено",
+      "description": "Утеплённые тактические перчатки Mechanix с поддержкой сенсорных экранов и надёжной фиксацией во влажных и морозных условиях. Количество ограничено.",
       "badge": "В наличии",
       "photos": [
         "shop-media/leshyonline/4954-0.jpg"
@@ -182,29 +164,54 @@
       ],
       "since": 4954,
       "hidden": false,
-      "preorder": false
+      "preorder": false,
+      "priceFrom": true
     },
     {
-      "id": "4953",
-      "name": "Отечественные шлема - реальность",
-      "line": "Каталог",
-      "color": "",
+      "id": "4951",
+      "name": "Двусторонний баф Ратибор",
+      "line": "Аксессуары",
+      "color": "Чёрный / олива",
       "sku": "",
-      "price": 49900,
+      "price": 800,
       "old": 0,
-      "description": "Отечественные шлема - реальность.\n\n12ка - это одна из немногих компаний в России, кто изготавливает баллистические шлема самостоятельно на отлаженных мощностях. \n\n◽️ \"МШФ-32.1 Ушанка\" — шлем собственного производства по",
+      "description": "Двусторонний баф из плотного влагоотводящего грид-флиса с увеличенной манишкой для защиты горла и груди. Две рабочие стороны — чёрная и оливковая.",
       "badge": "В наличии",
       "photos": [
-        "shop-media/leshyonline/4953-0.jpg"
+        "shop-media/leshyonline/4951-0.jpg"
       ],
-      "source": "https://t.me/leshyonline/4953",
+      "source": "https://t.me/leshyonline/4951",
       "sizes": [
         "One Size"
       ],
-      "since": 4953,
+      "since": 4951,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4908",
+      "name": "Флисовая шапка Ратибор 2.0",
+      "line": "Аксессуары",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 700,
+      "old": 0,
+      "description": "Двухслойная шапка из комбинации влагоотводящего грид-флиса и классического флиса для холодной и ветреной погоды. Глубокая посадка позволяет закрывать уши или носить с отворотом.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/leshyonline/4908-0.jpg",
+        "shop-media/leshyonline/4908-1.jpg"
+      ],
+      "source": "https://t.me/leshyonline/4908",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 4908,
       "hidden": false,
       "preorder": false
     }
   ],
-  "logo": "shop-media/leshyonline/logo.jpg"
+  "logo": "shop-media/leshyonline/logo.jpg",
+  "accent": "#93A864",
+  "radius": 6
 }

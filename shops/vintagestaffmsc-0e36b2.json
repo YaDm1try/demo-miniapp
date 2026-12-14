@@ -1,198 +1,112 @@
 {
   "slug": "vintagestaffmsc-0e36b2",
   "brand": "VINTAGESTAFF",
-  "subtitle": "TELEGRAM STORE",
+  "subtitle": "ВИНТАЖ 90s–00s",
   "title": "VINTAGESTAFF — витрина",
   "demoBanner": "Демо-витрина для VINTAGESTAFF · не официальный магазин",
   "lines": [
-    "Каталог",
-    "Футболки",
-    "Кроссовки и обувь"
+    "Верхняя одежда",
+    "Футболки и джерси"
   ],
-  "theme": "streetwear-dark",
-  "sizeSystem": "eu",
+  "theme": "thrift-zine",
+  "sizeSystem": "unique",
   "manager": "kkkosov",
   "vk": "",
-  "promo": "VINTAGESTAFF · Заказ через Telegram",
+  "promo": "При покупке 2 вещей — скидка 15%",
   "layout": {
-    "gridStyle": "2col",
+    "gridStyle": "featured",
     "headerStyle": "left",
     "heroStyle": "banner",
-    "cardAspect": "square",
-    "cover": "shop-media/vintagestaffmsc/5105-0.jpg",
+    "cardAspect": "4:5",
+    "cover": "shop-media/vintagestaffmsc/5091-0.jpg",
     "city": ""
   },
   "info": {
     "title": "VINTAGESTAFF",
-    "about": "Канал с продажей винтажных вещей от различных брендов.\n\nДля оформления заказа пишите сюда- @kkkosov\n\nканал с наличием: \n\nканал с отзывами: \nВозврата нет.",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Магазин винтажных вещей 90-х и 00-х от культовых спортивных и стритвир-брендов. Каждая позиция — в единственном экземпляре.",
+    "delivery": "Оформление заказа и согласование отправки — через менеджера @kkkosov.",
+    "showroom": "",
+    "address": "",
+    "terms": "Возврата нет. При покупке 2 вещей действует скидка 15%.",
+    "trust": "Канал с отзывами: t.me/vintagestafffeedback. Полное наличие: t.me/vintagestaff2.",
     "telegram": "https://t.me/vintagestaffmsc",
     "channelLabel": "@vintagestaffmsc",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Заказ и доставка через @kkkosov"
+    ]
   },
   "products": [
     {
-      "id": "5105",
-      "name": "на этом все",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "на этом все!\nпокупка только через - @kkkosov\nтак же в наличие куча шмоток, при покупке 2-ух скидка 15% \nвсем хорошего вечера",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/vintagestaffmsc/5105-0.jpg"
-      ],
-      "source": "https://t.me/vintagestaffmsc/5105",
-      "sizes": [],
-      "since": 5105,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "5101",
-      "name": "Футболка oakley 90s",
-      "line": "Футболки",
-      "color": "",
-      "sku": "",
-      "price": 4500,
-      "old": 0,
-      "description": "Футболка oakley 90s\n\nцена:4500\n\nсостояние: отличное(немного потрескался принт)\n\nразмер:l(мой рост 186)",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/vintagestaffmsc/5101-0.jpg",
-        "shop-media/vintagestaffmsc/5101-1.jpg"
-      ],
-      "source": "https://t.me/vintagestaffmsc/5101",
-      "sizes": [],
-      "since": 5101,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "5095",
-      "name": "ПРОДАНО",
-      "line": "Кроссовки и обувь",
-      "color": "",
-      "sku": "",
-      "price": 3000,
-      "old": 0,
-      "description": "ПРОДАНО\n\nВетровка Nike 90s двусторонняя \n\nцена:3000\n\nсостояние:отличное(есть нюанс указал комментариях)\n\nразмер:L(мой рост 186)",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/vintagestaffmsc/5095-0.jpg",
-        "shop-media/vintagestaffmsc/5095-1.jpg"
-      ],
-      "source": "https://t.me/vintagestaffmsc/5095",
-      "sizes": [],
-      "since": 5095,
-      "hidden": false,
-      "preorder": true
-    },
-    {
       "id": "5091",
-      "name": "Куртка Nike vintage",
-      "line": "Кроссовки и обувь",
+      "name": "Куртка Nike Vintage",
+      "line": "Верхняя одежда",
       "color": "",
       "sku": "",
       "price": 4000,
       "old": 0,
-      "description": "Куртка Nike vintage\n\nцена:4000\n\nсостояние:идеальное\n\nразмер:XL(мой рост 186)",
-      "badge": "Под заказ",
+      "description": "Винтажная куртка Nike в идеальном состоянии. Размер XL (на фото рост модели 186 см).",
+      "badge": "Винтаж",
       "photos": [
         "shop-media/vintagestaffmsc/5091-0.jpg",
-        "shop-media/vintagestaffmsc/5091-1.jpg"
+        "shop-media/vintagestaffmsc/5091-1.jpg",
+        "shop-media/vintagestaffmsc/5091-2.jpg"
       ],
       "source": "https://t.me/vintagestaffmsc/5091",
-      "sizes": [],
+      "sizes": [
+        "XL"
+      ],
       "since": 5091,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
-      "id": "5087",
-      "name": "ПРОДАНО",
-      "line": "Кроссовки и обувь",
+      "id": "5101",
+      "name": "Футболка Oakley 90s",
+      "line": "Футболки и джерси",
+      "color": "",
+      "sku": "",
+      "price": 4500,
+      "old": 0,
+      "description": "Винтажная футболка Oakley 90-х годов в отличном состоянии, есть лёгкие трещины на принте. Размер L (рост модели 186 см).",
+      "badge": "90s",
+      "photos": [
+        "shop-media/vintagestaffmsc/5101-0.jpg",
+        "shop-media/vintagestaffmsc/5101-1.jpg",
+        "shop-media/vintagestaffmsc/5101-2.jpg"
+      ],
+      "source": "https://t.me/vintagestaffmsc/5101",
+      "sizes": [
+        "L"
+      ],
+      "since": 5101,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5058",
+      "name": "Джерси Nike Total 90",
+      "line": "Футболки и джерси",
       "color": "",
       "sku": "",
       "price": 2500,
       "old": 0,
-      "description": "ПРОДАНО\n\nХуди Nike 00s \n\nцена:2500\n\nсостояние:хорошее(есть нюанс указал в комментариях)\n\nразмер:m(мой рост 186)",
-      "badge": "Под заказ",
+      "description": "Винтажное джерси Nike Total 90 в отличном состоянии. Размер S (рост модели 186 см).",
+      "badge": "1 шт.",
       "photos": [
-        "shop-media/vintagestaffmsc/5087-0.jpg",
-        "shop-media/vintagestaffmsc/5087-1.jpg"
+        "shop-media/vintagestaffmsc/5058-0.jpg",
+        "shop-media/vintagestaffmsc/5058-1.jpg",
+        "shop-media/vintagestaffmsc/5058-2.jpg"
       ],
-      "source": "https://t.me/vintagestaffmsc/5087",
-      "sizes": [],
-      "since": 5087,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "5083",
-      "name": "ПРОДАНО",
-      "line": "Кроссовки и обувь",
-      "color": "",
-      "sku": "",
-      "price": 2000,
-      "old": 0,
-      "description": "ПРОДАНО\n\nВетровка Nike 90s \n\nцена:2000\n\nсостояние:отличное\n\nразмер:L(мой рост 186)",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/vintagestaffmsc/5083-0.jpg",
-        "shop-media/vintagestaffmsc/5083-1.jpg"
+      "source": "https://t.me/vintagestaffmsc/5058",
+      "sizes": [
+        "S"
       ],
-      "source": "https://t.me/vintagestaffmsc/5083",
-      "sizes": [],
-      "since": 5083,
+      "since": 5058,
       "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "5082",
-      "name": "Обновление через 15 минут",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Обновление через 15 минут",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/vintagestaffmsc/5082-0.jpg"
-      ],
-      "source": "https://t.me/vintagestaffmsc/5082",
-      "sizes": [],
-      "since": 5082,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "5081",
-      "name": "Обновление завтра в 19:00",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Обновление завтра в 19:00!\nВключайте уведомления, чтобы не пропустить\nБудет солянка редких позиций по вкуснейшим ценам",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/vintagestaffmsc/5081-0.jpg"
-      ],
-      "source": "https://t.me/vintagestaffmsc/5081",
-      "sizes": [],
-      "since": 5081,
-      "hidden": false,
-      "preorder": true
+      "preorder": false
     }
   ],
-  "logo": "shop-media/vintagestaffmsc/logo.jpg"
+  "logo": "shop-media/vintagestaffmsc/logo.jpg",
+  "accent": "#D94F2A",
+  "radius": 6
 }

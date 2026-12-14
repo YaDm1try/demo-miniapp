@@ -1,216 +1,228 @@
 {
   "slug": "sokush_vintage-83c006",
   "brand": "sokush.vintage",
-  "subtitle": "САНКТ-ПЕТЕРБУРГ",
+  "subtitle": "СЕЛЕКТИВНЫЙ ВИНТАЖ · СПБ",
   "title": "sokush.vintage — витрина",
   "demoBanner": "Демо-витрина для sokush.vintage · не официальный магазин",
   "lines": [
-    "Сумки и аксессуары",
-    "Каталог"
+    "Верхняя одежда",
+    "Сумки",
+    "Обувь"
   ],
-  "theme": "noir-luxury",
+  "theme": "vintage-archive",
   "sizeSystem": "unique",
   "manager": "sokush",
   "vk": "",
-  "promo": "sokush.vintage · Санкт-Петербург · Доставка по РФ",
+  "promo": "2 пространства в Санкт-Петербурге · Доставка по России",
   "layout": {
-    "gridStyle": "featured",
-    "headerStyle": "centered",
+    "gridStyle": "2col",
+    "headerStyle": "left",
     "heroStyle": "editorial",
     "cardAspect": "portrait",
-    "cover": "shop-media/sokush_vintage/12558-0.jpg",
+    "cover": "shop-media/sokush_vintage/12484-0.jpg",
     "city": "Санкт-Петербург"
   },
   "info": {
     "title": "sokush.vintage",
-    "about": "Винтажный магазин\nСанкт-Петербург:\n★ Поварской переулок 5\n★ Лиговский пр-т 43-45, 4 этаж, офисы 404 и 435 (внизу вход между МТС и Столовой№1)\nЕжедневно с 13:00 до 21:00\nДоставка по России\nАктуальное наличие для заказа:",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Винтажный магазин в центре Санкт-Петербурга с селекцией кожаных сумок, обуви и винтажных шуб в единственном экземпляре.",
+    "delivery": "Доставка по всей России и самовывоз из двух шоурумов в Санкт-Петербурге.",
+    "showroom": "Ежедневно с 13:00 до 21:00",
+    "address": "Санкт-Петербург, Поварской пер., 5; Лиговский пр-т, 43–45, 4 этаж, оф. 404 и 435",
+    "terms": "Для бронирования, уточнения замеров и оформления доставки напишите @sokush.",
+    "trust": "Два оффлайн-пространства в Санкт-Петербурге и почти 8 000 подписчиков в Telegram.",
     "telegram": "https://t.me/sokush_vintage",
     "channelLabel": "@sokush_vintage",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Доставка по России",
+      "Самовывоз (СПб)"
+    ]
   },
   "products": [
     {
-      "id": "12558",
-      "name": "Сумка из натуральной кожи, Италия, состояние хорошее, 64",
-      "line": "Сумки и аксессуары",
+      "id": "12484",
+      "name": "Шуба из меха песца",
+      "line": "Верхняя одежда",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 26200,
       "old": 0,
-      "description": "Сумка из натуральной кожи, Италия, состояние хорошее, 6400\n\nСанкт-Петербург,\nЛиговский пр-т 43-45\nДоставка по России\nДля заказа и по всем вопросам писать @sokush",
-      "badge": "1 шт.",
+      "description": "Винтажная шуба из натурального меха песца в хорошем состоянии. Представлена в пространстве на Лиговском проспекте, 43–45.",
+      "badge": "Винтаж",
       "photos": [
-        "shop-media/sokush_vintage/12558-0.jpg",
-        "shop-media/sokush_vintage/12558-1.jpg"
+        "shop-media/sokush_vintage/12484-0.jpg",
+        "shop-media/sokush_vintage/12484-1.jpg",
+        "shop-media/sokush_vintage/12484-2.jpg"
       ],
-      "source": "https://t.me/sokush_vintage/12558",
+      "source": "https://t.me/sokush_vintage/12484",
       "sizes": [
-        "EU 43"
+        "M"
       ],
-      "since": 12558,
+      "since": 12484,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "12549",
-      "name": "Сумка Karen Millen из натуральной кожи, состояние хороше",
-      "line": "Сумки и аксессуары",
+      "id": "12489",
+      "name": "Шубка из овчины и песца",
+      "line": "Верхняя одежда",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 14900,
       "old": 0,
-      "description": "Сумка Karen Millen из натуральной кожи, состояние хорошее, 7800\n\nСанкт-Петербург,\nЛиговский пр-т 43-45\nДоставка по России\nДля заказа и по всем вопросам писать @sokush",
+      "description": "Укороченная шубка из натуральной овчины с отделкой мехом песца в хорошем состоянии. Наличие в шоуруме на Лиговском проспекте, 43–45.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/sokush_vintage/12549-0.jpg",
-        "shop-media/sokush_vintage/12549-1.jpg"
+        "shop-media/sokush_vintage/12489-0.jpg",
+        "shop-media/sokush_vintage/12489-1.jpg",
+        "shop-media/sokush_vintage/12489-2.jpg"
       ],
-      "source": "https://t.me/sokush_vintage/12549",
+      "source": "https://t.me/sokush_vintage/12489",
       "sizes": [
-        "EU 43"
+        "M"
       ],
-      "since": 12549,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "12544",
-      "name": "Сумочка из натуральной кожи, состояние хорошее, 6100",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Сумочка из натуральной кожи, состояние хорошее, 6100\n\nСанкт-Петербург,\nЛиговский пр-т 43-45\nДоставка по России\nДля заказа и по всем вопросам писать @sokush",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/sokush_vintage/12544-0.jpg",
-        "shop-media/sokush_vintage/12544-1.jpg"
-      ],
-      "source": "https://t.me/sokush_vintage/12544",
-      "sizes": [
-        "EU 43"
-      ],
-      "since": 12544,
+      "since": 12489,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "12539",
-      "name": "Сумка Furla из натуральной кожи, состояние хорошее, 11.2",
-      "line": "Сумки и аксессуары",
+      "name": "Кожаная сумка Furla",
+      "line": "Сумки",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 11200,
       "old": 0,
-      "description": "Сумка Furla из натуральной кожи, состояние хорошее, 11.200\n\nСанкт-Петербург,\nЛиговский пр-т 43-45\nДоставка по России\nДля заказа и по всем вопросам писать @sokush",
-      "badge": "1 шт.",
+      "description": "Винтажная сумка Furla из натуральной кожи в хорошем состоянии. Доступна к примерке на Лиговском проспекте, 43–45 и с доставкой по РФ.",
+      "badge": "Винтаж",
       "photos": [
         "shop-media/sokush_vintage/12539-0.jpg",
-        "shop-media/sokush_vintage/12539-1.jpg"
+        "shop-media/sokush_vintage/12539-1.jpg",
+        "shop-media/sokush_vintage/12539-2.jpg"
       ],
       "source": "https://t.me/sokush_vintage/12539",
       "sizes": [
-        "EU 43"
+        "1 шт."
       ],
       "since": 12539,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "12534",
-      "name": "Сумка из натуральной кожи, состояние хорошее, 6900",
-      "line": "Сумки и аксессуары",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Сумка из натуральной кожи, состояние хорошее, 6900\n\nСанкт-Петербург,\nЛиговский пр-т 43-45\nДоставка по России\nДля заказа и по всем вопросам писать @sokush",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/sokush_vintage/12534-0.jpg",
-        "shop-media/sokush_vintage/12534-1.jpg"
-      ],
-      "source": "https://t.me/sokush_vintage/12534",
-      "sizes": [
-        "EU 43"
-      ],
-      "since": 12534,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "12529",
-      "name": "Сумка Guess со вставками, состояние хорошее, 14.600",
-      "line": "Сумки и аксессуары",
+      "name": "Сумка Guess со вставками",
+      "line": "Сумки",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 14600,
       "old": 0,
-      "description": "Сумка Guess со вставками, состояние хорошее, 14.600\n\nСанкт-Петербург,\nЛиговский пр-т 43-45\nДоставка по России\nДля заказа и по всем вопросам писать @sokush",
+      "description": "Винтажная сумка Guess с декоративными вставками в хорошем состоянии. Наличие на Лиговском проспекте, 43–45.",
       "badge": "1 шт.",
       "photos": [
         "shop-media/sokush_vintage/12529-0.jpg",
-        "shop-media/sokush_vintage/12529-1.jpg"
+        "shop-media/sokush_vintage/12529-1.jpg",
+        "shop-media/sokush_vintage/12529-2.jpg"
       ],
       "source": "https://t.me/sokush_vintage/12529",
       "sizes": [
-        "EU 43"
+        "1 шт."
       ],
       "since": 12529,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "12524",
-      "name": "Сумка из натуральной кожи, Италия, состояние хорошее, 62",
-      "line": "Сумки и аксессуары",
+      "id": "12549",
+      "name": "Кожаная сумка Karen Millen",
+      "line": "Сумки",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 7800,
       "old": 0,
-      "description": "Сумка из натуральной кожи, Италия, состояние хорошее, 6200\n\nСанкт-Петербург,\nЛиговский пр-т 43-45\nДоставка по России\nДля заказа и по всем вопросам писать @sokush",
+      "description": "Сумка Karen Millen из натуральной кожи в хорошем состоянии. Доступна в шоуруме на Лиговском проспекте, 43–45 и с доставкой по России.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/sokush_vintage/12524-0.jpg",
-        "shop-media/sokush_vintage/12524-1.jpg"
+        "shop-media/sokush_vintage/12549-0.jpg",
+        "shop-media/sokush_vintage/12549-1.jpg",
+        "shop-media/sokush_vintage/12549-2.jpg"
       ],
-      "source": "https://t.me/sokush_vintage/12524",
+      "source": "https://t.me/sokush_vintage/12549",
       "sizes": [
-        "EU 43"
+        "1 шт."
       ],
-      "since": 12524,
+      "since": 12549,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "12515",
-      "name": "Новинки",
-      "line": "Каталог",
+      "id": "12558",
+      "name": "Итальянская кожаная сумка",
+      "line": "Сумки",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 6400,
       "old": 0,
-      "description": "Новинки 🍫",
-      "badge": "1 шт.",
+      "description": "Винтажная итальянская сумка из натуральной кожи в хорошем состоянии. Представлена на Лиговском проспекте, 43–45.",
+      "badge": "Италия",
       "photos": [
-        "shop-media/sokush_vintage/12515-0.jpg",
-        "shop-media/sokush_vintage/12515-1.jpg"
+        "shop-media/sokush_vintage/12558-0.jpg",
+        "shop-media/sokush_vintage/12558-1.jpg",
+        "shop-media/sokush_vintage/12558-2.jpg"
       ],
-      "source": "https://t.me/sokush_vintage/12515",
+      "source": "https://t.me/sokush_vintage/12558",
       "sizes": [
         "1 шт."
       ],
-      "since": 12515,
+      "since": 12558,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12501",
+      "name": "Кожаные сапоги на меху",
+      "line": "Обувь",
+      "color": "",
+      "sku": "",
+      "price": 7200,
+      "old": 0,
+      "description": "Итальянские сапоги из натуральной кожи с тёплой меховой подкладкой в отличном состоянии. Наличие в шоуруме на Поварском переулке, 5.",
+      "badge": "Италия",
+      "photos": [
+        "shop-media/sokush_vintage/12501-0.jpg",
+        "shop-media/sokush_vintage/12501-1.jpg"
+      ],
+      "source": "https://t.me/sokush_vintage/12501",
+      "sizes": [
+        "39"
+      ],
+      "since": 12501,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12494",
+      "name": "Кожаные туфли Vintage",
+      "line": "Обувь",
+      "color": "",
+      "sku": "",
+      "price": 6800,
+      "old": 0,
+      "description": "Винтажные туфли из натуральной кожи в хорошем состоянии. Представлены в пространстве на Лиговском проспекте, 43–45.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/sokush_vintage/12494-0.jpg",
+        "shop-media/sokush_vintage/12494-1.jpg",
+        "shop-media/sokush_vintage/12494-2.jpg"
+      ],
+      "source": "https://t.me/sokush_vintage/12494",
+      "sizes": [
+        "39"
+      ],
+      "since": 12494,
       "hidden": false,
       "preorder": false
     }
   ],
-  "logo": "shop-media/sokush_vintage/logo.jpg"
+  "logo": "shop-media/sokush_vintage/logo.jpg",
+  "accent": "#6B2D38",
+  "radius": 6
 }

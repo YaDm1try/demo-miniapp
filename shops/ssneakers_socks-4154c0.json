@@ -1,20 +1,19 @@
 {
   "slug": "ssneakers_socks-4154c0",
-  "brand": "SSNEAKERS",
-  "subtitle": "ОРЕНБУРГ",
-  "title": "SSNEAKERS — витрина",
-  "demoBanner": "Демо-витрина для SSNEAKERS · не официальный магазин",
+  "brand": "SSNEAKERS | SOCKS",
+  "subtitle": "КРОССОВКИ И СТРИТВИР · ОРЕНБУРГ",
+  "title": "SSNEAKERS | SOCKS — витрина",
+  "demoBanner": "Демо-витрина для SSNEAKERS | SOCKS · не официальный магазин",
   "lines": [
-    "Кроссовки и обувь",
+    "Обувь",
     "Верхняя одежда",
-    "Сумки и аксессуары",
-    "Каталог"
+    "Джинсы"
   ],
-  "theme": "streetwear-dark",
-  "sizeSystem": "eu",
+  "theme": "streetwear-light",
+  "sizeSystem": "numeric",
   "manager": "felistrue",
   "vk": "",
-  "promo": "SSNEAKERS · Оренбург · Доставка по РФ",
+  "promo": "Носочки в подарок к каждому заказу",
   "layout": {
     "gridStyle": "2col",
     "headerStyle": "left",
@@ -24,100 +23,56 @@
     "city": "Оренбург"
   },
   "info": {
-    "title": "SSNEAKERS",
-    "about": "Магазин кроссовок и хайповой одежды I Оренбург\n• отправляем по всей России\n• кладём носочки в подарок\n🤍\nадрес:\nСоветская 40/1 ЦУМ Меридиан 11:00-20:00\n@felistrue\n- для связи\n8(987)872-57-85",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "SSNEAKERS | SOCKS",
+    "about": "Магазин кроссовок и стритвир-одежды в Оренбурге с примеркой в ЦУМ «Меридиан» и отправкой заказов по всей России.",
+    "delivery": "Отправка по всей России, а также примерка и самовывоз в магазине в Оренбурге. К заказам кладём носки в подарок.",
+    "showroom": "С 11:00 до 20:00",
+    "address": "Оренбург, ул. Советская, 40/1, ЦУМ «Меридиан»",
+    "terms": "Для заказа и уточнения наличия размеров пишите @felistrue или звоните +7 (987) 872-57-85.",
+    "trust": "Оффлайн-магазин в центре Оренбурга, более 3 300 подписчиков в Telegram и подарок к каждому заказу.",
     "telegram": "https://t.me/ssneakers_socks",
     "channelLabel": "@ssneakers_socks",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Доставка по России",
+      "Самовывоз (Оренбург)"
+    ]
   },
   "products": [
     {
       "id": "7958",
-      "name": "у нас приехала очень крутая модель от Rick Owens",
-      "line": "Кроссовки и обувь",
-      "color": "",
-      "sku": "",
-      "price": 4990,
-      "old": 0,
-      "description": "у нас приехала очень крутая модель от Rick Owens 🗿 \n\nсразу расскажем про сезонность. модель идёт без меха и мембраны, но верх выполнен из кожи, которая не пропускает влагу. поэтому носить их можно не только осенью и весн",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/ssneakers_socks/7958-0.jpg",
-        "shop-media/ssneakers_socks/7958-1.jpg"
-      ],
-      "source": "https://t.me/ssneakers_socks/7958",
-      "sizes": [
-        40,
-        44
-      ],
-      "since": 7958,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "7948",
-      "name": "недавно получили еще несколько моделей курток, жилеток и",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 5990,
-      "old": 0,
-      "description": "недавно получили еще несколько моделей курток, жилеток и балаклав 💥\n\nкуртки:\nMoncler Batman \nчерная 46-52\nсиняя 46-50\n5990₽\n\nCanada Goose \nчерная 46-50\nсиняя 48\n5990₽\n\nжилетки:\nMoncler Batman \nчерная 46-52\nсиняя 46-50\n39",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/ssneakers_socks/7948-0.jpg",
-        "shop-media/ssneakers_socks/7948-1.jpg"
-      ],
-      "source": "https://t.me/ssneakers_socks/7948",
-      "sizes": [
-        44,
-        46
-      ],
-      "since": 7948,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "7938",
-      "name": "Chrome Hearts: больше, чем просто бренд",
-      "line": "Сумки и аксессуары",
+      "name": "Кожаная обувь Rick Owens",
+      "line": "Обувь",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "🖤Chrome Hearts: больше, чем просто бренд\n\nподготовили для вас небольшой обзор на один из самых узнаваемых брендов, рассказали немного о его истории и особенностях.\n\nа теперь к самому интересному: в нашем магазине предста",
-      "badge": "В наличии",
+      "description": "Кожаная модель Rick Owens без меха и мембраны с влагостойким верхом — подходит на демисезон и зиму с шерстяной стелькой. Размер и цену уточняйте у менеджера.",
+      "badge": "Новинка",
       "photos": [
-        "shop-media/ssneakers_socks/7938-0.jpg",
-        "shop-media/ssneakers_socks/7938-1.jpg"
+        "shop-media/ssneakers_socks/7958-0.jpg",
+        "shop-media/ssneakers_socks/7958-1.jpg",
+        "shop-media/ssneakers_socks/7958-2.jpg"
       ],
-      "source": "https://t.me/ssneakers_socks/7938",
-      "sizes": [
-        40
-      ],
-      "since": 7938,
+      "source": "https://t.me/ssneakers_socks/7958",
+      "sizes": [],
+      "since": 7958,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "7925",
-      "name": "дождались",
-      "line": "Кроссовки и обувь",
+      "name": "Ботинки Timberland Classic",
+      "line": "Обувь",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "дождались! 🔥\n\nвстречайте долгожданную поставку Timberland 👟\n\nполучили модели как с мехом, так и без. та самая беспроигрышная классика, которая уже много лет не теряет актуальности. отлично вписываются в осенние и зимние",
-      "badge": "Под заказ",
+      "description": "Классические ботинки Timberland из новой поставки — доступны версии как с мехом, так и без меха. Наличие размеров и цену уточняйте у менеджера.",
+      "badge": "Новинка",
       "photos": [
         "shop-media/ssneakers_socks/7925-0.jpg",
-        "shop-media/ssneakers_socks/7925-1.jpg"
+        "shop-media/ssneakers_socks/7925-1.jpg",
+        "shop-media/ssneakers_socks/7925-2.jpg"
       ],
       "source": "https://t.me/ssneakers_socks/7925",
       "sizes": [],
@@ -126,27 +81,85 @@
       "preorder": true
     },
     {
-      "id": "7914",
-      "name": "ну и заключительная 7-я часть нашего обзора",
-      "line": "Каталог",
-      "color": "",
+      "id": "7948",
+      "name": "Куртка Moncler Batman",
+      "line": "Верхняя одежда",
+      "color": "Чёрный / синий",
       "sku": "",
-      "price": 0,
+      "price": 5990,
       "old": 0,
-      "description": "ну и заключительная 7-я часть нашего обзора!\nцены и размеры в комментариях\n\nспециально загружали каждую фотографию отдельно, без коллажей, чтобы вы могли приблизить и внимательно рассмотреть каждую модель и все детали 🔍",
-      "badge": "В наличии",
+      "description": "Куртка Moncler Batman в чёрном (46–52) и синем (46–50) цветах. В этой же поставке доступны жилетки (3 990 ₽) и куртки Canada Goose (5 990 ₽).",
+      "badge": "Новинка",
       "photos": [
-        "shop-media/ssneakers_socks/7914-0.jpg",
-        "shop-media/ssneakers_socks/7914-1.jpg"
+        "shop-media/ssneakers_socks/7948-0.jpg",
+        "shop-media/ssneakers_socks/7948-1.jpg",
+        "shop-media/ssneakers_socks/7948-2.jpg"
       ],
-      "source": "https://t.me/ssneakers_socks/7914",
+      "source": "https://t.me/ssneakers_socks/7948",
       "sizes": [
-        40
+        46,
+        48,
+        50,
+        52
       ],
-      "since": 7914,
+      "since": 7948,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7894",
+      "name": "Пуховик Trapstar Logo",
+      "line": "Верхняя одежда",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 4990,
+      "old": 0,
+      "description": "Чёрные пуховики Trapstar с логотипом (размеры 44–48). В подборке также представлены матовые (4 990 ₽) и глянцевые (5 990 ₽) пуховики Polo Ralph Lauren.",
+      "badge": "",
+      "photos": [
+        "shop-media/ssneakers_socks/7894-0.jpg",
+        "shop-media/ssneakers_socks/7894-1.jpg",
+        "shop-media/ssneakers_socks/7894-2.jpg"
+      ],
+      "source": "https://t.me/ssneakers_socks/7894",
+      "sizes": [
+        44,
+        46,
+        48
+      ],
+      "since": 7894,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7904",
+      "name": "Джинсы Nirben Wide Fit",
+      "line": "Джинсы",
+      "color": "Чёрный / серый / голубой",
+      "sku": "",
+      "price": 2990,
+      "old": 0,
+      "description": "Широкие джинсы Nirben прямого и зауженного книзу кроя в чёрном, потёртом чёрном, сером и голубом цветах. Размеры 42–50 в наличии.",
+      "badge": "",
+      "photos": [
+        "shop-media/ssneakers_socks/7904-0.jpg",
+        "shop-media/ssneakers_socks/7904-1.jpg",
+        "shop-media/ssneakers_socks/7904-2.jpg"
+      ],
+      "source": "https://t.me/ssneakers_socks/7904",
+      "sizes": [
+        42,
+        44,
+        46,
+        48,
+        50
+      ],
+      "since": 7904,
       "hidden": false,
       "preorder": false
     }
   ],
-  "logo": "shop-media/ssneakers_socks/logo.jpg"
+  "logo": "shop-media/ssneakers_socks/logo.jpg",
+  "accent": "#1D4ED8",
+  "radius": 10
 }

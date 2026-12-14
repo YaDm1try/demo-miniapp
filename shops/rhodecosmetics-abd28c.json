@@ -1,76 +1,60 @@
 {
   "slug": "rhodecosmetics-abd28c",
   "brand": "Лили Байер",
-  "subtitle": "TELEGRAM STORE",
+  "subtitle": "БЬЮТИ-БАЙЕР · RHODE",
   "title": "Лили Байер — витрина",
   "demoBanner": "Демо-витрина для Лили Байер · не официальный магазин",
   "lines": [
-    "Каталог",
-    "Верхняя одежда",
-    "Сумки и аксессуары"
+    "Для губ",
+    "Уход",
+    "Макияж",
+    "Аксессуары",
+    "Одежда"
   ],
-  "theme": "nordic-linen",
+  "theme": "soft-showroom",
   "sizeSystem": "clothing",
   "manager": "rhodecosmeticsru",
   "vk": "",
-  "promo": "Лили Байер · Заказ через Telegram",
+  "promo": "Лимитированные релизы Rhode · Оригинал из США",
   "layout": {
     "gridStyle": "2col",
-    "headerStyle": "left",
-    "heroStyle": "banner",
-    "cardAspect": "portrait",
-    "cover": "shop-media/rhodecosmetics/5551-0.jpg",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "4:5",
+    "cover": "shop-media/rhodecosmetics/5546-0.jpg",
     "city": ""
   },
   "info": {
     "title": "Лили Байер",
-    "about": "Менеджер:\n@rhodecosmeticsru\nАдмин канала:\n@evilpixielilichka\nНаш Яндекс Маркет:",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Байерский сервис оригинальной зарубежной косметики: лимитированные релизы Rhode и популярные мировые бьюти-бренды в наличии и под заказ.",
+    "delivery": "Быстрая доставка заказов из Telegram и через витрину на Яндекс Маркете.",
+    "showroom": "",
+    "address": "",
+    "terms": "Для уточнения наличия оттенков и оформления заказа напишите менеджеру @rhodecosmeticsru.",
+    "trust": "3 года работы · Только оригинальная продукция",
     "telegram": "https://t.me/rhodecosmetics",
     "channelLabel": "@rhodecosmetics",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Оформление через @rhodecosmeticsru",
+      "Заказ на Яндекс Маркете",
+      "Выкуп лимитированных коллекций"
+    ]
   },
   "products": [
     {
-      "id": "5551",
-      "name": "ЛИМИТИРОВАННЫЙ ПРАЗДНИЧНЫЙ НАБОР ️",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 13590,
-      "old": 0,
-      "description": "🎀 ЛИМИТИРОВАННЫЙ ПРАЗДНИЧНЫЙ НАБОР ❄️\n\n(Rhode нас услышал и красивая упаковка не только для инфлюенсеров, но и для покупателей)\n\nЧто внутри?\nМиниатюрки для сияющей зимней кожи, упакованные в подарочную коробку с блесткам",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/rhodecosmetics/5551-0.jpg",
-        "shop-media/rhodecosmetics/5551-1.jpg"
-      ],
-      "source": "https://t.me/rhodecosmetics/5551",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 5551,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "5546",
-      "name": "ЗИМНИЕ НОВИНКИ RHODE ️ ️",
-      "line": "Каталог",
-      "color": "",
+      "name": "Бальзам Rhode Peptide Lip Boost Winter Edition",
+      "line": "Для губ",
+      "color": "10 оттенков",
       "sku": "",
       "price": 3990,
       "old": 0,
-      "description": "🎀 ЗИМНИЕ НОВИНКИ RHODE ❄️☃️\n\nХейли и команда Rhode нас услышали и вернули легендарные запахи Cinamon roll 👄, Rhode Vanilla, Lemontini 🍋🍸и самый первый запах Passionfruit jelly 🍋‍🟩\n\nОттенки новых лимитированных Peptide Li",
-      "badge": "В наличии",
+      "description": "Зимняя лимитированная серия бальзамов для губ с возвращением культовых ароматов, включая Cinnamon Roll, Rhode Vanilla, Lemontini и Passionfruit Jelly. Доступны 10 оттенков линейки.",
+      "badge": "Новинка",
       "photos": [
         "shop-media/rhodecosmetics/5546-0.jpg",
-        "shop-media/rhodecosmetics/5546-1.jpg"
+        "shop-media/rhodecosmetics/5546-1.jpg",
+        "shop-media/rhodecosmetics/5546-2.jpg"
       ],
       "source": "https://t.me/rhodecosmetics/5546",
       "sizes": [
@@ -81,129 +65,134 @@
       "preorder": false
     },
     {
-      "id": "5538",
-      "name": "ЛУЧШИЙ БАЙЕРСКИЙ СЕРВИС",
-      "line": "Каталог",
-      "color": "",
+      "id": "5503",
+      "name": "Маска для губ Rhode Peptide Lip Boost Cherry Vanilla Cola",
+      "line": "Для губ",
+      "color": "Cherry Vanilla Cola",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "🎀 ЛУЧШИЙ БАЙЕРСКИЙ СЕРВИС\n\nУже на протяжении 3-х лет осуществляем доставки любых зарубежных брендов для наших подписчиков 🧋💓\n\nВ частности бренд Rhode, но не только\n\nУ нас в наличии прямо сейчас:\n— Sol de Janeiro \n— Rare",
-      "badge": "В наличии",
+      "description": "Густая бальзамная маска для губ с мерцающим оттенком и ароматом вишнёвой ванильной колы из лимитированной коллекции к 30-летию Хейли Бибер. Визуально увеличивает объём губ и смягчает кожу.",
+      "badge": "Лимитка",
       "photos": [
-        "shop-media/rhodecosmetics/5538-0.jpg",
-        "shop-media/rhodecosmetics/5538-1.jpg"
+        "shop-media/rhodecosmetics/5503-0.jpg",
+        "shop-media/rhodecosmetics/5503-1.jpg",
+        "shop-media/rhodecosmetics/5503-2.jpg"
       ],
-      "source": "https://t.me/rhodecosmetics/5538",
+      "source": "https://t.me/rhodecosmetics/5503",
       "sizes": [
-        "S",
-        "M"
+        "One Size"
       ],
-      "since": 5538,
+      "since": 5503,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "5535",
-      "name": "ХЕЙЛИ БИБЕР ГЛУПАЯ",
-      "line": "Каталог",
+      "id": "5551",
+      "name": "Праздничный набор миниатюр Rhode Holiday Set",
+      "line": "Уход",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "🎀 ХЕЙЛИ БИБЕР ГЛУПАЯ???\n\nКонтекст:\n\nВ сети сейчас активно обсуждают недавнее интервью Хейли Бибер для New York Times. Пользователи считают, что миссис Бибер провалила диалог с журналистом: она не смогла внятно ответить н",
-      "badge": "В наличии",
+      "description": "Праздничный подарочный набор миниатюр в блестящей коробке для зимнего сияния кожи. Внутри мини-версия скульптурирующей кремовой маски с кофеином и увлажняющее молочко Glazing Milk.",
+      "badge": "Лимитка",
       "photos": [
-        "shop-media/rhodecosmetics/5535-0.jpg",
-        "shop-media/rhodecosmetics/5535-1.jpg"
+        "shop-media/rhodecosmetics/5551-0.jpg",
+        "shop-media/rhodecosmetics/5551-1.jpg",
+        "shop-media/rhodecosmetics/5551-2.jpg"
       ],
-      "source": "https://t.me/rhodecosmetics/5535",
+      "source": "https://t.me/rhodecosmetics/5551",
       "sizes": [
         "One Size"
       ],
-      "since": 5535,
+      "since": 5551,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "5529",
-      "name": "ХЕЙЛИ В ОБРАЗЕ КЭРОЛИН БЕССЕТТ-КЕННЕДИ",
-      "line": "Верхняя одежда",
+      "id": "5513",
+      "name": "Гидрогелевые патчи Rhode R-Icon",
+      "line": "Уход",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "🎀 ХЕЙЛИ В ОБРАЗЕ КЭРОЛИН БЕССЕТТ-КЕННЕДИ\n\n• Самое интересное, что Хейли имеет схожесть с Кэролин — это любовь к минимализму и общественный хейт в связи с отношениями с завидным женихом \n\n• С актрисой Сарой Пижон, сыгравш",
-      "badge": "В наличии",
+      "description": "Охлаждающие гидрогелевые патчи для области под глазами из лимитированной серии. Снимают отёчность, освежают взгляд и помогают уменьшить видимость тёмных кругов за 10–15 минут.",
+      "badge": "Лимитка",
       "photos": [
-        "shop-media/rhodecosmetics/5529-0.jpg",
-        "shop-media/rhodecosmetics/5529-1.jpg"
+        "shop-media/rhodecosmetics/5513-0.jpg",
+        "shop-media/rhodecosmetics/5513-1.jpg",
+        "shop-media/rhodecosmetics/5513-2.jpg"
       ],
-      "source": "https://t.me/rhodecosmetics/5529",
+      "source": "https://t.me/rhodecosmetics/5513",
       "sizes": [
         "One Size"
       ],
-      "since": 5529,
+      "since": 5513,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "5527",
-      "name": "ЛИМИТКИ RHODE РАСПРОДАНЫ",
-      "line": "Сумки и аксессуары",
-      "color": "",
-      "sku": "",
-      "price": 3790,
-      "old": 0,
-      "description": "🎀 ЛИМИТКИ RHODE РАСПРОДАНЫ\n\nОсталось в наличии:\n— Миниатюрные румяна в оттенке Baldwin 3.790₽\n— Peptide lip boost Cherry vanilla cola🍒 3.990₽\n— Патчи hearts и r-icon (6 пар) 4.290₽\n— Чехол Magsafe 6.100₽\n— Дорожная сумка",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/rhodecosmetics/5527-0.jpg",
-        "shop-media/rhodecosmetics/5527-1.jpg"
-      ],
-      "source": "https://t.me/rhodecosmetics/5527",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 5527,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "5522",
-      "name": "НАШ МАГАЗИН НА ЯНДЕКС МАРКЕТЕ LILI BUYER",
-      "line": "Каталог",
+      "id": "5508",
+      "name": "Гидрогелевые патчи Rhode Heart Eyes",
+      "line": "Уход",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "🎀 НАШ МАГАЗИН НА ЯНДЕКС МАРКЕТЕ LILI BUYER\n\nВсе товары, которые представлены на Маркете можно заказать через телеграмм (выйдет сильно дешевле!!) 💓\n\nЧерез Яндекс можете оплачивать Сплитом и также получать баллы экосистемы",
-      "badge": "В наличии",
+      "description": "Лимитированные охлаждающие гидрогелевые патчи в форме сердец для ухода за кожей под глазами. Уменьшают отёчность, осветляют зону вокруг глаз и подходят для использования перед макияжем.",
+      "badge": "Лимитка",
       "photos": [
-        "shop-media/rhodecosmetics/5522-0.jpg",
-        "shop-media/rhodecosmetics/5522-1.jpg"
+        "shop-media/rhodecosmetics/5508-0.jpg",
+        "shop-media/rhodecosmetics/5508-1.jpg",
+        "shop-media/rhodecosmetics/5508-2.jpg"
       ],
-      "source": "https://t.me/rhodecosmetics/5522",
+      "source": "https://t.me/rhodecosmetics/5508",
       "sizes": [
         "One Size"
       ],
-      "since": 5522,
+      "since": 5508,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5487",
+      "name": "Матовые румяна Rhode Tuscon",
+      "line": "Макияж",
+      "color": "Tuscon",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Кремовые румяна с лёгкой наслаиваемой формулой и бархатистым матовым финишем для всех типов кожи. Обеспечивают стойкий румянец без ощущения сухости и эффекта мела.",
+      "badge": "Лимитка",
+      "photos": [
+        "shop-media/rhodecosmetics/5487-0.jpg",
+        "shop-media/rhodecosmetics/5487-1.jpg",
+        "shop-media/rhodecosmetics/5487-2.jpg"
+      ],
+      "source": "https://t.me/rhodecosmetics/5487",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5487,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "5518",
-      "name": "ЛИМИТИРОВАННАЯ СПОРТИВНАЯ КОСМЕТИЧКА CARRY CASE",
-      "line": "Каталог",
+      "name": "Косметичка Rhode Carry Case",
+      "line": "Аксессуары",
       "color": "",
       "sku": "",
-      "price": 6990,
+      "price": 0,
       "old": 0,
-      "description": "🎀 ЛИМИТИРОВАННАЯ СПОРТИВНАЯ КОСМЕТИЧКА CARRY CASE\n\n• Идеально подходит для упаковки необходимых в путешествии вещей и их транспортировки куда бы вы ни отправились\n\n• Логотип r с принтом и магнитная застежка \n\n• Два внутр",
-      "badge": "В наличии",
+      "description": "Мягкая дорожная косметичка округлого силуэта с принтом логотипа r и магнитной застёжкой. Внутри предусмотрены два сетчатых кармана с резиновыми язычками на молниях.",
+      "badge": "Лимитка",
       "photos": [
         "shop-media/rhodecosmetics/5518-0.jpg",
-        "shop-media/rhodecosmetics/5518-1.jpg"
+        "shop-media/rhodecosmetics/5518-1.jpg",
+        "shop-media/rhodecosmetics/5518-2.jpg"
       ],
       "source": "https://t.me/rhodecosmetics/5518",
       "sizes": [
@@ -212,7 +201,30 @@
       "since": 5518,
       "hidden": false,
       "preorder": false
+    },
+    {
+      "id": "5496",
+      "name": "Двусторонняя ветровка Rhode Reserve",
+      "line": "Одежда",
+      "color": "Синий / серый",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Объёмная двусторонняя ветровка из коллекции Rhode Reserve к 30-летию Хейли Бибер: с одной стороны тёмно-синий нейлон, с другой — серый флис, передние карманы на молнии с обеих сторон. Доступна по предзаказу.",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/rhodecosmetics/5496-0.jpg",
+        "shop-media/rhodecosmetics/5496-1.jpg",
+        "shop-media/rhodecosmetics/5496-2.jpg"
+      ],
+      "source": "https://t.me/rhodecosmetics/5496",
+      "sizes": [],
+      "since": 5496,
+      "hidden": false,
+      "preorder": true
     }
   ],
-  "logo": "shop-media/rhodecosmetics/logo.jpg"
+  "logo": "shop-media/rhodecosmetics/logo.jpg",
+  "accent": "#A65E6E",
+  "radius": 18
 }

@@ -1,0 +1,175 @@
+{
+  "slug": "milfastore-9f6809",
+  "brand": "MilfaStore",
+  "subtitle": "ЖЕНСКИЙ ШОУРУМ · КАЗАНЬ",
+  "title": "MilfaStore — витрина",
+  "demoBanner": "Демо-витрина для MilfaStore · не официальный магазин",
+  "lines": [
+    "Платья",
+    "Костюмы",
+    "Топы и брюки",
+    "Сумки"
+  ],
+  "theme": "soft-showroom",
+  "sizeSystem": "numeric",
+  "manager": "milfa_store",
+  "vk": "",
+  "promo": "300 бонусов за регистрацию в программе лояльности",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/milfastore/6958-0.jpg",
+    "city": "Казань"
+  },
+  "info": {
+    "title": "MilfaStore",
+    "about": "Шоурум женской одежды и аксессуаров в Казани. Платья, костюмы, базовый трикотаж, обувь и сумки в наличии с ежедневной примеркой.",
+    "delivery": "Примерка и самовывоз в шоуруме в Казани или доставка по оформлению заказа через менеджера.",
+    "showroom": "Ежедневно с 10:00 до 20:00",
+    "address": "г. Казань, ул. Дорожная, 16",
+    "terms": "300 бонусов за регистрацию в программе лояльности.",
+    "trust": "Шоурум в Казани · Работаем ежедневно с 10:00 до 20:00",
+    "telegram": "https://t.me/milfastore",
+    "channelLabel": "@milfastore",
+    "deliveryOptions": [
+      "Примерка в шоуруме (Казань)",
+      "Доставка заказа"
+    ]
+  },
+  "products": [
+    {
+      "id": "6958",
+      "name": "Платье с гипюровыми вставками",
+      "line": "Платья",
+      "color": "Чёрный / коричневый / винный",
+      "sku": "",
+      "price": 3950,
+      "old": 0,
+      "description": "Женское платье с деликатными гипюровыми вставками в трёх оттенках на выбор. В наличии размеры 42 и 44, также доступна сумка из образа (2 750 ₽).",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/milfastore/6958-0.jpg",
+        "shop-media/milfastore/6958-1.jpg"
+      ],
+      "source": "https://t.me/milfastore/6958",
+      "sizes": [
+        42,
+        44
+      ],
+      "since": 6958,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6970",
+      "name": "Женское платье",
+      "line": "Платья",
+      "color": "",
+      "sku": "",
+      "price": 4250,
+      "old": 0,
+      "description": "Платье из актуальной подборки шоурума в размерах 42 и 44. Образ можно дополнить сумкой из этой же съёмки (3 650 ₽).",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/milfastore/6970-0.jpg",
+        "shop-media/milfastore/6970-1.jpg"
+      ],
+      "source": "https://t.me/milfastore/6970",
+      "sizes": [
+        42,
+        44
+      ],
+      "since": 6970,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6966",
+      "name": "Женский костюм",
+      "line": "Костюмы",
+      "color": "Коричневый / бежевый",
+      "sku": "",
+      "price": 5500,
+      "old": 0,
+      "description": "Элегантный женский костюм в коричневом и бежевом оттенках. В наличии размеры 42 и 44, отдельно доступна сумка из образа (3 650 ₽).",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/milfastore/6966-0.jpg",
+        "shop-media/milfastore/6966-1.jpg"
+      ],
+      "source": "https://t.me/milfastore/6966",
+      "sizes": [
+        42,
+        44
+      ],
+      "since": 6966,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6954",
+      "name": "Тёплый костюм-двойка",
+      "line": "Костюмы",
+      "color": "",
+      "sku": "",
+      "price": 5490,
+      "old": 0,
+      "description": "Уютный тёплый костюм-двойка на прохладный сезон. В наличии также кроссовки из образа в размерах 36–41 (3 790 ₽).",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/milfastore/6954-0.jpg",
+        "shop-media/milfastore/6954-1.jpg"
+      ],
+      "source": "https://t.me/milfastore/6954",
+      "sizes": [],
+      "since": 6954,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "6950",
+      "name": "Лонгслив из льняного хлопка",
+      "line": "Топы и брюки",
+      "color": "Белый / коричневый / капучино",
+      "sku": "",
+      "price": 1900,
+      "old": 0,
+      "description": "Базовый лонгслив из льняного хлопка в трёх спокойных оттенках. В пару можно подобрать брюки из образа в размерах 42 и 44 (3 150 ₽).",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/milfastore/6950-0.jpg",
+        "shop-media/milfastore/6950-1.jpg"
+      ],
+      "source": "https://t.me/milfastore/6950",
+      "sizes": [],
+      "since": 6950,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "6962",
+      "name": "Женская сумка",
+      "line": "Сумки",
+      "color": "",
+      "sku": "",
+      "price": 3190,
+      "old": 0,
+      "description": "Женская сумка из актуальной коллекции шоурума. Также в наличии платье из этого образа в размерах 42 и 44 (4 250 ₽).",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/milfastore/6962-0.jpg",
+        "shop-media/milfastore/6962-1.jpg"
+      ],
+      "source": "https://t.me/milfastore/6962",
+      "sizes": [],
+      "since": 6962,
+      "hidden": false,
+      "preorder": true
+    }
+  ],
+  "logo": "shop-media/milfastore/logo.jpg",
+  "accent": "#B56576",
+  "radius": 18
+}

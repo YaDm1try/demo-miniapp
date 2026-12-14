@@ -1,195 +1,182 @@
 {
   "slug": "kochevnikvintage-8395c9",
   "brand": "kochevnik.vintage",
-  "subtitle": "TELEGRAM STORE",
+  "subtitle": "ЛАВКА ВИНТАЖНОЙ ОДЕЖДЫ",
   "title": "kochevnik.vintage — витрина",
   "demoBanner": "Демо-витрина для kochevnik.vintage · не официальный магазин",
   "lines": [
-    "Каталог",
-    "Верхняя одежда",
-    "Платья и костюмы"
+    "Жакеты и жилеты",
+    "Брюки и юбки",
+    "Аксессуары"
   ],
-  "theme": "heritage-denim",
+  "theme": "vintage-archive",
   "sizeSystem": "unique",
   "manager": "asyakarpeeva",
   "vk": "https://vk.com/club236681485",
-  "promo": "kochevnik.vintage · Заказ через Telegram",
+  "promo": "Винтаж и ручная работа · В единственном экземпляре",
   "layout": {
-    "gridStyle": "featured",
+    "gridStyle": "2col",
     "headerStyle": "left",
-    "heroStyle": "banner",
-    "cardAspect": "portrait",
-    "cover": "shop-media/kochevnikvintage/16249-0.jpg",
+    "heroStyle": "editorial",
+    "cardAspect": "4:5",
+    "cover": "shop-media/kochevnikvintage/16222-0.jpg",
     "city": ""
   },
   "info": {
     "title": "kochevnik.vintage",
-    "about": "Лавка винтажной одежды и оригинальных брендов 🪄\nИзделия ручной работа 💕\n\nДля связи: @asyakarpeeva\n\nВК: \nIns:",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Лавка винтажной одежды, оригинальных брендов и изделий ручной работы. Для каждой вещи указаны точные замеры и состояние.",
+    "delivery": "Отправка по согласованию. Для бронирования и уточнения замеров напишите @asyakarpeeva.",
+    "showroom": "",
+    "address": "",
+    "terms": "Все вещи представлены в единственном экземпляре. Для связи: @asyakarpeeva.",
+    "trust": "Подробные замеры и честное описание состояния каждой вещи.",
     "telegram": "https://t.me/kochevnikvintage",
     "channelLabel": "@kochevnikvintage",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Доставка по согласованию"
+    ]
   },
   "products": [
     {
-      "id": "16249",
-      "name": "Всем привет",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "🍬🍬Всем привет! ☕\n🍬🍬Небольшое \n🍬🍬обновление завтра в 17:00",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/kochevnikvintage/16249-0.jpg",
-        "shop-media/kochevnikvintage/16249-1.jpg"
-      ],
-      "source": "https://t.me/kochevnikvintage/16249",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 16249,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "16238",
-      "name": "️ Платье - 700 руб",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 700,
-      "old": 0,
-      "description": "🌱 🌱🌱🌱🌱🌱🌱🌱 🎀\n\n✉️ Платье - 700 руб. \n⭐️ Галстук - 250 руб. \n☕️ Платье - 800 руб.  \n⭐️ Жакет/пиджак - 1200 руб. \n⭐️ Юбка - 900 руб. \n⭐️ Брюки мужские - 1000 руб. \n🥐 Юбка - 700 руб. \n⭐️ Пиджак - 1300 руб. \n⭐️ Брюки женские -",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/kochevnikvintage/16238-0.jpg",
-        "shop-media/kochevnikvintage/16238-1.jpg"
-      ],
-      "source": "https://t.me/kochevnikvintage/16238",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 16238,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "16236",
-      "name": "На сегодня все",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "На сегодня все! \nВещи  по хештегу \nОбновление выйдет 13/14 декабря ☕️",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/kochevnikvintage/16236-0.jpg",
-        "shop-media/kochevnikvintage/16236-1.jpg"
-      ],
-      "source": "https://t.me/kochevnikvintage/16236",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 16236,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "16222",
-      "name": "Классический",
-      "line": "Верхняя одежда",
+      "name": "Классический женский пиджак индпошива",
+      "line": "Жакеты и жилеты",
       "color": "",
       "sku": "",
       "price": 1300,
       "old": 0,
-      "description": "🤩🤩Классический \n🤩🤩женский пиджак\n 🤩🤩\n\nСостояние отличное, без дефектов.\nЦвет чуть отличается. \n\nИндивидуальный пошив.\nПо ощущениям есть  \n\nРазмер:  (42)\nМои параметры - рост 170, 91/75/96.\n\nЗамеры: длина по спине 69 см,",
+      "description": "Классический пиджак индивидуального пошива в отличном состоянии без дефектов, с шерстью в составе по ощущениям. Замеры: длина по спине 69 см, плечи 39 см, рукав 60 см, ПОГ 44 см.",
       "badge": "1 шт.",
       "photos": [
         "shop-media/kochevnikvintage/16222-0.jpg",
-        "shop-media/kochevnikvintage/16222-1.jpg"
+        "shop-media/kochevnikvintage/16222-1.jpg",
+        "shop-media/kochevnikvintage/16222-2.jpg"
       ],
       "source": "https://t.me/kochevnikvintage/16222",
       "sizes": [
-        "S"
+        "S (42)"
       ],
       "since": 16222,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "16199",
-      "name": "Жилетка мужская",
-      "line": "Верхняя одежда",
+      "id": "16160",
+      "name": "Дизайнерский жакет Людмила Якушина",
+      "line": "Жакеты и жилеты",
       "color": "",
       "sku": "",
-      "price": 400,
+      "price": 0,
       "old": 0,
-      "description": "📚📚Жилетка мужская \n📚📚двубортная \n\nСостояние отличное, без дефектов.\n\nБирки отсутствуют, ткань приятная к телу, сзади регулируется.\n\nРазмер:  \nМои параметры - рост 170, 91/75/96.\nЛучше смотреть по мерки!\n\nЗамеры: длина по",
+      "description": "Дизайнерский женский жакет российской марки «Людмила Якушина» (сегмент прет-а-порте де люкс) в отличном состоянии без дефектов. Бирка с составом срезана, по ощущениям ткань содержит шерсть.",
+      "badge": "Винтаж",
+      "photos": [
+        "shop-media/kochevnikvintage/16160-0.jpg",
+        "shop-media/kochevnikvintage/16160-1.jpg",
+        "shop-media/kochevnikvintage/16160-2.jpg"
+      ],
+      "source": "https://t.me/kochevnikvintage/16160",
+      "sizes": [
+        "S (42–44)"
+      ],
+      "since": 16160,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "16145",
+      "name": "Брюки «Снежная Королева» графитовые",
+      "line": "Брюки и юбки",
+      "color": "Графит",
+      "sku": "",
+      "price": 1000,
+      "old": 0,
+      "description": "Плотные женские брюки графитового оттенка из смесовой ткани с 25% вискозы в отличном состоянии. Длина 99 см, ПОТ 34 см, ПОБ 50 см (по бирке 44, маломерят на 42).",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/kochevnikvintage/16199-0.jpg",
-        "shop-media/kochevnikvintage/16199-1.jpg"
+        "shop-media/kochevnikvintage/16145-0.jpg",
+        "shop-media/kochevnikvintage/16145-1.jpg",
+        "shop-media/kochevnikvintage/16145-2.jpg"
       ],
-      "source": "https://t.me/kochevnikvintage/16199",
+      "source": "https://t.me/kochevnikvintage/16145",
       "sizes": [
-        "L"
+        "S (42)"
       ],
-      "since": 16199,
+      "since": 16145,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "16174",
-      "name": "Юбка от бренда",
-      "line": "Платья и костюмы",
+      "name": "Юбка FCZZ с карманами на подкладе",
+      "line": "Брюки и юбки",
       "color": "",
       "sku": "",
       "price": 900,
       "old": 0,
-      "description": "🤩🤩Юбка от бренда \n🤩🤩FCZZ \n\nСостояние новой вещи, с биркой. \n\nСостав: пэ\nЕсть карманы и подклад.\nМолния сбоку.\n\nРазмер:  (42)\nПо бирке 44 - маломерка.\nМои параметры - рост 170, 91/75/96.\n\nЗамеры: длина 48 см, ПОТ 34 см, о",
-      "badge": "1 шт.",
+      "description": "Новая юбка бренда FCZZ с биркой, карманами, подкладом и боковой молнией. Длина 48 см, ПОТ 34 см, ПОБ 52 см (по бирке 44, маломерит на 42).",
+      "badge": "С биркой",
       "photos": [
         "shop-media/kochevnikvintage/16174-0.jpg",
-        "shop-media/kochevnikvintage/16174-1.jpg"
+        "shop-media/kochevnikvintage/16174-1.jpg",
+        "shop-media/kochevnikvintage/16174-2.jpg"
       ],
       "source": "https://t.me/kochevnikvintage/16174",
       "sizes": [
-        "S"
+        "S (42)"
       ],
       "since": 16174,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "16160",
-      "name": "Женский",
-      "line": "Верхняя одежда",
+      "id": "16199",
+      "name": "Мужская двубортная жилетка",
+      "line": "Жакеты и жилеты",
       "color": "",
       "sku": "",
-      "price": 1200,
+      "price": 400,
       "old": 0,
-      "description": "🌁🌁Женский \n🌁🌁классический\n🌁🌁жакет/пиджак\n\nРоссийский дизайнерский бренд женской одежды. Марку основала в Москве в 1991 году одноимённый художник-модельер Людмила Якушина. \nМарка относится к сегменту Прет-а-порте де люкс",
+      "description": "Двубортная мужская жилетка с регулировкой по спинке из приятной к телу ткани, состояние отличное без дефектов. Замеры: длина по спине 56 см, плечи 33 см, ПОГ 49 см.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/kochevnikvintage/16160-0.jpg",
-        "shop-media/kochevnikvintage/16160-1.jpg"
+        "shop-media/kochevnikvintage/16199-0.jpg",
+        "shop-media/kochevnikvintage/16199-1.jpg",
+        "shop-media/kochevnikvintage/16199-2.jpg"
       ],
-      "source": "https://t.me/kochevnikvintage/16160",
+      "source": "https://t.me/kochevnikvintage/16199",
       "sizes": [
-        "S"
+        "L–XL (50/52)"
       ],
-      "since": 16160,
+      "since": 16199,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "16154",
+      "name": "Галстук с абстрактным узором",
+      "line": "Аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 250,
+      "old": 0,
+      "description": "Винтажный галстук средней ширины (длина 135 см, ширина 9 см). Состояние хорошее, есть несколько незаметных в носке затяжек.",
+      "badge": "Винтаж",
+      "photos": [
+        "shop-media/kochevnikvintage/16154-0.jpg",
+        "shop-media/kochevnikvintage/16154-1.jpg",
+        "shop-media/kochevnikvintage/16154-2.jpg"
+      ],
+      "source": "https://t.me/kochevnikvintage/16154",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 16154,
       "hidden": false,
       "preorder": false
     }
   ],
-  "logo": "shop-media/kochevnikvintage/logo.jpg"
+  "logo": "shop-media/kochevnikvintage/logo.jpg",
+  "accent": "#6B4E3D",
+  "radius": 4
 }

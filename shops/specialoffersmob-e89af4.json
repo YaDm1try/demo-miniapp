@@ -1,206 +1,195 @@
 {
   "slug": "specialoffersmob-e89af4",
   "brand": "SPECIAL OFFERS",
-  "subtitle": "TELEGRAM STORE",
+  "subtitle": "АРХИВНЫЙ ЛЮКС · БАЙЕР",
   "title": "SPECIAL OFFERS — витрина",
   "demoBanner": "Демо-витрина для SPECIAL OFFERS · не официальный магазин",
   "lines": [
-    "Каталог",
-    "Верхняя одежда",
-    "Кроссовки и обувь"
+    "Кожа и дублёнки",
+    "Пуховики и парки",
+    "Коллаборации"
   ],
-  "theme": "classic-tailor",
-  "sizeSystem": "numeric",
+  "theme": "noir-luxury",
+  "sizeSystem": "clothing",
   "manager": "so_mob",
   "vk": "",
-  "promo": "SPECIAL OFFERS · Заказ через Telegram",
+  "promo": "100% страховка и фотоотчёт · Быстрая доставка люкса",
   "layout": {
-    "gridStyle": "2col",
+    "gridStyle": "featured",
     "headerStyle": "centered",
     "heroStyle": "editorial",
-    "cardAspect": "portrait",
-    "cover": "shop-media/specialoffersmob/74553-0.jpg",
+    "cardAspect": "4:5",
+    "cover": "shop-media/specialoffersmob/74483-0.jpg",
     "city": ""
   },
   "info": {
     "title": "SPECIAL OFFERS",
-    "about": "Витрина канала @specialoffersmob",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Редкие архивные позиции и лимитированные коллаборации C.P. Company, а также индивидуальный выкуп люксовых лотов со 100% страховкой.",
+    "delivery": "Оперативная доставка со страховкой и фото-/видеоотчётом покупки. Покупка из наличия — @SO_MOB, индивидуальный заказ — @ORCEVAOLYA.",
+    "showroom": "",
+    "address": "",
+    "terms": "Актуальное наличие размеров и условия доставки подтверждаются менеджером @SO_MOB перед оплатой.",
+    "trust": "100% страховка каждой посылки и обязательный фото-/видеоотчёт на этапе выкупа.",
     "telegram": "https://t.me/specialoffersmob",
     "channelLabel": "@specialoffersmob",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Быстрая доставка",
+      "Выкуп под заказ"
+    ]
   },
   "products": [
     {
-      "id": "74553",
-      "name": "СЕГОДНЯ ЗАКРЫТЫ",
-      "line": "Каталог",
+      "id": "74483",
+      "name": "Дублёнка C.P. Company x One Block Down",
+      "line": "Кожа и дублёнки",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 200000,
       "old": 0,
-      "description": "❌СЕГОДНЯ ЗАКРЫТЫ❌\n\n- РАБОТАЕМ СЕГОДНЯ ОНЛАЙН\n- ЗАВТРА С 14 ДО 21\n\nКУПИТЬ:\n@SO_MOB",
-      "badge": "Под заказ",
+      "description": "Лимитированная дублёнка из коллаборации C.P. Company x One Block Down. Выполнена в Италии из натуральной кожи и овчины со съёмным капюшоном.",
+      "badge": "Редкий лот",
       "photos": [
-        "shop-media/specialoffersmob/74553-0.jpg"
+        "shop-media/specialoffersmob/74483-0.jpg",
+        "shop-media/specialoffersmob/74483-1.jpg",
+        "shop-media/specialoffersmob/74483-2.jpg"
       ],
-      "source": "https://t.me/specialoffersmob/74553",
-      "sizes": [],
-      "since": 74553,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "74547",
-      "name": "️ ️ ️ ️ ️ ️ ️ ️ ️",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 60000,
-      "old": 0,
-      "description": "♥️♥️♥️♥️♥️♥️♥️♥️♥️\nC.P. COMPANY x PALACE\n\n- 2022 ГОД\n- ЕБЕЙШИЙ КОЛЛАБ\n- РЕДКИЙ ЛОТ\n- 100% ШЕРСТЬ\n\n 🇮🇹MADE IN ITALY🇮🇹\n\nРАЗМЕР:\n✅XS\n✅L\n✅XL\n\nRRP: 450€ + НАЛОГ + ДОСТАВКА = 60 000₽\n\nSTOCKX: 1200€\n\n💜НАША ЦЕНА: 40 000₽💜\n\nКУПИТ",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/specialoffersmob/74547-0.jpg",
-        "shop-media/specialoffersmob/74547-1.jpg"
-      ],
-      "source": "https://t.me/specialoffersmob/74547",
+      "source": "https://t.me/specialoffersmob/74483",
       "sizes": [
-        40
+        "M",
+        "L",
+        "XL"
       ],
-      "since": 74547,
+      "since": 74483,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "74546",
-      "name": "C. P. COMPANY - ПУХОВИК - НАБИВКА ПУХ ПЕРО - ДО -20* СМЕ",
-      "line": "Верхняя одежда",
+      "id": "74498",
+      "name": "Кожаная куртка C.P. Company Mille",
+      "line": "Кожа и дублёнки",
       "color": "",
       "sku": "",
-      "price": 90000,
+      "price": 190000,
       "old": 0,
-      "description": "🔥🔥🔥🔥🔥 C. P. COMPANY  - ПУХОВИК - НАБИВКА ПУХ ПЕРО - ДО -20* СМЕЛО - РЕДКИЙ ЦВЕТ - МАТЕРИАЛ CHROME-R  РАЗМЕРЫ: ❌L❌ ❌XXL❌  RRP: 700£ + НАЛОГ + ДОСТАВКА = 90 000₽  ♥️НАША ЦЕНА: 55 000₽♥️  КУПИТЬ: @SO_MOB",
-      "badge": "Под заказ",
+      "description": "Переиздание культовой куртки Mille из плотной натуральной кожи со съёмным капюшоном из микрофибры. Производство Италия.",
+      "badge": "Made in IT",
       "photos": [
-        "shop-media/specialoffersmob/74546-0.jpg"
+        "shop-media/specialoffersmob/74498-0.jpg",
+        "shop-media/specialoffersmob/74498-1.jpg",
+        "shop-media/specialoffersmob/74498-2.jpg"
       ],
-      "source": "https://t.me/specialoffersmob/74546",
-      "sizes": [],
-      "since": 74546,
+      "source": "https://t.me/specialoffersmob/74498",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "since": 74498,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
-      "id": "74543",
-      "name": "️НАПОМИНАЕМ ️",
-      "line": "Каталог",
+      "id": "74491",
+      "name": "Куртка C.P. Company Mille Leather",
+      "line": "Кожа и дублёнки",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 180000,
       "old": 0,
-      "description": "💎☺️НАПОМИНАЕМ☺️💎\n\n- МЫ ВОЗИМ ЛЮКС\n- 100 % СТРАХОВКА\n- НАЙДЁМ И ПРИВЕЗЁМ ДЛЯ ВАС ЛЮБОЙ ЛОТ\n\n- ПРИСЫЛАЕМ ФОТО/ВИДЕО ОТЧЕТ ПОКУПКИ\n\n- НИКАКИХ ДОСТАВОК ДЛИНОЮ В МЕСЯЦ\n- САМАЯ БЫСТРАЯ ДОСТАВКА\n- НАШ РЕКОРД 4 ДНЯ\n\nДЛЯ ЗАКАЗА П",
-      "badge": "Под заказ",
+      "description": "Кожаное переиздание культового силуэта C.P. Company Mille со съёмным капюшоном из микрофибры. Производство Италия, в наличии размер L.",
+      "badge": "1 шт.",
       "photos": [
-        "shop-media/specialoffersmob/74543-0.jpg"
+        "shop-media/specialoffersmob/74491-0.jpg",
+        "shop-media/specialoffersmob/74491-1.jpg",
+        "shop-media/specialoffersmob/74491-2.jpg"
       ],
-      "source": "https://t.me/specialoffersmob/74543",
-      "sizes": [],
-      "since": 74543,
+      "source": "https://t.me/specialoffersmob/74491",
+      "sizes": [
+        "L"
+      ],
+      "since": 74491,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
-      "id": "74538",
-      "name": "C. P. COMPANY x DIEMME x PALACE - 2022 ГОД - РЕДКАЯ ПАРА",
-      "line": "Каталог",
+      "id": "74517",
+      "name": "Парка C.P. Company x adidas",
+      "line": "Пуховики и парки",
       "color": "",
       "sku": "",
       "price": 70000,
       "old": 0,
-      "description": "🇮🇹🇮🇹🇮🇹🇮🇹🇮🇹🇮🇹🇮🇹🇮🇹🇮🇹 C. P. COMPANY x DIEMME x PALACE  - 2022 ГОД - РЕДКАЯ ПАРА - ЖИРНАЯ РАСЦВЕТКА  РАЗМЕРЫ: - 37  ❌38❌ ❌39❌ ❌40❌ ❌41❌ ❌42❌ ❌43❌  - 44  RRP: 500€ + НАЛОГ + ДОСТАВКА = 70 000₽  💜НАША ЦЕНА: 45 000₽💜  КУПИТЬ: @",
-      "badge": "В наличии",
+      "description": "Редкая зимняя парка C.P. Company x adidas с утеплителем пух-перо (до -30 °C), множеством карманов и регулируемых утяжек.",
+      "badge": "Коллаб",
       "photos": [
-        "shop-media/specialoffersmob/74538-0.jpg",
-        "shop-media/specialoffersmob/74538-1.jpg"
+        "shop-media/specialoffersmob/74517-0.jpg",
+        "shop-media/specialoffersmob/74517-1.jpg",
+        "shop-media/specialoffersmob/74517-2.jpg"
       ],
-      "source": "https://t.me/specialoffersmob/74538",
+      "source": "https://t.me/specialoffersmob/74517",
       "sizes": [
-        40,
-        42,
-        44
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
       ],
-      "since": 74538,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "74537",
-      "name": "TEN C ITALY - ПУХОВИК - НЕВЕСОМЫЙ - ДО -30% ЛЕГКО - 100%",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 85000,
-      "old": 0,
-      "description": "🇮🇹🇮🇹🇮🇹🇮🇹 TEN C ITALY  - ПУХОВИК - НЕВЕСОМЫЙ - ДО -30% ЛЕГКО - 100% УТИНЫЙ ПУХ - ОКРАСКА GARMET DYED - СЪЁМНЫЙ КАПЮШОН - КУЧА УТЯЖЕК   РАЗМЕРЫ: ❌50 (M-L)❌ ❌52 (L-XL)❌  🇮🇹RRP: 726€ + НАЛОГ + ДОСТАВКА = 85 000₽🇮🇹  🖤НАША ЦЕН",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/specialoffersmob/74537-0.jpg"
-      ],
-      "source": "https://t.me/specialoffersmob/74537",
-      "sizes": [
-        40,
-        50,
-        52
-      ],
-      "since": 74537,
+      "since": 74517,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "74529",
-      "name": "️ ️ ️ ️ ️ ️ ️ ️ ️",
-      "line": "Кроссовки и обувь",
+      "name": "Пилотная куртка C.P. Company x adidas",
+      "line": "Пуховики и парки",
       "color": "",
       "sku": "",
-      "price": 200000,
+      "price": 65000,
       "old": 0,
-      "description": "❄️❄️❄️❄️❄️❄️❄️❄️❄️\nC. P. COMPANY X ADIDAS\n\n- ЕБЕЙШИЙ КОЛЛАБ\n- ПИЛОТНАЯ КУРТКА\n- НАБИВКА ПУХ ПЕРО\n- ДО -20* СМЕЛО\n- СЪЁМНЫЙ МЕХ\n\n❌СРАЗУ SOLD OUT❌\n\nРАЗМЕРЫ:\n✅S\n✅M\n✅L\n✅XL\n\nSTOCKX: 1600€ + НАЛОГ + ДОСТАВКА = 200 000₽\n\n♥️НАША",
-      "badge": "Под заказ",
+      "description": "Пилотная куртка из коллаборации C.P. Company x adidas с пуховым утеплителем (до -20 °C) и съёмной меховой отделкой.",
+      "badge": "Коллаб",
       "photos": [
         "shop-media/specialoffersmob/74529-0.jpg",
-        "shop-media/specialoffersmob/74529-1.jpg"
+        "shop-media/specialoffersmob/74529-1.jpg",
+        "shop-media/specialoffersmob/74529-2.jpg"
       ],
       "source": "https://t.me/specialoffersmob/74529",
-      "sizes": [],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "since": 74529,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
-      "id": "74527",
-      "name": "️ ️ ️ ️ ️ ️ ️ ️ ️",
-      "line": "Кроссовки и обувь",
+      "id": "74547",
+      "name": "C.P. Company x Palace 100% Wool",
+      "line": "Коллаборации",
       "color": "",
       "sku": "",
-      "price": 120000,
+      "price": 40000,
       "old": 0,
-      "description": "❄️❄️❄️❄️❄️❄️❄️❄️❄️\nC. P. COMPANY X ADIDAS\n\n🇬🇧ВЫБОР LIAM GALLAGHER🇬🇧\n\n- ЕБЕЙШИЙ КОЛЛАБ\n- РЕДКАЯ ПАРКА\n- НАБИВКА ПУХ ПЕРО\n- ДО -30* СМЕЛО\n- КУЧА КАРМАНОВ И УТЯЖЕК\n\n❌СРАЗУ SOLD OUT❌\n\nРАЗМЕРЫ:\n✅S\n✅M\n✅L\n✅XL\n✅XXL\n\nRRP: 900€ +",
-      "badge": "Под заказ",
+      "description": "Редкая модель 2022 года из коллаборации C.P. Company x Palace. Выполнена в Италии из 100% натуральной шерсти.",
+      "badge": "Редкий лот",
       "photos": [
-        "shop-media/specialoffersmob/74527-0.jpg"
+        "shop-media/specialoffersmob/74547-0.jpg",
+        "shop-media/specialoffersmob/74547-1.jpg",
+        "shop-media/specialoffersmob/74547-2.jpg"
       ],
-      "source": "https://t.me/specialoffersmob/74527",
-      "sizes": [],
-      "since": 74527,
+      "source": "https://t.me/specialoffersmob/74547",
+      "sizes": [
+        "XS",
+        "L",
+        "XL"
+      ],
+      "since": 74547,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     }
   ],
-  "logo": "shop-media/specialoffersmob/logo.jpg"
+  "logo": "shop-media/specialoffersmob/logo.jpg",
+  "accent": "#C4A77D",
+  "radius": 4
 }

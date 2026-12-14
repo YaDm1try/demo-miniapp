@@ -1,216 +1,228 @@
 {
   "slug": "flashbagsru-84457f",
-  "brand": "FLASH BAGS",
-  "subtitle": "МОСКВА",
-  "title": "FLASH BAGS — витрина",
-  "demoBanner": "Демо-витрина для FLASH BAGS · не официальный магазин",
+  "brand": "Flash Bags",
+  "subtitle": "ЛЮКС-РЕСЕЙЛ · МОСКВА",
+  "title": "Flash Bags — витрина",
+  "demoBanner": "Демо-витрина для Flash Bags · не официальный магазин",
   "lines": [
-    "Сумки и аксессуары",
-    "Каталог"
+    "Сумки",
+    "Рюкзаки",
+    "Часы",
+    "Аксессуары"
   ],
-  "theme": "vintage-archive",
+  "theme": "noir-luxury",
   "sizeSystem": "unique",
   "manager": "flash_bags",
   "vk": "",
-  "promo": "FLASH BAGS · Москва · Заказ через Telegram",
+  "promo": "",
   "layout": {
-    "gridStyle": "2col",
-    "headerStyle": "left",
+    "gridStyle": "featured",
+    "headerStyle": "centered",
     "heroStyle": "editorial",
-    "cardAspect": "portrait",
-    "cover": "shop-media/flashbagsru/9083-0.jpg",
+    "cardAspect": "4:5",
+    "cover": "shop-media/flashbagsru/9080-0.jpg",
     "city": "Москва"
   },
   "info": {
-    "title": "FLASH BAGS",
-    "about": "Ресейл-платформа Flash Bags\nЭкспертная проверка каждого экземпляра\nЛимитированные, эксклюзивные и винтажные лоты в наличии\n📍\nБутик: Москва, Сущевский Вал, 49.\nЕжедневно 13:00-21:00, по предварительной записи\nКлиентский с",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Flash Bags",
+    "about": "Ресейл-платформа лимитированных, эксклюзивных и винтажных лотов в наличии. Каждый экземпляр проходит экспертную проверку подлинности.",
+    "delivery": "Самовывоз из бутика в Москве по предварительной записи и отправка по согласованию с клиентским сервисом.",
+    "showroom": "Ежедневно 13:00–21:00, по предварительной записи",
+    "address": "Москва, ул. Сущёвский Вал, 49",
+    "terms": "Заказ и бронирование лотов через клиентский сервис @flash_bags",
+    "trust": "Экспертная проверка подлинности каждого экземпляра",
     "telegram": "https://t.me/flashbagsru",
     "channelLabel": "@flashbagsru",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Бутик в Москве (по записи)",
+      "Доставка по согласованию"
+    ]
   },
   "products": [
     {
-      "id": "9083",
-      "name": "Папка / Клатч с ручкой Hermes Cabavertige 24 Pouch. Изго",
-      "line": "Сумки и аксессуары",
-      "color": "",
-      "sku": "",
-      "price": 150000,
-      "old": 0,
-      "description": "🔵 Папка / Клатч с ручкой Hermes Cabavertige 24 Pouch. Изготовлен из кожи теленка Togo в оттенке Noir\n\nКомплект: коробка, пыльник, вкладыш, навесные бирки, лента\nСостояние: новый\nРазмер: 24 x 15 x 1 см",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/flashbagsru/9083-0.jpg",
-        "shop-media/flashbagsru/9083-1.jpg"
-      ],
-      "source": "https://t.me/flashbagsru/9083",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 9083,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "9080",
-      "name": "Сумка Hermes Steve Light Junior Messenger Bag. Изготовле",
-      "line": "Сумки и аксессуары",
-      "color": "",
+      "name": "Сумка Hermès Steve Light Junior",
+      "line": "Сумки",
+      "color": "Noir",
       "sku": "",
       "price": 500000,
       "old": 0,
-      "description": "🔵 Сумка Hermes Steve Light Junior Messenger Bag. Изготовлена из зернистой кожи теленка Togo в оттенке Noir\n\nКомплект: коробка (присутствуют следы хранения), пыльник, вкладыш, лента\nСостояние: новая \nРазмер: 36 х 27 х 6 с",
-      "badge": "1 шт.",
+      "description": "Сумка из зернистой кожи телёнка Togo в оттенке Noir, состояние новой вещи. В комплекте коробка, пыльник, вкладыш и лента.",
+      "badge": "Новое",
       "photos": [
         "shop-media/flashbagsru/9080-0.jpg",
-        "shop-media/flashbagsru/9080-1.jpg"
+        "shop-media/flashbagsru/9080-1.jpg",
+        "shop-media/flashbagsru/9080-2.jpg"
       ],
       "source": "https://t.me/flashbagsru/9080",
       "sizes": [
-        "EU 36"
+        "36 × 27 × 6 см"
       ],
       "since": 9080,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "9077",
-      "name": "Сумка Louis Vuittоn Greta. Лимитированная коллекция Taka",
-      "line": "Сумки и аксессуары",
-      "color": "",
-      "sku": "",
-      "price": 190000,
-      "old": 0,
-      "description": "🔵Сумка Louis Vuittоn Greta. Лимитированная коллекция Takashi Murakami. Изготовлена из канвы Monogram Multicolore. Винтаж 2012 года\n\nКомплект: пыльник, вкладыши, чек\nСостояние: идеальное\nРазмер: 38 × 25 х 13 см\n\n💲 Стоимос",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/flashbagsru/9077-0.jpg",
-        "shop-media/flashbagsru/9077-1.jpg"
-      ],
-      "source": "https://t.me/flashbagsru/9077",
-      "sizes": [
-        "EU 38"
-      ],
-      "since": 9077,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "9074",
-      "name": "Часы Константин Чайкин Jocker",
-      "line": "Сумки и аксессуары",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "🔵 Часы Константин Чайкин Jocker\n\nКомплект: коробка, гарантия, перчатки, электронный чек \nСостояние: новые\nРазмер: 40 мм\n                                   \n💲 Стоимость FLASH BAGS: \n2 850 000₽\n\n⚡️ Для заказа: @flash_bags",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/flashbagsru/9074-0.jpg",
-        "shop-media/flashbagsru/9074-1.jpg"
-      ],
-      "source": "https://t.me/flashbagsru/9074",
-      "sizes": [
-        "RU 40"
-      ],
-      "since": 9074,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "9068",
-      "name": "Рюкзак Louis Vuittоn Apollo. Лимитированная коллекция FI",
-      "line": "Сумки и аксессуары",
-      "color": "",
-      "sku": "",
-      "price": 270000,
-      "old": 0,
-      "description": "🔵 Рюкзак Louis Vuittоn Apollo. Лимитированная коллекция FIFA World Cup 2018 Russia, приуроченная к чемпионату мира по футболу. Изготовлен из кожи Epi\n\nКомплект: пыльник, вкладыши\nСостояние: новый\nРазмер: 40 x 30 х 21 см",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/flashbagsru/9068-0.jpg",
-        "shop-media/flashbagsru/9068-1.jpg"
-      ],
-      "source": "https://t.me/flashbagsru/9068",
-      "sizes": [
-        "RU 40"
-      ],
-      "since": 9068,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "9065",
-      "name": "Сумка Chanel Classic Maxi Flap. Изготовлена из кожи теле",
-      "line": "Сумки и аксессуары",
+      "name": "Сумка Chanel Classic Maxi Flap",
+      "line": "Сумки",
       "color": "",
       "sku": "",
       "price": 300000,
       "old": 0,
-      "description": "🔵 Сумка Chanel Classic Maxi Flap. Изготовлена из кожи теленка. Винтаж 1994–1996 года\n\nКомплект: отсутствует \nСостояние: хорошее (изделие проходило spa-уход)\nРазмер: 30 x 21 x 8 см\n                                  \n💲 Сто",
-      "badge": "1 шт.",
+      "description": "Винтажный экземпляр 1994–1996 года из кожи телёнка. Хорошее состояние, изделие проходило SPA-уход.",
+      "badge": "Винтаж",
       "photos": [
         "shop-media/flashbagsru/9065-0.jpg",
         "shop-media/flashbagsru/9065-1.jpg"
       ],
       "source": "https://t.me/flashbagsru/9065",
       "sizes": [
-        "1 шт."
+        "30 × 21 × 8 см"
       ],
       "since": 9065,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "9062",
-      "name": "Обложка на паспорт Lоuis Vuitton. Изготовлена из канвы D",
-      "line": "Каталог",
+      "id": "9077",
+      "name": "Сумка Louis Vuitton Greta Murakami",
+      "line": "Сумки",
       "color": "",
       "sku": "",
-      "price": 50000,
+      "price": 190000,
       "old": 0,
-      "description": "🔵 Обложка на паспорт Lоuis Vuitton. Изготовлена из канвы Damier Graphite. Лимитированная коллекция Alps\n\nКомплект: отсутствует \nСостояние: отличное\nРазмер: 10 x 14 x 2.5 см\n\n💲 Стоимость FLASH BAGS: \n50 000₽\n\n⚡️ Для заказ",
-      "badge": "1 шт.",
+      "description": "Лимитированная коллекция Takashi Murakami 2012 года из канвы Monogram Multicolore. Идеальное состояние, в комплекте пыльник, вкладыши и чек.",
+      "badge": "Лимитка",
       "photos": [
-        "shop-media/flashbagsru/9062-0.jpg",
-        "shop-media/flashbagsru/9062-1.jpg"
+        "shop-media/flashbagsru/9077-0.jpg",
+        "shop-media/flashbagsru/9077-1.jpg",
+        "shop-media/flashbagsru/9077-2.jpg"
       ],
-      "source": "https://t.me/flashbagsru/9062",
+      "source": "https://t.me/flashbagsru/9077",
       "sizes": [
-        "RU 50"
+        "38 × 25 × 13 см"
       ],
-      "since": 9062,
+      "since": 9077,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "9059",
-      "name": "Сумка Hermes Sac a Depeches 29. Изготовлена из зернистой",
-      "line": "Сумки и аксессуары",
+      "id": "9083",
+      "name": "Клатч Hermès Cabavertige 24",
+      "line": "Сумки",
+      "color": "Noir",
+      "sku": "",
+      "price": 150000,
+      "old": 0,
+      "description": "Папка-клатч с ручкой из кожи телёнка Togo в оттенке Noir, состояние нового изделия. Полный комплект: коробка, пыльник, вкладыш, бирки и лента.",
+      "badge": "Новое",
+      "photos": [
+        "shop-media/flashbagsru/9083-0.jpg",
+        "shop-media/flashbagsru/9083-1.jpg",
+        "shop-media/flashbagsru/9083-2.jpg"
+      ],
+      "source": "https://t.me/flashbagsru/9083",
+      "sizes": [
+        "24 × 15 × 1 см"
+      ],
+      "since": 9083,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9068",
+      "name": "Рюкзак Louis Vuitton Apollo FIFA",
+      "line": "Рюкзаки",
       "color": "",
       "sku": "",
-      "price": 350000,
+      "price": 270000,
       "old": 0,
-      "description": "🔵 Сумка Hermes Sac a Depeches 29. Изготовлена из зернистой кожи теленка Togo в оттенке Noir\n\nКомплект: пыльник \nСостояние: отличное\nРазмер: 29 x 23.5 x 4.5 см\n\n💲 Стоимость FLASH BAGS: \n350 000₽\n\n⚡️ Для заказа: @flash_bag",
+      "description": "Лимитированная коллекция FIFA World Cup 2018 Russia из фактурной кожи Epi. Новый экземпляр в комплекте с пыльником и вкладышами.",
+      "badge": "Лимитка",
+      "photos": [
+        "shop-media/flashbagsru/9068-0.jpg",
+        "shop-media/flashbagsru/9068-1.jpg"
+      ],
+      "source": "https://t.me/flashbagsru/9068",
+      "sizes": [
+        "40 × 30 × 21 см"
+      ],
+      "since": 9068,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9028",
+      "name": "Рюкзак Louis Vuitton Utility",
+      "line": "Рюкзаки",
+      "color": "",
+      "sku": "",
+      "price": 250000,
+      "old": 0,
+      "description": "Рюкзак из фирменной канвы Damier Graphite в идеальном состоянии. В комплекте оригинальный пыльник.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/flashbagsru/9059-0.jpg",
-        "shop-media/flashbagsru/9059-1.jpg"
+        "shop-media/flashbagsru/9028-0.jpg",
+        "shop-media/flashbagsru/9028-1.jpg",
+        "shop-media/flashbagsru/9028-2.jpg"
       ],
-      "source": "https://t.me/flashbagsru/9059",
+      "source": "https://t.me/flashbagsru/9028",
       "sizes": [
-        "1 шт."
+        "41 × 32 × 14 см"
       ],
-      "since": 9059,
+      "since": 9028,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9074",
+      "name": "Часы Константин Чайкин Joker",
+      "line": "Часы",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Коллекционные часы в состоянии новых с корпусом диаметром 40 мм. Полный комплект: коробка, гарантия, перчатки и электронный чек.",
+      "badge": "Новое",
+      "photos": [
+        "shop-media/flashbagsru/9074-0.jpg",
+        "shop-media/flashbagsru/9074-1.jpg",
+        "shop-media/flashbagsru/9074-2.jpg"
+      ],
+      "source": "https://t.me/flashbagsru/9074",
+      "sizes": [
+        "40 мм"
+      ],
+      "since": 9074,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9022",
+      "name": "Ручка Cartier Santos-Dumont",
+      "line": "Аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 55000,
+      "old": 0,
+      "description": "Ручка-роллер из матового металла и палладия, состояние новой вещи. В комплекте коробка, футляр и вкладыш.",
+      "badge": "Новое",
+      "photos": [
+        "shop-media/flashbagsru/9022-0.jpg",
+        "shop-media/flashbagsru/9022-1.jpg",
+        "shop-media/flashbagsru/9022-2.jpg"
+      ],
+      "source": "https://t.me/flashbagsru/9022",
+      "sizes": [
+        "14 × 1 см"
+      ],
+      "since": 9022,
       "hidden": false,
       "preorder": false
     }
   ],
-  "logo": "shop-media/flashbagsru/logo.jpg"
+  "logo": "shop-media/flashbagsru/logo.jpg",
+  "accent": "#C8A96E",
+  "radius": 4
 }

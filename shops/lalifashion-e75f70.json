@@ -1,22 +1,20 @@
 {
   "slug": "lalifashion-e75f70",
   "brand": "LALI",
-  "subtitle": "ТАШКЕНТ",
+  "subtitle": "ДОМ МОДЫ · ТАШКЕНТ",
   "title": "LALI — витрина",
   "demoBanner": "Демо-витрина для LALI · не официальный магазин",
   "lines": [
-    "Каталог",
-    "Верхняя одежда",
-    "Сумки и аксессуары",
-    "Платья и костюмы"
+    "Чапаны и пальто",
+    "Образы и платья"
   ],
-  "theme": "classic-tailor",
-  "sizeSystem": "numeric",
+  "theme": "noir-luxury",
+  "sizeSystem": "clothing",
   "manager": "lalifashionhouse",
   "vk": "",
-  "promo": "LALI · Ташкент · Заказ через Telegram",
+  "promo": "",
   "layout": {
-    "gridStyle": "2col",
+    "gridStyle": "featured",
     "headerStyle": "centered",
     "heroStyle": "editorial",
     "cardAspect": "portrait",
@@ -25,35 +23,38 @@
   },
   "info": {
     "title": "LALI",
-    "about": "➡️\nLALI Modalar Uyining rasmiy telegram kanali.\n➡️\nОфициальный Telegram канал Дома Моды LALI в Ташкенте\n➡️\nWelcome to the official telegram channel of the LALI Fashion House in Tashkent.\nТашкент, Ул.Нукус 32\n+99871215705",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Официальный Дом Моды LALI в Ташкенте. Авторские чапаны, пальто, платья и аксессуары из натурального бархата, иката и органзы с золотошвейной и тамбурной вышивкой.",
+    "delivery": "Примерка в Доме Моды в Ташкенте и индивидуальное оформление заказа через менеджера.",
+    "showroom": "",
+    "address": "г. Ташкент, ул. Нукус, 32",
+    "terms": "Актуальную стоимость в рублях и наличие размеров уточняйте по запросу.",
+    "trust": "Официальный Telegram-канал Дома Моды LALI · Ташкент",
     "telegram": "https://t.me/lalifashion",
     "channelLabel": "@lalifashion",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Примерка в Доме Моды (Ташкент)",
+      "Заказ через менеджера Дома Моды"
+    ]
   },
   "products": [
     {
       "id": "2366",
-      "name": "LALI IN PARIS",
-      "line": "Каталог",
-      "color": "",
+      "name": "Бархатный чапан с серебряной вышивкой",
+      "line": "Чапаны и пальто",
+      "color": "Чёрный",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "LALI IN PARIS\n\nПарижская элегантность, в которой звучит глубина восточной традиции. Мягкий чёрный бархат, серебряная вышивка по мотивам бухарских фресок в технике золотого шитья, кружевной панбархат и выверенный силуэт —",
-      "badge": "В наличии",
+      "description": "Чапан из мягкого чёрного бархата с серебряной вышивкой по мотивам бухарских фресок в технике золотого шитья. Образ дополняют кружевные панталоны из панбархата (S) и мюли «Зумрад».",
+      "badge": "Кутюр",
       "photos": [
         "shop-media/lalifashion/2366-0.jpg",
-        "shop-media/lalifashion/2366-1.jpg"
+        "shop-media/lalifashion/2366-1.jpg",
+        "shop-media/lalifashion/2366-2.jpg"
       ],
       "source": "https://t.me/lalifashion/2366",
       "sizes": [
-        50
+        "One Size"
       ],
       "since": 2366,
       "hidden": false,
@@ -61,41 +62,45 @@
     },
     {
       "id": "2361",
-      "name": "Парижский вайб",
-      "line": "Верхняя одежда",
-      "color": "",
+      "name": "Пальто с цветочной вышивкой и кисточками",
+      "line": "Чапаны и пальто",
+      "color": "Чёрный",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Парижский вайб\n\nЧёрное пальто LALI с цветочной вышивкой, золотистой отделкой и разноцветными кисточками. Для съёмки в Париже мы оставили пальто нараспашку, чтобы были видны короткий топ и широкий пояс.\n\nЦена по запросу.",
-      "badge": "Под заказ",
+      "description": "Чёрное пальто LALI из парижской съёмки с цветочной вышивкой, золотистой отделкой и разноцветными кисточками.",
+      "badge": "По запросу",
       "photos": [
         "shop-media/lalifashion/2361-0.jpg",
-        "shop-media/lalifashion/2361-1.jpg"
+        "shop-media/lalifashion/2361-1.jpg",
+        "shop-media/lalifashion/2361-2.jpg"
       ],
       "source": "https://t.me/lalifashion/2361",
-      "sizes": [],
+      "sizes": [
+        "One Size"
+      ],
       "since": 2361,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
       "id": "2358",
-      "name": "THE ART OF COLOR",
-      "line": "Сумки и аксессуары",
-      "color": "",
+      "name": "Чапан из иката и бархата",
+      "line": "Чапаны и пальто",
+      "color": "Мультиколор",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "THE ART OF COLOR\n\nИгра ярких оттенков, благородный бархат и нежная цветочная вышивка. Сочетание фактур и красок, в котором каждая деталь по-своему прекрасна. Всё, как мы любим в LALI. ❤️\n\nTOTAL LOOK BY LALI\n\n— Чапан из и",
-      "badge": "В наличии",
+      "description": "Авторский чапан из традиционного иката и бархата с цветочной вышивкой. К образу также доступны бархатная баска, вышитая сумка «Мешкопча», головной убор и мюли.",
+      "badge": "Total Look",
       "photos": [
         "shop-media/lalifashion/2358-0.jpg",
-        "shop-media/lalifashion/2358-1.jpg"
+        "shop-media/lalifashion/2358-1.jpg",
+        "shop-media/lalifashion/2358-2.jpg"
       ],
       "source": "https://t.me/lalifashion/2358",
       "sizes": [
-        50
+        "One Size"
       ],
       "since": 2358,
       "hidden": false,
@@ -103,33 +108,36 @@
     },
     {
       "id": "2352",
-      "name": "РУБИНОВЫЙ ВЫХОД | LALI TOTAL LOOK ️",
-      "line": "Верхняя одежда",
-      "color": "",
+      "name": "Жилет из рубинового бархата с вышивкой",
+      "line": "Образы и платья",
+      "color": "Рубиновый",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "РУБИНОВЫЙ ВЫХОД | LALI TOTAL LOOK ❤️\n\nГлубокий рубиновый бархат, роскошная золотошвейная вышивка и воздушная органза — сегодня собираем образ для особенного выхода в свет.\n\nНатуральный бархат красиво играет со светом, по",
-      "badge": "Под заказ",
+      "description": "Жилет из натурального бархата глубокого рубинового оттенка с традиционной золотошвейной вышивкой в сочетании с воздушной органзой.",
+      "badge": "Вышивка",
       "photos": [
         "shop-media/lalifashion/2352-0.jpg",
-        "shop-media/lalifashion/2352-1.jpg"
+        "shop-media/lalifashion/2352-1.jpg",
+        "shop-media/lalifashion/2352-2.jpg"
       ],
       "source": "https://t.me/lalifashion/2352",
-      "sizes": [],
+      "sizes": [
+        "One Size"
+      ],
       "since": 2352,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
       "id": "2350",
-      "name": "THE LALI LOOK",
-      "line": "Платья и костюмы",
+      "name": "Платье с тамбурной вышивкой «попоп»",
+      "line": "Образы и платья",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "THE LALI LOOK\n\nЗолотошвейная пешкурта, цветы тамбурной вышивки «попоп» по подолу и рукавам. Нежное винтажное кружево.\nКаждая деталь-особенная.\n\nГоловной убор:\nЦена:2.400.000\n\nПлатье\nРазмер: S, M\nЦена: 11.400.000\n\nСумка «",
+      "description": "Платье с золотошвейной пешкуртой, цветами тамбурной вышивки «попоп» по подолу и рукавам и отделкой из винтажного кружева. К образу доступны сумка «Мешкопча» и адрасные мюли «Марьям».",
       "badge": "В наличии",
       "photos": [
         "shop-media/lalifashion/2350-0.jpg",
@@ -137,78 +145,15 @@
       ],
       "source": "https://t.me/lalifashion/2350",
       "sizes": [
-        50
+        "S",
+        "M"
       ],
       "since": 2350,
       "hidden": false,
       "preorder": false
-    },
-    {
-      "id": "2339",
-      "name": "LALI — DREAMS OF PARISTAN",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "LALI — DREAMS OF PARISTAN\n\nThe Ruby Peri.\nDraped in the deep ruby red of LALI, she emerges from a dream\n- mysterious, graceful, unforgettable.\nA dream where colour becomes magic.\nLALI BEYOND FASHION\n\n———\n\nLALI - СНЫ О ПА",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/lalifashion/2339-0.jpg",
-        "shop-media/lalifashion/2339-1.jpg"
-      ],
-      "source": "https://t.me/lalifashion/2339",
-      "sizes": [
-        50
-      ],
-      "since": 2339,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "2335",
-      "name": "LALI — DREAMS OF PARISTAN",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "LALI — DREAMS OF PARISTAN\n\nTwo Peris. Two personalities. Two mysteries.\nOne - like the glow of a flame.\nThe other — a shadow of a midnight dream.\nThey meet in a world where the line between dreams and reality tades away.",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/lalifashion/2335-0.jpg",
-        "shop-media/lalifashion/2335-1.jpg"
-      ],
-      "source": "https://t.me/lalifashion/2335",
-      "sizes": [
-        50
-      ],
-      "since": 2335,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "2325",
-      "name": "DREAMS OF PARISTAN",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "DREAMS OF PARISTAN\nEditorial 2026\n\nFrom the shadows of the night, another Peri emerges.\nThere is mystery in her gaze, freedom in her movements, and something almost unreal in her beauty.\nShe seems to have stepped out of",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/lalifashion/2325-0.jpg",
-        "shop-media/lalifashion/2325-1.jpg"
-      ],
-      "source": "https://t.me/lalifashion/2325",
-      "sizes": [
-        50
-      ],
-      "since": 2325,
-      "hidden": false,
-      "preorder": false
     }
   ],
-  "logo": "shop-media/lalifashion/logo.jpg"
+  "logo": "shop-media/lalifashion/logo.jpg",
+  "accent": "#C9A45C",
+  "radius": 4
 }

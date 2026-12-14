@@ -1,57 +1,61 @@
 {
   "slug": "tkani_nuriddin-190b83",
-  "brand": "TKANI_NURIDDIN ДОСТАВКА ТКАНИ",
-  "subtitle": "TELEGRAM STORE",
-  "title": "TKANI_NURIDDIN ДОСТАВКА ТКАНИ — витрина",
-  "demoBanner": "Демо-витрина для TKANI_NURIDDIN ДОСТАВКА ТКАНИ · не официальный магазин",
+  "brand": "Ткани Нуриддин",
+  "subtitle": "МАГАЗИН ТКАНЕЙ · ОНЛАЙН",
+  "title": "Ткани Нуриддин — витрина",
+  "demoBanner": "Демо-витрина для Ткани Нуриддин · не официальный магазин",
   "lines": [
-    "Каталог",
-    "Худи и трикотаж"
+    "Бархат и вельвет",
+    "Трикотаж",
+    "Атлас"
   ],
-  "theme": "soft-showroom",
-  "sizeSystem": "clothing",
+  "theme": "nordic-linen",
+  "sizeSystem": "unique",
   "manager": "textile8",
   "vk": "",
-  "promo": "TKANI_NURIDDIN ДОСТАВКА ТКАНИ · Заказ через Telegram",
+  "promo": "Доставка по всему Узбекистану · Онлайн-заказ",
   "layout": {
-    "gridStyle": "featured",
-    "headerStyle": "centered",
-    "heroStyle": "editorial",
-    "cardAspect": "portrait",
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "4:5",
     "cover": "shop-media/tkani_nuriddin/22362-0.jpg",
     "city": ""
   },
   "info": {
-    "title": "TKANI_NURIDDIN ДОСТАВКА ТКАНИ",
-    "about": "🛵\nЗаказать:\n@TEXTILE8\nПонедельник выходной\n⚜\n|Ткани Нуриддин|\n⚜\nOffice E ряд 51 shop\n🌷\nМагазин Тканей!\n🌷\n⚠️\nУсловия Доставки\n⚠️\n‼️\nУказать адрес ( локация ) и тел номер. Доставка по всему Узбекистану .\n+99894 618-1212",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Ткани Нуриддин",
+    "about": "Интернет-магазин и торговая точка тканей: бархат, вельвет, трикотаж и атлас из Узбекистана и Китая. Оформление заказов онлайн с доставкой.",
+    "delivery": "Доставка по всему Узбекистану. Для заказа укажите адрес (локацию) и телефон в @TEXTILE8 или по номеру +998 94 618-12-12.",
+    "showroom": "Вт–Вс (понедельник — выходной)",
+    "address": "Office E, ряд 51",
+    "terms": "Заказ через @TEXTILE8 или по телефону +998 94 618-12-12. Понедельник — выходной.",
+    "trust": "13 500 подписчиков · Магазин тканей с доставкой",
     "telegram": "https://t.me/TKANI_NURIDDIN",
     "channelLabel": "@TKANI_NURIDDIN",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Доставка по Узбекистану",
+      "Точка Office E, ряд 51"
+    ]
   },
   "products": [
     {
       "id": "22362",
-      "name": "Однотонный Бархат",
-      "line": "Каталог",
-      "color": "",
+      "name": "Однотонный бархат",
+      "line": "Бархат и вельвет",
+      "color": "Однотонный",
       "sku": "",
-      "price": 40000,
+      "price": 0,
       "old": 0,
-      "description": "Однотонный Бархат \nШирина : 1.50 м \nЦена : 40 000\n\nДля заказа : @textile8 \n📞+998 94618 1212",
-      "badge": "В наличии",
+      "description": "Гладкий однотонный бархат, ширина полотна 1,50 м. Цена в магазине — 40 000 сум/м, оформление заказа онлайн через @TEXTILE8.",
+      "badge": "",
       "photos": [
         "shop-media/tkani_nuriddin/22362-0.jpg",
-        "shop-media/tkani_nuriddin/22362-1.jpg"
+        "shop-media/tkani_nuriddin/22362-1.jpg",
+        "shop-media/tkani_nuriddin/22362-2.jpg"
       ],
       "source": "https://t.me/TKANI_NURIDDIN/22362",
       "sizes": [
-        "One Size"
+        "1,50 м"
       ],
       "since": 22362,
       "hidden": false,
@@ -59,47 +63,115 @@
     },
     {
       "id": "22353",
-      "name": "Супрем - Трикотаж",
-      "line": "Худи и трикотаж",
+      "name": "Трикотаж супрем (Узбекистан)",
+      "line": "Трикотаж",
       "color": "",
       "sku": "",
-      "price": 42000,
+      "price": 0,
       "old": 0,
-      "description": "Супрем - Трикотаж \n\nСтоимость : 42 000 сум / м \nЭни : Ширина : 1.90 метр\nСтрана : Узбекистан 🇺🇿 \n\nДля заказа : @textile8 \n📞+998 94618 1212",
-      "badge": "В наличии",
+      "description": "Качественный трикотаж супрем производства Узбекистан, увеличенная ширина 1,90 м. Цена в магазине — 42 000 сум/м.",
+      "badge": "",
       "photos": [
         "shop-media/tkani_nuriddin/22353-0.jpg",
-        "shop-media/tkani_nuriddin/22353-1.jpg"
+        "shop-media/tkani_nuriddin/22353-1.jpg",
+        "shop-media/tkani_nuriddin/22353-2.jpg"
       ],
       "source": "https://t.me/TKANI_NURIDDIN/22353",
       "sizes": [
-        "One Size"
+        "1,90 м"
       ],
       "since": 22353,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "22346",
-      "name": "Фасон",
-      "line": "Каталог",
+      "id": "22317",
+      "name": "Вельвет «Мрамор» со стрейчем",
+      "line": "Бархат и вельвет",
+      "color": "Однотонный и узор",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Мраморный вельвет со стрейчем (Китай), ширина 1,50 м — подходит для костюмов-двоек, платьев, туник, кофт и абай. Цена в магазине — 55 000 сум/м.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/tkani_nuriddin/22317-0.jpg",
+        "shop-media/tkani_nuriddin/22317-1.jpg",
+        "shop-media/tkani_nuriddin/22317-2.jpg"
+      ],
+      "source": "https://t.me/TKANI_NURIDDIN/22317",
+      "sizes": [
+        "1,50 м"
+      ],
+      "since": 22317,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "22307",
+      "name": "Утеплённый вельвет на бамбуке",
+      "line": "Бархат и вельвет",
+      "color": "4 расцветки",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Однотонный вельвет с тёплой бамбуковой изнанкой (Китай), ширина 1,70 м, в наличии 4 расцветки. Цена в магазине — 48 000 сум/м.",
+      "badge": "4 цвета",
+      "photos": [
+        "shop-media/tkani_nuriddin/22307-0.jpg"
+      ],
+      "source": "https://t.me/TKANI_NURIDDIN/22307",
+      "sizes": [
+        "1,70 м"
+      ],
+      "since": 22307,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "22312",
+      "name": "Английский атлас",
+      "line": "Атлас",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Фасон😍😍\nDvoyka kostyum-yubka\nDvoyka shimli kostyum\nUzun kardigan\nKalta kardigan\nKlassik pidjak\nBelbog‘li uzun pidjak",
-      "badge": "В наличии",
+      "description": "Английский атлас (Китай), ширина полотна 1,50 м. Цена в магазине — 45 000 сум/м, работаем онлайн на заказ.",
+      "badge": "",
       "photos": [
-        "shop-media/tkani_nuriddin/22346-0.jpg"
+        "shop-media/tkani_nuriddin/22312-0.jpg"
       ],
-      "source": "https://t.me/TKANI_NURIDDIN/22346",
+      "source": "https://t.me/TKANI_NURIDDIN/22312",
       "sizes": [
-        "One Size"
+        "1,50 м"
       ],
-      "since": 22346,
+      "since": 22312,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "22315",
+      "name": "Утеплённый трикотаж Oysho",
+      "line": "Трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Утеплённый мягкий трикотаж Oysho для уютных костюмов, свитеров и повседневной одежды. Наличие расцветок и цену уточняйте у менеджера @TEXTILE8.",
+      "badge": "",
+      "photos": [
+        "shop-media/tkani_nuriddin/22315-0.jpg"
+      ],
+      "source": "https://t.me/TKANI_NURIDDIN/22315",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 22315,
       "hidden": false,
       "preorder": false
     }
   ],
-  "logo": "shop-media/tkani_nuriddin/logo.jpg"
+  "logo": "shop-media/tkani_nuriddin/logo.jpg",
+  "accent": "#7A4E3B",
+  "radius": 12
 }

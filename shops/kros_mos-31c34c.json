@@ -1,103 +1,65 @@
 {
   "slug": "kros_mos-31c34c",
-  "brand": "kros mos",
-  "subtitle": "МОСКВА",
-  "title": "kros mos — витрина",
-  "demoBanner": "Демо-витрина для kros mos · не официальный магазин",
+  "brand": "Kros Mos",
+  "subtitle": "КРОССОВКИ · МОСКВА",
+  "title": "Kros Mos — витрина",
+  "demoBanner": "Демо-витрина для Kros Mos · не официальный магазин",
   "lines": [
-    "Каталог",
-    "Кроссовки и обувь"
+    "Лайфстайл",
+    "Gore-Tex",
+    "Демисезон"
   ],
-  "theme": "streetwear-dark",
+  "theme": "streetwear-light",
   "sizeSystem": "eu",
   "manager": "para111",
   "vk": "",
-  "promo": "kros mos · Москва · Заказ через Telegram",
+  "promo": "Скидка 5% за подписку · Доставка по Москве в день заказа",
   "layout": {
     "gridStyle": "2col",
     "headerStyle": "left",
     "heroStyle": "banner",
     "cardAspect": "square",
-    "cover": "shop-media/kros_mos/15400-0.jpg",
+    "cover": "shop-media/kros_mos/15394-0.jpg",
     "city": "Москва"
   },
   "info": {
-    "title": "kros mos",
-    "about": "Кроссовки Москва !\nОдежда -\n\nОтзывы -\n\nЯ тут, чтобы ты не ходил босиком\n👣\n😇",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Kros Mos",
+    "about": "Магазин кроссовок и повседневной обуви в Москве. Актуальные силуэты, коллаборации и технологичные модели с влагозащитной мембраной Gore-Tex.",
+    "delivery": "Доставка по Москве в день заказа, отправка по всей России и миру.",
+    "showroom": "",
+    "address": "",
+    "terms": "Скидка 5% за подписку на канал. Оформление заказа через менеджера.",
+    "trust": "1 420+ подписчиков · Отдельный канал с отзывами покупателей",
     "telegram": "https://t.me/kros_mos",
     "channelLabel": "@kros_mos",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Курьер по Москве в день заказа",
+      "Доставка по всей России",
+      "Доставка по всему миру"
+    ]
   },
   "products": [
     {
-      "id": "15400",
-      "name": "+ 2 расцветки в наличии",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "+ 2 расцветки в наличии 😎\nРазмеры с 37 по 45 👈\n\nЗА ПОДПИСКУ 5% СКИДКА 😎\n🚗 Доставка по Москве в день заказа!\n✈️ Доставка по всей России!\n—————————\n😛😛😛😛👉🏼 @Para111\n📞👉🏼 +79777758074\n—————————",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/kros_mos/15400-0.jpg",
-        "shop-media/kros_mos/15400-1.jpg"
-      ],
-      "source": "https://t.me/kros_mos/15400",
-      "sizes": [
-        37,
-        45
-      ],
-      "since": 15400,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "15397",
-      "name": "native",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 6990,
-      "old": 0,
-      "description": "native \n\nРазмеры с 37 по 45 👈\nЦена:  6990₽\n\nЗА ПОДПИСКУ 5% СКИДКА 😎\n🚗 Доставка по Москве в день заказа!\n✈️ Доставка по всей России!\n—————————\n😛😛😛😛👉🏼 @Para111\n📞👉🏼 +79777758074\n—————————",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/kros_mos/15397-0.jpg",
-        "shop-media/kros_mos/15397-1.jpg"
-      ],
-      "source": "https://t.me/kros_mos/15397",
-      "sizes": [
-        37,
-        45
-      ],
-      "since": 15397,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "15394",
-      "name": "Kith x New Balance 2011 ‘Bark’",
-      "line": "Кроссовки и обувь",
-      "color": "",
+      "name": "Кроссовки Kith x New Balance 2011 «Bark»",
+      "line": "Лайфстайл",
+      "color": "Bark",
       "sku": "",
       "price": 6990,
       "old": 0,
-      "description": "Kith x New Balance 2011 ‘Bark’ 👕\n\n💵Цена: 6990₽\n📐 размер с 41  по 45\n\nЗА ПОДПИСКУ 5% СКИДКА 😎\n🚗 Доставка по Москве в день заказа!\n✈️ Доставка по всей России!\n——————————\nПо заказу 👉🏼 @Para111\nWhatsApp 👉🏼 +79777758074 \n————",
-      "badge": "В наличии",
+      "description": "Коллаборация Kith x New Balance 2011 в оттенке Bark. Доступны мужские размеры от 41 до 45 с доставкой по Москве в день заказа.",
+      "badge": "Коллаб",
       "photos": [
         "shop-media/kros_mos/15394-0.jpg",
-        "shop-media/kros_mos/15394-1.jpg"
+        "shop-media/kros_mos/15394-1.jpg",
+        "shop-media/kros_mos/15394-2.jpg"
       ],
       "source": "https://t.me/kros_mos/15394",
       "sizes": [
         41,
+        42,
+        43,
+        44,
         45
       ],
       "since": 15394,
@@ -106,21 +68,26 @@
     },
     {
       "id": "15388",
-      "name": "SALOMON",
-      "line": "Каталог",
+      "name": "Кроссовки Salomon Gore-Tex",
+      "line": "Gore-Tex",
       "color": "",
       "sku": "",
       "price": 7490,
       "old": 0,
-      "description": "SALOMON \nGORE-TEX 👟 не промокаемая технология 👌🏼\n\n💵Цена: 7490₽\n📐 размер с 41  по 46\n\nЗА ПОДПИСКУ 5% СКИДКА 😎\n🚗 Доставка по Москве в день заказа!\n✈️ Доставка по всей России!\n——————————\nПо заказу 👉🏼 @Para111\nWhatsApp 👉🏼 +7",
-      "badge": "В наличии",
+      "description": "Технологичные кроссовки Salomon с водонепроницаемой мембраной Gore-Tex для города и непогоды. В наличии размеры с 41 по 46.",
+      "badge": "Gore-Tex",
       "photos": [
         "shop-media/kros_mos/15388-0.jpg",
-        "shop-media/kros_mos/15388-1.jpg"
+        "shop-media/kros_mos/15388-1.jpg",
+        "shop-media/kros_mos/15388-2.jpg"
       ],
       "source": "https://t.me/kros_mos/15388",
       "sizes": [
         41,
+        42,
+        43,
+        44,
+        45,
         46
       ],
       "since": 15388,
@@ -128,94 +95,114 @@
       "preorder": false
     },
     {
-      "id": "15382",
-      "name": "SALOMON",
-      "line": "Каталог",
+      "id": "15352",
+      "name": "Кроссовки The North Face Never Stop",
+      "line": "Демисезон",
       "color": "",
       "sku": "",
-      "price": 7490,
+      "price": 6790,
       "old": 0,
-      "description": "SALOMON \nGORE-TEX 👟 не промокаемая технология 👌🏼\n\n💵Цена: 7490₽\n📐 размер с 41  по 46\n\nЗА ПОДПИСКУ 5% СКИДКА 😎\n🚗 Доставка по Москве в день заказа!\n✈️ Доставка по всей России!\n——————————\nПо заказу 👉🏼 @Para111\nWhatsApp 👉🏼 +7",
+      "description": "Повседневная модель The North Face Never Stop в наличии. Размерная сетка с 41 по 45, действует скидка 5% за подписку на канал.",
       "badge": "В наличии",
       "photos": [
-        "shop-media/kros_mos/15382-0.jpg",
-        "shop-media/kros_mos/15382-1.jpg"
+        "shop-media/kros_mos/15352-0.jpg",
+        "shop-media/kros_mos/15352-1.jpg",
+        "shop-media/kros_mos/15352-2.jpg"
       ],
-      "source": "https://t.me/kros_mos/15382",
+      "source": "https://t.me/kros_mos/15352",
       "sizes": [
         41,
-        46
+        42,
+        43,
+        44,
+        45
       ],
-      "since": 15382,
+      "since": 15352,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "15377",
-      "name": "SALOMON",
-      "line": "Каталог",
+      "id": "15329",
+      "name": "Кроссовки The North Face Gore-Tex",
+      "line": "Gore-Tex",
       "color": "",
       "sku": "",
-      "price": 7490,
+      "price": 6990,
       "old": 0,
-      "description": "SALOMON \nGORE-TEX 👟 не промокаемая технология 👌🏼\n\n💵Цена: 7490₽\n📐 размер с 41  по 46\n\nЗА ПОДПИСКУ 5% СКИДКА 😎\n🚗 Доставка по Москве в день заказа!\n✈️ Доставка по всей России!\n——————————\nПо заказу 👉🏼 @Para111\nWhatsApp 👉🏼 +7",
-      "badge": "В наличии",
+      "description": "Непромокаемая модель The North Face с мембраной Gore-Tex. Новое поступление размеров с 41 по 46.",
+      "badge": "Gore-Tex",
       "photos": [
-        "shop-media/kros_mos/15377-0.jpg",
-        "shop-media/kros_mos/15377-1.jpg"
+        "shop-media/kros_mos/15329-0.jpg",
+        "shop-media/kros_mos/15329-1.jpg",
+        "shop-media/kros_mos/15329-2.jpg"
       ],
-      "source": "https://t.me/kros_mos/15377",
+      "source": "https://t.me/kros_mos/15329",
       "sizes": [
         41,
+        42,
+        43,
+        44,
+        45,
         46
       ],
-      "since": 15377,
+      "since": 15329,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "15397",
+      "name": "Ботинки Native",
+      "line": "Демисезон",
+      "color": "",
+      "sku": "",
+      "price": 6990,
+      "old": 0,
+      "description": "Практичная демисезонная обувь Native в широкой размерной сетке от 37 до 45. Быстрая доставка по Москве и отправка в регионы.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/kros_mos/15397-0.jpg",
+        "shop-media/kros_mos/15397-1.jpg",
+        "shop-media/kros_mos/15397-2.jpg"
+      ],
+      "source": "https://t.me/kros_mos/15397",
+      "sizes": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "since": 15397,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "15372",
-      "name": "Travis Scott x Air Jordan 1 Low",
-      "line": "Кроссовки и обувь",
-      "color": "",
+      "name": "Кроссовки Travis Scott x Air Jordan 1 Low",
+      "line": "Лайфстайл",
+      "color": "Все расцветки",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Travis Scott x Air Jordan 1 Low \n\nВ наличии все расцветки ✅\n\n😛😛😛😛 @para111",
-      "badge": "Под заказ",
+      "description": "Низкие кроссовки из коллаборации Travis Scott x Air Jordan 1 Low. В наличии все расцветки, размеры и цену уточняйте у менеджера.",
+      "badge": "Коллаб",
       "photos": [
         "shop-media/kros_mos/15372-0.jpg",
-        "shop-media/kros_mos/15372-1.jpg"
+        "shop-media/kros_mos/15372-1.jpg",
+        "shop-media/kros_mos/15372-2.jpg"
       ],
       "source": "https://t.me/kros_mos/15372",
       "sizes": [],
       "since": 15372,
       "hidden": false,
       "preorder": true
-    },
-    {
-      "id": "15352",
-      "name": "The North Face Never Stop",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 6790,
-      "old": 0,
-      "description": "The North Face Never Stop 👕\n\n💵Цена: 6790₽\n📐 размер с 41 по 45\n\nЗА ПОДПИСКУ 5% СКИДКА 😎\n🚗 Доставка по Москве в день заказа!\n✈️ Доставка по всей России!\n——————————\nПо заказу 👉🏼 @Para111\nWhatsApp 👉🏼 +79777758074 \n——————————",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/kros_mos/15352-0.jpg",
-        "shop-media/kros_mos/15352-1.jpg"
-      ],
-      "source": "https://t.me/kros_mos/15352",
-      "sizes": [
-        41,
-        45
-      ],
-      "since": 15352,
-      "hidden": false,
-      "preorder": false
     }
   ],
-  "logo": "shop-media/kros_mos/logo.jpg"
+  "logo": "shop-media/kros_mos/logo.jpg",
+  "accent": "#C84B31",
+  "radius": 12
 }

@@ -1,215 +1,220 @@
 {
   "slug": "kissamarket_vintagestore-8908af",
-  "brand": "KISSA MARKET vintage store",
-  "subtitle": "САНКТ-ПЕТЕРБУРГ",
-  "title": "KISSA MARKET vintage store — витрина",
-  "demoBanner": "Демо-витрина для KISSA MARKET vintage store · не официальный магазин",
+  "brand": "Kissa Market",
+  "subtitle": "ВИНТАЖ И АТЕЛЬЕ · СПБ",
+  "title": "Kissa Market — витрина",
+  "demoBanner": "Демо-витрина для Kissa Market · не официальный магазин",
   "lines": [
-    "Платья и костюмы",
-    "Верхняя одежда"
+    "Пальто",
+    "Платья",
+    "Блузы",
+    "Аксессуары"
   ],
-  "theme": "heritage-denim",
-  "sizeSystem": "unique",
+  "theme": "editorial-boutique",
+  "sizeSystem": "clothing",
   "manager": "mariiiaako",
   "vk": "",
-  "promo": "KISSA MARKET vintage store · Санкт-Петербург · Доставка по РФ",
+  "promo": "Шоурум на Большой Конюшенной, 9 · 15:00–20:00",
   "layout": {
     "gridStyle": "featured",
-    "headerStyle": "left",
-    "heroStyle": "banner",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
     "cardAspect": "portrait",
-    "cover": "shop-media/kissamarket_vintagestore/2473-0.jpg",
+    "cover": "shop-media/kissamarket_vintagestore/2415-0.jpg",
     "city": "Санкт-Петербург"
   },
   "info": {
-    "title": "KISSA MARKET vintage store",
-    "about": "Винтаж, актуальный сегодня\n🕊\n📍\nСанкт-Петербург, Большая Конюшенная, 9. Этаж 2\n•Работаем ежедневно 15:00-20:00\n•Доставка по РФ/курьер СПб 400₽\n💌\nПо всем вопросам и для заказа пишите Марии\n@mariiiaako",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Kissa Market",
+    "about": "Шоурум винтажа и собственной линии Kissa Design в центре Санкт-Петербурга. Женственные силуэты в духе историзма: платья с воланами, хлопковые блузы и зимние шерстяные пальто.",
+    "delivery": "Доставка по всей России, курьерская доставка по Санкт-Петербургу — 400 ₽. Самовывоз и примерка в шоуруме.",
+    "showroom": "Ежедневно 15:00–20:00",
+    "address": "Санкт-Петербург, Большая Конюшенная, 9, этаж 2",
+    "terms": "Для оформления заказа и уточнения наличия пишите Марии @mariiiaako.",
+    "trust": "Примерка в шоуруме ежедневно и натуральные ткани — шерсть, кашемир, лён и хлопок.",
     "telegram": "https://t.me/kissamarket_vintagestore",
     "channelLabel": "@kissamarket_vintagestore",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Шоурум на Большой Конюшенной, 9",
+      "Курьер по СПб — 400 ₽",
+      "Доставка по РФ"
+    ]
   },
   "products": [
     {
+      "id": "2415",
+      "name": "Утеплённое пальто с шерстью и кашемиром",
+      "line": "Пальто",
+      "color": "",
+      "sku": "",
+      "price": 33900,
+      "old": 0,
+      "description": "Зимнее пальто из шерсти (70%), кашемира (10%) и полиэстера (20%) с утеплителем шерстепон и подкладом с вискозой. Представлено в спаренных размерах XS–S (42–46) и M–L (48–54).",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/kissamarket_vintagestore/2415-0.jpg",
+        "shop-media/kissamarket_vintagestore/2415-1.jpg",
+        "shop-media/kissamarket_vintagestore/2415-2.jpg"
+      ],
+      "source": "https://t.me/kissamarket_vintagestore/2415",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "since": 2415,
+      "hidden": false,
+      "preorder": false
+    },
+    {
       "id": "2473",
-      "name": "Наступило сумеречное время, когда землю укрывает первый",
-      "line": "Платья и костюмы",
+      "name": "Хлопковое платье в викторианском стиле",
+      "line": "Платья",
       "color": "",
       "sku": "",
       "price": 16500,
       "old": 0,
-      "description": "Наступило сумеречное время, когда землю укрывает первый снег. У нас осталось одно идеальное платье для домашних вечеров при свечах. В моменте, где встречаются сон и явь, реальность становится прекрасной сказкой. \n\nХлопко",
+      "description": "Хлопковое платье в эстетике викторианской ночной сорочки из 100% хлопка. Свободная посадка на размеры S–L.",
       "badge": "1 шт.",
       "photos": [
         "shop-media/kissamarket_vintagestore/2473-0.jpg",
-        "shop-media/kissamarket_vintagestore/2473-1.jpg"
+        "shop-media/kissamarket_vintagestore/2473-1.jpg",
+        "shop-media/kissamarket_vintagestore/2473-2.jpg"
       ],
       "source": "https://t.me/kissamarket_vintagestore/2473",
       "sizes": [
-        "S"
+        "S",
+        "M",
+        "L"
       ],
       "since": 2473,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "2471",
-      "name": "В Петербурге наконец-то выпал снег! Плюсовые температуры",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 33900,
-      "old": 0,
-      "description": "В Петербурге наконец-то выпал снег! Плюсовые температуры сменяются минусовыми, а это означает, что утепляться необходимо. Подготовили вам инфографику про наши зимние пальто. Забирайте последние экземпляры до наступления",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/kissamarket_vintagestore/2471-0.jpg"
-      ],
-      "source": "https://t.me/kissamarket_vintagestore/2471",
-      "sizes": [
-        "XS"
-      ],
-      "since": 2471,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "2468",
-      "name": "Платье бренда Oloris cor с воланами на плечах из 100% хл",
-      "line": "Платья и костюмы",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Платье бренда Oloris cor с воланами на плечах из 100% хлопка, Onesize, 16500~\nЛьняной корсет, 50% лен, 50% хлопок,  S-M-L, 5500~",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/kissamarket_vintagestore/2468-0.jpg",
-        "shop-media/kissamarket_vintagestore/2468-1.jpg"
-      ],
-      "source": "https://t.me/kissamarket_vintagestore/2468",
-      "sizes": [
-        "ONESIZE"
-      ],
-      "since": 2468,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "2437",
-      "name": "Срочные новости!! Осталось всего одно черное пальто с ут",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Срочные новости!! Осталось всего одно черное пальто с утеплителем в размере XS-S (42-46)\n\nВ этом году побит рекорд: они закончились еще до наступления зимы! M-L (48-54) еще в наличии, но это тоже ненадолго. Размер оказал",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/kissamarket_vintagestore/2437-0.jpg",
-        "shop-media/kissamarket_vintagestore/2437-1.jpg"
-      ],
-      "source": "https://t.me/kissamarket_vintagestore/2437",
-      "sizes": [
-        "XS"
-      ],
-      "since": 2437,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "2434",
-      "name": "Блузка KISSA DESIGN из нежного струящегося хлопка с воро",
-      "line": "Платья и костюмы",
-      "color": "",
-      "sku": "",
-      "price": 6500,
-      "old": 0,
-      "description": "Блузка KISSA DESIGN из нежного струящегося хлопка с воротником-стойкой и оборками\n Представлена в трех размерах: S | M | L\n Стоимость 6500₽\n\nБежевый сарафан KISSA DESIGN, S, M-L, 10900₽",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/kissamarket_vintagestore/2434-0.jpg",
-        "shop-media/kissamarket_vintagestore/2434-1.jpg"
-      ],
-      "source": "https://t.me/kissamarket_vintagestore/2434",
-      "sizes": [
-        "S"
-      ],
-      "since": 2434,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "2431",
-      "name": "Прекрасное и грациозное платье с воланами в черном цвете",
-      "line": "Платья и костюмы",
-      "color": "",
+      "name": "Чёрное платье с воланами из вискозного льна",
+      "line": "Платья",
+      "color": "Чёрный",
       "sku": "",
       "price": 18500,
       "old": 0,
-      "description": "Прекрасное и грациозное платье с воланами в черном цвете из вискозного льна доступно во всех размерах (XS-S, M, L, XL) \n18500₽",
-      "badge": "1 шт.",
+      "description": "Грациозное чёрное платье с воланами, выполненное из вискозного льна. Доступно в размерах от XS–S до XL.",
+      "badge": "Новинка",
       "photos": [
         "shop-media/kissamarket_vintagestore/2431-0.jpg",
         "shop-media/kissamarket_vintagestore/2431-1.jpg"
       ],
       "source": "https://t.me/kissamarket_vintagestore/2431",
       "sizes": [
-        "XS"
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
       ],
       "since": 2431,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "2421",
-      "name": "Ну что, замёрзли? Зима уже совсем близко",
-      "line": "Верхняя одежда",
-      "color": "",
+      "id": "2368",
+      "name": "Белое платье с воланами из вискозного льна",
+      "line": "Платья",
+      "color": "Белый",
       "sku": "",
-      "price": 33900,
+      "price": 18500,
       "old": 0,
-      "description": "Ну что, замёрзли? Зима уже совсем близко! \n\nСпасение от пронизывающего ветра и суровых морозов уже можно примерить и купить у нас в магазине. Пальто, которое не уступает по теплу пуховику, из премиальной итальянской шерс",
-      "badge": "1 шт.",
+      "description": "Воздушное белое платье с воланами из вискозного льна в эстетике винтажного романтизма. Доступно в размерах M, L и XL.",
+      "badge": "",
       "photos": [
-        "shop-media/kissamarket_vintagestore/2421-0.jpg",
-        "shop-media/kissamarket_vintagestore/2421-1.jpg"
+        "shop-media/kissamarket_vintagestore/2368-0.jpg",
+        "shop-media/kissamarket_vintagestore/2368-1.jpg",
+        "shop-media/kissamarket_vintagestore/2368-2.jpg"
       ],
-      "source": "https://t.me/kissamarket_vintagestore/2421",
+      "source": "https://t.me/kissamarket_vintagestore/2368",
       "sizes": [
-        "XS"
+        "M",
+        "L",
+        "XL"
       ],
-      "since": 2421,
+      "since": 2368,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "2415",
-      "name": "Когда заходит низкое солнце ноября, остаемся наедине с л",
-      "line": "Верхняя одежда",
+      "id": "2434",
+      "name": "Хлопковая блузка Kissa Design с оборками",
+      "line": "Блузы",
       "color": "",
       "sku": "",
-      "price": 33900,
+      "price": 6500,
       "old": 0,
-      "description": "Когда заходит низкое солнце ноября, остаемся наедине с ледяной темнотой и ветром. Мы выпустили настоящие доспехи, которые можно накинуть на любой наряд и остаться в тепле. Шерсть с кашемиром и слой толстого утеплителя за",
-      "badge": "1 шт.",
+      "description": "Блузка собственной линии Kissa Design из струящегося хлопка с воротником-стойкой и оборками. Доступна в размерах S, M и L.",
+      "badge": "",
       "photos": [
-        "shop-media/kissamarket_vintagestore/2415-0.jpg",
-        "shop-media/kissamarket_vintagestore/2415-1.jpg"
+        "shop-media/kissamarket_vintagestore/2434-0.jpg",
+        "shop-media/kissamarket_vintagestore/2434-1.jpg"
       ],
-      "source": "https://t.me/kissamarket_vintagestore/2415",
+      "source": "https://t.me/kissamarket_vintagestore/2434",
       "sizes": [
-        "XS"
+        "S",
+        "M",
+        "L"
       ],
-      "since": 2415,
+      "since": 2434,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2390",
+      "name": "Белая блуза с воланами-лепестками",
+      "line": "Блузы",
+      "color": "Белый",
+      "sku": "",
+      "price": 6900,
+      "old": 0,
+      "description": "Белая хлопковая блуза с воланами-лепестками в размерах XS, S и M. В шоуруме также можно дополнить образ брюками с кружевом.",
+      "badge": "",
+      "photos": [
+        "shop-media/kissamarket_vintagestore/2390-0.jpg",
+        "shop-media/kissamarket_vintagestore/2390-1.jpg",
+        "shop-media/kissamarket_vintagestore/2390-2.jpg"
+      ],
+      "source": "https://t.me/kissamarket_vintagestore/2390",
+      "sizes": [
+        "XS",
+        "S",
+        "M"
+      ],
+      "since": 2390,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2413",
+      "name": "Утеплённая шерстяная шапочка с мехом",
+      "line": "Аксессуары",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 5500,
+      "old": 0,
+      "description": "Утеплённая зимняя шапочка из шерсти (70%) и кашемира (10%) на шерстепоне с вискозным подкладом, закрывающая уши. На выбор отделка чёрным или кремовым мехом.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/kissamarket_vintagestore/2413-0.jpg",
+        "shop-media/kissamarket_vintagestore/2413-1.jpg"
+      ],
+      "source": "https://t.me/kissamarket_vintagestore/2413",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 2413,
       "hidden": false,
       "preorder": false
     }
   ],
-  "logo": "shop-media/kissamarket_vintagestore/logo.jpg"
+  "logo": "shop-media/kissamarket_vintagestore/logo.jpg",
+  "accent": "#5C4033",
+  "radius": 2
 }

@@ -1,171 +1,113 @@
 {
   "slug": "viva_dress_vintage-204a22",
   "brand": "Viva Dress Vintage",
-  "subtitle": "TELEGRAM STORE",
+  "subtitle": "ВИНТАЖ И АНТИКВАРИАТ · МОСКВА",
   "title": "Viva Dress Vintage — витрина",
   "demoBanner": "Демо-витрина для Viva Dress Vintage · не официальный магазин",
   "lines": [
-    "Сумки и аксессуары",
-    "Каталог"
+    "Сумки",
+    "Антиквариат и декор"
   ],
-  "theme": "vintage-archive",
+  "theme": "editorial-boutique",
   "sizeSystem": "unique",
   "manager": "vivadressvintage",
   "vk": "",
-  "promo": "Viva Dress Vintage · Заказ через Telegram",
+  "promo": "",
   "layout": {
-    "gridStyle": "2col",
-    "headerStyle": "left",
+    "gridStyle": "featured",
+    "headerStyle": "centered",
     "heroStyle": "editorial",
     "cardAspect": "portrait",
-    "cover": "shop-media/viva_dress_vintage/7492-0.jpg",
-    "city": ""
+    "cover": "shop-media/viva_dress_vintage/7434-0.jpg",
+    "city": "Москва"
   },
   "info": {
     "title": "Viva Dress Vintage",
-    "about": "Винтажная одежда, обувь и аксессуары. Антикварная посуда.\nНаши Hermes Kelly уже носят Вика Салават, Александр Рогов и Ксения Чилингарова❤️‍🔥\n\nНовый адрес: Кузнецкий мост 19с1\n\nДля связи: \n@vivadressvintage. Все остальные",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Бутик винтажной одежды, обуви, аксессуаров и антикварной посуды в Москве. Редкие коллекционные вещи с историей в единственном экземпляре.",
+    "delivery": "Примерка и покупка в бутике на Кузнецком мосту, бронь и вопросы по доставке — в @vivadressvintage.",
+    "showroom": "",
+    "address": "Москва, Кузнецкий мост, 19с1",
+    "terms": "Стоимость коллекционных позиций уточняется по запросу. Единственный официальный аккаунт для связи: @vivadressvintage.",
+    "trust": "Шоурум на Кузнецком мосту, 19с1. Официальный контакт: @vivadressvintage.",
     "telegram": "https://t.me/viva_dress_vintage",
     "channelLabel": "@viva_dress_vintage",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Самовывоз и примерка в бутике (Москва)",
+      "Оформление через @vivadressvintage"
+    ]
   },
   "products": [
     {
-      "id": "7492",
-      "name": "10. Чайно-кофейная пара + щипцы для сахара, посеребрение",
-      "line": "Сумки и аксессуары",
-      "color": "",
+      "id": "7434",
+      "name": "Винтажная сумка 1960-х из кожи ящерицы",
+      "line": "Сумки",
+      "color": "Коричнево-бежевый",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "10. Чайно-кофейная пара + щипцы для сахара, посеребрение\n11. Кофейная пара Limoges + порт-куто в форме кошечки с посеребрением \n12. Фарфоровая чайно-кофейная пара с посеребрением + набор костеров \n13. Набор для соли и пе",
-      "badge": "1 шт.",
+      "description": "Винтажная сумка 1960-х годов из натуральной кожи ящерицы приглушённого коричнево-бежевого оттенка на золотистой цепочке. Лаконичный силуэт и выразительная фактура экзотической кожи.",
+      "badge": "1960-е",
       "photos": [
-        "shop-media/viva_dress_vintage/7492-0.jpg",
-        "shop-media/viva_dress_vintage/7492-1.jpg"
+        "shop-media/viva_dress_vintage/7434-0.jpg",
+        "shop-media/viva_dress_vintage/7434-1.jpg",
+        "shop-media/viva_dress_vintage/7434-2.jpg"
       ],
-      "source": "https://t.me/viva_dress_vintage/7492",
+      "source": "https://t.me/viva_dress_vintage/7434",
       "sizes": [
         "1 шт."
       ],
-      "since": 7492,
+      "since": 7434,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "7483",
-      "name": "Подготовили для вас винтажные новогодние наборы Это чуде",
-      "line": "Каталог",
+      "id": "7450",
+      "name": "Сервиз L. Bernardaud & Cie Limoges «Bengali»",
+      "line": "Антиквариат и декор",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Подготовили для вас винтажные новогодние наборы ✨ Это чудесная возможность купить подарок со скидкой -20%!\n\n1. Пара креманок + порт-куто с посеребрением в форме лошадок\n2. Кофейная пара + чайная ложка + мини роузбол\n3. Ч",
-      "badge": "1 шт.",
+      "description": "Французский фарфор Limoges 1900–1940 годов в историческом декоре «Bengali» с райскими птицами и рельефными завитками. Набор из трёх предметов с оригинальным клеймом мануфактуры.",
+      "badge": "Антиквариат",
       "photos": [
-        "shop-media/viva_dress_vintage/7483-0.jpg",
-        "shop-media/viva_dress_vintage/7483-1.jpg"
+        "shop-media/viva_dress_vintage/7450-0.jpg",
+        "shop-media/viva_dress_vintage/7450-1.jpg",
+        "shop-media/viva_dress_vintage/7450-2.jpg"
       ],
-      "source": "https://t.me/viva_dress_vintage/7483",
+      "source": "https://t.me/viva_dress_vintage/7450",
       "sizes": [
         "1 шт."
       ],
-      "since": 7483,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "7477",
-      "name": "Дизайн - на ваш выбор По всем вопросам",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Дизайн - на ваш выбор ✨ По всем вопросам @vivadressvintage",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/viva_dress_vintage/7477-0.jpg",
-        "shop-media/viva_dress_vintage/7477-1.jpg"
-      ],
-      "source": "https://t.me/viva_dress_vintage/7477",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 7477,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "7476",
-      "name": "Подарочные сертификаты на покупки в Viva Vintage",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Подарочные сертификаты на покупки в Viva Vintage 🥂\n\nПодготовили для к новому году сертификаты, дизайн и номинал - на ваш выбор. Чтобы заказать электронный сертификат - пишите @vivadressvintage, а если хотите получить сер",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/viva_dress_vintage/7476-0.jpg"
-      ],
-      "source": "https://t.me/viva_dress_vintage/7476",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 7476,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "7466",
-      "name": "Нарядили елку, засервировали стол и ждем вас в гости",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Нарядили елку, засервировали стол и ждем вас в гости 🤍\n\nКузнецкий мост 19с1\n12:00-20:00\n\nВсе наши елочные «игрушки» доступны к покупке, пишите @vivadressvintage",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/viva_dress_vintage/7466-0.jpg",
-        "shop-media/viva_dress_vintage/7466-1.jpg"
-      ],
-      "source": "https://t.me/viva_dress_vintage/7466",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 7466,
+      "since": 7450,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "7460",
-      "name": "Большая интерьерная китайская ваза",
-      "line": "Каталог",
+      "name": "Интерьерная китайская ваза 91 см",
+      "line": "Антиквариат и декор",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Большая интерьерная китайская ваза \n\nЭта роскошная напольная винтажная ваза в традиционном китайском стиле - не просто предмет декора, а настоящее произведение искусства. Сочная роспись с цветами и птицами среди лотосов,",
-      "badge": "1 шт.",
+      "description": "Большая напольная винтажная ваза в традиционном китайском стиле с росписью и рельефным золочением. Высота 91 см, деревянная подставка в комплекте.",
+      "badge": "Винтаж",
       "photos": [
         "shop-media/viva_dress_vintage/7460-0.jpg",
-        "shop-media/viva_dress_vintage/7460-1.jpg"
+        "shop-media/viva_dress_vintage/7460-1.jpg",
+        "shop-media/viva_dress_vintage/7460-2.jpg"
       ],
       "source": "https://t.me/viva_dress_vintage/7460",
       "sizes": [
-        "1 шт."
+        "91 см"
       ],
       "since": 7460,
       "hidden": false,
       "preorder": false
     }
   ],
-  "logo": "shop-media/viva_dress_vintage/logo.jpg"
+  "logo": "shop-media/viva_dress_vintage/logo.jpg",
+  "accent": "#6E2E35",
+  "radius": 4
 }

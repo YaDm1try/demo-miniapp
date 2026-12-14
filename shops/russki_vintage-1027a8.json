@@ -1,123 +1,85 @@
 {
   "slug": "russki_vintage-1027a8",
   "brand": "Russki Vintage",
-  "subtitle": "TELEGRAM STORE",
+  "subtitle": "МЕХА И ВИНТАЖ · МОСКВА",
   "title": "Russki Vintage — витрина",
   "demoBanner": "Демо-витрина для Russki Vintage · не официальный магазин",
   "lines": [
-    "Верхняя одежда",
-    "Каталог"
+    "Соболь",
+    "Лиса",
+    "Норка",
+    "Аксессуары"
   ],
   "theme": "noir-luxury",
-  "sizeSystem": "unique",
+  "sizeSystem": "clothing",
   "manager": "mademoisellealina",
   "vk": "",
-  "promo": "Russki Vintage · Заказ через Telegram",
+  "promo": "",
   "layout": {
     "gridStyle": "featured",
     "headerStyle": "centered",
     "heroStyle": "editorial",
     "cardAspect": "portrait",
-    "cover": "shop-media/russki_vintage/3518-0.jpg",
-    "city": ""
+    "cover": "shop-media/russki_vintage/3502-0.jpg",
+    "city": "Москва"
   },
   "info": {
     "title": "Russki Vintage",
-    "about": "Натуральные меха и оригинальные винтажные аксессуары\n🤍\nДля связи:\n@mademoisellealina\nЕсли вам написали с другого аккаунта в телеграм, это мошенники! Пожалуйста, будьте бдительны\n🤍\nИнн 770480594972",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Бутик натурального меха европейского производства и оригинальных винтажных аксессуаров. Изделия из лимитированных дропов и редкие архивные позиции в наличии.",
+    "delivery": "Условия примерки и доставки согласовываются индивидуально с менеджером @mademoisellealina.",
+    "showroom": "",
+    "address": "",
+    "terms": "Для заказа и уточнения наличия размеров обращайтесь только к официальному контакту @mademoisellealina.",
+    "trust": "Натуральные меха и оригинальные винтажные аксессуары. Официальная работа (ИНН 770480594972).",
     "telegram": "https://t.me/russki_vintage",
     "channelLabel": "@russki_vintage",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Примерка в Москве",
+      "Доставка по согласованию"
+    ]
   },
   "products": [
     {
-      "id": "3518",
-      "name": "3 варианта шубок для тех, кто также как и мы обожает чер",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 350000,
-      "old": 0,
-      "description": "3 варианта шубок для тех, кто также как и мы обожает черный цвет 🖤🐈‍⬛\n\nНорка 350.000₽\nЛиса 235.000₽\nКаракуль 325.000₽",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/russki_vintage/3518-0.jpg",
-        "shop-media/russki_vintage/3518-1.jpg"
-      ],
-      "source": "https://t.me/russki_vintage/3518",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 3518,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "3516",
-      "name": "Новая порция роскоши подъехала ️‍",
-      "line": "Каталог",
-      "color": "",
+      "id": "3465",
+      "name": "Шуба из соболя с сединой",
+      "line": "Соболь",
+      "color": "С сединой",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Новая порция роскоши подъехала ❤️‍🔥\n\nКуница 140см! 🎄\nОт соболя неотличима\n\nЦельные шкурки, продольная раскладка - 1.150.000₽\nВ наличии одна, на обхват груди до 95см❄️\n\nКлассическая поперечка - 985.000₽\nВ наличии на обхва",
-      "badge": "1 шт.",
+      "description": "Шуба из натурального меха соболя (самцы) с благородной сединой. Изделие из наличия.",
+      "badge": "Премиум",
       "photos": [
-        "shop-media/russki_vintage/3516-0.jpg",
-        "shop-media/russki_vintage/3516-1.jpg"
+        "shop-media/russki_vintage/3465-0.jpg",
+        "shop-media/russki_vintage/3465-1.jpg",
+        "shop-media/russki_vintage/3465-2.jpg"
       ],
-      "source": "https://t.me/russki_vintage/3516",
+      "source": "https://t.me/russki_vintage/3465",
       "sizes": [
-        "1 шт."
+        "One Size"
       ],
-      "since": 3516,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "3507",
-      "name": "Girls, показываем part 2 нашего ультра лимитированного P",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Girls, показываем part 2 нашего ультра лимитированного PREMIUM дропа MADE IN EUROPE special for RUSSKI VINTAGE 🥰❤️‍🔥 \n\nнорковые шубки в длине 140см!\n\n1) SNOW WHITE❄️\n845.000 RUB \n\n2) BEIGE MOM🩰\n845.000 RUB\n\n3) GOLDEN GOD",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/russki_vintage/3507-0.jpg",
-        "shop-media/russki_vintage/3507-1.jpg"
-      ],
-      "source": "https://t.me/russki_vintage/3507",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 3507,
+      "since": 3465,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "3502",
-      "name": "и ОНА",
-      "line": "Каталог",
-      "color": "",
+      "name": "Шуба из рыжей лисы Red Fox 140 см",
+      "line": "Лиса",
+      "color": "Рыжий",
       "sku": "",
-      "price": 0,
+      "price": 595000,
       "old": 0,
-      "description": "и ОНА\n\nRED FOX 🦊 \nрыжая лиса в длине 140-145см \n\n595.000₽ ❤️‍🔥\n\nэксклюзив 🙏🏼 в наличии с воротником стойка-шаль и с английским\n\nВ такой не стыдно в Куршавеле появиться. (Шутка, конечно не стыдно, там буквально все умрут",
-      "badge": "1 шт.",
+      "description": "Длинная шуба из натурального меха рыжей лисы (длина 140–145 см). Доступна с английским воротником или воротником стойка-шаль.",
+      "badge": "Эксклюзив",
       "photos": [
         "shop-media/russki_vintage/3502-0.jpg",
-        "shop-media/russki_vintage/3502-1.jpg"
+        "shop-media/russki_vintage/3502-1.jpg",
+        "shop-media/russki_vintage/3502-2.jpg"
       ],
       "source": "https://t.me/russki_vintage/3502",
       "sizes": [
-        "1 шт."
+        "One Size"
       ],
       "since": 3502,
       "hidden": false,
@@ -125,43 +87,113 @@
     },
     {
       "id": "3491",
-      "name": "полушубок КРОП 55см : 395.000₽",
-      "line": "Верхняя одежда",
-      "color": "",
+      "name": "Кроп-полушубок из лисы 55 см",
+      "line": "Лиса",
+      "color": "Арктическая / Рыжая лиса",
       "sku": "",
       "price": 395000,
       "old": 0,
-      "description": "полушубок КРОП 55см : 395.000₽\n\n1) ARCTIC MARBLE FOX \nарктическая лиса\n\n2) RED FOX \nрыжая лиса \n\nшубы из данного дропа произведены в ЕВРОПЕ❤️‍🔥\n\nМаэстро, который занимается пушниной с 1983 года!",
-      "badge": "1 шт.",
+      "description": "Укороченный полушубок длиной 55 см из европейского дропа, выполненный мастером с опытом работы с пушниной с 1983 года. Доступен в вариантах Arctic Marble Fox и Red Fox.",
+      "badge": "Дроп",
       "photos": [
         "shop-media/russki_vintage/3491-0.jpg",
-        "shop-media/russki_vintage/3491-1.jpg"
+        "shop-media/russki_vintage/3491-1.jpg",
+        "shop-media/russki_vintage/3491-2.jpg"
       ],
       "source": "https://t.me/russki_vintage/3491",
       "sizes": [
-        "1 шт."
+        "One Size"
       ],
       "since": 3491,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "3486",
-      "name": "235.000₽ обе лисички, повязка на голову 29.500₽ ‍ ️ ️‍ ч",
-      "line": "Каталог",
+      "id": "3462",
+      "name": "Шуба из молочной норки",
+      "line": "Норка",
+      "color": "Молочный",
+      "sku": "",
+      "price": 350000,
+      "old": 0,
+      "description": "Шуба из натурального меха норки нежного молочного оттенка. Доступна к примерке и покупке из наличия.",
+      "badge": "",
+      "photos": [
+        "shop-media/russki_vintage/3462-0.jpg",
+        "shop-media/russki_vintage/3462-1.jpg",
+        "shop-media/russki_vintage/3462-2.jpg"
+      ],
+      "source": "https://t.me/russki_vintage/3462",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 3462,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "3457",
+      "name": "Шуба из рыжей норки в роспуск 140 см",
+      "line": "Норка",
+      "color": "Рыжий",
+      "sku": "",
+      "price": 350000,
+      "old": 0,
+      "description": "Длинная шуба из меха норки в роспуск длиной 140 см насыщенного рыжего оттенка.",
+      "badge": "",
+      "photos": [
+        "shop-media/russki_vintage/3457-0.jpg",
+        "shop-media/russki_vintage/3457-1.jpg",
+        "shop-media/russki_vintage/3457-2.jpg"
+      ],
+      "source": "https://t.me/russki_vintage/3457",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 3457,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "3468",
+      "name": "Пальто из меха норки",
+      "line": "Норка",
       "color": "",
+      "sku": "",
+      "price": 350000,
+      "old": 0,
+      "description": "Классическое зимнее пальто из натурального меха норки для повседневных и вечерних образов.",
+      "badge": "",
+      "photos": [
+        "shop-media/russki_vintage/3468-0.jpg",
+        "shop-media/russki_vintage/3468-1.jpg"
+      ],
+      "source": "https://t.me/russki_vintage/3468",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 3468,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "3486",
+      "name": "Шуба из чёрной и рыжей лисы",
+      "line": "Лиса",
+      "color": "Чёрный / Рыжий",
       "sku": "",
       "price": 235000,
       "old": 0,
-      "description": "235.000₽ обе лисички, повязка на голову 29.500₽ 🙆🏻‍♀️❤️‍🔥 черные и рыжие лисы всегда нарасхват, свой размер нужно ловить! Дропы лимитированные, желающих много 🙏🏼😘\n\nДва варианта воротника на выбор🥰\n\nСвязаться с нами @made",
-      "badge": "1 шт.",
+      "description": "Шуба из лимитированного дропа в чёрном и рыжем цвете с двумя вариантами воротника на выбор. В комплект доступна меховая повязка на голову за 29 500 ₽.",
+      "badge": "Лимитка",
       "photos": [
         "shop-media/russki_vintage/3486-0.jpg",
-        "shop-media/russki_vintage/3486-1.jpg"
+        "shop-media/russki_vintage/3486-1.jpg",
+        "shop-media/russki_vintage/3486-2.jpg"
       ],
       "source": "https://t.me/russki_vintage/3486",
       "sizes": [
-        "1 шт."
+        "One Size"
       ],
       "since": 3486,
       "hidden": false,
@@ -169,48 +201,28 @@
     },
     {
       "id": "3483",
-      "name": "Unreal кому-то очень повезёт",
-      "line": "Каталог",
+      "name": "Колье-чокер Chanel Париж–Москва",
+      "line": "Аксессуары",
       "color": "",
       "sku": "",
       "price": 195000,
       "old": 0,
-      "description": "Unreal 💔 кому-то очень повезёт🤤\n\nВ наличии в Москве роскошное колье-чокер Chanel из коллекции Париж-Москва ❤️‍🔥 с двуглавыми орлами и эмблемами Шанель 🤌🏼\n\nКрутой подарок на Новый Год себе(для выхода на Щелкунчик, maybe?😍",
-      "badge": "1 шт.",
+      "description": "Оригинальное винтажное колье-чокер Chanel из коллекции Париж–Москва с двуглавыми орлами и фирменными эмблемами. В наличии в Москве.",
+      "badge": "Винтаж",
       "photos": [
         "shop-media/russki_vintage/3483-0.jpg",
         "shop-media/russki_vintage/3483-1.jpg"
       ],
       "source": "https://t.me/russki_vintage/3483",
       "sizes": [
-        "1 шт."
+        "One Size"
       ],
       "since": 3483,
       "hidden": false,
       "preorder": false
-    },
-    {
-      "id": "3480",
-      "name": "Must-have",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Must-have 🙏🏼 \nИ в пир и в мир\nЕсть с английским воротником \nи со стойка-шалью 😘🖤\n\nВопросы @mademoisellealina 🖤",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/russki_vintage/3480-0.jpg",
-        "shop-media/russki_vintage/3480-1.jpg"
-      ],
-      "source": "https://t.me/russki_vintage/3480",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 3480,
-      "hidden": false,
-      "preorder": false
     }
   ],
-  "logo": "shop-media/russki_vintage/logo.jpg"
+  "logo": "shop-media/russki_vintage/logo.jpg",
+  "accent": "#C9A96E",
+  "radius": 4
 }

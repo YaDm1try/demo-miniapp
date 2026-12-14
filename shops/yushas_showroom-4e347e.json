@@ -1,174 +1,219 @@
 {
   "slug": "yushas_showroom-4e347e",
   "brand": "YUSHAS",
-  "subtitle": "TELEGRAM STORE",
+  "subtitle": "СЕТЬ ШОУРУМОВ ЖЕНСКОЙ ОДЕЖДЫ",
   "title": "YUSHAS — витрина",
   "demoBanner": "Демо-витрина для YUSHAS · не официальный магазин",
   "lines": [
-    "Кроссовки и обувь",
-    "Худи и трикотаж",
-    "Верхняя одежда",
-    "Джинсы и брюки"
+    "Эко-шубы",
+    "Жакеты и блузы",
+    "Боди и топы"
   ],
-  "theme": "editorial-boutique",
-  "sizeSystem": "clothing",
+  "theme": "minimal-mono",
+  "sizeSystem": "numeric",
   "manager": "kostrovaulia",
   "vk": "",
-  "promo": "YUSHAS · Заказ через Telegram",
+  "promo": "6 магазинов в крупных ТРЦ · Скидка −30% на угги в наличии",
   "layout": {
     "gridStyle": "2col",
-    "headerStyle": "centered",
-    "heroStyle": "editorial",
-    "cardAspect": "portrait",
-    "cover": "shop-media/yushas_showroom/32124-0.jpg",
+    "headerStyle": "left",
+    "heroStyle": "minimal",
+    "cardAspect": "4:5",
+    "cover": "shop-media/yushas_showroom/32103-0.jpg",
     "city": ""
   },
   "info": {
     "title": "YUSHAS",
-    "about": "Магазин, в котором ты найдешь ту одежду, которую так давно искала!🖤\n\n•ТРК «Фантастика»\n•ТЦ «Муравей» на Ленина\n•ТРК «Рио»\n•ТЦ «Автозавод.универмаг»\n•ТРК «Небо»\n•ТЦ «Седьмое Небо»\n\nОформление заказа только через нашего ме",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Сеть магазинов женской одежды с выразительными зимними и вечерними позициями: шубы из эко-меха, кружевные жакеты, блузы из гипюра и сияющие боди.",
+    "delivery": "Покупка и примерка в шести магазинах в ТРЦ, а также оформление онлайн-заказа через менеджера.",
+    "showroom": "",
+    "address": "ТРК «Фантастика», ТЦ «Муравей» на Ленина, ТРК «Рио», ТЦ «Автозавод.универмаг», ТРК «Небо», ТЦ «Седьмое Небо»",
+    "terms": "Актуальные цены и наличие моделей по артикулам в конкретном ТЦ уточняйте у менеджера @kostrovaulia.",
+    "trust": "6 магазинов в крупных ТРЦ · Заказ строго через @kostrovaulia",
     "telegram": "https://t.me/yushas_showroom",
     "channelLabel": "@yushas_showroom",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Примерка в 6 магазинах сети в ТРЦ",
+      "Онлайн-заказ через @kostrovaulia"
+    ]
   },
   "products": [
     {
-      "id": "32124",
-      "name": "Вы посмотрите на этот окрас",
-      "line": "Кроссовки и обувь",
-      "color": "",
+      "id": "32079",
+      "name": "Шуба из эко-меха под соболя",
+      "line": "Эко-шубы",
+      "color": "Серый",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Вы посмотрите на этот окрас😍🍪\n\nдоступна в едином размере ~ до 48\nБрюки вельветовые представлены в бежевом и кофейном (как на фото цветах)\nСумка в наличии \nУгги -30%",
-      "badge": "В наличии",
+      "description": "Густонабивная шуба из эко-меха под соболя в выверенной длине (арт. 6016). Доступна в размерах 42, 44 и 46.",
+      "badge": "",
       "photos": [
-        "shop-media/yushas_showroom/32124-0.jpg",
-        "shop-media/yushas_showroom/32124-1.jpg"
+        "shop-media/yushas_showroom/32079-0.jpg",
+        "shop-media/yushas_showroom/32079-1.jpg",
+        "shop-media/yushas_showroom/32079-2.jpg"
       ],
-      "source": "https://t.me/yushas_showroom/32124",
+      "source": "https://t.me/yushas_showroom/32079",
       "sizes": [
-        "One Size"
+        42,
+        44,
+        46
       ],
-      "since": 32124,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "32114",
-      "name": "Этот образ полон какой-то аристократичности и изыска…сог",
-      "line": "Худи и трикотаж",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Этот образ полон какой-то аристократичности и изыска…согласны, девчат?🫦\n\nБлуза из гипюра представлена в бордо,шоко и черном цветах \nБрюки клеш: белые, черные, шоко, беж",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/yushas_showroom/32114-0.jpg",
-        "shop-media/yushas_showroom/32114-1.jpg"
-      ],
-      "source": "https://t.me/yushas_showroom/32114",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 32114,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "32103",
-      "name": "Наша роскошная новинка - кружевной пиджак с меховой отде",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Наша роскошная новинка - кружевной пиджак с меховой отделкой…ну🫦😈 \n\nЧерный,коричневый\n(Арт 559)",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/yushas_showroom/32103-0.jpg",
-        "shop-media/yushas_showroom/32103-1.jpg"
-      ],
-      "source": "https://t.me/yushas_showroom/32103",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 32103,
+      "since": 32079,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "32099",
-      "name": "Эко шубка с густым мехом в красивом сером окрасе",
-      "line": "Верхняя одежда",
-      "color": "",
+      "name": "Шуба из густого эко-меха",
+      "line": "Эко-шубы",
+      "color": "Серый",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Эко шубка с густым мехом в красивом сером окрасе🩶\n42/45/46\n(Арт 5506)\nСумка и шапка в наличии",
-      "badge": "В наличии",
+      "description": "Объёмная шуба из густого эко-меха в благородном сером окрасе (арт. 5506). В наличии в размерах 42 и 46.",
+      "badge": "",
       "photos": [
         "shop-media/yushas_showroom/32099-0.jpg",
-        "shop-media/yushas_showroom/32099-1.jpg"
+        "shop-media/yushas_showroom/32099-1.jpg",
+        "shop-media/yushas_showroom/32099-2.jpg"
       ],
       "source": "https://t.me/yushas_showroom/32099",
       "sizes": [
-        "One Size"
+        42,
+        46
       ],
       "since": 32099,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "32090",
-      "name": "Ну шик же",
-      "line": "Джинсы и брюки",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Ну шик же?🫦\nКрасивое боди из сияющей ткани с люрексом✨ \nОтлично тянется, не сковывает \n\nЧерное/серебристое\n(Арт 553)\nДжинсы клеш от 25-30\n(3Z308-1)",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/yushas_showroom/32090-0.jpg",
-        "shop-media/yushas_showroom/32090-1.jpg"
-      ],
-      "source": "https://t.me/yushas_showroom/32090",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 32090,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "32084",
-      "name": "Ну какая онааа",
-      "line": "Джинсы и брюки",
-      "color": "",
+      "name": "Шуба из эко-меха под норку",
+      "line": "Эко-шубы",
+      "color": "Чёрный / Шоколадный",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Ну какая онааа😌 \nАккуратная и не сильно объемная☁️\n\nГладкий и в меру блестящий эко мех под норочку \nПредставлена в классическом черном и благородном шоколадном цвете.  \n\nЕдиный размер \nБрюки в коричневом и черном цветах",
-      "badge": "В наличии",
+      "description": "Аккуратная необъёмная шуба из гладкого эко-меха с мягким блеском под норку (арт. 1586). Единый размер; чёрный и шоколадный цвета.",
+      "badge": "",
       "photos": [
         "shop-media/yushas_showroom/32084-0.jpg",
-        "shop-media/yushas_showroom/32084-1.jpg"
+        "shop-media/yushas_showroom/32084-1.jpg",
+        "shop-media/yushas_showroom/32084-2.jpg"
       ],
       "source": "https://t.me/yushas_showroom/32084",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 32084,
       "hidden": false,
-      "preorder": false
+      "preorder": true
+    },
+    {
+      "id": "32073",
+      "name": "Шуба из эко-меха под кролика",
+      "line": "Эко-шубы",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Ультрамягкая шуба из нежного эко-меха под кролика (арт. 6549). Модель представлена в едином размере.",
+      "badge": "",
+      "photos": [
+        "shop-media/yushas_showroom/32073-0.jpg",
+        "shop-media/yushas_showroom/32073-1.jpg",
+        "shop-media/yushas_showroom/32073-2.jpg"
+      ],
+      "source": "https://t.me/yushas_showroom/32073",
+      "sizes": [],
+      "since": 32073,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "32064",
+      "name": "Утеплённая шуба «Хамелеон»",
+      "line": "Эко-шубы",
+      "color": "2 расцветки",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Утеплённая на синтепоне шуба с переливающимся оттенком меха, меняющимся при разном освещении (арт. 1586). Единый размер, две расцветки.",
+      "badge": "",
+      "photos": [
+        "shop-media/yushas_showroom/32064-0.jpg",
+        "shop-media/yushas_showroom/32064-1.jpg",
+        "shop-media/yushas_showroom/32064-2.jpg"
+      ],
+      "source": "https://t.me/yushas_showroom/32064",
+      "sizes": [],
+      "since": 32064,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "32103",
+      "name": "Кружевной пиджак с меховой отделкой",
+      "line": "Жакеты и блузы",
+      "color": "Чёрный / Коричневый",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Вечерний кружевной пиджак с выразительной меховой отделкой (арт. 559). Представлен в чёрном и коричневом оттенках.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/yushas_showroom/32103-0.jpg",
+        "shop-media/yushas_showroom/32103-1.jpg",
+        "shop-media/yushas_showroom/32103-2.jpg"
+      ],
+      "source": "https://t.me/yushas_showroom/32103",
+      "sizes": [],
+      "since": 32103,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "32114",
+      "name": "Блуза из гипюра",
+      "line": "Жакеты и блузы",
+      "color": "Бордовый / Шоколадный / Чёрный",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Изящная блуза из гипюра для вечерних и нарядных образов. В наличии в бордовом, шоколадном и чёрном цветах.",
+      "badge": "",
+      "photos": [
+        "shop-media/yushas_showroom/32114-0.jpg",
+        "shop-media/yushas_showroom/32114-1.jpg",
+        "shop-media/yushas_showroom/32114-2.jpg"
+      ],
+      "source": "https://t.me/yushas_showroom/32114",
+      "sizes": [],
+      "since": 32114,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "32090",
+      "name": "Сияющее боди с люрексом",
+      "line": "Боди и топы",
+      "color": "Чёрный / Серебристый",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Эластичное боди из сияющей ткани с люрексом, комфортно тянется и не сковывает движения (арт. 553). Чёрный и серебристый цвета.",
+      "badge": "",
+      "photos": [
+        "shop-media/yushas_showroom/32090-0.jpg",
+        "shop-media/yushas_showroom/32090-1.jpg",
+        "shop-media/yushas_showroom/32090-2.jpg"
+      ],
+      "source": "https://t.me/yushas_showroom/32090",
+      "sizes": [],
+      "since": 32090,
+      "hidden": false,
+      "preorder": true
     }
   ],
-  "logo": "shop-media/yushas_showroom/logo.jpg"
+  "logo": "shop-media/yushas_showroom/logo.jpg",
+  "radius": 4
 }

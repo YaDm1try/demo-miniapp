@@ -1,133 +1,111 @@
 {
   "slug": "obuv_sadovo-0fe08b",
-  "brand": "Мужские и женские кроссовки Са",
-  "subtitle": "TELEGRAM STORE",
-  "title": "Мужские и женские кроссовки Са — витрина",
-  "demoBanner": "Демо-витрина для Мужские и женские кроссовки Са · не официальный магазин",
+  "brand": "Садовод 27-74",
+  "subtitle": "КРОССОВКИ И ОБУВЬ · МОСКВА",
+  "title": "Садовод 27-74 — витрина",
+  "demoBanner": "Демо-витрина для Садовод 27-74 · не официальный магазин",
   "lines": [
-    "Каталог"
+    "Nike",
+    "The North Face",
+    "UGG"
   ],
-  "theme": "streetwear-dark",
+  "theme": "streetwear-light",
   "sizeSystem": "eu",
   "manager": "zakaz1141",
   "vk": "",
-  "promo": "Мужские и женские кроссовки Са · Доставка по РФ",
+  "promo": "Розница и дроп · Отправка по всей России",
   "layout": {
     "gridStyle": "2col",
     "headerStyle": "left",
     "heroStyle": "banner",
     "cardAspect": "square",
-    "cover": "shop-media/obuv_sadovo/10915-0.jpg",
-    "city": ""
+    "cover": "shop-media/obuv_sadovo/10852-0.jpg",
+    "city": "Москва"
   },
   "info": {
-    "title": "Мужские и женские кроссовки Са",
-    "about": "Самые топовые модели и лучшая качество по самым низким ценам \nОтправляем по всей России \nНаш адрес: 14км МКАД РЫНОК САДОВОД ЛИНИЯ 27 ПАВИЛЬОН 74",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Садовод 27-74",
+    "about": "Мужская и женская зимняя обувь и кроссовки в розницу и под дроп. Все модели идут в коробках, полные размерные ряды в наличии.",
+    "delivery": "Отправка заказов по всей России, а также самовывоз из павильона 74 на линии 27 рынка «Садовод».",
+    "showroom": "14 км МКАД, рынок «Садовод», линия 27, павильон 74.",
+    "address": "Москва, 14 км МКАД, рынок «Садовод», линия 27, павильон 74",
+    "terms": "Цена актуальна для розницы и дропа. Для оформления заказа пишите @Zakaz1141.",
+    "trust": "Все пары в коробках · все размеры в наличии",
     "telegram": "https://t.me/obuv_sadovo",
     "channelLabel": "@obuv_sadovo",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Отправка по всей РФ",
+      "Самовывоз (Садовод 27-74)"
+    ]
   },
   "products": [
     {
-      "id": "10915",
-      "name": "Модель UGG",
-      "line": "Каталог",
+      "id": "10852",
+      "name": "Кроссовки Nike Air Zoom Gore-Tex",
+      "line": "Nike",
       "color": "",
       "sku": "",
-      "price": 3000,
+      "price": 2800,
       "old": 0,
-      "description": "-🔤🔤🔤💥💥💥\n\n- Модель UGG🔥\n\n- СЕЗОН ЗИМА ❄️ \n\n- Натуральная замша и меха -27С \n\n-Цена в розницу и дроп - 3000₽ \n- Размеры: 36,37,38,39,40,41.41EU\n\n✔️ Идут в коробке\n✔️ Все размеры в наличии \n👀 \nОтправим по всей России \n \n💬 Д",
-      "badge": "В наличии",
+      "description": "Водонепроницаемые осенне-зимние кроссовки с защитой Gore-Tex до −21 °C. Идут в коробке, все размеры 41–45 EU в наличии.",
+      "badge": "Gore-Tex",
       "photos": [
-        "shop-media/obuv_sadovo/10915-0.jpg",
-        "shop-media/obuv_sadovo/10915-1.jpg"
+        "shop-media/obuv_sadovo/10852-0.jpg",
+        "shop-media/obuv_sadovo/10852-1.jpg",
+        "shop-media/obuv_sadovo/10852-2.jpg"
       ],
-      "source": "https://t.me/obuv_sadovo/10915",
+      "source": "https://t.me/obuv_sadovo/10852",
       "sizes": [
-        36,
-        37,
-        38,
-        39,
-        40,
-        41
+        41,
+        42,
+        43,
+        44,
+        45
       ],
-      "since": 10915,
+      "since": 10852,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "10906",
-      "name": "Модель UGG",
-      "line": "Каталог",
+      "id": "10843",
+      "name": "Зимние Nike Air Zoom Waterproof",
+      "line": "Nike",
       "color": "",
       "sku": "",
-      "price": 3000,
+      "price": 2800,
       "old": 0,
-      "description": "-🔤🔤🔤💥💥💥\n\n- Модель UGG🔥\n\n- СЕЗОН ЗИМА ❄️ \n\n- Натуральная замша и меха -27С \n\n-Цена в розницу и дроп - 3000₽ \n- Размеры: 36,37,38,39,40,41.41EU\n\n✔️ Идут в коробке\n✔️ Все размеры в наличии \n👀 \nОтправим по всей России \n \n💬 Д",
-      "badge": "В наличии",
+      "description": "Водонепроницаемая модель на сезон осень–зима с мембраной Gore-Tex (до −21 °C). Поставляются в коробке, розница и дроп.",
+      "badge": "Gore-Tex",
       "photos": [
-        "shop-media/obuv_sadovo/10906-0.jpg",
-        "shop-media/obuv_sadovo/10906-1.jpg"
+        "shop-media/obuv_sadovo/10843-0.jpg",
+        "shop-media/obuv_sadovo/10843-1.jpg",
+        "shop-media/obuv_sadovo/10843-2.jpg"
       ],
-      "source": "https://t.me/obuv_sadovo/10906",
+      "source": "https://t.me/obuv_sadovo/10843",
       "sizes": [
-        36,
-        37,
-        38,
-        39,
-        40,
-        41
+        41,
+        42,
+        43,
+        44,
+        45
       ],
-      "since": 10906,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "10897",
-      "name": "Модель UGG",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 3000,
-      "old": 0,
-      "description": "-🔤🔤🔤💥💥💥\n\n- Модель UGG🔥\n\n- СЕЗОН ЗИМА ❄️ \n\n- Натуральная замша и меха -27С \n\n-Цена в розницу и дроп - 3000₽ \n- Размеры: 36,37,38,39,40,41.41EU\n\n✔️ Идут в коробке\n✔️ Все размеры в наличии \n👀 \nОтправим по всей России \n \n💬 Д",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/obuv_sadovo/10897-0.jpg",
-        "shop-media/obuv_sadovo/10897-1.jpg"
-      ],
-      "source": "https://t.me/obuv_sadovo/10897",
-      "sizes": [
-        36,
-        37,
-        38,
-        39,
-        40,
-        41
-      ],
-      "since": 10897,
+      "since": 10843,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "10888",
-      "name": "ОСЕНЬ ЗИМА ️ ️",
-      "line": "Каталог",
+      "name": "Ботинки The North Face Winter Fur",
+      "line": "The North Face",
       "color": "",
       "sku": "",
       "price": 3000,
       "old": 0,
-      "description": "🔤🔤🔤 ОСЕНЬ ЗИМА ❄️❄️\n\n- The North Face \n\n-Зима с Мехом -28❄️❄️\n\n- Водонепроницаемые \n\n- Качество: LUXE  💥\n- Цена в розницу и дроп - 3000₽₽\n\n- Размеры: 41,42,43,44,45,46.EU\n\n✔️ Идут в коробке\n✔️ Все размеры в наличии \nОтпр",
-      "badge": "В наличии",
+      "description": "Водонепроницаемая зимняя модель с меховым утеплением до −28 °C. Поставляются в коробке, в наличии размеры 41–46 EU.",
+      "badge": "До -28°C",
       "photos": [
         "shop-media/obuv_sadovo/10888-0.jpg",
-        "shop-media/obuv_sadovo/10888-1.jpg"
+        "shop-media/obuv_sadovo/10888-1.jpg",
+        "shop-media/obuv_sadovo/10888-2.jpg"
       ],
       "source": "https://t.me/obuv_sadovo/10888",
       "sizes": [
@@ -144,17 +122,18 @@
     },
     {
       "id": "10870",
-      "name": "ОСЕНЬ ЗИМА ️ ️",
-      "line": "Каталог",
+      "name": "Зимние The North Face с мехом",
+      "line": "The North Face",
       "color": "",
       "sku": "",
       "price": 3000,
       "old": 0,
-      "description": "🔤🔤🔤 ОСЕНЬ ЗИМА ❄️❄️\n\n- The North Face \n\n-Зима с Мехом -28❄️❄️\n\n- Водонепроницаемые \n\n- Качество: LUXE  💥\n- Цена в розницу и дроп - 3000₽₽\n\n- Размеры: 41,42,43,44,45,46.EU\n\n✔️ Идут в коробке\n✔️ Все размеры в наличии \nОтпр",
-      "badge": "В наличии",
+      "description": "Утеплённые водонепроницаемые ботинки на меху для осенне-зимнего сезона до −28 °C. Полный размерный ряд в наличии, идут в коробке.",
+      "badge": "До -28°C",
       "photos": [
         "shop-media/obuv_sadovo/10870-0.jpg",
-        "shop-media/obuv_sadovo/10870-1.jpg"
+        "shop-media/obuv_sadovo/10870-1.jpg",
+        "shop-media/obuv_sadovo/10870-2.jpg"
       ],
       "source": "https://t.me/obuv_sadovo/10870",
       "sizes": [
@@ -171,17 +150,18 @@
     },
     {
       "id": "10861",
-      "name": "ОСЕНЬ ЗИМА ️ ️",
-      "line": "Каталог",
+      "name": "Кроссовки The North Face Waterproof",
+      "line": "The North Face",
       "color": "",
       "sku": "",
       "price": 3000,
       "old": 0,
-      "description": "🔤🔤🔤 ОСЕНЬ ЗИМА ❄️❄️\n\n- The North Face \n\n-Зима с Мехом -28❄️❄️\n\n- Водонепроницаемые \n\n- Качество: LUXE  💥\n- Цена в розницу и дроп - 3000₽₽\n\n- Размеры: 41,42,43,44,45,46.EU\n\n✔️ Идут в коробке\n✔️ Все размеры в наличии \nОтпр",
-      "badge": "В наличии",
+      "description": "Зимняя водонепроницаемая обувь The North Face с мехом до −28 °C. Доступны в розницу и под дроп, в коробке.",
+      "badge": "До -28°C",
       "photos": [
         "shop-media/obuv_sadovo/10861-0.jpg",
-        "shop-media/obuv_sadovo/10861-1.jpg"
+        "shop-media/obuv_sadovo/10861-1.jpg",
+        "shop-media/obuv_sadovo/10861-2.jpg"
       ],
       "source": "https://t.me/obuv_sadovo/10861",
       "sizes": [
@@ -195,7 +175,93 @@
       "since": 10861,
       "hidden": false,
       "preorder": false
+    },
+    {
+      "id": "10915",
+      "name": "Зимние UGG из натуральной замши",
+      "line": "UGG",
+      "color": "",
+      "sku": "",
+      "price": 3000,
+      "old": 0,
+      "description": "Зимняя модель из натуральной замши с натуральным мехом, рассчитана до −27 °C. Идут в коробке, в наличии размеры 36–41 EU.",
+      "badge": "До -27°C",
+      "photos": [
+        "shop-media/obuv_sadovo/10915-0.jpg",
+        "shop-media/obuv_sadovo/10915-1.jpg",
+        "shop-media/obuv_sadovo/10915-2.jpg"
+      ],
+      "source": "https://t.me/obuv_sadovo/10915",
+      "sizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "since": 10915,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "10906",
+      "name": "Угги UGG на натуральном меху",
+      "line": "UGG",
+      "color": "",
+      "sku": "",
+      "price": 3000,
+      "old": 0,
+      "description": "Натуральная замша и мех на мороз до −27 °C, в комплекте фирменная коробка. Все размеры 36–41 EU в наличии.",
+      "badge": "До -27°C",
+      "photos": [
+        "shop-media/obuv_sadovo/10906-0.jpg",
+        "shop-media/obuv_sadovo/10906-1.jpg",
+        "shop-media/obuv_sadovo/10906-2.jpg"
+      ],
+      "source": "https://t.me/obuv_sadovo/10906",
+      "sizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "since": 10906,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "10897",
+      "name": "Замшевые UGG Winter",
+      "line": "UGG",
+      "color": "",
+      "sku": "",
+      "price": 3000,
+      "old": 0,
+      "description": "Тёплые зимние UGG из натуральной замши с мехом до −27 °C, продажа в розницу и по дропу. Поставляются в коробке.",
+      "badge": "До -27°C",
+      "photos": [
+        "shop-media/obuv_sadovo/10897-0.jpg",
+        "shop-media/obuv_sadovo/10897-1.jpg",
+        "shop-media/obuv_sadovo/10897-2.jpg"
+      ],
+      "source": "https://t.me/obuv_sadovo/10897",
+      "sizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "since": 10897,
+      "hidden": false,
+      "preorder": false
     }
   ],
-  "logo": "shop-media/obuv_sadovo/logo.jpg"
+  "logo": "shop-media/obuv_sadovo/logo.jpg",
+  "accent": "#2563EB",
+  "radius": 12
 }

@@ -1,54 +1,175 @@
 {
   "slug": "svalka_kzn-474b13",
-  "brand": "Свалка_Казань",
-  "subtitle": "TELEGRAM STORE",
-  "title": "Свалка_Казань — витрина",
-  "demoBanner": "Демо-витрина для Свалка_Казань · не официальный магазин",
+  "brand": "Свалка Казань",
+  "subtitle": "ЭКО-СЕКОНД · КАЗАНЬ",
+  "title": "Свалка Казань — витрина",
+  "demoBanner": "Демо-витрина для Свалка Казань · не официальный магазин",
   "lines": [
-    "Каталог",
-    "Сумки и аксессуары",
-    "Верхняя одежда"
+    "Трикотаж",
+    "Мужское",
+    "Аксессуары",
+    "Украшения"
   ],
-  "theme": "vintage-archive",
+  "theme": "thrift-zine",
   "sizeSystem": "unique",
   "manager": "svalkakazan",
   "vk": "",
-  "promo": "Свалка_Казань · Заказ через Telegram",
+  "promo": "Бесплатная бронь на сутки · Счастливые часы по будням",
   "layout": {
     "gridStyle": "2col",
     "headerStyle": "left",
-    "heroStyle": "editorial",
-    "cardAspect": "portrait",
-    "cover": "shop-media/svalka_kzn/12185-0.jpg",
-    "city": ""
+    "heroStyle": "banner",
+    "cardAspect": "4:5",
+    "cover": "shop-media/svalka_kzn/12132-0.jpg",
+    "city": "Казань"
   },
   "info": {
-    "title": "Свалка_Казань",
-    "about": "Экологичный секонд хенд\n♻️\n✅\nОдежда, книги, обувь, сумки, украшения, аксессуары, посуда, пластинки и многое другое по приятным ценам.\n🔄\nПринимаем ваши вещи\nБурхана Шахиди 9а, 1эт\n2эт:\nt.me/second_house_kazan\nВопросы в лс",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Свалка Казань",
+    "about": "Экологичный секонд-хенд в Казани: одежда, обувь, сумки, украшения, аксессуары, книги, посуда и пластинки. Принимаем ваши вещи и даём им вторую жизнь.",
+    "delivery": "Самовывоз в Казани и бесплатная бронь на сутки через личные сообщения @svalkaKazan.",
+    "showroom": "",
+    "address": "г. Казань, ул. Бурхана Шахиди, 9а, 1 эт.",
+    "terms": "Вопросы и оформление брони — только через официальный аккаунт @svalkaKazan.",
+    "trust": "3 690 подписчиков · Экологичный секонд-хенд в Казани",
     "telegram": "https://t.me/svalka_kzn",
     "channelLabel": "@svalka_kzn",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Самовывоз в Казани",
+      "Бронь на сутки"
+    ]
   },
   "products": [
     {
+      "id": "12132",
+      "name": "Мужской свитер Zara",
+      "line": "Трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 950,
+      "old": 0,
+      "description": "Мужской свитер Zara (L, 950 ₽) в подборке классики на Бурхана Шахиди, 9а. В этой же поставке: кардиган M, свитер с воротником S/M и пиджак Koton 46 (по 850 ₽).",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/svalka_kzn/12132-0.jpg",
+        "shop-media/svalka_kzn/12132-1.jpg",
+        "shop-media/svalka_kzn/12132-2.jpg"
+      ],
+      "source": "https://t.me/svalka_kzn/12132",
+      "sizes": [
+        "L"
+      ],
+      "since": 12132,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12122",
+      "name": "Шерстяной свитер",
+      "line": "Трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 850,
+      "old": 0,
+      "description": "Тёплый свитер из шерсти (M, 850 ₽) из зимнего обновления на Бурхана Шахиди, 9а. В поставке также кардиганы Cropp и Sela, водолазка Zara, жилет и флиска (600–850 ₽).",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/svalka_kzn/12122-0.jpg",
+        "shop-media/svalka_kzn/12122-1.jpg",
+        "shop-media/svalka_kzn/12122-2.jpg"
+      ],
+      "source": "https://t.me/svalka_kzn/12122",
+      "sizes": [
+        "M"
+      ],
+      "since": 12122,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12111",
+      "name": "Винтажная мужская водолазка",
+      "line": "Мужское",
+      "color": "",
+      "sku": "",
+      "price": 650,
+      "old": 0,
+      "description": "Мужская винтажная водолазка (M, 650 ₽) из новой поставки на Тукая, 1. В этом дропе также куртка Zara (XL, 1 900 ₽), тёплая рубашка в клетку (XL, 1 100 ₽) и свитера.",
+      "badge": "Винтаж",
+      "photos": [
+        "shop-media/svalka_kzn/12111-0.jpg",
+        "shop-media/svalka_kzn/12111-1.jpg",
+        "shop-media/svalka_kzn/12111-2.jpg"
+      ],
+      "source": "https://t.me/svalka_kzn/12111",
+      "sizes": [
+        "M"
+      ],
+      "since": 12111,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12136",
+      "name": "Зимние аксессуары",
+      "line": "Аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 300,
+      "old": 0,
+      "description": "Новая поставка тёплых зимних аксессуаров, доступных для примерки и бесплатной брони на сутки. Позиции представлены по адресу ул. Тукая, 1.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/svalka_kzn/12136-0.jpg",
+        "shop-media/svalka_kzn/12136-1.jpg",
+        "shop-media/svalka_kzn/12136-2.jpg"
+      ],
+      "source": "https://t.me/svalka_kzn/12136",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 12136,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "12163",
+      "name": "Серьги и цепочки",
+      "line": "Украшения",
+      "color": "",
+      "sku": "",
+      "price": 200,
+      "old": 0,
+      "description": "Крупная поставка украшений: серьги, цепочки и другие находки. Позиции доступны на Бурхана Шахиди, 9а, действует бесплатная бронь на сутки.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/svalka_kzn/12163-0.jpg",
+        "shop-media/svalka_kzn/12163-1.jpg",
+        "shop-media/svalka_kzn/12163-2.jpg"
+      ],
+      "source": "https://t.me/svalka_kzn/12163",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 12163,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
       "id": "12185",
-      "name": "Все мы немного сороки :)",
-      "line": "Каталог",
+      "name": "Винтажная бижутерия",
+      "line": "Украшения",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Все мы немного сороки :)\nТянем в свою норку всё, что блестит🐦‍⬛✨\n\nДля все любителей блестяшек- новая партия бижутерии! 💍\nВыглядят так, будто это сокровища из бабушкиного сундука, а стоят как стакан кофе ☕️ \n\nПрилетайте н",
-      "badge": "1 шт.",
+      "description": "Новая партия винтажной бижутерии в стиле «сокровищ из шкатулки». Доступна в магазине на ул. Тукая, 1.",
+      "badge": "Винтаж",
       "photos": [
         "shop-media/svalka_kzn/12185-0.jpg",
-        "shop-media/svalka_kzn/12185-1.jpg"
+        "shop-media/svalka_kzn/12185-1.jpg",
+        "shop-media/svalka_kzn/12185-2.jpg"
       ],
       "source": "https://t.me/svalka_kzn/12185",
       "sizes": [
@@ -57,160 +178,9 @@
       "since": 12185,
       "hidden": false,
       "preorder": false
-    },
-    {
-      "id": "12181",
-      "name": "Бывает же такое что сперва хочешь что-то, но не можешь к",
-      "line": "Сумки и аксессуары",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Бывает же такое что сперва хочешь что-то, но не можешь купить. А потом приходишь и цена улетела в космос! Но у нас бывает и наоборот!🔄\n\nЧем позже приходишь - тем ниже цена! Каждый час скидка на вещи ниже на 10%⚡️\n\nСчастл",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/svalka_kzn/12181-0.jpg",
-        "shop-media/svalka_kzn/12181-1.jpg"
-      ],
-      "source": "https://t.me/svalka_kzn/12181",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 12181,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "12163",
-      "name": "СЕГОДНЯ ПОЛУЧИЛИ МЕГА БОЛЬШУЮ ПОСТАВКУ С УКРАШЕНИЯМИ ️",
-      "line": "Сумки и аксессуары",
-      "color": "",
-      "sku": "",
-      "price": 200,
-      "old": 0,
-      "description": "СЕГОДНЯ ПОЛУЧИЛИ МЕГА БОЛЬШУЮ ПОСТАВКУ С УКРАШЕНИЯМИ 💔⚜️\nСерьги, цепочки и много многое\nОт 200₽ 🤫\n\n(данные позиции доступны на Бурхана Шахиди, 9а)\n\nБЕСПЛАТНАЯ БРОНЬ НА СУТКИ⤵️",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/svalka_kzn/12163-0.jpg",
-        "shop-media/svalka_kzn/12163-1.jpg"
-      ],
-      "source": "https://t.me/svalka_kzn/12163",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 12163,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "12158",
-      "name": "СЕГОДНЯ ОСОБЕННО ВЫГОДНО",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 1000,
-      "old": 0,
-      "description": "😏СЕГОДНЯ ОСОБЕННО ВЫГОДНО!\n\nТолько сегодня: 3 вещи за 1000 ₽!\n\nА если выбираете верхнюю одежду — забирайте 3 вещи по цене одной верхней одежды!💕\n\nСамое время собрать себе новый образ. Ждём вас!\n10-20 на ул. Тукая 1 и на",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/svalka_kzn/12158-0.jpg",
-        "shop-media/svalka_kzn/12158-1.jpg"
-      ],
-      "source": "https://t.me/svalka_kzn/12158",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 12158,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "12155",
-      "name": "Почему образ так сияет",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Почему образ так сияет?\nСекрет прост: удачные находки в «Свалке» и крутой фон ✨ \n\nНапоминаем про акцию «3 вещи за 1000», которая действует сегодня! Успейте собрать базовый гардероб выгодно😉\n \nРазбор фактурных луков:\n✨ «Б",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/svalka_kzn/12155-0.jpg",
-        "shop-media/svalka_kzn/12155-1.jpg"
-      ],
-      "source": "https://t.me/svalka_kzn/12155",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 12155,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "12154",
-      "name": "3 вещи по цене 1",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "3 вещи по цене 1\n\nОбычно на всех не угодишь: кому-то нужно джинсы, свитер и пальто; кому-то платья на праздники, а кому-то вообще просто дома почиллить и книжки почитать. А у нас уже все это есть:\n\n5 и 6 декабря в Svalka",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/svalka_kzn/12154-0.jpg"
-      ],
-      "source": "https://t.me/svalka_kzn/12154",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 12154,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "12149",
-      "name": "Выбираем книгу для чтения уютным зимним вечером",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Выбираем книгу для чтения уютным зимним вечером🫥🤩\n\nДоступны по адресу Бурхана Шахиди 9а\nБронь в комментариях👇\n\n❗️(Пожалуйста не переводите ваши деньги посторонним лицам, за бронь мы принимаем оплату строго с аккаунта наш",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/svalka_kzn/12149-0.jpg",
-        "shop-media/svalka_kzn/12149-1.jpg"
-      ],
-      "source": "https://t.me/svalka_kzn/12149",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 12149,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "12136",
-      "name": "ПОЛУЧИЛИ ПОСТАВКУ ЗИМНИХ АКСЕССУАРОВ! ️",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 300,
-      "old": 0,
-      "description": "ПОЛУЧИЛИ ПОСТАВКУ ЗИМНИХ АКСЕССУАРОВ! ❄️🧣\nЗабегайте примерять на Тукая, 1 и Шахиди 9а❤️\nЦены от 300₽\n\n(ДАННЫЕ ПОЗИЦИИ ДОСТУПНЫ НА ТУКАЯ, 1)\n\nБЕСПЛАТНАЯ БРОНЬ ВНИЗУ ⤵️😉",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/svalka_kzn/12136-0.jpg",
-        "shop-media/svalka_kzn/12136-1.jpg"
-      ],
-      "source": "https://t.me/svalka_kzn/12136",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 12136,
-      "hidden": false,
-      "preorder": false
     }
   ],
-  "logo": "shop-media/svalka_kzn/logo.jpg"
+  "logo": "shop-media/svalka_kzn/logo.jpg",
+  "accent": "#2D6A4F",
+  "radius": 12
 }

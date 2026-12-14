@@ -1,77 +1,56 @@
 {
   "slug": "bez_birok_vintage-8530a6",
-  "brand": "БЕЗ БИРОК ВИНТАЖ",
-  "subtitle": "TELEGRAM STORE",
-  "title": "БЕЗ БИРОК ВИНТАЖ — витрина",
-  "demoBanner": "Демо-витрина для БЕЗ БИРОК ВИНТАЖ · не официальный магазин",
+  "brand": "Без Бирок Винтаж",
+  "subtitle": "СЕЛЕКТИВНЫЙ ВИНТАЖ · ШОУРУМ",
+  "title": "Без Бирок Винтаж — витрина",
+  "demoBanner": "Демо-витрина для Без Бирок Винтаж · не официальный магазин",
   "lines": [
-    "Платья и костюмы",
-    "Каталог",
-    "Сумки и аксессуары",
-    "Верхняя одежда"
+    "Coach",
+    "Dooney & Bourke"
   ],
-  "theme": "thrift-zine",
+  "theme": "vintage-archive",
   "sizeSystem": "unique",
   "manager": "manager_bez_birok",
   "vk": "https://vk.com/club215957974",
-  "promo": "БЕЗ БИРОК ВИНТАЖ · Заказ через Telegram",
+  "promo": "Яндекс Сплит и рассрочка Т-Банк",
   "layout": {
     "gridStyle": "2col",
     "headerStyle": "left",
-    "heroStyle": "banner",
-    "cardAspect": "portrait",
-    "cover": "shop-media/bez_birok_vintage/17743-0.jpg",
+    "heroStyle": "editorial",
+    "cardAspect": "4:5",
+    "cover": "shop-media/bez_birok_vintage/17729-0.jpg",
     "city": ""
   },
   "info": {
-    "title": "БЕЗ БИРОК ВИНТАЖ",
-    "about": "Винтажный магазин \n• чат @manager_bez_birok\n• ШОУРУМ: Виленский переулок,7, вход с улицы, ежедневно 14-21\n• каталог \n• BK \n\nИП МЕЛЬНИКОВА АЛЁНА ДМИТРИЕВНА \nИНН\n164812006950\nОГРНИП\n324169000089762",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Без Бирок Винтаж",
+    "about": "Винтажный магазин и шоурум с отборными сумками прошлых десятилетий. Примерка в шоуруме и доставка по России.",
+    "delivery": "Доставка СДЭК по всей России, а также примерка и покупка в шоуруме.",
+    "showroom": "Ежедневно 14:00–21:00",
+    "address": "Виленский переулок, 7 (вход с улицы)",
+    "terms": "Доступна покупка в Яндекс Сплит и рассрочка от Т-Банка. Связь с менеджером: @manager_bez_birok.",
+    "trust": "ИП Мельникова Алёна Дмитриевна · ИНН 164812006950",
     "telegram": "https://t.me/bez_birok_vintage",
     "channelLabel": "@bez_birok_vintage",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "СДЭК по РФ",
+      "Примерка в шоуруме"
+    ]
   },
   "products": [
     {
-      "id": "17743",
-      "name": "New Year 2027 ⭐️",
-      "line": "Платья и костюмы",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "New Year 2027 ⭐️\n\nподготовили для вас новогодние образы - пайетки, бисерные сумочки, бусы, струящиеся платья и натуральные меха \nвсё, чтобы почувствовать себя настоящей принцессой \n\ncoming soon…⭐️",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/bez_birok_vintage/17743-0.jpg",
-        "shop-media/bez_birok_vintage/17743-1.jpg"
-      ],
-      "source": "https://t.me/bez_birok_vintage/17743",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 17743,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "17729",
-      "name": "Coach",
-      "line": "Каталог",
-      "color": "",
+      "name": "Винтажная сумка Coach 2005",
+      "line": "Coach",
+      "color": "Шоколадный",
       "sku": "",
       "price": 18500,
       "old": 0,
-      "description": "Coach\nмодель 2005 года \nвыполнена из натуральной кожи шоколадного цвета \nотличное состояние \nцена 18.500",
-      "badge": "1 шт.",
+      "description": "Винтажная модель 2005 года из натуральной кожи глубокого шоколадного оттенка. Отличное состояние.",
+      "badge": "Винтаж",
       "photos": [
         "shop-media/bez_birok_vintage/17729-0.jpg",
-        "shop-media/bez_birok_vintage/17729-1.jpg"
+        "shop-media/bez_birok_vintage/17729-1.jpg",
+        "shop-media/bez_birok_vintage/17729-2.jpg"
       ],
       "source": "https://t.me/bez_birok_vintage/17729",
       "sizes": [
@@ -82,62 +61,19 @@
       "preorder": false
     },
     {
-      "id": "17720",
-      "name": "Coach",
-      "line": "Сумки и аксессуары",
-      "color": "",
-      "sku": "",
-      "price": 17500,
-      "old": 0,
-      "description": "Coach \nмодель 2013 года\nвыполнена из канваса и натуральной кожи \nпрактичная сумка с множеством отделений \nдлинный ремешок и брелок бренда в комплекте\nхорошее состояние, присутствуют следы носки на уголках \nцена 17.500",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/bez_birok_vintage/17720-0.jpg",
-        "shop-media/bez_birok_vintage/17720-1.jpg"
-      ],
-      "source": "https://t.me/bez_birok_vintage/17720",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 17720,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "17713",
-      "name": "Снижение цен на шубы из натурального меха ⭐️",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Снижение цен на шубы из натурального меха ⭐️\n\nдобавили в раздел SALE\n\n• доставка сдэком по РФ \n• примерка и покупка в шоуруме \n• покупка в Яндекс Сплит или рассрочку от т-банка",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/bez_birok_vintage/17713-0.jpg",
-        "shop-media/bez_birok_vintage/17713-1.jpg"
-      ],
-      "source": "https://t.me/bez_birok_vintage/17713",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 17713,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "17704",
-      "name": "Coach",
-      "line": "Каталог",
+      "name": "Лаковая сумка Coach 2011",
+      "line": "Coach",
       "color": "",
       "sku": "",
       "price": 17500,
       "old": 0,
-      "description": "Coach\nмодель 2011 года \nвыполнена из лаковой натуральной кожи \nэффектная позиция ⭐️\nв комплекте длинный ремешок и брелок бренда \nотличное состояние \nцена 17.500",
+      "description": "Модель 2011 года из лаковой натуральной кожи в отличном состоянии. В комплекте длинный ремешок и фирменный брелок бренда.",
       "badge": "1 шт.",
       "photos": [
         "shop-media/bez_birok_vintage/17704-0.jpg",
-        "shop-media/bez_birok_vintage/17704-1.jpg"
+        "shop-media/bez_birok_vintage/17704-1.jpg",
+        "shop-media/bez_birok_vintage/17704-2.jpg"
       ],
       "source": "https://t.me/bez_birok_vintage/17704",
       "sizes": [
@@ -148,27 +84,53 @@
       "preorder": false
     },
     {
-      "id": "17695",
-      "name": "Шарфики от Vivienne Westwood",
-      "line": "Сумки и аксессуары",
+      "id": "17720",
+      "name": "Сумка Coach 2013 Canvas & Leather",
+      "line": "Coach",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 17500,
       "old": 0,
-      "description": "Шарфики от Vivienne Westwood \nвдохновляемся пинтерест 💋\n\nу нас в наличии сейчас 3 шарфа от VW\n\n• доставка сдэком по РФ \n• примерка и покупка в шоуруме \n• покупка в Яндекс Сплит или рассрочку от т-банка",
+      "description": "Практичная модель 2013 года из канваса и натуральной кожи со множеством отделений, длинным ремешком и брелоком. Хорошее состояние, есть лёгкие следы носки на уголках.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/bez_birok_vintage/17695-0.jpg",
-        "shop-media/bez_birok_vintage/17695-1.jpg"
+        "shop-media/bez_birok_vintage/17720-0.jpg",
+        "shop-media/bez_birok_vintage/17720-1.jpg",
+        "shop-media/bez_birok_vintage/17720-2.jpg"
       ],
-      "source": "https://t.me/bez_birok_vintage/17695",
+      "source": "https://t.me/bez_birok_vintage/17720",
       "sizes": [
         "1 шт."
       ],
-      "since": 17695,
+      "since": 17720,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "17681",
+      "name": "Сумка Dooney & Bourke Large",
+      "line": "Dooney & Bourke",
+      "color": "Редкий оттенок",
+      "sku": "",
+      "price": 17500,
+      "old": 0,
+      "description": "Вместительная сумка размера Large из натуральной кожи с массивной кожаной ручкой, отлично держит форму. В комплекте фирменный брелок с уточкой, отличное состояние.",
+      "badge": "Винтаж",
+      "photos": [
+        "shop-media/bez_birok_vintage/17681-0.jpg",
+        "shop-media/bez_birok_vintage/17681-1.jpg",
+        "shop-media/bez_birok_vintage/17681-2.jpg"
+      ],
+      "source": "https://t.me/bez_birok_vintage/17681",
+      "sizes": [
+        "Large"
+      ],
+      "since": 17681,
       "hidden": false,
       "preorder": false
     }
   ],
-  "logo": "shop-media/bez_birok_vintage/logo.jpg"
+  "logo": "shop-media/bez_birok_vintage/logo.jpg",
+  "accent": "#6B3F2A",
+  "radius": 4
 }

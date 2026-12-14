@@ -1,73 +1,100 @@
 {
   "slug": "morris_shop2011-f90d11",
-  "brand": "MORRIS SHOP",
-  "subtitle": "ЕКАТЕРИНБУРГ",
-  "title": "MORRIS SHOP — витрина",
-  "demoBanner": "Демо-витрина для MORRIS SHOP · не официальный магазин",
+  "brand": "Morris Shop",
+  "subtitle": "МУЖСКОЙ БУТИК · ЕКАТЕРИНБУРГ",
+  "title": "Morris Shop — витрина",
+  "demoBanner": "Демо-витрина для Morris Shop · не официальный магазин",
   "lines": [
-    "Джинсы и брюки",
+    "Трикотаж",
     "Верхняя одежда",
-    "Худи и трикотаж",
-    "Каталог"
+    "Брюки и джинсы",
+    "Аксессуары",
+    "Рубашки"
   ],
   "theme": "classic-tailor",
   "sizeSystem": "clothing",
   "manager": "morris_shop",
   "vk": "https://vk.com/morrisshop",
-  "promo": "MORRIS SHOP · ЕКАТЕРИНБУРГ · Доставка по РФ",
+  "promo": "Более 15 лет в Екатеринбурге · Весь товар в наличии",
   "layout": {
     "gridStyle": "2col",
     "headerStyle": "centered",
     "heroStyle": "editorial",
     "cardAspect": "4:5",
-    "cover": "shop-media/morris_shop2011/5978-0.jpg",
-    "city": "ЕКАТЕРИНБУРГ"
+    "cover": "shop-media/morris_shop2011/5955-0.jpg",
+    "city": "Екатеринбург"
   },
   "info": {
-    "title": "MORRIS SHOP",
-    "about": "MORRIS-SHOP —  твоя стильная одежда. ТК СИТИ-ЦЕНТР, 3 этаж, бутик 310 (эскалаторная зона).\n✅\nНам доверяют уже более 15 лет.\n✅\nВесь товар в наличии.\n✅\nОтправка по РФ почтой, СДЭК.\nПо всем вопросам:\n👉\n@Morris_shop\n👉",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Morris Shop",
+    "about": "Мужской бутик в Екатеринбурге, работающий более 15 лет. Классическая и повседневная одежда, трикотаж и аксессуары в наличии.",
+    "delivery": "Примерка и покупка в бутике в Екатеринбурге, а также отправка по всей России Почтой РФ и СДЭК.",
+    "showroom": "ТК «Сити-Центр», 3 этаж, бутик 310 (эскалаторная зона).",
+    "address": "Екатеринбург, ТК «Сити-Центр», 3 этаж, бутик 310 (эскалаторная зона)",
+    "terms": "Весь ассортимент в наличии. Актуальные размеры и стоимость уточняйте у менеджера @Morris_shop.",
+    "trust": "Более 15 лет на рынке · весь товар в наличии",
     "telegram": "https://t.me/morris_shop2011",
     "channelLabel": "@morris_shop2011",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Бутик ТК «Сити-Центр»",
+      "СДЭК по РФ",
+      "Почта России"
+    ]
   },
   "products": [
     {
-      "id": "5978",
-      "name": "‼ Ограниченное количество ️‼️",
-      "line": "Джинсы и брюки",
-      "color": "",
+      "id": "5955",
+      "name": "Кардиган Loro Piana",
+      "line": "Трикотаж",
+      "color": "Коричневый",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "‼ Ограниченное количество ️‼️\n‼Джинсы 56/58 размера по скидке — 35ООр️‼️\n\n📱 Написать менеджеру TG",
-      "badge": "В наличии",
+      "description": "Трикотажный кардиган из нового поступления. В наличии остался коричневый оттенок (серый графит и чёрный проданы).",
+      "badge": "Новинка",
       "photos": [
-        "shop-media/morris_shop2011/5978-0.jpg"
+        "shop-media/morris_shop2011/5955-0.jpg",
+        "shop-media/morris_shop2011/5955-1.jpg",
+        "shop-media/morris_shop2011/5955-2.jpg"
       ],
-      "source": "https://t.me/morris_shop2011/5978",
+      "source": "https://t.me/morris_shop2011/5955",
       "sizes": [
         "One Size"
       ],
-      "since": 5978,
+      "since": 5955,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5949",
+      "name": "Джемпер Billionaire",
+      "line": "Трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 2000,
+      "old": 0,
+      "description": "Мужской джемпер Billionaire по специальной цене. В наличии в бутике в Екатеринбурге и под отправку по РФ.",
+      "badge": "Скидка",
+      "photos": [
+        "shop-media/morris_shop2011/5949-0.jpg"
+      ],
+      "source": "https://t.me/morris_shop2011/5949",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5949,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "5977",
-      "name": "Бомбовые куртки ARMANI EXCHANGE снова в наличии",
+      "name": "Куртка Armani Exchange",
       "line": "Верхняя одежда",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Бомбовые куртки ARMANI EXCHANGE снова в наличии!\n\n📱 Написать менеджеру TG",
-      "badge": "В наличии",
+      "description": "Демисезонная мужская куртка Armani Exchange — модель снова поступила в наличие. Размеры уточняйте у менеджера.",
+      "badge": "Новинка",
       "photos": [
         "shop-media/morris_shop2011/5977-0.jpg"
       ],
@@ -80,131 +107,112 @@
       "preorder": false
     },
     {
-      "id": "5976",
-      "name": "Новое поступление свитшотов",
-      "line": "Худи и трикотаж",
-      "color": "",
+      "id": "5958",
+      "name": "Брюки-«итальянки» Hugo Boss",
+      "line": "Брюки и джинсы",
+      "color": "Тёмно-синий",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Новое поступление свитшотов!\n\n📱 Написать менеджеру TG",
-      "badge": "В наличии",
+      "description": "Популярные мужские брюки-«итальянки» в тёмно-синей расцветке с аккуратной посадкой по фигуре. В наличии в бутике.",
+      "badge": "Новинка",
       "photos": [
-        "shop-media/morris_shop2011/5976-0.jpg"
+        "shop-media/morris_shop2011/5958-0.jpg"
       ],
-      "source": "https://t.me/morris_shop2011/5976",
+      "source": "https://t.me/morris_shop2011/5958",
       "sizes": [
         "One Size"
       ],
-      "since": 5976,
+      "since": 5958,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "5975",
-      "name": "Новое поступление свитшотов",
-      "line": "Худи и трикотаж",
+      "id": "5970",
+      "name": "Кожаный рюкзак Emporio Armani",
+      "line": "Аксессуары",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Новое поступление свитшотов!\n\n📱 Написать менеджеру TG",
-      "badge": "В наличии",
+      "description": "Мужской рюкзак из натуральной кожи из свежего поступления. В наличии в бутике ТК «Сити-Центр».",
+      "badge": "Новинка",
       "photos": [
-        "shop-media/morris_shop2011/5975-0.jpg"
+        "shop-media/morris_shop2011/5970-0.jpg"
       ],
-      "source": "https://t.me/morris_shop2011/5975",
+      "source": "https://t.me/morris_shop2011/5970",
       "sizes": [
         "One Size"
       ],
-      "since": 5975,
+      "since": 5970,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "5974",
-      "name": "Новое поступление свитшотов",
-      "line": "Худи и трикотаж",
+      "id": "5943",
+      "name": "Стрейч-рубашка Massimo Dutti",
+      "line": "Рубашки",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Новое поступление свитшотов!\n\n📱 Написать менеджеру TG",
-      "badge": "В наличии",
+      "description": "Классическая мужская стрейч-рубашка Massimo Dutti из нового поступления. Комфортная посадка, в наличии.",
+      "badge": "Новинка",
       "photos": [
-        "shop-media/morris_shop2011/5974-0.jpg"
+        "shop-media/morris_shop2011/5943-0.jpg"
       ],
-      "source": "https://t.me/morris_shop2011/5974",
+      "source": "https://t.me/morris_shop2011/5943",
       "sizes": [
         "One Size"
       ],
-      "since": 5974,
+      "since": 5943,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "5973",
-      "name": "Новое поступление свитшотов DIESEL",
-      "line": "Худи и трикотаж",
+      "id": "5962",
+      "name": "Трикотажное поло Loro Piana",
+      "line": "Трикотаж",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Новое поступление свитшотов DIESEL!\n\n📱 Написать менеджеру TG",
-      "badge": "В наличии",
+      "description": "Трикотажное мужское поло Loro Piana из свежего поступления. Наличие размеров уточняйте у менеджера.",
+      "badge": "Новинка",
       "photos": [
-        "shop-media/morris_shop2011/5973-0.jpg"
+        "shop-media/morris_shop2011/5962-0.jpg"
       ],
-      "source": "https://t.me/morris_shop2011/5973",
+      "source": "https://t.me/morris_shop2011/5962",
       "sizes": [
         "One Size"
       ],
-      "since": 5973,
+      "since": 5962,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "5972",
-      "name": "Новое поступление свитшотов DIESEL",
-      "line": "Худи и трикотаж",
+      "id": "5978",
+      "name": "Джинсы больших размеров 56/58",
+      "line": "Брюки и джинсы",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 3500,
       "old": 0,
-      "description": "Новое поступление свитшотов DIESEL!\n\n📱 Написать менеджеру TG",
-      "badge": "В наличии",
+      "description": "Ограниченное количество — мужские джинсы размера 56/58 со скидкой. В наличии в Екатеринбурге и с отправкой по РФ.",
+      "badge": "Скидка",
       "photos": [
-        "shop-media/morris_shop2011/5972-0.jpg"
+        "shop-media/morris_shop2011/5978-0.jpg"
       ],
-      "source": "https://t.me/morris_shop2011/5972",
+      "source": "https://t.me/morris_shop2011/5978",
       "sizes": [
         "One Size"
       ],
-      "since": 5972,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "5971",
-      "name": "Новое поступление сумок-слинг HUGO BOSS",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Новое поступление сумок-слинг HUGO BOSS!\n\n📱 Написать менеджеру TG",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/morris_shop2011/5971-0.jpg"
-      ],
-      "source": "https://t.me/morris_shop2011/5971",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 5971,
+      "since": 5978,
       "hidden": false,
       "preorder": false
     }
   ],
-  "logo": "shop-media/morris_shop2011/logo.jpg"
+  "logo": "shop-media/morris_shop2011/logo.jpg",
+  "accent": "#1E354D",
+  "radius": 6
 }

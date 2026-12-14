@@ -1,51 +1,53 @@
 {
   "slug": "dmvintage-f49836",
-  "brand": "Dm Vintage",
-  "subtitle": "МОСКВА",
-  "title": "Dm Vintage — витрина",
-  "demoBanner": "Демо-витрина для Dm Vintage · не официальный магазин",
+  "brand": "DM Vintage",
+  "subtitle": "СЕКОНД И ВИНТАЖ · МОСКВА",
+  "title": "DM Vintage — витрина",
+  "demoBanner": "Демо-витрина для DM Vintage · не официальный магазин",
   "lines": [
-    "Верхняя одежда",
-    "Кроссовки и обувь",
-    "Платья и костюмы",
-    "Худи и трикотаж"
+    "Куртки и пуховики",
+    "Олимпийки и ветровки",
+    "Трикотаж",
+    "Брюки"
   ],
-  "theme": "noir-luxury",
+  "theme": "thrift-zine",
   "sizeSystem": "unique",
   "manager": "dm_vintage",
   "vk": "",
-  "promo": "Dm Vintage · Москва · Заказ через Telegram",
+  "promo": "Шоурум на Ольховской · Ежедневно 12:00–21:00",
   "layout": {
-    "gridStyle": "featured",
-    "headerStyle": "centered",
-    "heroStyle": "editorial",
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
     "cardAspect": "portrait",
     "cover": "shop-media/dmvintage/18446-0.jpg",
     "city": "Москва"
   },
   "info": {
-    "title": "Dm Vintage",
-    "about": "Секонд DM VINTAGE 💚\n\nШоурум ➡️ Москва, Ольховская 14с3, 12:00-21:00\n\n+7 (929) 683-47-35\n\nИнст ➡️",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "DM Vintage",
+    "about": "Секонд-хенд и селективный винтаж в Москве. Все позиции представлены в единственном экземпляре в шоуруме на Ольховской.",
+    "delivery": "Примерка и самовывоз в шоуруме в Москве. По вопросам наличия и доставки звоните +7 (929) 683-47-35.",
+    "showroom": "Ежедневно 12:00–21:00",
+    "address": "Москва, Ольховская 14с3",
+    "terms": "Каждая вещь в одном экземпляре; точные размеры и замеры уточняйте по телефону +7 (929) 683-47-35.",
+    "trust": "Шоурум в Москве на Ольховской 14с3",
     "telegram": "https://t.me/dmvintage",
     "channelLabel": "@dmvintage",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Самовывоз и примерка в шоуруме",
+      "Уточнение доставки по телефону"
+    ]
   },
   "products": [
     {
       "id": "18446",
-      "name": "Куртка Diesel ️ШОК НАХОДКА",
-      "line": "Верхняя одежда",
+      "name": "Куртка Diesel",
+      "line": "Куртки и пуховики",
       "color": "",
       "sku": "",
       "price": 3800,
       "old": 0,
-      "description": "Куртка Diesel ❗️ШОК НАХОДКА \n⭐️3800 ₽",
+      "description": "Винтажная куртка Diesel в единственном экземпляре из селекции DM Vintage.",
       "badge": "1 шт.",
       "photos": [
         "shop-media/dmvintage/18446-0.jpg",
@@ -61,13 +63,13 @@
     },
     {
       "id": "18444",
-      "name": "Пуховик TNF ️ШОК НАХОДКА",
-      "line": "Верхняя одежда",
+      "name": "Пуховик The North Face",
+      "line": "Куртки и пуховики",
       "color": "",
       "sku": "",
       "price": 5500,
       "old": 0,
-      "description": "Пуховик TNF ❗️ШОК НАХОДКА \n⭐️5500 ₽",
+      "description": "Пуховик The North Face в единственном экземпляре. Доступен для примерки в шоуруме на Ольховской.",
       "badge": "1 шт.",
       "photos": [
         "shop-media/dmvintage/18444-0.jpg",
@@ -82,15 +84,59 @@
       "preorder": false
     },
     {
+      "id": "18425",
+      "name": "Винтажная кожаная куртка",
+      "line": "Куртки и пуховики",
+      "color": "",
+      "sku": "",
+      "price": 5500,
+      "old": 0,
+      "description": "Винтажная кожаная куртка в одном экземпляре. Размер и замеры уточняйте в шоуруме.",
+      "badge": "Винтаж",
+      "photos": [
+        "shop-media/dmvintage/18425-0.jpg",
+        "shop-media/dmvintage/18425-1.jpg"
+      ],
+      "source": "https://t.me/dmvintage/18425",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 18425,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "18411",
+      "name": "Куртка Timberland",
+      "line": "Куртки и пуховики",
+      "color": "",
+      "sku": "",
+      "price": 3800,
+      "old": 0,
+      "description": "Куртка Timberland в единственном экземпляре из архивной подборки DM Vintage.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/dmvintage/18411-0.jpg",
+        "shop-media/dmvintage/18411-1.jpg"
+      ],
+      "source": "https://t.me/dmvintage/18411",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 18411,
+      "hidden": false,
+      "preorder": false
+    },
+    {
       "id": "18440",
       "name": "Олимпийка Adidas",
-      "line": "Кроссовки и обувь",
+      "line": "Олимпийки и ветровки",
       "color": "",
       "sku": "",
       "price": 1800,
       "old": 0,
-      "description": "Олимпийка Adidas  \n⭐️ 1800 ₽",
-      "badge": "1 шт.",
+      "description": "Винтажная олимпийка Adidas в единственном экземпляре.",
+      "badge": "Винтаж",
       "photos": [
         "shop-media/dmvintage/18440-0.jpg",
         "shop-media/dmvintage/18440-1.jpg"
@@ -104,102 +150,36 @@
       "preorder": false
     },
     {
-      "id": "18438",
-      "name": "Ветровка Bugatti",
-      "line": "Верхняя одежда",
+      "id": "18423",
+      "name": "Ветровка Sergio Tacchini",
+      "line": "Олимпийки и ветровки",
       "color": "",
       "sku": "",
-      "price": 2800,
+      "price": 2500,
       "old": 0,
-      "description": "Ветровка Bugatti \n⭐️ 2800 ₽",
-      "badge": "1 шт.",
+      "description": "Винтажная ветровка Sergio Tacchini в одном экземпляре.",
+      "badge": "Винтаж",
       "photos": [
-        "shop-media/dmvintage/18438-0.jpg",
-        "shop-media/dmvintage/18438-1.jpg"
+        "shop-media/dmvintage/18423-0.jpg",
+        "shop-media/dmvintage/18423-1.jpg"
       ],
-      "source": "https://t.me/dmvintage/18438",
+      "source": "https://t.me/dmvintage/18423",
       "sizes": [
         "1 шт."
       ],
-      "since": 18438,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "18436",
-      "name": "Жилетка Gant",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 1500,
-      "old": 0,
-      "description": "Жилетка Gant \n⭐️  1500 ₽",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/dmvintage/18436-0.jpg",
-        "shop-media/dmvintage/18436-1.jpg"
-      ],
-      "source": "https://t.me/dmvintage/18436",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 18436,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "18434",
-      "name": "Рубашка Tommy Hilfiger",
-      "line": "Платья и костюмы",
-      "color": "",
-      "sku": "",
-      "price": 1500,
-      "old": 0,
-      "description": "Рубашка Tommy Hilfiger \n⭐️ 1500 ₽",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/dmvintage/18434-0.jpg",
-        "shop-media/dmvintage/18434-1.jpg"
-      ],
-      "source": "https://t.me/dmvintage/18434",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 18434,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "18431",
-      "name": "Жилетка Y2K",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 1700,
-      "old": 0,
-      "description": "Жилетка Y2K \n⭐️ 1700 ₽",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/dmvintage/18431-0.jpg",
-        "shop-media/dmvintage/18431-1.jpg"
-      ],
-      "source": "https://t.me/dmvintage/18431",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 18431,
+      "since": 18423,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "18429",
       "name": "Джемпер Hugo Boss",
-      "line": "Худи и трикотаж",
+      "line": "Трикотаж",
       "color": "",
       "sku": "",
       "price": 2300,
       "old": 0,
-      "description": "Джемпер Hugo Boss\n⭐️ 2300 ₽",
+      "description": "Джемпер Hugo Boss в единственном экземпляре. Доступен в шоуруме на Ольховской.",
       "badge": "1 шт.",
       "photos": [
         "shop-media/dmvintage/18429-0.jpg",
@@ -212,7 +192,31 @@
       "since": 18429,
       "hidden": false,
       "preorder": false
+    },
+    {
+      "id": "18419",
+      "name": "Брюки Lacoste",
+      "line": "Брюки",
+      "color": "",
+      "sku": "",
+      "price": 2000,
+      "old": 0,
+      "description": "Брюки Lacoste в единственном экземпляре из подборки DM Vintage.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/dmvintage/18419-0.jpg",
+        "shop-media/dmvintage/18419-1.jpg"
+      ],
+      "source": "https://t.me/dmvintage/18419",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 18419,
+      "hidden": false,
+      "preorder": false
     }
   ],
-  "logo": "shop-media/dmvintage/logo.jpg"
+  "logo": "shop-media/dmvintage/logo.jpg",
+  "accent": "#1E7A46",
+  "radius": 2
 }

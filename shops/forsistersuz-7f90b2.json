@@ -1,18 +1,20 @@
 {
   "slug": "forsistersuz-7f90b2",
-  "brand": "4SISTERS.UZ",
-  "subtitle": "ТАШКЕНТ",
-  "title": "4SISTERS.UZ — витрина",
-  "demoBanner": "Демо-витрина для 4SISTERS.UZ · не официальный магазин",
+  "brand": "4Sisters",
+  "subtitle": "ЖЕНСКИЙ ШОУРУМ · ТАШКЕНТ",
+  "title": "4Sisters — витрина",
+  "demoBanner": "Демо-витрина для 4Sisters · не официальный магазин",
   "lines": [
-    "Платья и костюмы",
-    "Сумки и аксессуары"
+    "Платья",
+    "Верхняя одежда",
+    "Трикотаж",
+    "Юбки"
   ],
-  "theme": "editorial-boutique",
+  "theme": "soft-showroom",
   "sizeSystem": "clothing",
   "manager": "forsistersadmin",
   "vk": "",
-  "promo": "4SISTERS.UZ · Ташкент · Заказ через Telegram",
+  "promo": "",
   "layout": {
     "gridStyle": "2col",
     "headerStyle": "centered",
@@ -22,29 +24,32 @@
     "city": "Ташкент"
   },
   "info": {
-    "title": "4SISTERS.UZ",
-    "about": "💞\n4SISTERS — сеть женской одежды, обуви и сумок\n👗\n🥿\n👜\n📍\nг. Ташкент\n📞\n+998 99 365 75 00\n👩‍💻\nАдмин:\n@forsistersadmin\n🏬\nНаши филиалы:\n1️⃣\nТРЦ Atlas, Чиланзар, 3-этаж\n2️⃣\nMagic City, 23-магазин",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "4Sisters",
+    "about": "Сеть магазинов женской одежды, обуви и сумок в Ташкенте. Платья, трикотаж, юбки и верхняя одежда в наличии в двух филиалах.",
+    "delivery": "Доставка по всему Узбекистану и самовывоз из филиалов в Ташкенте.",
+    "showroom": "",
+    "address": "Ташкент: ТРЦ Atlas (Чиланзар, 3-й этаж) и Magic City (магазин №23)",
+    "terms": "Для заказа и уточнения наличия пишите @forsistersadmin или звоните +998 99 365 75 00",
+    "trust": "Два офлайн-филиала в Ташкенте и доставка по Узбекистану",
     "telegram": "https://t.me/forsistersuz",
     "channelLabel": "@forsistersuz",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "ТРЦ Atlas, Чиланзар",
+      "Magic City, магазин №23",
+      "Доставка по Узбекистану"
+    ]
   },
   "products": [
     {
       "id": "40870",
       "name": "Платье «Аристократка»",
-      "line": "Платья и костюмы",
+      "line": "Платья",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "✨Платье «Аристократка»\n🧵 Ткань: хлопок+эластан\n📏 Длина: 130см\n📐 Размеры: M,L,XL,2XL\n📌Пр-во: Китай\n💵 Цена: 995.000 сум\n\n✅ Есть в наличии:\n• Atlas, Чиланзар, 3-этаж\n\n✍️ Связь: @forsistersadmin\n📦 Доставка по всему Узбекиста",
-      "badge": "В наличии",
+      "description": "Платье длиной 130 см из хлопка с добавлением эластана. В наличии в филиале ТРЦ Atlas; цена 995 000 сум.",
+      "badge": "",
       "photos": [
         "shop-media/forsistersuz/40870-0.jpg"
       ],
@@ -52,68 +57,47 @@
       "sizes": [
         "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "since": 40870,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "40869",
-      "name": "Платье «Аристократка»",
-      "line": "Платья и костюмы",
+      "id": "40834",
+      "name": "Платье с драпировкой на талии",
+      "line": "Платья",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "✨Платье «Аристократка»\n🧵 Ткань: хлопок+эластан\n📏 Длина: 130см\n📐 Размеры: M,L,XL,2XL\n📌Пр-во: Китай\n💵 Цена: 995.000 сум\n\n✅ Есть в наличии:\n• Atlas, Чиланзар, 3-этаж\n\n✍️ Связь: @forsistersadmin\n📦 Доставка по всему Узбекиста",
-      "badge": "В наличии",
+      "description": "Платье длиной 145 см из хлопка с эластаном, дополненное V-образным вырезом, драпировкой и плетёной отделкой на талии. Цена 995 000 сум.",
+      "badge": "",
       "photos": [
-        "shop-media/forsistersuz/40869-0.jpg"
+        "shop-media/forsistersuz/40834-0.jpg"
       ],
-      "source": "https://t.me/forsistersuz/40869",
+      "source": "https://t.me/forsistersuz/40834",
       "sizes": [
         "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
-      "since": 40869,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "40867",
-      "name": "Платье «Хюррем Султан»",
-      "line": "Платья и костюмы",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "✨Платье «Хюррем Султан»\n🧵 Ткань: хлопок+эластан\n📏 Длина: 133-135см\n📐 Размеры: M,L,XL,2XL\n📌Пр-во: Китай\n💵 Цена: 995.000 сум\n\n✅ Есть в наличии:\n• Atlas, Чиланзар, 3-этаж\n\n✍️ Связь: @forsistersadmin\n📦 Доставка по всему Узбе",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/forsistersuz/40867-0.jpg"
-      ],
-      "source": "https://t.me/forsistersuz/40867",
-      "sizes": [
-        "M",
-        "L",
-        "XL"
-      ],
-      "since": 40867,
+      "since": 40834,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "40865",
-      "name": "Платье с мелкими стразами по всей поверхности и декорати",
-      "line": "Платья и костюмы",
+      "name": "Платье со стразами и пуговицами",
+      "line": "Платья",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "✨ Платье с мелкими стразами по всей поверхности и декоративными пуговицами\n🧵 Ткань: хлопок+эластан\n📏 Длина: 140см\n📐 Размеры: M,L,XL,2XL\n📌Пр-во: Китай\n💵 Цена: 855.000 сум\n\n✅ Есть в наличии:\n• Atlas, Чиланзар, 3-этаж\n\n✍️ С",
-      "badge": "В наличии",
+      "description": "Платье длиной 140 см из хлопка с эластаном, украшенное мелкими стразами и декоративными пуговицами. Цена 855 000 сум.",
+      "badge": "",
       "photos": [
         "shop-media/forsistersuz/40865-0.jpg"
       ],
@@ -121,43 +105,117 @@
       "sizes": [
         "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
       ],
       "since": 40865,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "40863",
-      "name": "Агар тополмай юрган бўсейиз, Атласда примерочныйда унути",
-      "line": "Сумки и аксессуары",
+      "id": "40846",
+      "name": "Пуховое полупальто с поясом",
+      "line": "Верхняя одежда",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Агар тополмай юрган бўсейиз, Атласда примерочныйда унутиб қолдирибсиз. Кассага олиб қўйдик\n\nДевочки, кто-то из вас забыл бижу в примерочной в Атласе. Мы убрали  ее на кассу.",
-      "badge": "В наличии",
+      "description": "Полупальто длиной 59 см с наполнителем из гусиного пуха, округлым вырезом, рукавами-фонариками и поясом. Цена 995 000 сум.",
+      "badge": "",
       "photos": [
-        "shop-media/forsistersuz/40863-0.jpg"
+        "shop-media/forsistersuz/40846-0.jpg"
       ],
-      "source": "https://t.me/forsistersuz/40863",
+      "source": "https://t.me/forsistersuz/40846",
       "sizes": [
-        "One Size"
+        "M",
+        "L",
+        "XL"
       ],
-      "since": 40863,
+      "since": 40846,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "40842",
+      "name": "Пальто свободного кроя",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Пальто свободного кроя длиной 76 см с округлым вырезом и объёмными рукавами-фонариками. Цена 1 250 000 сум.",
+      "badge": "",
+      "photos": [
+        "shop-media/forsistersuz/40842-0.jpg"
+      ],
+      "source": "https://t.me/forsistersuz/40842",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "since": 40842,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "40853",
+      "name": "Кардиган фактурной вязки со стойкой",
+      "line": "Трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Кардиган плотной фактурной вязки длиной 60 см на пуговицах, состав: хлопок и вискоза. Цена 450 000 сум.",
+      "badge": "",
+      "photos": [
+        "shop-media/forsistersuz/40853-0.jpg"
+      ],
+      "source": "https://t.me/forsistersuz/40853",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "since": 40853,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "40851",
+      "name": "Кофта с принтом аргайл",
+      "line": "Трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Трикотажная кофта длиной 55 см с принтом аргайл; в составе 36% персидской и 9% мериносовой шерсти. Цена 395 000 сум.",
+      "badge": "",
+      "photos": [
+        "shop-media/forsistersuz/40851-0.jpg"
+      ],
+      "source": "https://t.me/forsistersuz/40851",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "since": 40851,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "40862",
-      "name": "️ Юбка-плиссе из экокожи",
-      "line": "Платья и костюмы",
+      "name": "Юбка-плиссе из экокожи",
+      "line": "Юбки",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "⚡️ Юбка-плиссе из экокожи\n📏 Размер: СТАНДАРТ\n📐 Длина: 80см\n🇨🇳 Пр-во: Китай\n💵 Цена: 550.000 сум\n✅ Есть в наличии:\n\n• Atlas, Чиланзар, 3-этаж\n• Magic City, 23-магазин\n\n⸻\n✍️ @forsistersadmin\n🚚 Доставка по всему Узбекистану",
-      "badge": "В наличии",
+      "description": "Плиссированная юбка миди длиной 80 см из экокожи в едином размере. В наличии в обоих филиалах; цена 550 000 сум.",
+      "badge": "",
       "photos": [
         "shop-media/forsistersuz/40862-0.jpg"
       ],
@@ -168,49 +226,9 @@
       "since": 40862,
       "hidden": false,
       "preorder": false
-    },
-    {
-      "id": "40861",
-      "name": "️ Юбка-плиссе из экокожи",
-      "line": "Платья и костюмы",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "⚡️ Юбка-плиссе из экокожи\n📏 Размер: СТАНДАРТ\n📐 Длина: 80см\n🇨🇳 Пр-во: Китай\n💵 Цена: 550.000 сум\n✅ Есть в наличии:\n\n• Atlas, Чиланзар, 3-этаж\n• Magic City, 23-магазин\n\n⸻\n✍️ @forsistersadmin\n🚚 Доставка по всему Узбекистану",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/forsistersuz/40861-0.jpg"
-      ],
-      "source": "https://t.me/forsistersuz/40861",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 40861,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "40860",
-      "name": "️ Юбка-плиссе из экокожи",
-      "line": "Платья и костюмы",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "⚡️ Юбка-плиссе из экокожи\n📏 Размер: СТАНДАРТ\n📐 Длина: 80см\n🇨🇳 Пр-во: Китай\n💵 Цена: 550.000 сум\n✅ Есть в наличии:\n\n• Atlas, Чиланзар, 3-этаж\n• Magic City, 23-магазин\n\n⸻\n✍️ @forsistersadmin\n🚚 Доставка по всему Узбекистану",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/forsistersuz/40860-0.jpg"
-      ],
-      "source": "https://t.me/forsistersuz/40860",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 40860,
-      "hidden": false,
-      "preorder": false
     }
   ],
-  "logo": "shop-media/forsistersuz/logo.jpg"
+  "logo": "shop-media/forsistersuz/logo.jpg",
+  "accent": "#A85A6B",
+  "radius": 18
 }

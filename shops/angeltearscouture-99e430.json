@@ -1,50 +1,167 @@
 {
   "slug": "angeltearscouture-99e430",
   "brand": "Слёзы Ангелов Кутюр",
-  "subtitle": "МОСКВА",
+  "subtitle": "АПСАЙКЛ И КАСТОМ · МОСКВА",
   "title": "Слёзы Ангелов Кутюр — витрина",
   "demoBanner": "Демо-витрина для Слёзы Ангелов Кутюр · не официальный магазин",
   "lines": [
-    "Худи и трикотаж",
-    "Каталог"
+    "Зип-худи",
+    "Лонгсливы",
+    "Худи"
   ],
   "theme": "noir-luxury",
   "sizeSystem": "clothing",
   "manager": "amenrarrih",
   "vk": "",
-  "promo": "Слёзы Ангелов Кутюр · Москва · Заказ через Telegram",
+  "promo": "",
   "layout": {
     "gridStyle": "featured",
     "headerStyle": "centered",
     "heroStyle": "editorial",
     "cardAspect": "portrait",
-    "cover": "shop-media/angeltearscouture/5974-0.jpg",
+    "cover": "shop-media/angeltearscouture/5909-0.jpg",
     "city": "Москва"
   },
   "info": {
     "title": "Слёзы Ангелов Кутюр",
-    "about": "магазин для фешн демонов\n\nпо всем вопросам @angeltearsmanager \n\nглавный демон @amenrarrih \n\nМосква 📍м Красные Ворота, ул. Новая Басманная, 31с1, черный ход 4, первый этаж (ориентир Яндекс и озон) \n\n14:00-21:00 будни \n12:",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Московский концепт-стор кастомной и апсайкл-одежды: штучные зип-худи, худи из свитеров и экспериментальные лонгсливы.",
+    "delivery": "Самовывоз из магазина в Москве, доставка Яндекс, СДЭК и Почтой России.",
+    "showroom": "Будни 14:00–21:00 · Выходные 12:00–21:00",
+    "address": "Москва, м. Красные Ворота, ул. Новая Басманная, 31с1, чёрный ход 4, 1 этаж",
+    "terms": "Для заказа напишите @amenrarrih, по общим вопросам — @angeltearsmanager.",
+    "trust": "Офлайн-магазин у м. Красные Ворота · более 26 000 подписчиков в Telegram.",
     "telegram": "https://t.me/angeltearscouture",
     "channelLabel": "@angeltearscouture",
     "deliveryOptions": [
+      "Самовывоз в Москве",
+      "Яндекс Доставка",
       "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Почта России"
+    ]
   },
   "products": [
     {
+      "id": "5909",
+      "name": "Кастомная зип-худи «Тетрадь Смерти» / «Нана»",
+      "line": "Зип-худи",
+      "color": "Мультиколор",
+      "sku": "",
+      "price": 22500,
+      "old": 0,
+      "description": "Штучная кастомная зип-худи в размере M–L. В наличии два варианта оформления — «Тетрадь Смерти» и «Нана».",
+      "badge": "Кастом",
+      "photos": [
+        "shop-media/angeltearscouture/5909-0.jpg",
+        "shop-media/angeltearscouture/5909-1.jpg",
+        "shop-media/angeltearscouture/5909-2.jpg"
+      ],
+      "source": "https://t.me/angeltearscouture/5909",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "since": 5909,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5944",
+      "name": "Кастомный лонгслив-кимоно Oversize",
+      "line": "Лонгсливы",
+      "color": "",
+      "sku": "",
+      "price": 22500,
+      "old": 0,
+      "description": "Экспериментальный кастомный лонгслив с силуэтом кимоно и свободным оверсайз-кроем на размеры S–XL. В наличии в Москве.",
+      "badge": "Кастом",
+      "photos": [
+        "shop-media/angeltearscouture/5944-0.jpg"
+      ],
+      "source": "https://t.me/angeltearscouture/5944",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "since": 5944,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5952",
+      "name": "Апсайкл зип-худи из свитеров",
+      "line": "Зип-худи",
+      "color": "",
+      "sku": "",
+      "price": 19500,
+      "old": 0,
+      "description": "Апсайкл зип-худи, собранная вручную из свитеров. В наличии в размере L в московском магазине или с доставкой.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/angeltearscouture/5952-0.jpg"
+      ],
+      "source": "https://t.me/angeltearscouture/5952",
+      "sizes": [
+        "L"
+      ],
+      "since": 5952,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5942",
+      "name": "Апсайкл-худи из свитеров",
+      "line": "Худи",
+      "color": "",
+      "sku": "",
+      "price": 19500,
+      "old": 0,
+      "description": "Штучное апсайкл-худи, сшитое из фактурных свитеров. Доступно в двух вариациях размера L в наличии в Москве.",
+      "badge": "Кастом",
+      "photos": [
+        "shop-media/angeltearscouture/5942-0.jpg",
+        "shop-media/angeltearscouture/5942-1.jpg"
+      ],
+      "source": "https://t.me/angeltearscouture/5942",
+      "sizes": [
+        "L"
+      ],
+      "since": 5942,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5941",
+      "name": "Кастомное худи с начёсом",
+      "line": "Худи",
+      "color": "",
+      "sku": "",
+      "price": 19500,
+      "old": 0,
+      "description": "Тёплое кастомное худи с плотным начёсом в размере XL. Доступно к самовывозу в Москве и доставке по России.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/angeltearscouture/5941-0.jpg"
+      ],
+      "source": "https://t.me/angeltearscouture/5941",
+      "sizes": [
+        "XL"
+      ],
+      "since": 5941,
+      "hidden": false,
+      "preorder": false
+    },
+    {
       "id": "5974",
-      "name": "New Custom",
-      "line": "Худи и трикотаж",
+      "name": "Кастомная зип-худи New Custom",
+      "line": "Зип-худи",
       "color": "",
       "sku": "",
       "price": 17600,
       "old": 0,
-      "description": "🖇New Custom 🖇\n\nЗипка \nРазмер L \n17600₽ \n\nСвитер \nРазмер L \n15500₽ \n\nДоставка Яндекс/сдэк/почта \n\nСамовывоз из магазина в Москве \n\nЗаказать @amenrarrih",
-      "badge": "В наличии",
+      "description": "Свежий кастомный дроп: зип-худи в размере L (17 600 ₽). В этом же дропе доступен кастомный свитер размера L за 15 500 ₽.",
+      "badge": "Новинка",
       "photos": [
         "shop-media/angeltearscouture/5974-0.jpg",
         "shop-media/angeltearscouture/5974-1.jpg"
@@ -59,14 +176,14 @@
     },
     {
       "id": "5971",
-      "name": "New Custom",
-      "line": "Каталог",
+      "name": "Кастомный лонгслив New Custom",
+      "line": "Лонгсливы",
       "color": "",
       "sku": "",
       "price": 16500,
       "old": 0,
-      "description": "New Custom 💘\n\nЛонг \nРазмер L\n16500₽ \n\nЛонг \nРазмер L \n16500₽ \n\nДоставка Яндекс/сдэк/почта \n\nСамовывоз из магазина в Москве \n\nЗаказать @amenrarrih",
-      "badge": "В наличии",
+      "description": "Кастомный лонгслив из новой серии в размере L — доступны два варианта дизайна. В наличии в Москве.",
+      "badge": "Новинка",
       "photos": [
         "shop-media/angeltearscouture/5971-0.jpg",
         "shop-media/angeltearscouture/5971-1.jpg"
@@ -80,80 +197,15 @@
       "preorder": false
     },
     {
-      "id": "5966",
-      "name": "зипзип",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "зипзип\nСлёзы Ангелов🩷🩷",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/angeltearscouture/5966-0.jpg",
-        "shop-media/angeltearscouture/5966-1.jpg"
-      ],
-      "source": "https://t.me/angeltearscouture/5966",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 5966,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "5961",
-      "name": "VERY COOL × MINECRAFT в наличии в Москве",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "VERY COOL × MINECRAFT в наличии в Москве!\n\nЛимитированный мерч официальной коллаборации Cool Shirtz и Minecraft прямиком из Австралии\n\nДля заказа и по вопросам пишите - @LacrimaXx",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/angeltearscouture/5961-0.jpg",
-        "shop-media/angeltearscouture/5961-1.jpg"
-      ],
-      "source": "https://t.me/angeltearscouture/5961",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 5961,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "5954",
-      "name": "Зипка",
-      "line": "Худи и трикотаж",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Зипка \nРазмер L \nSold\n\nДоставка Яндекс/сдэк/почта \n\nСамовывоз из магазина в Москве \n\nЗаказать @amenrarrih",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/angeltearscouture/5954-0.jpg"
-      ],
-      "source": "https://t.me/angeltearscouture/5954",
-      "sizes": [
-        "L"
-      ],
-      "since": 5954,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "5953",
-      "name": "Лонг",
-      "line": "Каталог",
+      "name": "Кастомный лонгслив XL",
+      "line": "Лонгсливы",
       "color": "",
       "sku": "",
       "price": 14500,
       "old": 0,
-      "description": "Лонг \nРазмер XL \n14500₽ \n\nДоставка Яндекс/сдэк/почта \n\nСамовывоз из магазина в Москве \n\nЗаказать @amenrarrih",
-      "badge": "В наличии",
+      "description": "Кастомный лонгслив свободной посадки в размере XL. В наличии в московском шоуруме и с отправкой по РФ.",
+      "badge": "1 шт.",
       "photos": [
         "shop-media/angeltearscouture/5953-0.jpg"
       ],
@@ -164,52 +216,9 @@
       "since": 5953,
       "hidden": false,
       "preorder": false
-    },
-    {
-      "id": "5952",
-      "name": "Зипка из свитеров",
-      "line": "Худи и трикотаж",
-      "color": "",
-      "sku": "",
-      "price": 19500,
-      "old": 0,
-      "description": "Зипка из свитеров \nРазмер L \n19500₽ \n\nДоставка Яндекс/сдэк/почта \n\nСамовывоз из магазина в Москве \n\nЗаказать @amenrarrih",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/angeltearscouture/5952-0.jpg"
-      ],
-      "source": "https://t.me/angeltearscouture/5952",
-      "sizes": [
-        "L"
-      ],
-      "since": 5952,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "5948",
-      "name": "New custom",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 13900,
-      "old": 0,
-      "description": "New custom 🪽\n\n1. Лонг \nРазмер L \n13900₽ \n\n2. Лонг \nРазмер S-M \nSold\n\nДоставка Яндекс/сдэк/почта \n\nСамовывоз из магазина в Москве \n\nЗаказать @amenrarrih",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/angeltearscouture/5948-0.jpg",
-        "shop-media/angeltearscouture/5948-1.jpg"
-      ],
-      "source": "https://t.me/angeltearscouture/5948",
-      "sizes": [
-        "L",
-        "S",
-        "M"
-      ],
-      "since": 5948,
-      "hidden": false,
-      "preorder": false
     }
   ],
-  "logo": "shop-media/angeltearscouture/logo.jpg"
+  "logo": "shop-media/angeltearscouture/logo.jpg",
+  "accent": "#D44D6A",
+  "radius": 2
 }

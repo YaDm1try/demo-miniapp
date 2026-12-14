@@ -1,93 +1,78 @@
 {
   "slug": "cashroomnsk-d9f9f5",
   "brand": "Cash Room",
-  "subtitle": "НОВОСИБИРСК",
+  "subtitle": "ШОУРУМ · НОВОСИБИРСК",
   "title": "Cash Room — витрина",
   "demoBanner": "Демо-витрина для Cash Room · не официальный магазин",
   "lines": [
-    "Каталог",
-    "Верхняя одежда",
-    "Худи и трикотаж"
+    "Парки и пуховики",
+    "Куртки и дублёнки",
+    "Платья и трикотаж",
+    "Сумки"
   ],
-  "theme": "nordic-linen",
+  "theme": "editorial-boutique",
   "sizeSystem": "clothing",
   "manager": "yanacaash",
   "vk": "",
-  "promo": "Cash Room · Новосибирск · Заказ через Telegram",
+  "promo": "Ежедневная отправка СДЭК и Яндекс Доставкой по РФ",
   "layout": {
     "gridStyle": "2col",
-    "headerStyle": "left",
-    "heroStyle": "banner",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
     "cardAspect": "portrait",
-    "cover": "shop-media/cashroomnsk/4582-0.jpg",
+    "cover": "shop-media/cashroomnsk/4539-0.jpg",
     "city": "Новосибирск"
   },
   "info": {
     "title": "Cash Room",
-    "about": "Шоурум Новосибирск/Магазин одежды\nВНИМАНИЕ! Принимаем заказы по номеру\n89237065039\nТелеграмм/вотсап",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Шоурум женской верхней одежды, трикотажа и аксессуаров в Новосибирске. Заказы принимаются по номеру 8 923 706-50-39 (Telegram / WhatsApp) и через менеджера @yanacaash.",
+    "delivery": "Ежедневная отправка заказов по России через СДЭК и Яндекс Доставку.",
+    "showroom": "",
+    "address": "",
+    "terms": "Уточняйте наличие расцветок и оформляйте заказ в Telegram/WhatsApp по номеру 8 923 706-50-39 или у @yanacaash.",
+    "trust": "Шоурум в Новосибирске, ежедневные отправки по РФ",
     "telegram": "https://t.me/cashroomnsk",
     "channelLabel": "@cashroomnsk",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "СДЭК по России",
+      "Яндекс Доставка",
+      "Самовывоз в Новосибирске"
+    ]
   },
   "products": [
     {
-      "id": "4582",
-      "name": "MOON BOOT - это любовь с первой примерки",
-      "line": "Каталог",
-      "color": "",
+      "id": "4539",
+      "name": "Пуховик оверсайз с натуральным пухом",
+      "line": "Парки и пуховики",
+      "color": "Чёрный / Графит / Хаки",
       "sku": "",
-      "price": 7500,
+      "price": 7900,
       "old": 0,
-      "description": "MOON BOOT - это любовь с первой примерки! 😍🔥\n\nНевесомые, но при этом отлично сохраняют тепло даже в самые сильные морозы! ❄️\n\nНевероятно мягкие, уютные и удобные, тот случай, когда зимой не приходится выбирать между крас",
-      "badge": "В наличии",
+      "description": "Невесомый объёмный пуховик оверсайз с натуральным пухом для погоды до −20 °C. Доступен в чёрном, графитовом и хаки цветах.",
+      "badge": "До −20 °C",
       "photos": [
-        "shop-media/cashroomnsk/4582-0.jpg"
+        "shop-media/cashroomnsk/4539-0.jpg",
+        "shop-media/cashroomnsk/4539-1.jpg",
+        "shop-media/cashroomnsk/4539-2.jpg"
       ],
-      "source": "https://t.me/cashroomnsk/4582",
+      "source": "https://t.me/cashroomnsk/4539",
       "sizes": [
         "One Size"
       ],
-      "since": 4582,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "4578",
-      "name": "Страшно красивая коллекция уже в CASH ROOM",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Страшно красивая коллекция уже в CASH ROOM 🎃\n\nПриглашаем вас отметить Хэллоуин вместе с нами! 31 октября и 1 ноября вся праздничная атмосфера будет сразу по двум адресам:\n\n📍 Советская, 35\n📍 Красный проспект, 57\n\nПо двум",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/cashroomnsk/4578-0.jpg"
-      ],
-      "source": "https://t.me/cashroomnsk/4578",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 4578,
+      "since": 4539,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "4576",
-      "name": "Дождались",
-      "line": "Верхняя одежда",
-      "color": "",
+      "name": "Двусторонняя парка «Барашек»",
+      "line": "Парки и пуховики",
+      "color": "Чёрный / Шоколад",
       "sku": "",
       "price": 6500,
       "old": 0,
-      "description": "Дождались! 🤍\n\nСнова появилась наша самая долгожданная двухсторонняя парка «Барашек» — выбирайте, какой стороной носить сегодня 🐑✨\n\nТолько в черном цвете с шоколадным эко мехом💔 \n\n💰6 500₽ / One size(40-46р) \n\n💌По всем воп",
-      "badge": "В наличии",
+      "description": "Двусторонняя парка в чёрном цвете с шоколадным экомехом — можно носить обеими сторонами. Посадка One Size (40–46).",
+      "badge": "Хит",
       "photos": [
         "shop-media/cashroomnsk/4576-0.jpg",
         "shop-media/cashroomnsk/4576-1.jpg"
@@ -102,17 +87,18 @@
     },
     {
       "id": "4571",
-      "name": "Зимняя парка для морозов до −30 °C ️",
-      "line": "Верхняя одежда",
+      "name": "Зимняя парка с капюшоном",
+      "line": "Парки и пуховики",
       "color": "",
       "sku": "",
       "price": 5500,
       "old": 0,
-      "description": "Зимняя парка для морозов до −30 °C ❄️\n\nВодонепроницаемая ткань защищает от осадков, а ветронепроницаемый материал от холодного ветра. Удобный капюшон и кулиски на талии помогают подогнать посадку❤️ \n\nТёплая, практичная и",
-      "badge": "В наличии",
+      "description": "Тёплая зимняя парка из водо- и ветронепроницаемой ткани для морозов до −30 °C. Оснащена капюшоном и кулисками на талии для регулировки посадки.",
+      "badge": "До −30 °C",
       "photos": [
         "shop-media/cashroomnsk/4571-0.jpg",
-        "shop-media/cashroomnsk/4571-1.jpg"
+        "shop-media/cashroomnsk/4571-1.jpg",
+        "shop-media/cashroomnsk/4571-2.jpg"
       ],
       "source": "https://t.me/cashroomnsk/4571",
       "sizes": [
@@ -123,15 +109,84 @@
       "preorder": false
     },
     {
-      "id": "4569",
-      "name": "Теплое трикотажное платье свободного силуэта ️‍",
-      "line": "Худи и трикотаж",
+      "id": "4561",
+      "name": "Объёмная зимняя дублёнка",
+      "line": "Куртки и дублёнки",
+      "color": "Шоколад / Чёрный",
+      "sku": "",
+      "price": 4900,
+      "old": 0,
+      "description": "Объёмная тёплая дублёнка с глянцевой фактурой, мягким мехом внутри, высоким воротником и застёжкой на молнии.",
+      "badge": "",
+      "photos": [
+        "shop-media/cashroomnsk/4561-0.jpg",
+        "shop-media/cashroomnsk/4561-1.jpg",
+        "shop-media/cashroomnsk/4561-2.jpg"
+      ],
+      "source": "https://t.me/cashroomnsk/4561",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 4561,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4558",
+      "name": "Велюровая куртка с высоким воротом",
+      "line": "Куртки и дублёнки",
       "color": "",
+      "sku": "",
+      "price": 4900,
+      "old": 0,
+      "description": "Куртка из мягкого велюра с плотным тёплым наполнением, высоким воротником и акцентом на талии. Объёмный крой позволяет носить её поверх плотного свитера.",
+      "badge": "",
+      "photos": [
+        "shop-media/cashroomnsk/4558-0.jpg",
+        "shop-media/cashroomnsk/4558-1.jpg",
+        "shop-media/cashroomnsk/4558-2.jpg"
+      ],
+      "source": "https://t.me/cashroomnsk/4558",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 4558,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4547",
+      "name": "Зимний пуховик с поясом",
+      "line": "Парки и пуховики",
+      "color": "Шоколад / Графит / Бежевый",
+      "sku": "",
+      "price": 4900,
+      "old": 0,
+      "description": "Плотный объёмный зимний пуховик с высоким воротником и поясом, подчёркивающим талию. Доступен в шоколадном, графитовом и бежевом оттенках.",
+      "badge": "",
+      "photos": [
+        "shop-media/cashroomnsk/4547-0.jpg",
+        "shop-media/cashroomnsk/4547-1.jpg",
+        "shop-media/cashroomnsk/4547-2.jpg"
+      ],
+      "source": "https://t.me/cashroomnsk/4547",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 4547,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4569",
+      "name": "Тёплое трикотажное платье",
+      "line": "Платья и трикотаж",
+      "color": "Чёрный / Графит / Серый",
       "sku": "",
       "price": 2900,
       "old": 0,
-      "description": "Теплое трикотажное платье свободного силуэта 😍❤️‍🔥\n\nДлинный объёмный рукав, шнурок на талии позволяет регулировать посадку и подчеркнуть фигуру 🔥\n\nВ наличии также чёрный, графитовый и серый цвета\n\n2 900₽ / one size",
-      "badge": "В наличии",
+      "description": "Тёплое трикотажное платье свободного силуэта с длинным объёмным рукавом и шнурком на талии для регулировки посадки.",
+      "badge": "",
       "photos": [
         "shop-media/cashroomnsk/4569-0.jpg",
         "shop-media/cashroomnsk/4569-1.jpg"
@@ -145,71 +200,28 @@
       "preorder": false
     },
     {
-      "id": "4564",
-      "name": "Укороченная модель на зиму ️",
-      "line": "Каталог",
+      "id": "4522",
+      "name": "Сумка из натуральной замши",
+      "line": "Сумки",
       "color": "",
       "sku": "",
-      "price": 4900,
+      "price": 12900,
       "old": 0,
-      "description": "Укороченная модель на зиму❄️\n\nПлотное наполнение и высокий ворот. Застёгивается на молнию и кнопки, по низу кулиса. Наполнение биопух💔\n\nТёплая, удобная и заметная. Есть в нескольких оттенках\n\nOne size · 4 900 ₽ ✨",
-      "badge": "В наличии",
+      "description": "Вместительная сумка из натуральной замши размером 40 см.",
+      "badge": "Новинка",
       "photos": [
-        "shop-media/cashroomnsk/4564-0.jpg",
-        "shop-media/cashroomnsk/4564-1.jpg"
+        "shop-media/cashroomnsk/4522-0.jpg"
       ],
-      "source": "https://t.me/cashroomnsk/4564",
+      "source": "https://t.me/cashroomnsk/4522",
       "sizes": [
         "One Size"
       ],
-      "since": 4564,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "4561",
-      "name": "Тёплая дублёнка на каждый день",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Тёплая дублёнка на каждый день 💫\n\nОбъёмная, уютная , эффектная! Глянцевая фактура, мягкий мех внутри и высокий воротник. Объёмный крой, высокий воротник и удобная застёжка на молнии🔥\n\n🤎Шоколад\n🖤Черный \n\n4 900 / One size",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/cashroomnsk/4561-0.jpg",
-        "shop-media/cashroomnsk/4561-1.jpg"
-      ],
-      "source": "https://t.me/cashroomnsk/4561",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 4561,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "4558",
-      "name": "Велюровая куртка, уютная находка на холодный сезон",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 4900,
-      "old": 0,
-      "description": "✨ Велюровая куртка, уютная находка на холодный сезон\n\nМягкий велюр, плотное тёплое наполнение и высокий воротник, который красиво дополняет образ. Акцент на талии подчёркивает силуэт, а объёмный крой оставляет место для",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/cashroomnsk/4558-0.jpg",
-        "shop-media/cashroomnsk/4558-1.jpg"
-      ],
-      "source": "https://t.me/cashroomnsk/4558",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 4558,
+      "since": 4522,
       "hidden": false,
       "preorder": false
     }
   ],
-  "logo": "shop-media/cashroomnsk/logo.jpg"
+  "logo": "shop-media/cashroomnsk/logo.jpg",
+  "accent": "#5C3D2E",
+  "radius": 12
 }

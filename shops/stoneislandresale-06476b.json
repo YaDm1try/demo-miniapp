@@ -1,171 +1,61 @@
 {
   "slug": "stoneislandresale-06476b",
   "brand": "Stone Island Resale",
-  "subtitle": "TELEGRAM STORE",
+  "subtitle": "ОРИГИНАЛЬНЫЙ РЕСЕЙЛ · ГАРАНТ",
   "title": "Stone Island Resale — витрина",
   "demoBanner": "Демо-витрина для Stone Island Resale · не официальный магазин",
   "lines": [
-    "Худи и трикотаж",
-    "Платья и костюмы",
-    "Верхняя одежда"
+    "Верхняя одежда",
+    "Костюмы",
+    "Обувь",
+    "Аксессуары",
+    "Трикотаж"
   ],
-  "theme": "editorial-boutique",
-  "sizeSystem": "clothing",
+  "theme": "streetwear-dark",
+  "sizeSystem": "unique",
   "manager": "white_1922",
   "vk": "",
-  "promo": "Stone Island Resale · Заказ через Telegram",
+  "promo": "Только оригинал · Гарант сделок @white_1922 (1000+ отзывов)",
   "layout": {
     "gridStyle": "2col",
-    "headerStyle": "centered",
-    "heroStyle": "editorial",
-    "cardAspect": "portrait",
-    "cover": "shop-media/stoneislandresale/4525-0.jpg",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "4:5",
+    "cover": "shop-media/stoneislandresale/4479-0.jpg",
     "city": ""
   },
   "info": {
     "title": "Stone Island Resale",
-    "about": "Покупка/продажа только оригинальных вещей Stone Island от собственников/ресейлеров. Гарант для сделок\n@white_1922\n(1000+ отзывов). Объявления на публикацию присылайте менеджеру:\n@makar_de_cally",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Покупка и продажа только оригинальных вещей Stone Island и C.P. Company от собственников и ресейлеров с сопровождением гаранта @white_1922.",
+    "delivery": "Условия отправки и передачи согласовываются индивидуально при оформлении сделки через гаранта @white_1922.",
+    "showroom": "",
+    "address": "",
+    "terms": "Часть позиций реализуется за лучшее предложение. Для безопасности проверяйте ID гаранта @white_1922 перед переводом.",
+    "trust": "Исключительно оригинальные лоты и гарант сделок @white_1922 с 1 000+ отзывов.",
     "telegram": "https://t.me/stoneislandresale",
     "channelLabel": "@stoneislandresale",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Сделка через гаранта",
+      "Личная договорённость"
+    ]
   },
   "products": [
     {
-      "id": "4525",
-      "name": "4️⃣Четвертый аукцион на SI Зип Худи в идеальном состояни",
-      "line": "Худи и трикотаж",
-      "color": "",
-      "sku": "",
-      "price": 500,
-      "old": 0,
-      "description": "🛍 4️⃣Четвертый аукцион на SI Зип Худи в идеальном состоянии, исключение - мини зацеп, он не сквозной (указал красной точкой)! M-L размер!\n\n✅ Продам за лучшее предложение! \n\n📌 Начальная ставка: 500₽. \n📌 Минимальный шаг: 5",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/stoneislandresale/4525-0.jpg",
-        "shop-media/stoneislandresale/4525-1.jpg"
-      ],
-      "source": "https://t.me/stoneislandresale/4525",
-      "sizes": [
-        "M",
-        "L"
-      ],
-      "since": 4525,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "4522",
-      "name": "2️⃣Второй аукцион на крутейшую зипку Si в M-L размере! в",
-      "line": "Худи и трикотаж",
-      "color": "",
-      "sku": "",
-      "price": 66450,
-      "old": 0,
-      "description": "🛍 2️⃣Второй аукцион на крутейшую зипку Si в M-L размере! в Цуме - 66.450₽ и их нет в наличии больше!\n\n✅ Продам за лучшее предложение! \n\n📌 Начальная ставка: 500₽. \n📌 Минимальный шаг: 500₽. \n\n✅ Те, кто удаляет свои ставки",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/stoneislandresale/4522-0.jpg"
-      ],
-      "source": "https://t.me/stoneislandresale/4522",
-      "sizes": [
-        "M",
-        "L"
-      ],
-      "since": 4522,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "4518",
-      "name": "1️⃣Первый аукцион на рюкзак C.P. Company - как новый",
-      "line": "Платья и костюмы",
-      "color": "",
-      "sku": "",
-      "price": 500,
-      "old": 0,
-      "description": "🛍 1️⃣Первый аукцион на рюкзак C.P. Company - как новый!\n\n✅ Продам за лучшее предложение! \n\n✅Начальная ставка: 500₽. \n✅Минимальный шаг: 500₽. \n\n✅ Те, кто удаляет свои ставки - бан в канале навсегда, все мониториться в онл",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/stoneislandresale/4518-0.jpg",
-        "shop-media/stoneislandresale/4518-1.jpg"
-      ],
-      "source": "https://t.me/stoneislandresale/4518",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 4518,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "4512",
-      "name": "️ Мощнейший аукцион сразу на 4 приза! 1 - Пуховик XL, 2",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 500,
-      "old": 0,
-      "description": "⚠️ 🛍 Мощнейший аукцион сразу на 4 приза! 1 - Пуховик XL, 2 - костюм Ghost M, 3 - Изумрудная шерстяная худи XL, 4 свитер - S-M\n\n✅ Указывайте номер позиции и предлагайте свои цены!\n\n✅ Продам за лучшее предложение! \n\nНачаль",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/stoneislandresale/4512-0.jpg",
-        "shop-media/stoneislandresale/4512-1.jpg"
-      ],
-      "source": "https://t.me/stoneislandresale/4512",
-      "sizes": [
-        "XL",
-        "M",
-        "S"
-      ],
-      "since": 4512,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "4506",
-      "name": "️1️⃣Аукцион сразу на три позиции! Первая - синяя куртка",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 500,
-      "old": 0,
-      "description": "⚠️1️⃣Аукцион сразу на три позиции! Первая - синяя куртка M, вторая - красная куртка L, третья - свитшот М. Состояние просто идеал!\n\n✅ Указывайте номер позиции и предлагайте свои цены!\n\n✅ Продам за лучшее предложение! \n\nН",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/stoneislandresale/4506-0.jpg",
-        "shop-media/stoneislandresale/4506-1.jpg"
-      ],
-      "source": "https://t.me/stoneislandresale/4506",
-      "sizes": [
-        "M",
-        "L"
-      ],
-      "since": 4506,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "4505",
-      "name": "STONE ISLAND KEVLAR В ПРОДАЖЕ",
+      "name": "Куртка Stone Island Kevlar 2001",
       "line": "Верхняя одежда",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "💙STONE ISLAND KEVLAR В ПРОДАЖЕ💙\n\nТо, что хотят многие, но даже если есть много денег - в продаже не найти. В самом красивом цвете из всех! В М размере! В 2001 году\nStone Island выпускает куртку из пара-арамидного волокна",
-      "badge": "В наличии",
+      "description": "Редкая архивная куртка Stone Island Kevlar 2001 года из пара-арамидного волокна. В наличии размер M, условия покупки по запросу у @white_1922.",
+      "badge": "Архив",
       "photos": [
         "shop-media/stoneislandresale/4505-0.jpg"
       ],
       "source": "https://t.me/stoneislandresale/4505",
       "sizes": [
-        "One Size"
+        "M"
       ],
       "since": 4505,
       "hidden": false,
@@ -173,49 +63,162 @@
     },
     {
       "id": "4502",
-      "name": "️ 2XL полный комплект GHOST костюма по цене одного свитш",
-      "line": "Худи и трикотаж",
+      "name": "Костюм Stone Island Ghost",
+      "line": "Костюмы",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "⚠️ 2XL полный комплект GHOST костюма по цене одного свитшота. Забираем пока горит вариант @white_1922",
-      "badge": "В наличии",
+      "description": "Полный оригинальный комплект костюма Stone Island Ghost Piece в размере 2XL. Цена и детали сделки по запросу у @white_1922.",
+      "badge": "1 шт.",
       "photos": [
         "shop-media/stoneislandresale/4502-0.jpg",
         "shop-media/stoneislandresale/4502-1.jpg"
       ],
       "source": "https://t.me/stoneislandresale/4502",
       "sizes": [
-        "One Size"
+        "2XL"
       ],
       "since": 4502,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "4499",
-      "name": "️1️⃣Аукцион сразу на 3 позиции, указывайте номер позиции",
-      "line": "Платья и костюмы",
+      "id": "4479",
+      "name": "Кроссовки New Balance x Stone Island",
+      "line": "Обувь",
       "color": "",
       "sku": "",
-      "price": 500,
+      "price": 0,
       "old": 0,
-      "description": "⚠️1️⃣Аукцион сразу на 3 позиции, указывайте номер позиции и свои предложения! 1-XL, 2-M, 3-M\n\n✅ Продам за лучшее предложение! Вещи в идеальном состоянии\n\nНачальная ставка: 500₽. \n\nМинимальный шаг: 500₽. \n\n✅ Те, кто набив",
-      "badge": "В наличии",
+      "description": "Кроссовки из коллаборации New Balance x Stone Island в идеальном состоянии (EU 43 / UK 9 / US 9.5). Реализация за лучшее предложение через @white_1922.",
+      "badge": "Аукцион",
       "photos": [
-        "shop-media/stoneislandresale/4499-0.jpg",
-        "shop-media/stoneislandresale/4499-1.jpg"
+        "shop-media/stoneislandresale/4479-0.jpg",
+        "shop-media/stoneislandresale/4479-1.jpg",
+        "shop-media/stoneislandresale/4479-2.jpg"
       ],
-      "source": "https://t.me/stoneislandresale/4499",
+      "source": "https://t.me/stoneislandresale/4479",
       "sizes": [
-        "XL",
-        "M"
+        "EU 43"
       ],
-      "since": 4499,
+      "since": 4479,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4518",
+      "name": "Рюкзак C.P. Company",
+      "line": "Аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Оригинальный рюкзак C.P. Company в состоянии как новый. Реализация в формате аукциона за лучшее предложение через @white_1922.",
+      "badge": "Аукцион",
+      "photos": [
+        "shop-media/stoneislandresale/4518-0.jpg",
+        "shop-media/stoneislandresale/4518-1.jpg",
+        "shop-media/stoneislandresale/4518-2.jpg"
+      ],
+      "source": "https://t.me/stoneislandresale/4518",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 4518,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4476",
+      "name": "Ветровка C.P. Company",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Оригинальная ветровка C.P. Company в идеальном состоянии, размер S. Продаётся за лучшее предложение через гаранта @white_1922.",
+      "badge": "Аукцион",
+      "photos": [
+        "shop-media/stoneislandresale/4476-0.jpg",
+        "shop-media/stoneislandresale/4476-1.jpg",
+        "shop-media/stoneislandresale/4476-2.jpg"
+      ],
+      "source": "https://t.me/stoneislandresale/4476",
+      "sizes": [
+        "S"
+      ],
+      "since": 4476,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4525",
+      "name": "Зип-худи Stone Island",
+      "line": "Трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Зип-худи Stone Island в размере M-L — идеальное состояние, за исключением несквозного мини-зацепа. Продаётся за лучшее предложение.",
+      "badge": "Аукцион",
+      "photos": [
+        "shop-media/stoneislandresale/4525-0.jpg",
+        "shop-media/stoneislandresale/4525-1.jpg"
+      ],
+      "source": "https://t.me/stoneislandresale/4525",
+      "sizes": [
+        "M-L"
+      ],
+      "since": 4525,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4494",
+      "name": "Худи Stone Island",
+      "line": "Трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Оригинальное худи Stone Island в идеальном состоянии без дефектов, размер L. Реализация за лучшее предложение через @white_1922.",
+      "badge": "Аукцион",
+      "photos": [
+        "shop-media/stoneislandresale/4494-0.jpg",
+        "shop-media/stoneislandresale/4494-1.jpg"
+      ],
+      "source": "https://t.me/stoneislandresale/4494",
+      "sizes": [
+        "L"
+      ],
+      "since": 4494,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4464",
+      "name": "Кардиган Stone Island",
+      "line": "Трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Оригинальный кардиган Stone Island без следов носки, в состоянии как новый (размер L-XL). Продаётся за лучшее предложение через @white_1922.",
+      "badge": "Аукцион",
+      "photos": [
+        "shop-media/stoneislandresale/4464-0.jpg"
+      ],
+      "source": "https://t.me/stoneislandresale/4464",
+      "sizes": [
+        "L-XL"
+      ],
+      "since": 4464,
       "hidden": false,
       "preorder": false
     }
   ],
-  "logo": "shop-media/stoneislandresale/logo.jpg"
+  "logo": "shop-media/stoneislandresale/logo.jpg",
+  "accent": "#C9A84C",
+  "radius": 6
 }

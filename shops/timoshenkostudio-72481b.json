@@ -1,100 +1,153 @@
 {
   "slug": "timoshenkostudio-72481b",
-  "brand": "СТУДИЯ ТИМОШЕНКО",
-  "subtitle": "TELEGRAM STORE",
-  "title": "СТУДИЯ ТИМОШЕНКО — витрина",
-  "demoBanner": "Демо-витрина для СТУДИЯ ТИМОШЕНКО · не официальный магазин",
+  "brand": "Студия Тимошенко",
+  "subtitle": "ВИНТАЖНЫЕ ПИДЖАКИ · КАСТОМ",
+  "title": "Студия Тимошенко — витрина",
+  "demoBanner": "Демо-витрина для Студия Тимошенко · не официальный магазин",
   "lines": [
-    "Верхняя одежда"
+    "Базовые пиджаки",
+    "Винтажные пиджаки",
+    "Кастом"
   ],
-  "theme": "thrift-zine",
+  "theme": "editorial-boutique",
   "sizeSystem": "unique",
   "manager": "timstasya",
   "vk": "",
-  "promo": "СТУДИЯ ТИМОШЕНКО · Доставка по РФ",
+  "promo": "Винтаж и ручной кастом · Доставка по РФ и СНГ",
   "layout": {
     "gridStyle": "2col",
-    "headerStyle": "left",
-    "heroStyle": "banner",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
     "cardAspect": "portrait",
-    "cover": "shop-media/timoshenkostudio/8410-0.jpg",
+    "cover": "shop-media/timoshenkostudio/8382-0.jpg",
     "city": ""
   },
   "info": {
-    "title": "СТУДИЯ ТИМОШЕНКО",
-    "about": "Вещи в наличии\nБез брони / без возврата / без обмена\nЗаказ через личные сообщения\n@timstasya\nby\n@vintagecosmicbabe\nдоставка по России и странам СНГ",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Студия Тимошенко",
+    "about": "Селекция винтажных и кастомных пиджаков из Европы в стиле effortless chic. Все позиции в наличии в единственном экземпляре.",
+    "delivery": "Доставка по России и странам СНГ. Оформление заказа через личные сообщения @timstasya.",
+    "showroom": "",
+    "address": "",
+    "terms": "Вещи в наличии в одном экземпляре. Без брони, возврата и обмена. Заказ через @timstasya.",
+    "trust": "2 340 подписчиков · Селекция @vintagecosmicbabe",
     "telegram": "https://t.me/timoshenkostudio",
     "channelLabel": "@timoshenkostudio",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Доставка по России",
+      "Доставка по СНГ"
+    ]
   },
   "products": [
     {
+      "id": "8382",
+      "name": "Льняно-шерстяной пиджак экрю",
+      "line": "Базовые пиджаки",
+      "color": "Экрю",
+      "sku": "",
+      "price": 7200,
+      "old": 0,
+      "description": "Однотонный светлый пиджак оттенка экрю из дышащей смесовой ткани (20% лён, 30% тонкая шерсть, вискоза) с узорчатой подкладкой. Отличное состояние, мягкая посадка оверсайз на S.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/timoshenkostudio/8382-0.jpg",
+        "shop-media/timoshenkostudio/8382-1.jpg",
+        "shop-media/timoshenkostudio/8382-2.jpg"
+      ],
+      "source": "https://t.me/timoshenkostudio/8382",
+      "sizes": [
+        "RU 48"
+      ],
+      "since": 8382,
+      "hidden": false,
+      "preorder": false
+    },
+    {
       "id": "8410",
-      "name": "Очень красивый пиджак необычного оттенка: серо-коричневы",
-      "line": "Верхняя одежда",
-      "color": "",
+      "name": "Пиджак в мелкую ёлочку (Великобритания)",
+      "line": "Винтажные пиджаки",
+      "color": "Серо-оливковый",
       "sku": "",
       "price": 6900,
       "old": 0,
-      "description": "Очень красивый пиджак необычного оттенка: серо-коричневый с оливковым подтоном - такой \"earthy\" цвет идеален для тёплого подтона кожи, на ткани паттерн мелкой ёлочки, без шлицы - прямой крой, очень приятная костюмная тка",
-      "badge": "1 шт.",
+      "description": "Прямой пиджак британского бренда из костюмной ткани в мелкую ёлочку, без шлицы. Сложный серо-коричневый оттенок с оливковым подтоном, отличное состояние.",
+      "badge": "Винтаж",
       "photos": [
         "shop-media/timoshenkostudio/8410-0.jpg",
-        "shop-media/timoshenkostudio/8410-1.jpg"
+        "shop-media/timoshenkostudio/8410-1.jpg",
+        "shop-media/timoshenkostudio/8410-2.jpg"
       ],
       "source": "https://t.me/timoshenkostudio/8410",
       "sizes": [
-        "S"
+        "RU 50"
       ],
       "since": 8410,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "8403",
-      "name": "Дорогие винтажные детки! Нереальные пиджаки, которые я д",
-      "line": "Верхняя одежда",
-      "color": "",
+      "id": "8373",
+      "name": "Тёмно-синий пиджак в тонкую полоску",
+      "line": "Базовые пиджаки",
+      "color": "Тёмно-синий",
+      "sku": "",
+      "price": 7200,
+      "old": 0,
+      "description": "Базовый структурный пиджак в деликатную полоску (50% тонкая шерсть) с подкладкой в тон. Уверенная посадка оверсайз на S, отличное состояние; по желанию можно укоротить.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/timoshenkostudio/8373-0.jpg",
+        "shop-media/timoshenkostudio/8373-1.jpg",
+        "shop-media/timoshenkostudio/8373-2.jpg"
+      ],
+      "source": "https://t.me/timoshenkostudio/8373",
+      "sizes": [
+        "RU 50-52"
+      ],
+      "since": 8373,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8359",
+      "name": "Укороченный пиджак-кейп с вышивкой",
+      "line": "Кастом",
+      "color": "Чёрный",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Дорогие винтажные детки! Нереальные пиджаки, которые я думала, что уйдут моментально, но они всё ещё ждут свою хозяйку 💔 🤤\n\n1) гобеленовый пиджак с розами, 48 размер, 6900\n2) тёмно-синий фактурный пиджак из 100% шерсти,",
-      "badge": "1 шт.",
+      "description": "Ультра-укороченный пиджак-кейп из плотной 100% шерсти на вискозной подкладке, вручную расшитый стразами, цепочкой и жемчужинами по плечам, рукавам и спинке. Отличное состояние.",
+      "badge": "Кастом",
       "photos": [
-        "shop-media/timoshenkostudio/8403-0.jpg",
-        "shop-media/timoshenkostudio/8403-1.jpg"
+        "shop-media/timoshenkostudio/8359-0.jpg",
+        "shop-media/timoshenkostudio/8359-1.jpg",
+        "shop-media/timoshenkostudio/8359-2.jpg"
       ],
-      "source": "https://t.me/timoshenkostudio/8403",
+      "source": "https://t.me/timoshenkostudio/8359",
       "sizes": [
-        "RU 48"
+        "RU 50"
       ],
-      "since": 8403,
+      "since": 8359,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "8396",
-      "name": "Восхитительный кастомный пиджак, спереди - классика, и в",
-      "line": "Верхняя одежда",
-      "color": "",
+      "name": "Авангардный укороченный пиджак",
+      "line": "Кастом",
+      "color": "Тёмно-серый",
       "sku": "",
-      "price": 8200,
+      "price": 0,
       "old": 0,
-      "description": "💥 Восхитительный кастомный пиджак, спереди - классика, и вся изюминка сзади - расшит лоскутами тканей в серебристом и черно-белых оттенках 🤍🖤, авангардный стиль, сам пиджак укороченный тёмно-серый,  необработанный край -",
-      "badge": "1 шт.",
+      "description": "Авангардный укороченный пиджак из европейской костюмной ткани (44% тонкая шерсть, вискозная подкладка) с необработанным краем. Спинка расшита серебристыми и монохромными лоскутами.",
+      "badge": "Кастом",
       "photos": [
         "shop-media/timoshenkostudio/8396-0.jpg",
-        "shop-media/timoshenkostudio/8396-1.jpg"
+        "shop-media/timoshenkostudio/8396-1.jpg",
+        "shop-media/timoshenkostudio/8396-2.jpg"
       ],
       "source": "https://t.me/timoshenkostudio/8396",
       "sizes": [
-        "S"
+        "1 шт."
       ],
       "since": 8396,
       "hidden": false,
@@ -102,70 +155,75 @@
     },
     {
       "id": "8389",
-      "name": "Нереальный винтажный пиджак: вау-оттенок, очень-очень ре",
-      "line": "Верхняя одежда",
-      "color": "",
+      "name": "Винтажный пиджак цвета морской волны",
+      "line": "Винтажные пиджаки",
+      "color": "Тёмно-бирюзовый",
       "sku": "",
-      "price": 7200,
+      "price": 0,
       "old": 0,
-      "description": "⚡Нереальный винтажный пиджак: вау-оттенок, очень-очень редкий матовый темно-бирюзовый -  цвет морской волны, в жизни просто вау!, слегка шероховатый, однотонный, костюмная ткань 45% шерсть, остальное вискоза и пэ, подкла",
-      "badge": "1 шт.",
+      "description": "Редкий матовый оттенок морской волны, слегка фактурная костюмная ткань (45% шерсть, вискоза и полиэстер). Удлинённый силуэт и рукав, который удобно носить подвёрнутым.",
+      "badge": "Винтаж",
       "photos": [
         "shop-media/timoshenkostudio/8389-0.jpg",
-        "shop-media/timoshenkostudio/8389-1.jpg"
+        "shop-media/timoshenkostudio/8389-1.jpg",
+        "shop-media/timoshenkostudio/8389-2.jpg"
       ],
       "source": "https://t.me/timoshenkostudio/8389",
       "sizes": [
-        "S"
+        "RU 50"
       ],
       "since": 8389,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "8382",
-      "name": "Пиджак на все времена - очень классный светлый пиджак, о",
-      "line": "Верхняя одежда",
-      "color": "",
+      "id": "8366",
+      "name": "Шерстяной пиджак (Финляндия)",
+      "line": "Винтажные пиджаки",
+      "color": "Тёмно-синий",
       "sku": "",
-      "price": 7200,
+      "price": 0,
       "old": 0,
-      "description": "⚡ Пиджак на все времена - очень классный светлый пиджак, однотонный, роскошный цвет экрю или сливочно белый, дышащая ткань - 20% лен, 30% тонкая шерсть, остальное вискоза, очень красивая подкладка с узорами, рукав можно",
-      "badge": "1 шт.",
+      "description": "Структурный финский пиджак из плотной фактурной 100% шерсти тёмно-синего оттенка с лёгкой сединой и подкладкой в тон. По запросу возможна ручная расшивка рукавов (+2 700 ₽).",
+      "badge": "Винтаж",
       "photos": [
-        "shop-media/timoshenkostudio/8382-0.jpg",
-        "shop-media/timoshenkostudio/8382-1.jpg"
+        "shop-media/timoshenkostudio/8366-0.jpg",
+        "shop-media/timoshenkostudio/8366-1.jpg",
+        "shop-media/timoshenkostudio/8366-2.jpg"
       ],
-      "source": "https://t.me/timoshenkostudio/8382",
+      "source": "https://t.me/timoshenkostudio/8366",
       "sizes": [
-        "S"
+        "RU 48"
       ],
-      "since": 8382,
+      "since": 8366,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "8373",
-      "name": "Прекрасный базовый пиджак, темно-синий в тонкую деликатн",
-      "line": "Верхняя одежда",
-      "color": "",
+      "id": "8352",
+      "name": "Винтажный пиджак Navy Blue в полоску",
+      "line": "Базовые пиджаки",
+      "color": "Navy Blue",
       "sku": "",
-      "price": 7200,
+      "price": 0,
       "old": 0,
-      "description": "Прекрасный базовый пиджак, темно-синий в тонкую деликатную полоску, классно держит форму, 50% тонкая шерсть, остальное пэ, подкладка в тон, идеальный для всех образов - универсальный, супер с чёрными, синими и коричневым",
-      "badge": "1 шт.",
+      "description": "Матовый тёмно-синий пиджак в полоску из тонкой шерсти с вискозной подкладкой и полосатой отделкой рукавов. Хорошо держит форму, деликатный оверсайз, отличное состояние.",
+      "badge": "Винтаж",
       "photos": [
-        "shop-media/timoshenkostudio/8373-0.jpg",
-        "shop-media/timoshenkostudio/8373-1.jpg"
+        "shop-media/timoshenkostudio/8352-0.jpg",
+        "shop-media/timoshenkostudio/8352-1.jpg",
+        "shop-media/timoshenkostudio/8352-2.jpg"
       ],
-      "source": "https://t.me/timoshenkostudio/8373",
+      "source": "https://t.me/timoshenkostudio/8352",
       "sizes": [
-        "S"
+        "RU 48-50"
       ],
-      "since": 8373,
+      "since": 8352,
       "hidden": false,
       "preorder": false
     }
   ],
-  "logo": "shop-media/timoshenkostudio/logo.jpg"
+  "logo": "shop-media/timoshenkostudio/logo.jpg",
+  "accent": "#3D352E",
+  "radius": 6
 }

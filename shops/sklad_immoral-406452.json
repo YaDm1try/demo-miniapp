@@ -1,215 +1,223 @@
 {
   "slug": "sklad_immoral-406452",
   "brand": "SKLAD",
-  "subtitle": "КРАСНОДАР",
+  "subtitle": "ВИНТАЖ И Y2K · КРАСНОДАР",
   "title": "SKLAD — витрина",
   "demoBanner": "Демо-витрина для SKLAD · не официальный магазин",
   "lines": [
-    "Каталог"
+    "Верхняя одежда",
+    "Трикотаж",
+    "Аксессуары",
+    "Ретро-камеры"
   ],
-  "theme": "vintage-archive",
+  "theme": "thrift-zine",
   "sizeSystem": "unique",
   "manager": "sklad_vintage",
   "vk": "",
-  "promo": "SKLAD · Краснодар · Заказ через Telegram",
+  "promo": "Оффлайн-магазин в Краснодаре · ул. Рашпилевская, 127",
   "layout": {
     "gridStyle": "2col",
     "headerStyle": "left",
-    "heroStyle": "editorial",
-    "cardAspect": "portrait",
-    "cover": "shop-media/sklad_immoral/8748-0.jpg",
+    "heroStyle": "banner",
+    "cardAspect": "4:5",
+    "cover": "shop-media/sklad_immoral/8706-0.jpg",
     "city": "Краснодар"
   },
   "info": {
     "title": "SKLAD",
-    "about": "•Оффлайн магазин - Краснодар Рашпилевская 127\nС 12:00 до 19:00\n•Для покупки писать сюда\n⬇️\n@sklad_vintage\nВещи в наличии\n⤵️\n\nЛайв\n⬇️",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Оффлайн-магазин винтажной и Y2K-одежды, аксессуаров и ретро-камер в Краснодаре. Каждая позиция представлена в единственном экземпляре.",
+    "delivery": "Самовывоз из магазина в Краснодаре или оформление заказа через менеджера @sklad_vintage.",
+    "showroom": "С 12:00 до 19:00",
+    "address": "Краснодар, ул. Рашпилевская, 127",
+    "terms": "Замеры каждой вещи и дополнительные фото предоставляются по запросу перед покупкой.",
+    "trust": "Более 10 000 подписчиков в Telegram и оффлайн-магазин на ул. Рашпилевской в Краснодаре.",
     "telegram": "https://t.me/sklad_immoral",
     "channelLabel": "@sklad_immoral",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Самовывоз (Краснодар)",
+      "Заказ через Telegram"
+    ]
   },
   "products": [
     {
-      "id": "8748",
-      "name": "У нас для вас классные новости",
-      "line": "Каталог",
-      "color": "",
+      "id": "8706",
+      "name": "Кожаная куртка Vintage Heavy",
+      "line": "Верхняя одежда",
+      "color": "Чёрный",
       "sku": "",
-      "price": 0,
+      "price": 15000,
       "old": 0,
-      "description": "У нас для вас классные новости!\n\n🎄В продаже появились подарочные сертификаты к Новому году🎄\n\nСкоро Новый Год, порадуйте своих близких сертификатом на любую сумму в нашем магазине на Рашпилевской 127🎁📯🌟🤩\n\nПодарочные серти",
+      "description": "Тяжёлая винтажная кожаная куртка в отличном состоянии (9/10). Точные замеры предоставляются по запросу.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/sklad_immoral/8748-0.jpg",
-        "shop-media/sklad_immoral/8748-1.jpg"
+        "shop-media/sklad_immoral/8706-0.jpg",
+        "shop-media/sklad_immoral/8706-1.jpg",
+        "shop-media/sklad_immoral/8706-2.jpg"
       ],
-      "source": "https://t.me/sklad_immoral/8748",
+      "source": "https://t.me/sklad_immoral/8706",
       "sizes": [
-        "1 шт."
+        "L"
       ],
-      "since": 8748,
+      "since": 8706,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "8746",
-      "name": "Фотоаппарат Samsung",
-      "line": "Каталог",
+      "id": "8700",
+      "name": "Джинсовая куртка Levi's 80s",
+      "line": "Верхняя одежда",
+      "color": "Деним",
+      "sku": "",
+      "price": 6000,
+      "old": 0,
+      "description": "Винтажная джинсовая куртка Levi's в эстетике Америки 80-х. Замеры уточняются по запросу перед покупкой.",
+      "badge": "Винтаж",
+      "photos": [
+        "shop-media/sklad_immoral/8700-0.jpg",
+        "shop-media/sklad_immoral/8700-1.jpg"
+      ],
+      "source": "https://t.me/sklad_immoral/8700",
+      "sizes": [
+        "S-M"
+      ],
+      "since": 8700,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8704",
+      "name": "Бомбер Columbia Cropped",
+      "line": "Верхняя одежда",
       "color": "",
       "sku": "",
       "price": 5000,
       "old": 0,
-      "description": "Фотоаппарат Samsung \n\n•В комплекте:\n-фотоаппарат\n-батарея\n-шнурок \n-провод для передачи фото\n\n•Много режимов, так же видеосъемка \n\n•Состояние отличное\n\n•Цена - 5000 ₽\n\nПРОДАНО\n\nКупить - @sklad_vintage",
-      "badge": "1 шт.",
+      "description": "Винтажная куртка-бомбер Columbia с оверсайз кроп-посадкой. Состояние 8/10, замеры по запросу.",
+      "badge": "Винтаж",
       "photos": [
-        "shop-media/sklad_immoral/8746-0.jpg",
-        "shop-media/sklad_immoral/8746-1.jpg"
+        "shop-media/sklad_immoral/8704-0.jpg",
+        "shop-media/sklad_immoral/8704-1.jpg"
       ],
-      "source": "https://t.me/sklad_immoral/8746",
+      "source": "https://t.me/sklad_immoral/8704",
       "sizes": [
-        "1 шт."
+        "XL"
       ],
-      "since": 8746,
+      "since": 8704,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "8744",
-      "name": "Фотоаппарат Olympus fe-270",
-      "line": "Каталог",
+      "id": "8692",
+      "name": "Бомбер-аляска Ecko Red",
+      "line": "Верхняя одежда",
       "color": "",
       "sku": "",
-      "price": 3500,
+      "price": 6000,
       "old": 0,
-      "description": "Фотоаппарат Olympus fe-270\n\n•В комплекте:\n-фотоаппарат\n-батарейки \n-шнурок \n-провод для передачи фото\n\n•Много режимов, так же видеосъемка \n\n•Состояние отличное\n\n•Цена - 3500 ₽\n\nКупить - @sklad_vintage",
-      "badge": "1 шт.",
+      "description": "Женский бомбер-аляска Ecko Red. Абсолютно новая вещь с навесной биркой, замеры по запросу.",
+      "badge": "Новая",
       "photos": [
-        "shop-media/sklad_immoral/8744-0.jpg",
-        "shop-media/sklad_immoral/8744-1.jpg"
+        "shop-media/sklad_immoral/8692-0.jpg",
+        "shop-media/sklad_immoral/8692-1.jpg"
       ],
-      "source": "https://t.me/sklad_immoral/8744",
+      "source": "https://t.me/sklad_immoral/8692",
       "sizes": [
-        "1 шт."
+        "S-M"
       ],
-      "since": 8744,
+      "since": 8692,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "8741",
-      "name": "Фотоаппарат Kodak Zx1",
-      "line": "Каталог",
+      "id": "8694",
+      "name": "Зип-худи Abercrombie",
+      "line": "Трикотаж",
       "color": "",
       "sku": "",
-      "price": 3500,
+      "price": 5000,
       "old": 0,
-      "description": "Фотоаппарат Kodak Zx1\n\n•В комплекте:\n-фотоаппарат\n-батарейки \n-шнурок \n-провод для передачи фото -коробка\n\n•Много режимов, так же видеосъемка \n\n•Состояние отличное\n\n•Цена - 3500 ₽\n\nКупить - @sklad_vintage",
+      "description": "Винтажное зип-худи Abercrombie в состоянии 8/10. Подробные замеры отправляются по запросу.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/sklad_immoral/8741-0.jpg",
-        "shop-media/sklad_immoral/8741-1.jpg"
+        "shop-media/sklad_immoral/8694-0.jpg",
+        "shop-media/sklad_immoral/8694-1.jpg"
       ],
-      "source": "https://t.me/sklad_immoral/8741",
+      "source": "https://t.me/sklad_immoral/8694",
       "sizes": [
-        "1 шт."
+        "L"
       ],
-      "since": 8741,
+      "since": 8694,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "8739",
-      "name": "Видеокамера Samsung hmx-f90",
-      "line": "Каталог",
+      "id": "8702",
+      "name": "Лонгслив с трайбл-принтом",
+      "line": "Трикотаж",
       "color": "",
       "sku": "",
-      "price": 7000,
+      "price": 2000,
       "old": 0,
-      "description": "Видеокамера Samsung hmx-f90\n\n•В комплекте:\n-камера\n-зарядка \n-шнурок \n-провод для передачи фото\n\n•Много режимов, так же фоткает \n\n•Состояние отличное\n\n•Цена - 7000 ₽ \n\nПРОДАНО\n\nКупить - @sklad_vintage",
+      "description": "Винтажный лонгслив с трайбл-принтом в эстетике Y2K. Состояние 9/10, замеры по запросу.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/sklad_immoral/8739-0.jpg",
-        "shop-media/sklad_immoral/8739-1.jpg"
+        "shop-media/sklad_immoral/8702-0.jpg",
+        "shop-media/sklad_immoral/8702-1.jpg"
       ],
-      "source": "https://t.me/sklad_immoral/8739",
+      "source": "https://t.me/sklad_immoral/8702",
       "sizes": [
-        "1 шт."
+        "M-L"
       ],
-      "since": 8739,
+      "since": 8702,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "8737",
-      "name": "Видеокамера genius 5133",
-      "line": "Каталог",
-      "color": "",
+      "id": "8690",
+      "name": "Двухсторонний ремень Ed Hardy",
+      "line": "Аксессуары",
+      "color": "Чёрный / жёлтый",
       "sku": "",
-      "price": 4000,
+      "price": 5000,
       "old": 0,
-      "description": "Видеокамера genius 5133\n\n•В комплекте:\n-камера\n-батарейки \n-шнурок \n-провод для передачи фото\n\n•Много режимов, так же фоткает \n\n•Состояние отличное\n\n•Цена - 4000 ₽\n\nКупить - @sklad_vintage",
-      "badge": "1 шт.",
+      "description": "Двухсторонний ремень Ed Hardy длиной 109 см — можно носить как чёрной, так и жёлтой стороной. Состояние 8/10.",
+      "badge": "Винтаж",
       "photos": [
-        "shop-media/sklad_immoral/8737-0.jpg",
-        "shop-media/sklad_immoral/8737-1.jpg"
+        "shop-media/sklad_immoral/8690-0.jpg",
+        "shop-media/sklad_immoral/8690-1.jpg"
       ],
-      "source": "https://t.me/sklad_immoral/8737",
+      "source": "https://t.me/sklad_immoral/8690",
       "sizes": [
-        "1 шт."
+        "109 см"
       ],
-      "since": 8737,
+      "since": 8690,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "8735",
-      "name": "Фотоаппарат Recam presto 54i",
-      "line": "Каталог",
+      "id": "8727",
+      "name": "Фотоаппарат Polaroid Go 2",
+      "line": "Ретро-камеры",
       "color": "",
       "sku": "",
-      "price": 3000,
+      "price": 5000,
       "old": 0,
-      "description": "Фотоаппарат Recam presto 54i\n\n•В комплекте:\n-фотоаппарат\n-батарейки \n-шнурок \n-провод для передачи фото\n\n•Много режимов, так же видеосъемка \n\n•Состояние отличное\n\n•Цена - 3000 ₽\n\nКупить - @sklad_vintage",
+      "description": "Камера моментальной печати Polaroid Go 2 в отличном состоянии. В комплекте зарядный кабель и шнурок.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/sklad_immoral/8735-0.jpg",
-        "shop-media/sklad_immoral/8735-1.jpg"
+        "shop-media/sklad_immoral/8727-0.jpg",
+        "shop-media/sklad_immoral/8727-1.jpg"
       ],
-      "source": "https://t.me/sklad_immoral/8735",
+      "source": "https://t.me/sklad_immoral/8727",
       "sizes": [
         "1 шт."
       ],
-      "since": 8735,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "8733",
-      "name": "Фотоаппарат Kodak c913",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 4000,
-      "old": 0,
-      "description": "Фотоаппарат Kodak c913\n\n•В комплекте:\n-фотоаппарат\n-батарейки \n-шнурок \n-провод для передачи фото\n\n•Много режимов, так же видеосъемка \n\n•Состояние отличное\n\n•Цена - 4000 ₽\n\nПРОДАНО \n\nКупить - @sklad_vintage",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/sklad_immoral/8733-0.jpg",
-        "shop-media/sklad_immoral/8733-1.jpg"
-      ],
-      "source": "https://t.me/sklad_immoral/8733",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 8733,
+      "since": 8727,
       "hidden": false,
       "preorder": false
     }
   ],
-  "logo": "shop-media/sklad_immoral/logo.jpg"
+  "logo": "shop-media/sklad_immoral/logo.jpg",
+  "accent": "#C8321A",
+  "radius": 4
 }

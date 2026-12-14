@@ -1,145 +1,130 @@
 {
   "slug": "oh_my_vintage-344717",
   "brand": "Oh, my vintage",
-  "subtitle": "TELEGRAM STORE",
+  "subtitle": "ЛЮКС-ВИНТАЖ ИЗ ЯПОНИИ",
   "title": "Oh, my vintage — витрина",
   "demoBanner": "Демо-витрина для Oh, my vintage · не официальный магазин",
   "lines": [
-    "Каталог",
-    "Верхняя одежда",
-    "Сумки и аксессуары"
+    "Украшения",
+    "Аксессуары",
+    "Шарфы"
   ],
-  "theme": "vintage-archive",
+  "theme": "noir-luxury",
   "sizeSystem": "unique",
   "manager": "ohmy_vintage",
   "vk": "",
-  "promo": "Oh, my vintage · Доставка по РФ",
+  "promo": "Только оригиналы из Японии · Доставка по РФ и СНГ",
   "layout": {
-    "gridStyle": "2col",
-    "headerStyle": "left",
+    "gridStyle": "featured",
+    "headerStyle": "centered",
     "heroStyle": "editorial",
-    "cardAspect": "portrait",
-    "cover": "shop-media/oh_my_vintage/1089-0.jpg",
+    "cardAspect": "4:5",
+    "cover": "shop-media/oh_my_vintage/1074-0.jpg",
     "city": ""
   },
   "info": {
     "title": "Oh, my vintage",
-    "about": "Винтажные брендовые сумки и аксессуары из Японии\nТолько оригиналы, уже в наличии, доставка по РФ и СНГ\nВсегда актуальное наличие в закрепленном посте\n📤\nПо всем вопросам ->\n@ohmy_vintage",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Винтажные брендовые сумки, украшения и аксессуары из Японии. Только оригиналы Chanel, Hermès, Louis Vuitton и Christian Dior, уже в наличии.",
+    "delivery": "Доставка по всей России и странам СНГ. Все представленные позиции уже в наличии.",
+    "showroom": "",
+    "address": "",
+    "terms": "Каждый лот в единственном экземпляре. По стоимости и бронированию пишите @ohmy_vintage.",
+    "trust": "Только оригиналы из Японии · архивный люкс в наличии",
     "telegram": "https://t.me/oh_my_vintage",
     "channelLabel": "@oh_my_vintage",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Доставка по РФ",
+      "Доставка по СНГ"
+    ]
   },
   "products": [
     {
-      "id": "1089",
-      "name": "Продолжим в начале следующей недели",
-      "line": "Каталог",
-      "color": "",
+      "id": "1074",
+      "name": "Винтажные клипсы Chanel Camelia",
+      "line": "Украшения",
+      "color": "Золото 24К",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Продолжим в начале следующей недели 💚\n\nСпойлер: будет один очень интересный и редкий лот, связанный с Санкт-Петербургом 🌁",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/oh_my_vintage/1089-0.jpg"
-      ],
-      "source": "https://t.me/oh_my_vintage/1089",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 1089,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "1081",
-      "name": "Забронирована",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 53500,
-      "old": 0,
-      "description": "Забронирована\nБрошь Chanel\nв наличии 🐾\n\nБезумно красивая брошь от Chanel в виде классического логотипа Дома с коробочкой в комплекте, идеально на подарок 🎁🎁\n\nВыпуск из постоянной коллекции 2009 года. Вневременной аксессу",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/oh_my_vintage/1081-0.jpg",
-        "shop-media/oh_my_vintage/1081-1.jpg"
-      ],
-      "source": "https://t.me/oh_my_vintage/1081",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 1081,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "1074",
-      "name": "Винтажные клипсы Chanel Camelia",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 49000,
-      "old": 0,
-      "description": "Винтажные клипсы Chanel Camelia\nв наличии 🪙\n\nРедкие архивные клипсы от Chanel из коллекции Весна 1998 эпохи Карла Лагерфельда. \n\nЦветочный силуэт, вдохновлённый культовой камелией с объёмным переплетающимся логотипом Cha",
-      "badge": "1 шт.",
+      "description": "Редкие архивные клипсы из коллекции Весна 1998 эпохи Карла Лагерфельда, Франция. Покрытие 24К золотом, размер ~2,8 × 2,8 см, в комплекте фирменная чёрная коробка Chanel.",
+      "badge": "Архив 1998",
       "photos": [
         "shop-media/oh_my_vintage/1074-0.jpg",
-        "shop-media/oh_my_vintage/1074-1.jpg"
+        "shop-media/oh_my_vintage/1074-1.jpg",
+        "shop-media/oh_my_vintage/1074-2.jpg"
       ],
       "source": "https://t.me/oh_my_vintage/1074",
       "sizes": [
-        "1 шт."
+        "2,8 × 2,8 см"
       ],
       "since": 1074,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "1067",
-      "name": "Продано",
-      "line": "Сумки и аксессуары",
-      "color": "",
+      "id": "1031",
+      "name": "Колье Christian Dior Monogram",
+      "line": "Украшения",
+      "color": "Золото",
       "sku": "",
-      "price": 32000,
+      "price": 16500,
       "old": 0,
-      "description": "Продано 💚\nКофейная пара Hermès Patchwork\n«Karaja & Brazil» \n\nРедкая коллекционная кофейная пара от Дома Hermès из давно снятой с производства архивной серии Patchwork 1990-2000 годов. \n\nСерия Patchwork получила название",
+      "description": "Винтажное колье-подвеска 1990-х – начала 2000-х с диагональной монограммой Dior и кристаллами. Плотное золотое покрытие, очень хорошее состояние, все кристаллы на месте.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/oh_my_vintage/1067-0.jpg",
-        "shop-media/oh_my_vintage/1067-1.jpg"
+        "shop-media/oh_my_vintage/1031-0.jpg",
+        "shop-media/oh_my_vintage/1031-1.jpg",
+        "shop-media/oh_my_vintage/1031-2.jpg"
       ],
-      "source": "https://t.me/oh_my_vintage/1067",
+      "source": "https://t.me/oh_my_vintage/1031",
       "sizes": [
         "1 шт."
       ],
-      "since": 1067,
+      "since": 1031,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1021",
+      "name": "Портсигар Louis Vuitton Monogram",
+      "line": "Аксессуары",
+      "color": "Монограмма",
+      "sku": "",
+      "price": 17500,
+      "old": 0,
+      "description": "Архивный футляр LV Cigarette Case Monogram Etui начала 2000-х, снятый с производства. Размер 12,5 × 6,5 × 1,5 см, хорошее состояние, в комплекте коробка и пыльник.",
+      "badge": "Редкость",
+      "photos": [
+        "shop-media/oh_my_vintage/1021-0.jpg",
+        "shop-media/oh_my_vintage/1021-1.jpg",
+        "shop-media/oh_my_vintage/1021-2.jpg"
+      ],
+      "source": "https://t.me/oh_my_vintage/1021",
+      "sizes": [
+        "12,5 × 6,5 см"
+      ],
+      "since": 1021,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "1058",
       "name": "Кашемировый шарф Louis Vuitton",
-      "line": "Сумки и аксессуары",
-      "color": "",
+      "line": "Шарфы",
+      "color": "Красный / Кэмел",
       "sku": "",
-      "price": 38500,
+      "price": 0,
       "old": 0,
-      "description": "Кашемировый шарф Louis Vuitton\nв наличии ❤\n\nАкцентный шарф от Louis Vuitton, как и Hermes произведенный на мануфактуре в Шотландии. \nИзначально приобретён в официальном бутике LV Yokohama Motomachi, о чем внутри крышки у",
+      "description": "Двусторонний кашемировый шарф шотландской мануфактуры из бутика LV Yokohama Motomachi в Японии (с оригинальным бутиковым штампом на коробке). Насыщенный красный и кэмел.",
       "badge": "1 шт.",
       "photos": [
         "shop-media/oh_my_vintage/1058-0.jpg",
-        "shop-media/oh_my_vintage/1058-1.jpg"
+        "shop-media/oh_my_vintage/1058-1.jpg",
+        "shop-media/oh_my_vintage/1058-2.jpg"
       ],
       "source": "https://t.me/oh_my_vintage/1058",
       "sizes": [
-        "EU 38"
+        "1 шт."
       ],
       "since": 1058,
       "hidden": false,
@@ -147,48 +132,29 @@
     },
     {
       "id": "1052",
-      "name": "Кашемировый шарф Hermes",
-      "line": "Сумки и аксессуары",
+      "name": "Кашемировый шарф Hermès",
+      "line": "Шарфы",
       "color": "",
       "sku": "",
-      "price": 34000,
+      "price": 0,
       "old": 0,
-      "description": "Кашемировый шарф Hermes \nв наличии ❤\n\nКлассический винтажный шарф от Дома Hermès, изготовленный в Шотландии в период 1990-х годов. В то время модный Дом создавал кашемировые аксессуары на исторических шотландских мануфак",
-      "badge": "1 шт.",
+      "description": "Классический винтажный шарф Hermès 1990-х годов, произведённый на шотландской мануфактуре. Плотный кашемир с лёгким шелковистым блеском, универсальный размер унисекс.",
+      "badge": "Винтаж 90-х",
       "photos": [
         "shop-media/oh_my_vintage/1052-0.jpg",
-        "shop-media/oh_my_vintage/1052-1.jpg"
+        "shop-media/oh_my_vintage/1052-1.jpg",
+        "shop-media/oh_my_vintage/1052-2.jpg"
       ],
       "source": "https://t.me/oh_my_vintage/1052",
       "sizes": [
-        "RU 40"
+        "1 шт."
       ],
       "since": 1052,
       "hidden": false,
       "preorder": false
-    },
-    {
-      "id": "1044",
-      "name": "Продано",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 16000,
-      "old": 0,
-      "description": "Продано 💚\nПлаток Salvatore Ferragamo\n\nВинтажный шёлковый платок от итальянского Дома Salvatore Ferragamo, выпуск 1990-х годов, эпоха классического итальянского шёлка. Сложный, детализированный сюжет в ориентальном стиле:",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/oh_my_vintage/1044-0.jpg",
-        "shop-media/oh_my_vintage/1044-1.jpg"
-      ],
-      "source": "https://t.me/oh_my_vintage/1044",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 1044,
-      "hidden": false,
-      "preorder": false
     }
   ],
-  "logo": "shop-media/oh_my_vintage/logo.jpg"
+  "logo": "shop-media/oh_my_vintage/logo.jpg",
+  "accent": "#C8A96E",
+  "radius": 4
 }

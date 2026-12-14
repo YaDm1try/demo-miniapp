@@ -1,194 +1,73 @@
 {
   "slug": "personal_shopper_anna-a1f3aa",
-  "brand": "Байер Анна. Купить сумки",
-  "subtitle": "TELEGRAM STORE",
-  "title": "Байер Анна. Купить сумки — витрина",
-  "demoBanner": "Демо-витрина для Байер Анна. Купить сумки · не официальный магазин",
+  "brand": "Байер Анна",
+  "subtitle": "БАЙЕР ЛЮКСА · ВЕСЬ МИР",
+  "title": "Байер Анна — витрина",
+  "demoBanner": "Демо-витрина для Байер Анна · не официальный магазин",
   "lines": [
-    "Сумки и аксессуары",
-    "Кроссовки и обувь",
-    "Каталог",
-    "Верхняя одежда"
+    "Сумки",
+    "Верхняя одежда",
+    "Обувь"
   ],
-  "theme": "streetwear-light",
-  "sizeSystem": "eu",
+  "theme": "editorial-boutique",
+  "sizeSystem": "clothing",
   "manager": "byanna_buy",
   "vk": "",
-  "promo": "Байер Анна. Купить сумки · Заказ через Telegram",
+  "promo": "",
   "layout": {
     "gridStyle": "2col",
-    "headerStyle": "left",
-    "heroStyle": "banner",
-    "cardAspect": "square",
-    "cover": "shop-media/personal_shopper_anna/16873-0.jpg",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/personal_shopper_anna/16826-0.jpg",
     "city": ""
   },
   "info": {
-    "title": "Байер Анна. Купить сумки",
-    "about": "Я Анна, персональный байер люксовых реплик\n🛍️\nИщу и выкупаю ваши любимые бренды, от Balenciaga до Hermès, в качестве 1:1. Отправка по всему миру.\nПишите мне по всем вопросам:\n@byanna_buy\nМой каталог стильных находок:",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Байер Анна",
+    "about": "Персональный байер люксовых реплик в качестве 1:1 — от Balenciaga до Hermès. Подбор и выкуп сумок, обуви и одежды под заказ.",
+    "delivery": "Отправка по России и по всему миру. На отдельные позиции доставка по России уже включена в стоимость.",
+    "showroom": "",
+    "address": "",
+    "terms": "Позиции выкупаются под заказ. Для уточнения цены, наличия размеров и оформления пишите @byanna_buy.",
+    "trust": "Персональный подбор и проверка качества 1:1 перед отправкой.",
     "telegram": "https://t.me/personal_shopper_Anna",
     "channelLabel": "@personal_shopper_Anna",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Доставка по России",
+      "Доставка по всему миру"
+    ]
   },
   "products": [
     {
-      "id": "16873",
-      "name": "Хочу сказать вам огромное спасибо",
-      "line": "Сумки и аксессуары",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Хочу сказать вам огромное спасибо! 💝\n \nКаждый ваш заказ – это не просто покупка, это ваше доверие ко мне как к байеру. Я очень это ценю! \nСпасибо, что пишете честно, присылаете фоточки, ставите лайки и просто поддерживае",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/personal_shopper_anna/16873-0.jpg",
-        "shop-media/personal_shopper_anna/16873-1.jpg"
-      ],
-      "source": "https://t.me/personal_shopper_Anna/16873",
-      "sizes": [],
-      "since": 16873,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "16868",
-      "name": "Нельзя быть такой привередливой! - пишет мне поставщик",
-      "line": "Кроссовки и обувь",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "- Нельзя быть такой привередливой! - пишет мне поставщик. «Интересно, как вы мне это запретите?» - думаю я.\n\nЕсть у меня одна фабрика обуви, которая регулярно испытывает меня на прочность. Да, они выбирают для производст",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/personal_shopper_anna/16868-0.jpg",
-        "shop-media/personal_shopper_anna/16868-1.jpg"
-      ],
-      "source": "https://t.me/personal_shopper_Anna/16868",
-      "sizes": [
-        42
-      ],
-      "since": 16868,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "16859",
-      "name": "Каталог",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/personal_shopper_anna/16859-0.jpg",
-        "shop-media/personal_shopper_anna/16859-1.jpg"
-      ],
-      "source": "https://t.me/personal_shopper_Anna/16859",
-      "sizes": [],
-      "since": 16859,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "16850",
-      "name": "Подборка сумочек для вау-эффекта",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Подборка сумочек для вау-эффекта 🔥\nПо всем вопросам пишите в лс",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/personal_shopper_anna/16850-0.jpg",
-        "shop-media/personal_shopper_anna/16850-1.jpg"
-      ],
-      "source": "https://t.me/personal_shopper_Anna/16850",
-      "sizes": [],
-      "since": 16850,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "16848",
-      "name": "Холодное серебро или теплое золото? Оба варианта доступн",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Холодное серебро или теплое золото? Оба варианта доступны к заказу ✨",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/personal_shopper_anna/16848-0.jpg",
-        "shop-media/personal_shopper_anna/16848-1.jpg"
-      ],
-      "source": "https://t.me/personal_shopper_Anna/16848",
-      "sizes": [],
-      "since": 16848,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "16845",
-      "name": "Съемный кошелёк у этой модели играет большую роль и спос",
-      "line": "Сумки и аксессуары",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Съемный кошелёк у этой модели играет большую роль и способен изменить вид сумочки 🔥\nКстати, ремешками сбоку можно менять форму)\nПо всем вопросам пишите в лс",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/personal_shopper_anna/16845-0.jpg",
-        "shop-media/personal_shopper_anna/16845-1.jpg"
-      ],
-      "source": "https://t.me/personal_shopper_Anna/16845",
-      "sizes": [],
-      "since": 16845,
-      "hidden": false,
-      "preorder": true
-    },
-    {
       "id": "16843",
-      "name": "LV Neverfull, которая никогда не надоест ️",
-      "line": "Каталог",
+      "name": "Сумка-шоппер Louis Vuitton Neverfull MM",
+      "line": "Сумки",
       "color": "",
       "sku": "",
       "price": 44800,
       "old": 0,
-      "description": "LV Neverfull, которая никогда не надоест ❤️\nМоя любимая версия сумок 2 в 1 – двусторонняя Inside Out кожа + канва. \n\nВ размере MM это очень функциональный шоппер, поместится даже ноутбук. \n47*28*14см – 44,800₽ с учетом д",
-      "badge": "В наличии",
+      "description": "Двусторонняя версия Inside Out 2 в 1 из кожи и канвы в размере MM (47 × 28 × 14 см) — вмещает ноутбук. Цена с учётом доставки по России.",
+      "badge": "Под заказ",
       "photos": [
         "shop-media/personal_shopper_anna/16843-0.jpg"
       ],
       "source": "https://t.me/personal_shopper_Anna/16843",
       "sizes": [
-        44
+        "One Size"
       ],
       "since": 16843,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "16841",
-      "name": "Шубка Loro Piana из меха мериноса",
+      "name": "Шуба Loro Piana из меха мериноса",
       "line": "Верхняя одежда",
       "color": "",
       "sku": "",
       "price": 58000,
       "old": 0,
-      "description": "Шубка Loro Piana из меха мериноса 🤎\n\nЭтот мех невероятно нежный на ощупь (как плюшевый мишка), но при этом греет так, что никакой мороз не страшен. Внутри – мягкая кожа. \n58,000₽ с учетом доставки по России",
+      "description": "Тёплая шуба из нежного меха мериноса с подкладом из мягкой кожи. Цена указана с учётом доставки по России.",
       "badge": "Под заказ",
       "photos": [
         "shop-media/personal_shopper_anna/16841-0.jpg"
@@ -198,7 +77,132 @@
       "since": 16841,
       "hidden": false,
       "preorder": true
+    },
+    {
+      "id": "16826",
+      "name": "Сумка-хобо Chanel 26K",
+      "line": "Сумки",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Сумка-хобо из коллекции 26K с двумя крупными логотипами CC из золотистого металла в местах крепления ручки и фирменной золотой надписью Chanel.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/personal_shopper_anna/16826-0.jpg",
+        "shop-media/personal_shopper_anna/16826-1.jpg",
+        "shop-media/personal_shopper_anna/16826-2.jpg"
+      ],
+      "source": "https://t.me/personal_shopper_Anna/16826",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 16826,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "52280",
+      "name": "Туфли The Row",
+      "line": "Обувь",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Туфли The Row в качестве 1:1 под заказ. Стоимость и доступные размеры уточняйте у байера.",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/personal_shopper_anna/52280-0.jpg",
+        "shop-media/personal_shopper_anna/52280-1.jpg"
+      ],
+      "source": "https://t.me/catalogue_Anna_buy/52280",
+      "sizes": [],
+      "since": 52280,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "52278",
+      "name": "Лоферы Phoebe Philo",
+      "line": "Обувь",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Лоферы Phoebe Philo в качестве 1:1 под заказ. Стоимость и доступные размеры уточняйте у байера.",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/personal_shopper_anna/52278-0.jpg",
+        "shop-media/personal_shopper_anna/52278-1.jpg"
+      ],
+      "source": "https://t.me/catalogue_Anna_buy/52278",
+      "sizes": [],
+      "since": 52278,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "52268",
+      "name": "Сапоги The Row",
+      "line": "Обувь",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Сапоги The Row в качестве 1:1 под заказ. Стоимость и доступные размеры уточняйте у байера.",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/personal_shopper_anna/52268-0.jpg",
+        "shop-media/personal_shopper_anna/52268-1.jpg"
+      ],
+      "source": "https://t.me/catalogue_Anna_buy/52268",
+      "sizes": [],
+      "since": 52268,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "52243",
+      "name": "Бомбер Saint Laurent",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Бомбер Saint Laurent в качестве 1:1 под заказ. Стоимость и доступные размеры уточняйте у байера.",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/personal_shopper_anna/52243-0.jpg",
+        "shop-media/personal_shopper_anna/52243-1.jpg"
+      ],
+      "source": "https://t.me/catalogue_Anna_buy/52243",
+      "sizes": [],
+      "since": 52243,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "52241",
+      "name": "Куртка Miu Miu",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Куртка Miu Miu в качестве 1:1 под заказ. Стоимость и доступные размеры уточняйте у байера.",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/personal_shopper_anna/52241-0.jpg",
+        "shop-media/personal_shopper_anna/52241-1.jpg"
+      ],
+      "source": "https://t.me/catalogue_Anna_buy/52241",
+      "sizes": [],
+      "since": 52241,
+      "hidden": false,
+      "preorder": true
     }
   ],
-  "logo": "shop-media/personal_shopper_anna/logo.jpg"
+  "logo": "shop-media/personal_shopper_anna/logo.jpg",
+  "accent": "#7A543E",
+  "radius": 10
 }

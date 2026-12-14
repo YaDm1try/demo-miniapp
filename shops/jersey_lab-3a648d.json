@@ -1,185 +1,80 @@
 {
   "slug": "jersey_lab-3a648d",
   "brand": "Jersey Lab",
-  "subtitle": "TELEGRAM STORE",
+  "subtitle": "РЕТРО-ДЖЕРСИ · ОРИГИНАЛ",
   "title": "Jersey Lab — витрина",
   "demoBanner": "Демо-витрина для Jersey Lab · не официальный магазин",
   "lines": [
-    "Кроссовки и обувь",
-    "Футболки"
+    "Клубная форма",
+    "Сборные",
+    "Тренировочная"
   ],
-  "theme": "heritage-denim",
-  "sizeSystem": "unique",
+  "theme": "streetwear-dark",
+  "sizeSystem": "clothing",
   "manager": "jersey_lab_admin",
   "vk": "",
-  "promo": "Jersey Lab · Заказ через Telegram",
+  "promo": "Строго оригинал · Доставка по всему миру",
   "layout": {
-    "gridStyle": "featured",
+    "gridStyle": "2col",
     "headerStyle": "left",
     "heroStyle": "banner",
-    "cardAspect": "portrait",
+    "cardAspect": "4:5",
     "cover": "shop-media/jersey_lab/31540-0.jpg",
     "city": ""
   },
   "info": {
     "title": "Jersey Lab",
-    "about": "Магазин ретро-футбольной формы от\n@myach_lab\nCтрого оригинал! Продаем винтажные, редкие и современные футболки, майки с игроков.\nДоставка по всему миру!\nКупить:\n@jersey_lab_admin",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Магазин оригинальной ретро и современной футбольной формы от проекта @myach_lab. Винтажные, редкие и игровые джерси в наличии.",
+    "delivery": "Доставка по всему миру. Для заказа и уточнения деталей напишите @jersey_lab_admin.",
+    "showroom": "",
+    "address": "",
+    "terms": "Наличие и отправка подтверждаются у менеджера @jersey_lab_admin.",
+    "trust": "Строго оригинал: винтажные, редкие и современные футбольные джерси.",
     "telegram": "https://t.me/jersey_lab",
     "channelLabel": "@jersey_lab",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Доставка по России",
+      "Международная доставка"
+    ]
   },
   "products": [
     {
       "id": "31540",
-      "name": "Магазинная гостевая футболка Adidas МЮ 20/21 М",
-      "line": "Кроссовки и обувь",
+      "name": "Гостевая футболка Adidas МЮ 20/21",
+      "line": "Клубная форма",
       "color": "",
       "sku": "",
       "price": 3500,
       "old": 0,
-      "description": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Магазинная гостевая футболка Adidas МЮ 20/21 М\n\nОтличное состояние\nГостевая футболка МЮ. Красивый дизайн от Adidas\nМ\n3500₽\nДоставка по всему миру\n\nКупить: @jersey_lab_admin",
-      "badge": "1 шт.",
+      "description": "Оригинальная гостевая футболка «Манчестер Юнайтед» сезона 20/21 от Adidas в отличном состоянии.",
+      "badge": "Винтаж",
       "photos": [
         "shop-media/jersey_lab/31540-0.jpg",
-        "shop-media/jersey_lab/31540-1.jpg"
+        "shop-media/jersey_lab/31540-1.jpg",
+        "shop-media/jersey_lab/31540-2.jpg"
       ],
       "source": "https://t.me/jersey_lab/31540",
       "sizes": [
-        "1 шт."
+        "M"
       ],
       "since": 31540,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "31536",
-      "name": "Магазинная домашняя футболка Hummel Жальгирис 09/10 L",
-      "line": "Футболки",
-      "color": "",
-      "sku": "",
-      "price": 3300,
-      "old": 0,
-      "description": "🇱🇹 Магазинная домашняя футболка Hummel Жальгирис 09/10 L\n\nОтличное состояние\nДомашняя футболка литовского Жальгириса. Отличная находка для любителей экзотики\nL\n3300₽\nДоставка по всему миру\n\nКупить: @jersey_lab_admin",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/jersey_lab/31536-0.jpg",
-        "shop-media/jersey_lab/31536-1.jpg"
-      ],
-      "source": "https://t.me/jersey_lab/31536",
-      "sizes": [
-        "L"
-      ],
-      "since": 31536,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "31532",
-      "name": "Магазинная гостевая футболка Adidas Бавария 16/17 М",
-      "line": "Кроссовки и обувь",
-      "color": "",
-      "sku": "",
-      "price": 2200,
-      "old": 0,
-      "description": "🇩🇪 Магазинная гостевая футболка Adidas Бавария 16/17 М\n\nСостояние хорошее. Нюанс на ткани сзади (3 дырочки)\nГостевая футболка Баварии. В сезоне 16/17 команда выиграла чемпионат и кубок Германии\nМ\n2200₽  \nДоставка по всем",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/jersey_lab/31532-0.jpg",
-        "shop-media/jersey_lab/31532-1.jpg"
-      ],
-      "source": "https://t.me/jersey_lab/31532",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 31532,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "31525",
-      "name": "Магазинная домашняя футболка Adidas Реал Мадрид 12/13 Ро",
-      "line": "Кроссовки и обувь",
-      "color": "",
-      "sku": "",
-      "price": 10000,
-      "old": 0,
-      "description": "🇪🇸 Магазинная домашняя футболка Adidas Реал Мадрид 12/13 Роналду L\n\nНовая вещь, с бирками\nДомашняя юбилейная футболка «Сливочных», посвящена 110-летию клуба. Абсолютно новая вещь. На спине - Криштиану Роналду\nL\n10000₽\nДо",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/jersey_lab/31525-0.jpg",
-        "shop-media/jersey_lab/31525-1.jpg"
-      ],
-      "source": "https://t.me/jersey_lab/31525",
-      "sizes": [
-        "L"
-      ],
-      "since": 31525,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "31518",
-      "name": "Магазинная вратарская футболка Jogel Россия 24/25",
-      "line": "Футболки",
-      "color": "",
-      "sku": "",
-      "price": 3300,
-      "old": 0,
-      "description": "🇷🇺 Магазинная вратарская футболка Jogel Россия 24/25\n\nНовая вещь, с биркой\nВратарская майка сборной России, версия с коротким рукавом. Абсолютно новая вещь\nВ наличии: L, XL\n3300₽\nДоставка по всему миру\n\nКупить: @jersey_l",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/jersey_lab/31518-0.jpg",
-        "shop-media/jersey_lab/31518-1.jpg"
-      ],
-      "source": "https://t.me/jersey_lab/31518",
-      "sizes": [
-        "L"
-      ],
-      "since": 31518,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "31514",
-      "name": "Магазинная гостевая футболка Adidas Арсенал 20/21 М",
-      "line": "Кроссовки и обувь",
-      "color": "",
-      "sku": "",
-      "price": 3700,
-      "old": 0,
-      "description": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Магазинная гостевая футболка Adidas Арсенал 20/21 М\n\nОтличное состояние\nГостевая футболка Арсенала. Очень красивый дизайн от Adidas\nМ\n3700₽\nДоставка по всему миру\n\n❌ПРОДАНО❌\nКупить: @jersey_lab_admin",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/jersey_lab/31514-0.jpg",
-        "shop-media/jersey_lab/31514-1.jpg"
-      ],
-      "source": "https://t.me/jersey_lab/31514",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 31514,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "31510",
-      "name": "Магазинная домашняя футболка Nike Ливерпуль 22/23 L",
-      "line": "Кроссовки и обувь",
+      "name": "Домашняя футболка Nike Ливерпуль 22/23",
+      "line": "Клубная форма",
       "color": "",
       "sku": "",
       "price": 3700,
       "old": 0,
-      "description": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Магазинная домашняя футболка Nike Ливерпуль 22/23 L\n\nСостояние отличное\nДомашняя футболка Ливерпуля. Максимально свежая вещь\nL\n3700₽\nДоставка по всему миру\n\nКупить: @jersey_lab_admin",
+      "description": "Оригинальная домашняя футболка «Ливерпуля» сезона 22/23 от Nike в отличном состоянии.",
       "badge": "1 шт.",
       "photos": [
         "shop-media/jersey_lab/31510-0.jpg",
-        "shop-media/jersey_lab/31510-1.jpg"
+        "shop-media/jersey_lab/31510-1.jpg",
+        "shop-media/jersey_lab/31510-2.jpg"
       ],
       "source": "https://t.me/jersey_lab/31510",
       "sizes": [
@@ -190,27 +85,123 @@
       "preorder": false
     },
     {
-      "id": "31505",
-      "name": "Магазинная домашняя футболка Adidas МЮ 15/16 XXL",
-      "line": "Кроссовки и обувь",
+      "id": "31518",
+      "name": "Вратарская футболка Jogel Россия 24/25",
+      "line": "Сборные",
       "color": "",
       "sku": "",
-      "price": 3500,
+      "price": 3300,
       "old": 0,
-      "description": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Магазинная домашняя футболка Adidas МЮ 15/16 XXL\n\nОтличное состояние\nДомашняя футболка Красных Дьяволов. Первый сезон клуба в партнерстве с Adidas\nXXL\n3500₽\nДоставка по всему миру\n\n❌ПРОДАНО❌\nКупить: @jersey_lab_a",
+      "description": "Новая вратарская майка сборной России сезона 24/25 с коротким рукавом, абсолютно новая вещь с биркой.",
+      "badge": "С биркой",
+      "photos": [
+        "shop-media/jersey_lab/31518-0.jpg",
+        "shop-media/jersey_lab/31518-1.jpg",
+        "shop-media/jersey_lab/31518-2.jpg"
+      ],
+      "source": "https://t.me/jersey_lab/31518",
+      "sizes": [
+        "L",
+        "XL"
+      ],
+      "since": 31518,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "31501",
+      "name": "Гостевая футболка Adidas Греция 06/07",
+      "line": "Сборные",
+      "color": "",
+      "sku": "",
+      "price": 3300,
+      "old": 0,
+      "description": "Гостевая футболка сборной Греции образца отбора к Евро-2008 в классическом дизайне Adidas. Состояние хорошее, незначительно потёрты полосы.",
+      "badge": "Винтаж",
+      "photos": [
+        "shop-media/jersey_lab/31501-0.jpg",
+        "shop-media/jersey_lab/31501-1.jpg",
+        "shop-media/jersey_lab/31501-2.jpg"
+      ],
+      "source": "https://t.me/jersey_lab/31501",
+      "sizes": [
+        "M"
+      ],
+      "since": 31501,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "31536",
+      "name": "Домашняя футболка Hummel Жальгирис 09/10",
+      "line": "Клубная форма",
+      "color": "",
+      "sku": "",
+      "price": 3300,
+      "old": 0,
+      "description": "Домашняя футболка литовского «Жальгириса» сезона 09/10 от Hummel в отличном состоянии. Редкая находка для коллекционеров.",
+      "badge": "Винтаж",
+      "photos": [
+        "shop-media/jersey_lab/31536-0.jpg",
+        "shop-media/jersey_lab/31536-1.jpg",
+        "shop-media/jersey_lab/31536-2.jpg"
+      ],
+      "source": "https://t.me/jersey_lab/31536",
+      "sizes": [
+        "L"
+      ],
+      "since": 31536,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "31475",
+      "name": "Гостевая футболка Puma Крылья Советов 22/23",
+      "line": "Клубная форма",
+      "color": "",
+      "sku": "",
+      "price": 3000,
+      "old": 0,
+      "description": "Магазинная гостевая футболка самарских «Крыльев Советов» сезона 22/23 от Puma в отличном состоянии.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/jersey_lab/31505-0.jpg",
-        "shop-media/jersey_lab/31505-1.jpg"
+        "shop-media/jersey_lab/31475-0.jpg",
+        "shop-media/jersey_lab/31475-1.jpg",
+        "shop-media/jersey_lab/31475-2.jpg"
       ],
-      "source": "https://t.me/jersey_lab/31505",
+      "source": "https://t.me/jersey_lab/31475",
       "sizes": [
-        "XXL"
+        "L"
       ],
-      "since": 31505,
+      "since": 31475,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "31497",
+      "name": "Тренировочная футболка Adidas Ньюкасл 25/26",
+      "line": "Тренировочная",
+      "color": "",
+      "sku": "",
+      "price": 2200,
+      "old": 0,
+      "description": "Тренировочная футболка «Ньюкасла» сезона 25/26 в игровой версии из лёгкой технологичной ткани. Состояние отличное.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/jersey_lab/31497-0.jpg",
+        "shop-media/jersey_lab/31497-1.jpg",
+        "shop-media/jersey_lab/31497-2.jpg"
+      ],
+      "source": "https://t.me/jersey_lab/31497",
+      "sizes": [
+        "S"
+      ],
+      "since": 31497,
       "hidden": false,
       "preorder": false
     }
   ],
-  "logo": "shop-media/jersey_lab/logo.jpg"
+  "logo": "shop-media/jersey_lab/logo.jpg",
+  "accent": "#22C55E",
+  "radius": 8
 }

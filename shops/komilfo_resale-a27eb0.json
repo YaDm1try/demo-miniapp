@@ -1,118 +1,59 @@
 {
   "slug": "komilfo_resale-a27eb0",
-  "brand": "KOMILFO resale boutique",
-  "subtitle": "СПБ",
-  "title": "KOMILFO resale boutique — витрина",
-  "demoBanner": "Демо-витрина для KOMILFO resale boutique · не официальный магазин",
+  "brand": "Komilfo Resale",
+  "subtitle": "РЕСЕЙЛ-БУТИК ЛЮКСА · СПБ",
+  "title": "Komilfo Resale — витрина",
+  "demoBanner": "Демо-витрина для Komilfo Resale · не официальный магазин",
   "lines": [
-    "Верхняя одежда"
+    "Мех и верхняя одежда",
+    "Одежда",
+    "Сумки",
+    "Обувь"
   ],
-  "theme": "editorial-boutique",
-  "sizeSystem": "clothing",
+  "theme": "noir-luxury",
+  "sizeSystem": "unique",
   "manager": "komilfo_sadovaya",
   "vk": "",
-  "promo": "KOMILFO resale boutique · СПб · Заказ через Telegram",
+  "promo": "Два бутика в СПб · Селективный люкс-ресейл",
   "layout": {
     "gridStyle": "2col",
     "headerStyle": "centered",
     "heroStyle": "editorial",
     "cardAspect": "portrait",
-    "cover": "shop-media/komilfo_resale/16033-0.jpg",
-    "city": "СПб"
+    "cover": "shop-media/komilfo_resale/16014-0.jpg",
+    "city": "Санкт-Петербург"
   },
   "info": {
-    "title": "KOMILFO resale boutique",
-    "about": "Включите уведомления, чтобы\nне пропустить новинки\ninfo\n@KOMILFO_resale_bot\n❣️\nСПб\nул. Малая Посадская, 2\nул. Садовая, 28-30",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Komilfo Resale",
+    "about": "Ресейл-бутик люксовых брендов в Санкт-Петербурге: верхняя одежда и меха, обувь и сумки от мировых модных домов в единичных экземплярах.",
+    "delivery": "Два бутика в Санкт-Петербурге и отправка по запросу. Для заказа и подробных фото/видео свяжитесь с менеджерами или через @KOMILFO_resale_bot.",
+    "showroom": "",
+    "address": "Санкт-Петербург, ул. Малая Посадская, 2; ул. Садовая, 28-30",
+    "terms": "Запрос дополнительных фото и видео: @KOMILFO_sadovaya и @KOMILFO_posadskaya.",
+    "trust": "Оригинальные люксовые бренды в селективном ресейл-бутике Санкт-Петербурга.",
     "telegram": "https://t.me/komilfo_resale",
     "channelLabel": "@komilfo_resale",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Бутик на Малой Посадской, 2",
+      "Бутик на Садовой, 28-30",
+      "Доставка по запросу"
+    ]
   },
   "products": [
     {
-      "id": "16033",
-      "name": "Норковая шуба Obsession с капюшоном",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 139990,
-      "old": 0,
-      "description": "Норковая шуба Obsession с капюшоном😍\n\nРазмер: XL\n139 990 р.\n*цена указана без учета скидки-дня -15%\n\nДля заказа, подробных фото/видео писать 👉🏼\n@KOMILFO_sadovaya",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/komilfo_resale/16033-0.jpg",
-        "shop-media/komilfo_resale/16033-1.jpg"
-      ],
-      "source": "https://t.me/komilfo_resale/16033",
-      "sizes": [
-        "XL"
-      ],
-      "since": 16033,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "16026",
-      "name": "Ярко-алая легкая шуба для самых смелых ️‍",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 135990,
-      "old": 0,
-      "description": "Ярко-алая легкая шуба для самых смелых❤️‍🔥\n\nРазмер: S\n135 990 р.\n*цена указана без учета скидки-дня -15%\n\nДля заказа, подробных фото/видео писать 👉🏼\n@KOMILFO_sadovaya",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/komilfo_resale/16026-0.jpg",
-        "shop-media/komilfo_resale/16026-1.jpg"
-      ],
-      "source": "https://t.me/komilfo_resale/16026",
-      "sizes": [
-        "S"
-      ],
-      "since": 16026,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "16019",
-      "name": "Пальто Ferre из меха козлика",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 39990,
-      "old": 0,
-      "description": "Пальто Ferre из меха козлика\nРазмер: S\n\n39 990 р.\n*цена указана без учета скидки-дня -15%\n\nДля заказа, подробных фото/видео писать 👉🏼\n@KOMILFO_sadovaya",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/komilfo_resale/16019-0.jpg",
-        "shop-media/komilfo_resale/16019-1.jpg"
-      ],
-      "source": "https://t.me/komilfo_resale/16019",
-      "sizes": [
-        "S"
-      ],
-      "since": 16019,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "16014",
-      "name": "Норковая шуба Blackglama в темно-коричневом цвете",
-      "line": "Верхняя одежда",
-      "color": "",
+      "name": "Норковая шуба Blackglama",
+      "line": "Мех и верхняя одежда",
+      "color": "Тёмно-коричневый",
       "sku": "",
       "price": 179990,
       "old": 0,
-      "description": "Норковая шуба Blackglama в темно-коричневом цвете \n\nРазмер: S\n179 990 р.\n*цена указана без учета скидки-дня -15%\n\nТот самый момент, когда шубку нужно забирать без раздумий🤭\n\nДля заказа, подробных фото/видео писать 👉🏼\n@KO",
-      "badge": "В наличии",
+      "description": "Норковая шуба Blackglama в благородном тёмно-коричневом оттенке, размер S. Представлена в бутике на Садовой.",
+      "badge": "Люкс",
       "photos": [
         "shop-media/komilfo_resale/16014-0.jpg",
-        "shop-media/komilfo_resale/16014-1.jpg"
+        "shop-media/komilfo_resale/16014-1.jpg",
+        "shop-media/komilfo_resale/16014-2.jpg"
       ],
       "source": "https://t.me/komilfo_resale/16014",
       "sizes": [
@@ -123,62 +64,65 @@
       "preorder": false
     },
     {
-      "id": "16009",
-      "name": "Шикарное пальто Sportmax глубокого синего оттенка",
-      "line": "Верхняя одежда",
+      "id": "16033",
+      "name": "Норковая шуба Obsession с капюшоном",
+      "line": "Мех и верхняя одежда",
       "color": "",
       "sku": "",
-      "price": 49990,
+      "price": 139990,
       "old": 0,
-      "description": "Шикарное пальто Sportmax глубокого синего оттенка\nРазмер: XL\n\n49 990 р. вместо 120 000 р.\n*цена указана без учета скидки-дня -15%\n\nШарф Brunello Cucinelli\nСостав: кашемир\n\n29 990 р. вместо 80 000 р. \n\nДля заказа, подробн",
-      "badge": "В наличии",
+      "description": "Норковая шуба Obsession с капюшоном в размере XL. Доступна к заказу и примерке в бутике на Садовой.",
+      "badge": "1 шт.",
       "photos": [
-        "shop-media/komilfo_resale/16009-0.jpg",
-        "shop-media/komilfo_resale/16009-1.jpg"
+        "shop-media/komilfo_resale/16033-0.jpg",
+        "shop-media/komilfo_resale/16033-1.jpg",
+        "shop-media/komilfo_resale/16033-2.jpg"
       ],
-      "source": "https://t.me/komilfo_resale/16009",
+      "source": "https://t.me/komilfo_resale/16033",
       "sizes": [
         "XL"
       ],
-      "since": 16009,
+      "since": 16033,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "16006",
-      "name": "Самый желанный черный пуховик Prada из фирменного нейлон",
-      "line": "Верхняя одежда",
+      "id": "16019",
+      "name": "Пальто Ferre из меха козлика",
+      "line": "Мех и верхняя одежда",
       "color": "",
       "sku": "",
-      "price": 199990,
+      "price": 39990,
       "old": 0,
-      "description": "Самый желанный черный пуховик Prada из фирменного нейлона Re-Nylon с эмалированным треугольным логотипом представлен в Komilfo в двух экземплярах в двух длинах❤️‍🔥 \n\nПуховики все еще с нами и ждут владелиц, которые хотят",
-      "badge": "В наличии",
+      "description": "Элегантное пальто Gianfranco Ferre из меха козлика в размере S. Представлено в бутике на Садовой.",
+      "badge": "1 шт.",
       "photos": [
-        "shop-media/komilfo_resale/16006-0.jpg",
-        "shop-media/komilfo_resale/16006-1.jpg"
+        "shop-media/komilfo_resale/16019-0.jpg",
+        "shop-media/komilfo_resale/16019-1.jpg",
+        "shop-media/komilfo_resale/16019-2.jpg"
       ],
-      "source": "https://t.me/komilfo_resale/16006",
+      "source": "https://t.me/komilfo_resale/16019",
       "sizes": [
-        "One Size"
+        "S"
       ],
-      "since": 16006,
+      "since": 16019,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "16000",
-      "name": "Очень стильный жилет Brunello Cucinelli",
-      "line": "Верхняя одежда",
+      "name": "Жилет Brunello Cucinelli",
+      "line": "Одежда",
       "color": "",
       "sku": "",
       "price": 139990,
-      "old": 0,
-      "description": "Очень стильный жилет Brunello Cucinelli\n\nРазмер: S\n139 990 р. вместо 450 000 р.\n*цена указана без скидки-дня -15% \n\nДля заказа, подробных фото/видео писать 👉🏼\n@KOMILFO_posadskaya",
-      "badge": "В наличии",
+      "old": 450000,
+      "description": "Жилет Brunello Cucinelli в размере S со значительной выгодой от розничной цены. Представлен в бутике на Малой Посадской.",
+      "badge": "Скидка",
       "photos": [
         "shop-media/komilfo_resale/16000-0.jpg",
-        "shop-media/komilfo_resale/16000-1.jpg"
+        "shop-media/komilfo_resale/16000-1.jpg",
+        "shop-media/komilfo_resale/16000-2.jpg"
       ],
       "source": "https://t.me/komilfo_resale/16000",
       "sizes": [
@@ -191,16 +135,17 @@
     {
       "id": "15994",
       "name": "Куртка Pennyblack",
-      "line": "Верхняя одежда",
+      "line": "Одежда",
       "color": "",
       "sku": "",
       "price": 39990,
       "old": 0,
-      "description": "Куртка Pennyblack\n\nРазмер: S\n39 990 р.\n*цена указана без скидки-дня -15% \n\nДля заказа, подробных фото/видео писать 👉🏼\n@KOMILFO_posadskaya",
-      "badge": "В наличии",
+      "description": "Стильная куртка итальянского бренда Pennyblack в размере S. Доступна к примерке в бутике на Малой Посадской.",
+      "badge": "1 шт.",
       "photos": [
         "shop-media/komilfo_resale/15994-0.jpg",
-        "shop-media/komilfo_resale/15994-1.jpg"
+        "shop-media/komilfo_resale/15994-1.jpg",
+        "shop-media/komilfo_resale/15994-2.jpg"
       ],
       "source": "https://t.me/komilfo_resale/15994",
       "sizes": [
@@ -209,7 +154,78 @@
       "since": 15994,
       "hidden": false,
       "preorder": false
+    },
+    {
+      "id": "15973",
+      "name": "Кожаная сумка Louis Vuitton",
+      "line": "Сумки",
+      "color": "",
+      "sku": "",
+      "price": 99990,
+      "old": 280000,
+      "description": "Кожаная сумка Louis Vuitton из натуральной кожи в единичном экземпляре. Представлена в бутике на Садовой.",
+      "badge": "Скидка",
+      "photos": [
+        "shop-media/komilfo_resale/15973-0.jpg",
+        "shop-media/komilfo_resale/15973-1.jpg",
+        "shop-media/komilfo_resale/15973-2.jpg"
+      ],
+      "source": "https://t.me/komilfo_resale/15973",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 15973,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "15981",
+      "name": "Кожаные балетки Christian Dior",
+      "line": "Обувь",
+      "color": "",
+      "sku": "",
+      "price": 39990,
+      "old": 150000,
+      "description": "Элегантные балетки Christian Dior из натуральной кожи в размере EU 41. Представлены в бутике на Малой Посадской.",
+      "badge": "Скидка",
+      "photos": [
+        "shop-media/komilfo_resale/15981-0.jpg",
+        "shop-media/komilfo_resale/15981-1.jpg",
+        "shop-media/komilfo_resale/15981-2.jpg"
+      ],
+      "source": "https://t.me/komilfo_resale/15981",
+      "sizes": [
+        "EU 41"
+      ],
+      "since": 15981,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "15985",
+      "name": "Кожаные балетки Salvatore Ferragamo",
+      "line": "Обувь",
+      "color": "",
+      "sku": "",
+      "price": 13990,
+      "old": 70000,
+      "description": "Классические балетки Salvatore Ferragamo из натуральной кожи в размере EU 40. Представлены в бутике на Малой Посадской.",
+      "badge": "Скидка",
+      "photos": [
+        "shop-media/komilfo_resale/15985-0.jpg",
+        "shop-media/komilfo_resale/15985-1.jpg",
+        "shop-media/komilfo_resale/15985-2.jpg"
+      ],
+      "source": "https://t.me/komilfo_resale/15985",
+      "sizes": [
+        "EU 40"
+      ],
+      "since": 15985,
+      "hidden": false,
+      "preorder": false
     }
   ],
-  "logo": "shop-media/komilfo_resale/logo.jpg"
+  "logo": "shop-media/komilfo_resale/logo.jpg",
+  "accent": "#C9A96E",
+  "radius": 2
 }

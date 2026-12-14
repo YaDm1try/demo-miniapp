@@ -1,231 +1,234 @@
 {
   "slug": "bruxstore-48fb44",
-  "brand": "Brux",
-  "subtitle": "TELEGRAM STORE",
-  "title": "Brux — витрина",
-  "demoBanner": "Демо-витрина для Brux · не официальный магазин",
+  "brand": "BRUX",
+  "subtitle": "СНИКЕРШОП · КАЗАХСТАН",
+  "title": "BRUX — витрина",
+  "demoBanner": "Демо-витрина для BRUX · не официальный магазин",
   "lines": [
-    "Кроссовки и обувь"
+    "Худи и лонгсливы",
+    "Кроссовки",
+    "Футболки и брюки",
+    "Сумки"
   ],
   "theme": "streetwear-light",
-  "sizeSystem": "eu",
+  "sizeSystem": "clothing",
   "manager": "simasyzdykova",
   "vk": "",
-  "promo": "Brux · Заказ через Telegram",
+  "promo": "Рассрочка 0-0-12 и Kaspi Red+",
   "layout": {
     "gridStyle": "2col",
     "headerStyle": "left",
     "heroStyle": "banner",
     "cardAspect": "square",
-    "cover": "shop-media/bruxstore/20272-0.jpg",
-    "city": ""
+    "cover": "shop-media/bruxstore/20262-0.jpg",
+    "city": "Казахстан"
   },
   "info": {
-    "title": "Brux",
-    "about": "Это Telegram канал магазина BRUX.\n\nЗдесь можно найти анонсы новых поступлений и следить за событиями.",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "BRUX",
+    "about": "Магазин оригинальных кроссовок, стритвира и аксессуаров: релизы Jordan Brand, Nike и японской линейки Mizuno Sportstyle.",
+    "delivery": "Актуальное наличие размеров и условия доставки уточняйте при оформлении заказа.",
+    "showroom": "",
+    "address": "",
+    "terms": "Доступна оплата в 4 платежа с Kaspi Red+ и рассрочка 0-0-12 без переплат. Цены магазина указаны в тенге — точную стоимость уточняйте при заказе.",
+    "trust": "Оригинальные релизы Jordan Brand, Nike и Mizuno Sportstyle",
     "telegram": "https://t.me/bruxstore",
     "channelLabel": "@bruxstore",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Доставка по Казахстану (уточняйте)"
+    ]
   },
   "products": [
     {
-      "id": "20272",
-      "name": "Худи JORDAN BLACK CAT HOODIE ‍⬛",
-      "line": "Кроссовки и обувь",
-      "color": "",
+      "id": "20262",
+      "name": "Худи Jordan × Levi's Graphic Zip",
+      "line": "Худи и лонгсливы",
+      "color": "Gym Red",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Худи JORDAN BLACK CAT HOODIE 🐈‍⬛\n\nУ Майкла Джордана было прозвище Black Cat — «Чёрная пантера». Оно отражало его невероятную скорость, ловкость и непредсказуемость на баскетбольной площадке.\n\nИменно этому образу посвящен",
-      "badge": "Под заказ",
+      "description": "Худи из совместной коллекции Jordan Brand × Levi's FW26 в насыщенном красном оттенке Gym Red. Свободный крой и двухзамковая молния Double-Way Zipper.",
+      "badge": "Коллаб",
       "photos": [
-        "shop-media/bruxstore/20272-0.jpg",
-        "shop-media/bruxstore/20272-1.jpg"
+        "shop-media/bruxstore/20262-0.jpg",
+        "shop-media/bruxstore/20262-1.jpg",
+        "shop-media/bruxstore/20262-2.jpg"
       ],
-      "source": "https://t.me/bruxstore/20272",
-      "sizes": [],
-      "since": 20272,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "20270",
-      "name": "Лонгслив JORDAN BLACK CAT — LONG SLEEVE ‍⬛",
-      "line": "Кроссовки и обувь",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Лонгслив JORDAN BLACK CAT — LONG SLEEVE 🐈‍⬛\n\nУ Майкла Джордана было прозвище, которое идеально отражало его стиль игры, — Black Cat.\n\nСкорость, невероятная координация, точность движений и умение появляться в нужный моме",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/bruxstore/20270-0.jpg",
-        "shop-media/bruxstore/20270-1.jpg"
-      ],
-      "source": "https://t.me/bruxstore/20270",
+      "source": "https://t.me/bruxstore/20262",
       "sizes": [
-        42
+        "One Size"
       ],
-      "since": 20270,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "20268",
-      "name": "Мужская футболка JORDAN Black Cat Graphic Tee",
-      "line": "Кроссовки и обувь",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Мужская футболка JORDAN Black Cat Graphic Tee\n\nНеобычная история Майкла Джордана, воплощённая в дизайне!\n\nФутболка из коллекции NBHD посвящена одному из самых известных прозвищ MJ — Black Cat («Чёрная пантера»).\n\nТак Май",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/bruxstore/20268-0.jpg",
-        "shop-media/bruxstore/20268-1.jpg"
-      ],
-      "source": "https://t.me/bruxstore/20268",
-      "sizes": [
-        39
-      ],
-      "since": 20268,
+      "since": 20262,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "20265",
-      "name": "JORDAN × LEVI’S — Graphic Long-Sleeve",
-      "line": "Кроссовки и обувь",
+      "name": "Лонгслив Jordan × Levi's Graphic",
+      "line": "Худи и лонгсливы",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "🖤 JORDAN × LEVI’S — Graphic Long-Sleeve \n\nКогда баскетбольное наследие встречается с деним-культурой!\n\nЛонгслив из совместной коллекции Jordan Brand × Levi’s FW26 — модель, в которой минималистичный перед сочетается с вы",
-      "badge": "В наличии",
+      "description": "Лонгслив свободного кроя из коллаборации Jordan Brand × Levi's FW26 с графикой на спине и винтажной обработкой ткани Monkey Wash.",
+      "badge": "Коллаб",
       "photos": [
         "shop-media/bruxstore/20265-0.jpg",
-        "shop-media/bruxstore/20265-1.jpg"
+        "shop-media/bruxstore/20265-1.jpg",
+        "shop-media/bruxstore/20265-2.jpg"
       ],
       "source": "https://t.me/bruxstore/20265",
       "sizes": [
-        39
+        "One Size"
       ],
       "since": 20265,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "20262",
-      "name": "Худи JORDAN × LEVI’S — Graphic Zip Hoodie | Gym Red",
-      "line": "Кроссовки и обувь",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Худи 🔥 JORDAN × LEVI’S — Graphic Zip Hoodie | Gym Red\n\nДве легенды американской культуры объединились в одной вещи — Jordan Brand и Levi’s!\n\nХуди из совместной коллекции FW26 привлекает внимание насыщенным красным цветом",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/bruxstore/20262-0.jpg",
-        "shop-media/bruxstore/20262-1.jpg"
-      ],
-      "source": "https://t.me/bruxstore/20262",
-      "sizes": [],
-      "since": 20262,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "20260",
-      "name": "Всем привет! У нас действительно крутая новость для покл",
-      "line": "Кроссовки и обувь",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "👋 Всем привет! У нас действительно крутая новость для поклонников Jordan и Levi’s! 🔥\n\nJORDAN × LEVI’S — впервые в BRUX!\n\n5 декабря 2026 года во всём мире состоялся релиз долгожданной коллаборации Jordan Brand × Levi’s из",
-      "badge": "Под заказ",
-      "photos": [
-        "shop-media/bruxstore/20260-0.jpg",
-        "shop-media/bruxstore/20260-1.jpg"
-      ],
-      "source": "https://t.me/bruxstore/20260",
-      "sizes": [],
-      "since": 20260,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "20259",
-      "name": "Кроссовки Mizuno Wave Mujin Lifestyle Gore-Tex",
-      "line": "Кроссовки и обувь",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Кроссовки Mizuno Wave Mujin Lifestyle Gore-Tex \n\nТрейловое наследие Mizuno в городском исполнении!\nМодель создана на базе Wave Mujin 10 и объединяет функциональность outdoor-обуви с современным lifestyle-дизайном.\n\nМембр",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/bruxstore/20259-0.jpg"
-      ],
-      "source": "https://t.me/bruxstore/20259",
-      "sizes": [
-        36.5,
-        37,
-        38,
-        38.5,
-        39,
-        40,
-        40.5,
-        41,
-        42,
-        42.5,
-        43,
-        44,
-        44.5,
-        45
-      ],
-      "since": 20259,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "20255",
-      "name": "Кроссовки Mizuno Wave Mujin Lifestyle Gore-Tex",
-      "line": "Кроссовки и обувь",
+      "name": "Кроссовки Mizuno Wave Mujin LS Gore-Tex",
+      "line": "Кроссовки",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Кроссовки Mizuno Wave Mujin Lifestyle Gore-Tex \n\nТрейловое наследие Mizuno в городском исполнении!\nМодель создана на базе Wave Mujin 10 и объединяет функциональность outdoor-обуви с современным lifestyle-дизайном.\n\nМембр",
-      "badge": "В наличии",
+      "description": "Городские кроссовки на базе Wave Mujin 10 с водонепроницаемой мембраной GORE-TEX, пеной MIZUNO ENERZY, конструкцией MIZUNO WAVE и подошвой Vibram MegaGrip.",
+      "badge": "Новинка",
       "photos": [
         "shop-media/bruxstore/20255-0.jpg",
-        "shop-media/bruxstore/20255-1.jpg"
+        "shop-media/bruxstore/20255-1.jpg",
+        "shop-media/bruxstore/20255-2.jpg"
       ],
       "source": "https://t.me/bruxstore/20255",
       "sizes": [
-        38.5,
-        39,
-        40,
-        40.5,
-        41,
-        42,
-        42.5,
-        43,
-        44,
-        44.5,
-        45
+        "One Size"
       ],
       "since": 20255,
       "hidden": false,
       "preorder": false
+    },
+    {
+      "id": "20246",
+      "name": "Кроссовки Mizuno Wave Prophecy 1 U",
+      "line": "Кроссовки",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Переиздание культовой беговой модели 2011 года с полноразмерной двойной волнообразной подошвой Infinity Wave для амортизации и стабильности.",
+      "badge": "Эксклюзив",
+      "photos": [
+        "shop-media/bruxstore/20246-0.jpg",
+        "shop-media/bruxstore/20246-1.jpg"
+      ],
+      "source": "https://t.me/bruxstore/20246",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 20246,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20215",
+      "name": "Худи Jordan Brooklyn Pullover",
+      "line": "Худи и лонгсливы",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Женское худи Jordan Brooklyn из мягкого смесового футера. Состав: 73% хлопок, 27% полиэстер.",
+      "badge": "",
+      "photos": [
+        "shop-media/bruxstore/20215-0.jpg",
+        "shop-media/bruxstore/20215-1.jpg",
+        "shop-media/bruxstore/20215-2.jpg"
+      ],
+      "source": "https://t.me/bruxstore/20215",
+      "sizes": [
+        "XS",
+        "S",
+        "M"
+      ],
+      "since": 20215,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20219",
+      "name": "Брюки Jordan Brooklyn Women's",
+      "line": "Футболки и брюки",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Женские повседневные брюки Jordan Brooklyn. Состав: 73% хлопок, 27% полиэстер.",
+      "badge": "",
+      "photos": [
+        "shop-media/bruxstore/20219-0.jpg",
+        "shop-media/bruxstore/20219-1.jpg",
+        "shop-media/bruxstore/20219-2.jpg"
+      ],
+      "source": "https://t.me/bruxstore/20219",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "since": 20219,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20229",
+      "name": "Футболка Nike Sportswear Luxe Boxy",
+      "line": "Футболки и брюки",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Женская футболка укороченного boxy-силуэта из линейки Nike Sportswear. Состав: 100% хлопок.",
+      "badge": "",
+      "photos": [
+        "shop-media/bruxstore/20229-0.jpg",
+        "shop-media/bruxstore/20229-1.jpg"
+      ],
+      "source": "https://t.me/bruxstore/20229",
+      "sizes": [
+        "XS",
+        "S",
+        "M"
+      ],
+      "since": 20229,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20235",
+      "name": "Сумка Nike Puffle 3.0 Tote 30L",
+      "line": "Сумки",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Объёмный стёганый тоут на 30 литров с глянцевой фактурой в эстетике puffer-курток, удобными ручками и утяжкой на шнурке.",
+      "badge": "",
+      "photos": [
+        "shop-media/bruxstore/20235-0.jpg",
+        "shop-media/bruxstore/20235-1.jpg",
+        "shop-media/bruxstore/20235-2.jpg"
+      ],
+      "source": "https://t.me/bruxstore/20235",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 20235,
+      "hidden": false,
+      "preorder": false
     }
   ],
-  "logo": "shop-media/bruxstore/logo.jpg"
+  "logo": "shop-media/bruxstore/logo.jpg",
+  "accent": "#C81E2B",
+  "radius": 8
 }

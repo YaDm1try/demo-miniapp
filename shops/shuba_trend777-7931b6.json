@@ -1,129 +1,223 @@
 {
   "slug": "shuba_trend777-7931b6",
   "brand": "Шубный тренд",
-  "subtitle": "TELEGRAM STORE",
+  "subtitle": "ВЕРХНЯЯ ОДЕЖДА И МЕХ",
   "title": "Шубный тренд — витрина",
   "demoBanner": "Демо-витрина для Шубный тренд · не официальный магазин",
   "lines": [
-    "Верхняя одежда",
-    "Каталог"
+    "Парки",
+    "Пальто",
+    "Мех",
+    "Куртки"
   ],
-  "theme": "noir-luxury",
-  "sizeSystem": "clothing",
+  "theme": "editorial-boutique",
+  "sizeSystem": "numeric",
   "manager": "katrin_shuba",
   "vk": "",
-  "promo": "Шубный тренд · Заказ через Telegram",
+  "promo": "",
   "layout": {
-    "gridStyle": "featured",
+    "gridStyle": "2col",
     "headerStyle": "centered",
     "heroStyle": "editorial",
     "cardAspect": "portrait",
-    "cover": "shop-media/shuba_trend777/1914-0.jpg",
+    "cover": "shop-media/shuba_trend777/1880-0.jpg",
     "city": ""
   },
   "info": {
     "title": "Шубный тренд",
-    "about": "🔸\nШубы из эко меха от 1 шт.\n🔸\nЦены окончательны без % от 1 шт ДЛЯ ВСЕХ\n💎\nРаботаем более 3 лет\n🔸\nБолее 600 отзывов на Авито\n\n🔸\nПо всем вопросам\n@Katrin_shuba\n🔸\nWhatsApp\nwa.me/89031435111",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Магазин верхней одежды, шуб из эко-меха и зимних моделей с натуральным мехом. Окончательные цены без дополнительных процентов от 1 штуки.",
+    "delivery": "Возможны самовывоз и отправка через Авито Доставку. Наличие размеров уточняется в сообщениях.",
+    "showroom": "",
+    "address": "",
+    "terms": "Для оформления заказа и уточнения наличия пишите Екатерине в Telegram (@Katrin_shuba) или WhatsApp.",
+    "trust": "Работаем более 3 лет, свыше 600 отзывов покупателей на Авито.",
     "telegram": "https://t.me/shuba_trend777",
     "channelLabel": "@shuba_trend777",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Авито Доставка",
+      "Самовывоз"
+    ]
   },
   "products": [
     {
-      "id": "1914",
-      "name": "Парка с натуральным мехом",
-      "line": "Верхняя одежда",
-      "color": "",
+      "id": "1880",
+      "name": "Куртка-парка Max Mara с мехом песца",
+      "line": "Парки",
+      "color": "Молочный белый",
       "sku": "",
-      "price": 0,
+      "price": 10000,
       "old": 0,
-      "description": "Парка с натуральным мехом \nВ наличии",
-      "badge": "В наличии",
+      "description": "Зимняя парка длиной 70 см до −20 °C из плотной ветрозащитной ткани на гусином пуху со съёмным воротником из натурального песца. Самовывоз — 10 000 ₽, Авито Доставка — 10 900 ₽.",
+      "badge": "Хит",
       "photos": [
-        "shop-media/shuba_trend777/1914-0.jpg",
-        "shop-media/shuba_trend777/1914-1.jpg"
+        "shop-media/shuba_trend777/1880-0.jpg",
+        "shop-media/shuba_trend777/1880-1.jpg",
+        "shop-media/shuba_trend777/1880-2.jpg"
       ],
-      "source": "https://t.me/shuba_trend777/1914",
+      "source": "https://t.me/shuba_trend777/1880",
       "sizes": [
-        "One Size"
+        42,
+        44,
+        46,
+        48,
+        50,
+        52
       ],
-      "since": 1914,
+      "since": 1880,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "1902",
-      "name": "Новая модель",
-      "line": "Верхняя одежда",
+      "id": "1869",
+      "name": "Пальто шерстяное кашемир",
+      "line": "Пальто",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 14990,
       "old": 0,
-      "description": "Новая модель \nКуртка с натуральным мехом ❤️❤️❤️",
-      "badge": "В наличии",
+      "description": "Шерстяное пальто с кашемировой фактурой. Размерный ряд от 42 до 56.",
+      "badge": "",
       "photos": [
-        "shop-media/shuba_trend777/1902-0.jpg",
-        "shop-media/shuba_trend777/1902-1.jpg"
+        "shop-media/shuba_trend777/1869-0.jpg",
+        "shop-media/shuba_trend777/1869-1.jpg",
+        "shop-media/shuba_trend777/1869-2.jpg"
       ],
-      "source": "https://t.me/shuba_trend777/1902",
+      "source": "https://t.me/shuba_trend777/1869",
       "sizes": [
-        "One Size"
+        42,
+        44,
+        46,
+        48,
+        50,
+        52
       ],
-      "since": 1902,
+      "since": 1869,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "1891",
-      "name": "Мех песец",
-      "line": "Каталог",
+      "name": "Модель из меха песца",
+      "line": "Мех",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Мех песец\n\nРазмер 42-46\n\nВ наличии ❤️❤️❤️\n\nЭксклюзивная модель",
-      "badge": "В наличии",
+      "description": "Эксклюзивная модель с натуральным мехом песца в наличии, размерный ряд 42–46.",
+      "badge": "Эксклюзив",
       "photos": [
         "shop-media/shuba_trend777/1891-0.jpg",
-        "shop-media/shuba_trend777/1891-1.jpg"
+        "shop-media/shuba_trend777/1891-1.jpg",
+        "shop-media/shuba_trend777/1891-2.jpg"
       ],
       "source": "https://t.me/shuba_trend777/1891",
       "sizes": [
-        "One Size"
+        42,
+        44,
+        46
       ],
       "since": 1891,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "1880",
-      "name": "ТРЕНД СЕЗОНА! Куртка парка Max Mara ️",
-      "line": "Верхняя одежда",
+      "id": "1855",
+      "name": "Куртка-пуховик с мехом песца",
+      "line": "Куртки",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "🔥 ТРЕНД СЕЗОНА! 💣 Куртка парка Max Mara ❄️\n🎨 Цвет: молочный белый\n📏 Размеры: M-L (42–46, 46–52)\n📐 Длина: 70 см\n🌡️ До −20 °C\n💎 ПРЕМИУМ КАЧЕСТВО 🖤\n✅ Плотная ветрозащитная ткань\n✅ Воротник из натурального меха песца 🐾\n✅ Вну",
-      "badge": "В наличии",
+      "description": "Тёплая зимняя куртка с натуральным мехом песца и наполнителем пух-перо. Размеры 42–50.",
+      "badge": "",
       "photos": [
-        "shop-media/shuba_trend777/1880-0.jpg",
-        "shop-media/shuba_trend777/1880-1.jpg"
+        "shop-media/shuba_trend777/1855-0.jpg",
+        "shop-media/shuba_trend777/1855-1.jpg",
+        "shop-media/shuba_trend777/1855-2.jpg"
       ],
-      "source": "https://t.me/shuba_trend777/1880",
+      "source": "https://t.me/shuba_trend777/1855",
       "sizes": [
-        "M",
-        "L"
+        42,
+        44,
+        46,
+        48,
+        50
       ],
-      "since": 1880,
+      "since": 1855,
       "hidden": false,
       "preorder": false
+    },
+    {
+      "id": "1861",
+      "name": "Куртка с натуральным мехом",
+      "line": "Куртки",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Зимняя куртка с отделкой из натурального меха, размеры от 42 до 50.",
+      "badge": "",
+      "photos": [
+        "shop-media/shuba_trend777/1861-0.jpg",
+        "shop-media/shuba_trend777/1861-1.jpg",
+        "shop-media/shuba_trend777/1861-2.jpg"
+      ],
+      "source": "https://t.me/shuba_trend777/1861",
+      "sizes": [
+        42,
+        44,
+        46,
+        48,
+        50
+      ],
+      "since": 1861,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1902",
+      "name": "Куртка с натуральным мехом (новая модель)",
+      "line": "Куртки",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новая модель зимней куртки с отделкой из натурального меха. Наличие и размеры уточняются у менеджера.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/shuba_trend777/1902-0.jpg",
+        "shop-media/shuba_trend777/1902-1.jpg",
+        "shop-media/shuba_trend777/1902-2.jpg"
+      ],
+      "source": "https://t.me/shuba_trend777/1902",
+      "sizes": [],
+      "since": 1902,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "1914",
+      "name": "Парка с натуральным мехом",
+      "line": "Парки",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Тёплая парка с отделкой из натурального меха в наличии. Наличие размеров уточняется в сообщениях.",
+      "badge": "",
+      "photos": [
+        "shop-media/shuba_trend777/1914-0.jpg",
+        "shop-media/shuba_trend777/1914-1.jpg",
+        "shop-media/shuba_trend777/1914-2.jpg"
+      ],
+      "source": "https://t.me/shuba_trend777/1914",
+      "sizes": [],
+      "since": 1914,
+      "hidden": false,
+      "preorder": true
     }
   ],
-  "logo": "shop-media/shuba_trend777/logo.jpg"
+  "logo": "shop-media/shuba_trend777/logo.jpg",
+  "accent": "#8B6F56",
+  "radius": 10
 }

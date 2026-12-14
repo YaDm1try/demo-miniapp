@@ -1,211 +1,126 @@
 {
   "slug": "grabsomelux-f8f890",
-  "brand": "Luxe_me_baby (Байер Дубай)",
-  "subtitle": "TELEGRAM STORE",
-  "title": "Luxe_me_baby (Байер Дубай) — витрина",
-  "demoBanner": "Демо-витрина для Luxe_me_baby (Байер Дубай) · не официальный магазин",
+  "brand": "Luxe Me Baby",
+  "subtitle": "БАЙЕР ИЗ ДУБАЯ",
+  "title": "Luxe Me Baby — витрина",
+  "demoBanner": "Демо-витрина для Luxe Me Baby · не официальный магазин",
   "lines": [
-    "Каталог",
-    "Худи и трикотаж",
-    "Сумки и аксессуары"
+    "Обувь",
+    "Косметика",
+    "Одежда",
+    "Детское"
   ],
   "theme": "editorial-boutique",
   "sizeSystem": "clothing",
   "manager": "pani_lenochka",
   "vk": "",
-  "promo": "Luxe_me_baby (Байер Дубай) · Заказ через Telegram",
+  "promo": "Выкуп оригиналов из бутиков Дубая с чеками и видеоотчётом",
   "layout": {
     "gridStyle": "2col",
     "headerStyle": "centered",
     "heroStyle": "editorial",
     "cardAspect": "portrait",
-    "cover": "shop-media/grabsomelux/6695-0.jpg",
-    "city": ""
+    "cover": "shop-media/grabsomelux/6642-0.jpg",
+    "city": "Дубай"
   },
   "info": {
-    "title": "Luxe_me_baby (Байер Дубай)",
-    "about": "Выкуп из бутиков Дубая и по всему миру. Только оригиналы! Все чеки предоставляю, а также фото и видео из бутика во время выкупа \nДля заказа: @pani_lenochka\nInst: pani_lenochka",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Luxe Me Baby",
+    "about": "Персональный байер-сервис: выкуп оригиналов из бутиков Дубая и по всему миру с предоставлением чеков, фото и видео во время выкупа.",
+    "delivery": "Доставка выкупленных заказов из Дубая. Для оформления и уточнения сроков пишите @pani_lenochka.",
+    "showroom": "",
+    "address": "",
+    "terms": "Выкуп под заказ в бутиках Дубая и мира. Связь для заказа: @pani_lenochka.",
+    "trust": "Только оригиналы с чеками и фото-/видеофиксацией прямо в бутике.",
     "telegram": "https://t.me/grabsomelux",
     "channelLabel": "@grabsomelux",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Доставка из Дубая",
+      "Фото- и видеоотчёт из бутика",
+      "Чеки о покупке"
+    ]
   },
   "products": [
     {
-      "id": "6695",
-      "name": "Начинаю рабочую неделю красиво ️",
-      "line": "Каталог",
+      "id": "6642",
+      "name": "Balenciaga × Manolo Blahnik",
+      "line": "Обувь",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 137000,
       "old": 0,
-      "description": "Начинаю рабочую неделю красиво❤️\n\n11 дней до финальной новогодней доставки!🛍️",
-      "badge": "В наличии",
+      "description": "Коллаборация Balenciaga × Manolo Blahnik — вечерняя пара из бутика под выкуп. Оригинал с чеком и фотоотчётом.",
+      "badge": "Под заказ",
       "photos": [
-        "shop-media/grabsomelux/6695-0.jpg"
+        "shop-media/grabsomelux/6642-0.jpg",
+        "shop-media/grabsomelux/6642-1.jpg",
+        "shop-media/grabsomelux/6642-2.jpg"
       ],
-      "source": "https://t.me/grabsomelux/6695",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 6695,
+      "source": "https://t.me/grabsomelux/6642",
+      "sizes": [],
+      "since": 6642,
       "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "6690",
-      "name": "В Oysho найден классный свитер для отдыха в горах",
-      "line": "Худи и трикотаж",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "В Oysho найден классный свитер для отдыха в горах 🗻\n11 тыс",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/grabsomelux/6690-0.jpg"
-      ],
-      "source": "https://t.me/grabsomelux/6690",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 6690,
-      "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "6683",
-      "name": "Девочки, срочный сбор! Кто хотел хайлайт Dior из новогод",
-      "line": "Сумки и аксессуары",
+      "name": "Хайлайтер Dior Holiday Limited",
+      "line": "Косметика",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 11000,
       "old": 0,
-      "description": "Девочки, срочный сбор! Кто хотел хайлайт Dior из новогодней лимитки? \nОн появился снова, его не было больше месяца в продаже. \nРазберут быстро я думаю \n\n11 тыс",
-      "badge": "В наличии",
+      "description": "Хайлайтер Dior из новогодней лимитированной коллекции, вновь доступный к выкупу в бутике. Ограниченное наличие.",
+      "badge": "Лимитка",
       "photos": [
         "shop-media/grabsomelux/6683-0.jpg"
       ],
       "source": "https://t.me/grabsomelux/6683",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 6683,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
-      "id": "6682",
-      "name": "До финальной новогодней доставки ровно 2 недели! ️",
-      "line": "Каталог",
+      "id": "6690",
+      "name": "Свитер Oysho Après-Ski",
+      "line": "Одежда",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 11000,
       "old": 0,
-      "description": "До финальной новогодней доставки ровно 2 недели!🛍️",
-      "badge": "В наличии",
+      "description": "Тёплый свитер Oysho для зимнего отдыха и поездок в горы. Доступен к выкупу из бутика в Дубае.",
+      "badge": "Под заказ",
       "photos": [
-        "shop-media/grabsomelux/6682-0.jpg"
+        "shop-media/grabsomelux/6690-0.jpg"
       ],
-      "source": "https://t.me/grabsomelux/6682",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 6682,
+      "source": "https://t.me/grabsomelux/6690",
+      "sizes": [],
+      "since": 6690,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
-      "id": "6672",
-      "name": "Chanel today",
-      "line": "Каталог",
+      "id": "6651",
+      "name": "Детская форма Adidas × Real Madrid",
+      "line": "Детское",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 16000,
       "old": 0,
-      "description": "Chanel today",
-      "badge": "В наличии",
+      "description": "Детский комплект футбольной формы из коллаборации Adidas × Real Madrid. Доступна платная персонализация — нанесение фамилии и номера на спине (стоимость без учёта нанесения).",
+      "badge": "Под заказ",
       "photos": [
-        "shop-media/grabsomelux/6672-0.jpg",
-        "shop-media/grabsomelux/6672-1.jpg"
+        "shop-media/grabsomelux/6651-0.jpg",
+        "shop-media/grabsomelux/6651-1.jpg"
       ],
-      "source": "https://t.me/grabsomelux/6672",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 6672,
+      "source": "https://t.me/grabsomelux/6651",
+      "sizes": [],
+      "since": 6651,
       "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "6667",
-      "name": "Для понимания размера",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Для понимания размера",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/grabsomelux/6667-0.jpg"
-      ],
-      "source": "https://t.me/grabsomelux/6667",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 6667,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "6664",
-      "name": "Еще варианты",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Еще варианты",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/grabsomelux/6664-0.jpg"
-      ],
-      "source": "https://t.me/grabsomelux/6664",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 6664,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "6657",
-      "name": "Понравился",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Понравился \n15 тыс",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/grabsomelux/6657-0.jpg",
-        "shop-media/grabsomelux/6657-1.jpg"
-      ],
-      "source": "https://t.me/grabsomelux/6657",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 6657,
-      "hidden": false,
-      "preorder": false
+      "preorder": true
     }
   ],
-  "logo": "shop-media/grabsomelux/logo.jpg"
+  "logo": "shop-media/grabsomelux/logo.jpg",
+  "accent": "#8A6548",
+  "radius": 4
 }

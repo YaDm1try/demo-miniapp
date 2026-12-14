@@ -1,146 +1,130 @@
 {
   "slug": "pentagonvintageshop-968331",
   "brand": "Pentagon Vintage",
-  "subtitle": "TELEGRAM STORE",
+  "subtitle": "ВИНТАЖ И WORKWEAR",
   "title": "Pentagon Vintage — витрина",
   "demoBanner": "Демо-витрина для Pentagon Vintage · не официальный магазин",
   "lines": [
-    "Каталог",
-    "Худи и трикотаж",
-    "Джинсы и брюки"
+    "Верхняя одежда",
+    "Брюки и джинсы",
+    "Толстовки"
   ],
-  "theme": "vintage-archive",
+  "theme": "heritage-denim",
   "sizeSystem": "unique",
   "manager": "pentagon_direct",
   "vk": "",
-  "promo": "Pentagon Vintage · Заказ через Telegram",
+  "promo": "",
   "layout": {
-    "gridStyle": "2col",
+    "gridStyle": "featured",
     "headerStyle": "left",
-    "heroStyle": "editorial",
-    "cardAspect": "portrait",
-    "cover": "shop-media/pentagonvintageshop/131269-0.jpg",
+    "heroStyle": "banner",
+    "cardAspect": "4:5",
+    "cover": "shop-media/pentagonvintageshop/131225-0.jpg",
     "city": ""
   },
   "info": {
     "title": "Pentagon Vintage",
-    "about": "По всем вопросам\n🧑‍💻\n@Pentagon_Direct",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "about": "Архивный винтаж, workwear и милитари-одежда. Отобранные вещи Carhartt, Alpha Industries, Rothco, Strellson и The North Face в единственном экземпляре.",
+    "delivery": "Покупка, самовывоз и доставка по России оформляются через @Pentagon_Direct.",
+    "showroom": "",
+    "address": "",
+    "terms": "Каждая позиция представлена в единственном экземпляре. По замерам и наличию пишите @Pentagon_Direct.",
+    "trust": "Проверенный селективный винтаж с честным указанием состояния каждой вещи.",
     "telegram": "https://t.me/pentagonvintageshop",
     "channelLabel": "@pentagonvintageshop",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Доставка по РФ",
+      "Самовывоз (по согласованию)"
+    ]
   },
   "products": [
     {
-      "id": "131269",
-      "name": "Глаза загораются, улыбка появляется сама собой, а настро",
-      "line": "Каталог",
+      "id": "131225",
+      "name": "Куртка Strellson Swiss Cross",
+      "line": "Верхняя одежда",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 14000,
       "old": 0,
-      "description": "Глаза загораются, улыбка появляется сама собой, а настроение резко идёт в гору. Всё это — побочные эффекты свежей обновы с Курской.\n\n📍Курская 28/32 лит. 3\nЕжедневно 12:00-21:00\nКупить, доставка, инфа - всё тут 👉 @Pentago",
+      "description": "Тёплая куртка Strellson Swiss Cross с меховым воротником и утеплённым подкладом. Отличное состояние.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/pentagonvintageshop/131269-0.jpg",
-        "shop-media/pentagonvintageshop/131269-1.jpg"
+        "shop-media/pentagonvintageshop/131225-0.jpg",
+        "shop-media/pentagonvintageshop/131225-1.jpg",
+        "shop-media/pentagonvintageshop/131225-2.jpg"
       ],
-      "source": "https://t.me/pentagonvintageshop/131269",
+      "source": "https://t.me/PentagonVintageShop/131225",
       "sizes": [
-        "1 шт."
+        "XXL"
       ],
-      "since": 131269,
+      "since": 131225,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "131267",
-      "name": "Carhartt Sweatshirt Loose Fit",
-      "line": "Каталог",
+      "id": "131236",
+      "name": "Полевая куртка Rothco U.S. Army",
+      "line": "Верхняя одежда",
       "color": "",
       "sku": "",
-      "price": 7000,
+      "price": 6800,
       "old": 0,
-      "description": "Carhartt Sweatshirt Loose Fit\n\nБланковый образец качества от Work Wear Бренда \nМягкий начес, Print на рукаве \n\nСостояние: Отличное \nРазмер: L Tall\nЦена: 7000₽\n\n📍Курская 28/32 лит. 3\nЕжедневно 14:00-21:00\nКупить, доставка",
-      "badge": "1 шт.",
+      "description": "Армейская полевая куртка Rothco Ultra Force U.S. Army Field Coat. Отличное состояние.",
+      "badge": "Винтаж",
       "photos": [
-        "shop-media/pentagonvintageshop/131267-0.jpg",
-        "shop-media/pentagonvintageshop/131267-1.jpg"
+        "shop-media/pentagonvintageshop/131236-0.jpg",
+        "shop-media/pentagonvintageshop/131236-1.jpg",
+        "shop-media/pentagonvintageshop/131236-2.jpg"
       ],
-      "source": "https://t.me/pentagonvintageshop/131267",
+      "source": "https://t.me/PentagonVintageShop/131236",
       "sizes": [
-        "L"
+        "XXL"
       ],
-      "since": 131267,
+      "since": 131236,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "131262",
-      "name": "The North Face Rock Solid Hoodie",
-      "line": "Худи и трикотаж",
+      "id": "131241",
+      "name": "Брюки карго Carhartt Relaxed Fit",
+      "line": "Брюки и джинсы",
       "color": "",
       "sku": "",
-      "price": 3200,
+      "price": 8500,
       "old": 0,
-      "description": "The North Face Rock Solid Hoodie \n\nСерое худи от The North Face с надписью \"Rock Solid\" и шнуровкой, выполненными  в голубом цвете \n\nСостояние: Очень хорошее \nРазмер: 2XL\nЦена: 3200 ₽\n\n📍Курская 28/32 лит. 3\nЕжедневно 12:",
+      "description": "Рабочие брюки карго Carhartt свободного кроя Relaxed Fit в отличном состоянии. Замеры: полуобхват пояса 42 см, длина 102 см.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/pentagonvintageshop/131262-0.jpg",
-        "shop-media/pentagonvintageshop/131262-1.jpg"
+        "shop-media/pentagonvintageshop/131241-0.jpg",
+        "shop-media/pentagonvintageshop/131241-1.jpg",
+        "shop-media/pentagonvintageshop/131241-2.jpg"
       ],
-      "source": "https://t.me/pentagonvintageshop/131262",
+      "source": "https://t.me/PentagonVintageShop/131241",
       "sizes": [
-        "1 шт."
+        "W33 L30"
       ],
-      "since": 131262,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "131258",
-      "name": "Pepe Jeans London Grey Sweatshirt",
-      "line": "Худи и трикотаж",
-      "color": "",
-      "sku": "",
-      "price": 3200,
-      "old": 0,
-      "description": "Pepe Jeans London Grey Sweatshirt \n\nСерая кофта с длинным рукавом Pepe Jeans London с крупным принтом бренда на груди\n\nПростой и приятный глазу силуэт с акцентом в центре — узнаваемый логотип добавляет характер и делает",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/pentagonvintageshop/131258-0.jpg",
-        "shop-media/pentagonvintageshop/131258-1.jpg"
-      ],
-      "source": "https://t.me/pentagonvintageshop/131258",
-      "sizes": [
-        "L"
-      ],
-      "since": 131258,
+      "since": 131241,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "131253",
-      "name": "Carhartt Original Fit Fleece Lined Insulated Denim Jeans",
-      "line": "Каталог",
+      "name": "Утеплённые джинсы Carhartt Fleece Lined",
+      "line": "Брюки и джинсы",
       "color": "",
       "sku": "",
       "price": 6990,
       "old": 0,
-      "description": "Carhartt Original Fit Fleece Lined Insulated Denim Jeans\n\nТеплые и в тоже время мягкие , а о том какие они тактильно приятные можно говорить часами \n\nСостояние: Отличное \nРазмер: W34 L30\nЦена: 6990 ₽\n\n📍Курская 28/32 лит.",
+      "description": "Утеплённые джинсы Carhartt Original Fit на мягкой флисовой подкладке. Отличное состояние.",
       "badge": "1 шт.",
       "photos": [
         "shop-media/pentagonvintageshop/131253-0.jpg",
-        "shop-media/pentagonvintageshop/131253-1.jpg"
+        "shop-media/pentagonvintageshop/131253-1.jpg",
+        "shop-media/pentagonvintageshop/131253-2.jpg"
       ],
-      "source": "https://t.me/pentagonvintageshop/131253",
+      "source": "https://t.me/PentagonVintageShop/131253",
       "sizes": [
-        "1 шт."
+        "W34 L30"
       ],
       "since": 131253,
       "hidden": false,
@@ -148,70 +132,97 @@
     },
     {
       "id": "131246",
-      "name": "Alpha Industries Military Cargo Pants",
-      "line": "Каталог",
+      "name": "Брюки карго Alpha Industries Military",
+      "line": "Брюки и джинсы",
       "color": "",
       "sku": "",
       "price": 6500,
       "old": 0,
-      "description": "Alpha Industries Military Cargo Pants\n\nВыполнены из плотного хлопка с большим количеством карманов , качественной и массивной отделкой нашитыми элементами, фирменный фурнитурой \n\nСостояние: Очень хорошее \nРазмер: W32 L34",
+      "description": "Брюки карго Alpha Industries из плотного хлопка с большим количеством карманов, нашивками и фирменной фурнитурой. Очень хорошее состояние.",
       "badge": "1 шт.",
       "photos": [
         "shop-media/pentagonvintageshop/131246-0.jpg",
-        "shop-media/pentagonvintageshop/131246-1.jpg"
+        "shop-media/pentagonvintageshop/131246-1.jpg",
+        "shop-media/pentagonvintageshop/131246-2.jpg"
       ],
-      "source": "https://t.me/pentagonvintageshop/131246",
+      "source": "https://t.me/PentagonVintageShop/131246",
       "sizes": [
-        "1 шт."
+        "W32 L34"
       ],
       "since": 131246,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "131241",
-      "name": "Carhartt Cargo Pants Work Wear",
-      "line": "Джинсы и брюки",
+      "id": "131267",
+      "name": "Свитшот Carhartt Loose Fit",
+      "line": "Толстовки",
       "color": "",
       "sku": "",
-      "price": 8500,
+      "price": 7000,
       "old": 0,
-      "description": "Carhartt Cargo Pants Work Wear 🤩\nRelaxed Fit \n\nСвободного кроя relaxed-карго брюки для тех, кто не обременен социальными обязательствами и может позавтракать кружкой пива вместо кофе, а поужинать романтикой с любимой мад",
+      "description": "Свитшот Carhartt свободного кроя Loose Fit с мягким начёсом и принтом на рукаве. Отличное состояние.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/pentagonvintageshop/131241-0.jpg",
-        "shop-media/pentagonvintageshop/131241-1.jpg"
+        "shop-media/pentagonvintageshop/131267-0.jpg",
+        "shop-media/pentagonvintageshop/131267-1.jpg"
       ],
-      "source": "https://t.me/pentagonvintageshop/131241",
+      "source": "https://t.me/PentagonVintageShop/131267",
       "sizes": [
-        "RU 42"
+        "L Tall"
       ],
-      "since": 131241,
+      "since": 131267,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "131236",
-      "name": "Rothco Ultra Force U.S. Army Men’s Field Coat",
-      "line": "Каталог",
-      "color": "",
+      "id": "131262",
+      "name": "Худи The North Face Rock Solid",
+      "line": "Толстовки",
+      "color": "Серый",
       "sku": "",
-      "price": 6800,
+      "price": 3200,
       "old": 0,
-      "description": "Rothco Ultra Force U.S. Army Men’s Field Coat\n\nСостояние: Отличное \nРазмер: XXL\nЦена: 6800₽\n\n📍Курская 28/32 лит. 3\nЕжедневно 12:00-21:00\nКупить, доставка, инфа - всё тут 👉 @Pentagon_Direct",
+      "description": "Серое худи The North Face с принтом Rock Solid и контрастной голубой шнуровкой. Очень хорошее состояние.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/pentagonvintageshop/131236-0.jpg",
-        "shop-media/pentagonvintageshop/131236-1.jpg"
+        "shop-media/pentagonvintageshop/131262-0.jpg",
+        "shop-media/pentagonvintageshop/131262-1.jpg",
+        "shop-media/pentagonvintageshop/131262-2.jpg"
       ],
-      "source": "https://t.me/pentagonvintageshop/131236",
+      "source": "https://t.me/PentagonVintageShop/131262",
       "sizes": [
-        "S"
+        "2XL"
       ],
-      "since": 131236,
+      "since": 131262,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "131258",
+      "name": "Свитшот Pepe Jeans London",
+      "line": "Толстовки",
+      "color": "Серый",
+      "sku": "",
+      "price": 3200,
+      "old": 0,
+      "description": "Серый свитшот Pepe Jeans London с крупным принтом бренда на груди. Отличное состояние.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/pentagonvintageshop/131258-0.jpg",
+        "shop-media/pentagonvintageshop/131258-1.jpg",
+        "shop-media/pentagonvintageshop/131258-2.jpg"
+      ],
+      "source": "https://t.me/PentagonVintageShop/131258",
+      "sizes": [
+        "L"
+      ],
+      "since": 131258,
       "hidden": false,
       "preorder": false
     }
   ],
-  "logo": "shop-media/pentagonvintageshop/logo.jpg"
+  "logo": "shop-media/pentagonvintageshop/logo.jpg",
+  "accent": "#9A4D26",
+  "radius": 4
 }

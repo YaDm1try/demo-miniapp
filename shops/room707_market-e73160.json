@@ -1,54 +1,81 @@
 {
   "slug": "room707_market-e73160",
-  "brand": "ROOM 707 MARKET ナナ",
-  "subtitle": "TELEGRAM STORE",
-  "title": "ROOM 707 MARKET ナナ — витрина",
-  "demoBanner": "Демо-витрина для ROOM 707 MARKET ナナ · не официальный магазин",
+  "brand": "Room 707 Market",
+  "subtitle": "ЯПОНСКИЙ ВИНТАЖ · ГОТИКА",
+  "title": "Room 707 Market — витрина",
+  "demoBanner": "Демо-витрина для Room 707 Market · не официальный магазин",
   "lines": [
-    "Каталог",
-    "Кроссовки и обувь",
-    "Сумки и аксессуары"
+    "Сумки",
+    "Украшения",
+    "Обувь"
   ],
-  "theme": "heritage-denim",
+  "theme": "noir-luxury",
   "sizeSystem": "unique",
   "manager": "el1cea",
   "vk": "",
-  "promo": "ROOM 707 MARKET ナナ · Заказ через Telegram",
+  "promo": "Японский архивный винтаж · Только оригиналы",
   "layout": {
     "gridStyle": "featured",
-    "headerStyle": "left",
-    "heroStyle": "banner",
-    "cardAspect": "portrait",
-    "cover": "shop-media/room707_market/45108-0.jpg",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "4:5",
+    "cover": "shop-media/room707_market/45073-0.jpg",
     "city": ""
   },
   "info": {
-    "title": "ROOM 707 MARKET ナナ",
-    "about": "Японский винтаж и доставка из Азии, панк, lolita, harajuku, gyaru, vkei\nТолько оригиналы\nОтзывы —\n\nВся информация -\n\nМой личный канал -\n\n*Работаю как агент",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Room 707 Market",
+    "about": "Агентский маркет японского архивного винтажа в эстетике панк, готика, harajuku и vkei. Только оригинальные украшения, сумки и обувь Vivienne Westwood, Dior, Dolce & Gabbana, Jean Paul Gaultier и New Rock.",
+    "delivery": "Доставка из Азии до 3 недель, экспресс-доставка за 1 неделю.",
+    "showroom": "",
+    "address": "",
+    "terms": "Для покупки и получения дополнительной информации по лотам пишите @el1cea. Работа ведётся как агент.",
+    "trust": "Только оригиналы · Архивные лоты из Японии",
     "telegram": "https://t.me/room707_market",
     "channelLabel": "@room707_market",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Доставка из Азии до 3 недель",
+      "Экспресс-доставка за 1 неделю",
+      "Проверка оригинальности лотов"
+    ]
   },
   "products": [
     {
+      "id": "45073",
+      "name": "Винтажная сумка Vivienne Westwood",
+      "line": "Сумки",
+      "color": "",
+      "sku": "",
+      "price": 32000,
+      "old": 0,
+      "description": "Редкая винтажная сумка Vivienne Westwood из японского архива. Доставка до трёх недель, экспресс — около недели.",
+      "badge": "Редкий лот",
+      "photos": [
+        "shop-media/room707_market/45073-0.jpg",
+        "shop-media/room707_market/45073-1.jpg",
+        "shop-media/room707_market/45073-2.jpg"
+      ],
+      "source": "https://t.me/room707_market/45073",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 45073,
+      "hidden": false,
+      "preorder": false
+    },
+    {
       "id": "45108",
       "name": "Винтажный кулон Vivienne Westwood Angel",
-      "line": "Каталог",
+      "line": "Украшения",
       "color": "",
       "sku": "",
       "price": 26000,
       "old": 0,
-      "description": "Винтажный кулон Vivienne Westwood Angel 🪐\n\nРедкий лот ‼️\n\n26.000₽\n\nДоставка до трех недель, экспресс неделя\nДоп. инфа/приобрести: @el1cea\n 🇯🇵",
-      "badge": "1 шт.",
+      "description": "Редкий архивный кулон Angel от Vivienne Westwood. Доставка из Японии до трёх недель, экспресс — за неделю.",
+      "badge": "Редкий лот",
       "photos": [
         "shop-media/room707_market/45108-0.jpg",
-        "shop-media/room707_market/45108-1.jpg"
+        "shop-media/room707_market/45108-1.jpg",
+        "shop-media/room707_market/45108-2.jpg"
       ],
       "source": "https://t.me/room707_market/45108",
       "sizes": [
@@ -59,125 +86,38 @@
       "preorder": false
     },
     {
-      "id": "45105",
-      "name": "Сапоги New Rock M-8304-S1 ️",
-      "line": "Кроссовки и обувь",
+      "id": "45066",
+      "name": "Готическое колье-розарий Dolce & Gabbana",
+      "line": "Украшения",
       "color": "",
       "sku": "",
-      "price": 29000,
+      "price": 33000,
       "old": 0,
-      "description": "Сапоги New Rock M-8304-S1 ✝️\n\nРазмер: 38\n\n29.000₽\n\nДоставка до трех недель, экспресс неделя\nДоп. инфа/приобрести: @el1cea\n 🇯🇵",
-      "badge": "1 шт.",
+      "description": "Редкое готическое колье-розарий Dolce & Gabbana из японского винтажного архива. Доставка до трёх недель, экспресс — одна неделя.",
+      "badge": "Редкий лот",
       "photos": [
-        "shop-media/room707_market/45105-0.jpg",
-        "shop-media/room707_market/45105-1.jpg"
+        "shop-media/room707_market/45066-0.jpg",
+        "shop-media/room707_market/45066-1.jpg",
+        "shop-media/room707_market/45066-2.jpg"
       ],
-      "source": "https://t.me/room707_market/45105",
+      "source": "https://t.me/room707_market/45066",
       "sizes": [
-        "M"
+        "1 шт."
       ],
-      "since": 45105,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "45099",
-      "name": "Сапоги New Rock M.9702 ️",
-      "line": "Кроссовки и обувь",
-      "color": "",
-      "sku": "",
-      "price": 26000,
-      "old": 0,
-      "description": "Сапоги New Rock M.9702 ✝️\n\nРазмер: 40\n\n26.000₽\n\nДоставка до трех недель, экспресс неделя\nДоп. инфа/приобрести: @el1cea\n 🇯🇵",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/room707_market/45099-0.jpg",
-        "shop-media/room707_market/45099-1.jpg"
-      ],
-      "source": "https://t.me/room707_market/45099",
-      "sizes": [
-        "M"
-      ],
-      "since": 45099,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "45094",
-      "name": "Сапоги New Rock ️",
-      "line": "Кроссовки и обувь",
-      "color": "",
-      "sku": "",
-      "price": 29000,
-      "old": 0,
-      "description": "Сапоги New Rock ✝️\n\nРазмер: 38\n\n29.000₽\n\nДоставка до трех недель, экспресс неделя\nДоп. инфа/приобрести: @el1cea\n 🇯🇵",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/room707_market/45094-0.jpg",
-        "shop-media/room707_market/45094-1.jpg"
-      ],
-      "source": "https://t.me/room707_market/45094",
-      "sizes": [
-        "EU 38"
-      ],
-      "since": 45094,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "45088",
-      "name": "Сапоги New Rock ️",
-      "line": "Кроссовки и обувь",
-      "color": "",
-      "sku": "",
-      "price": 35000,
-      "old": 0,
-      "description": "Сапоги New Rock ✝️\n\nРазмер: 38\n\n35.000₽\n\nДоставка до трех недель, экспресс неделя\nДоп. инфа/приобрести: @el1cea\n 🇯🇵",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/room707_market/45088-0.jpg",
-        "shop-media/room707_market/45088-1.jpg"
-      ],
-      "source": "https://t.me/room707_market/45088",
-      "sizes": [
-        "EU 38"
-      ],
-      "since": 45088,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "45083",
-      "name": "Сапоги New Rock ️",
-      "line": "Кроссовки и обувь",
-      "color": "",
-      "sku": "",
-      "price": 32000,
-      "old": 0,
-      "description": "Сапоги New Rock ✝️\n\nРазмер: 39\n\nСзади шнуровка \n\n32.000₽\n\nДоставка до трех недель, экспресс неделя\nДоп. инфа/приобрести: @el1cea\n 🇯🇵",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/room707_market/45083-0.jpg",
-        "shop-media/room707_market/45083-1.jpg"
-      ],
-      "source": "https://t.me/room707_market/45083",
-      "sizes": [
-        "EU 39"
-      ],
-      "since": 45083,
+      "since": 45066,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "45080",
-      "name": "Кулон Dior с крестом ️",
-      "line": "Каталог",
+      "name": "Кулон Dior с крестом",
+      "line": "Украшения",
       "color": "",
       "sku": "",
       "price": 33000,
       "old": 0,
-      "description": "Кулон Dior с крестом ✝️\n\nС проверкой на оригинальность \n\n33.000₽\n\nДоставка до трех недель, экспресс неделя\nДоп. инфа/приобрести: @el1cea\n 🇯🇵",
-      "badge": "1 шт.",
+      "description": "Оригинальный кулон Dior с крестом с проверкой на подлинность. Доставка до трёх недель, экспресс-доставка — одна неделя.",
+      "badge": "Винтаж",
       "photos": [
         "shop-media/room707_market/45080-0.jpg",
         "shop-media/room707_market/45080-1.jpg"
@@ -191,27 +131,99 @@
       "preorder": false
     },
     {
-      "id": "45073",
-      "name": "Винтажная сумка Vivienne Westwood",
-      "line": "Сумки и аксессуары",
+      "id": "45063",
+      "name": "Винтажные серьги Jean Paul Gaultier",
+      "line": "Украшения",
       "color": "",
       "sku": "",
-      "price": 32000,
+      "price": 33000,
       "old": 0,
-      "description": "Винтажная сумка Vivienne Westwood 🪐\n\nРедкий лот ‼️\n\n32.000₽\n\nДоставка до трех недель, экспресс неделя\nДоп. инфа/приобрести: @el1cea\n 🇯🇵",
-      "badge": "1 шт.",
+      "description": "Архивные винтажные серьги Jean Paul Gaultier в одном экземпляре. Доставка из Азии до трёх недель, экспресс — одна неделя.",
+      "badge": "Винтаж",
       "photos": [
-        "shop-media/room707_market/45073-0.jpg",
-        "shop-media/room707_market/45073-1.jpg"
+        "shop-media/room707_market/45063-0.jpg",
+        "shop-media/room707_market/45063-1.jpg",
+        "shop-media/room707_market/45063-2.jpg"
       ],
-      "source": "https://t.me/room707_market/45073",
+      "source": "https://t.me/room707_market/45063",
       "sizes": [
         "1 шт."
       ],
-      "since": 45073,
+      "since": 45063,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "45105",
+      "name": "Сапоги New Rock M-8304-S1",
+      "line": "Обувь",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 29000,
+      "old": 0,
+      "description": "Культовые готические сапоги New Rock модели M-8304-S1 в размере 38. Доставка до трёх недель, экспресс — одна неделя.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/room707_market/45105-0.jpg",
+        "shop-media/room707_market/45105-1.jpg",
+        "shop-media/room707_market/45105-2.jpg"
+      ],
+      "source": "https://t.me/room707_market/45105",
+      "sizes": [
+        "EU 38"
+      ],
+      "since": 45105,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "45083",
+      "name": "Сапоги New Rock со шнуровкой",
+      "line": "Обувь",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 32000,
+      "old": 0,
+      "description": "Высокие сапоги New Rock со шнуровкой сзади в размере 39. Доставка из Японии до трёх недель, экспресс — одна неделя.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/room707_market/45083-0.jpg",
+        "shop-media/room707_market/45083-1.jpg",
+        "shop-media/room707_market/45083-2.jpg"
+      ],
+      "source": "https://t.me/room707_market/45083",
+      "sizes": [
+        "EU 39"
+      ],
+      "since": 45083,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "45099",
+      "name": "Сапоги New Rock M.9702",
+      "line": "Обувь",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 26000,
+      "old": 0,
+      "description": "Архивные сапоги New Rock модели M.9702 в размере 40. Доставка до трёх недель, экспресс — одна неделя.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/room707_market/45099-0.jpg",
+        "shop-media/room707_market/45099-1.jpg",
+        "shop-media/room707_market/45099-2.jpg"
+      ],
+      "source": "https://t.me/room707_market/45099",
+      "sizes": [
+        "EU 40"
+      ],
+      "since": 45099,
       "hidden": false,
       "preorder": false
     }
   ],
-  "logo": "shop-media/room707_market/logo.jpg"
+  "logo": "shop-media/room707_market/logo.jpg",
+  "accent": "#C6A77D",
+  "radius": 4
 }

@@ -1,214 +1,211 @@
 {
   "slug": "boutiquedm-c8bac8",
-  "brand": "Boutique D&M Байер-сервис",
-  "subtitle": "TELEGRAM STORE",
-  "title": "Boutique D&M Байер-сервис — витрина",
-  "demoBanner": "Демо-витрина для Boutique D&M Байер-сервис · не официальный магазин",
+  "brand": "Boutique D&M",
+  "subtitle": "ЛЮКСОВЫЙ БАЙЕР-СЕРВИС",
+  "title": "Boutique D&M — витрина",
+  "demoBanner": "Демо-витрина для Boutique D&M · не официальный магазин",
   "lines": [
-    "Каталог",
-    "Платья и костюмы",
-    "Сумки и аксессуары",
-    "Худи и трикотаж"
+    "Одежда",
+    "Сумки",
+    "Аксессуары",
+    "Обувь"
   ],
   "theme": "editorial-boutique",
   "sizeSystem": "clothing",
   "manager": "boutiquedm_consultant",
   "vk": "",
-  "promo": "Boutique D&M Байер-сервис · Заказ через Telegram",
+  "promo": "Авиадоставка 7–10 дней по миру",
   "layout": {
     "gridStyle": "2col",
     "headerStyle": "centered",
     "heroStyle": "editorial",
     "cardAspect": "portrait",
-    "cover": "shop-media/boutiquedm/1117-0.jpg",
+    "cover": "shop-media/boutiquedm/1114-0.jpg",
     "city": ""
   },
   "info": {
-    "title": "Boutique D&M Байер-сервис",
-    "about": "Boutique D&M — ваш проводник к закрытым производствам люксовых брендов и премиальному шопингу\n🐎\nСумки, одежда, ювелирные изделия — высший ранг исполнения с доставкой по всему миру\nВаш личный менеджер для заказа\n👩🏻\n@Bouti",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Boutique D&M",
+    "about": "Премиальный байер-сервис: сумки, одежда, обувь и аксессуары люксовых домов с доставкой по всему миру.",
+    "delivery": "Доставка в полной комплектации бутика занимает 18–25 дней, ускоренная авиадоставка без фирменной коробки — 7–10 дней. Отправка по всему миру.",
+    "showroom": "",
+    "address": "",
+    "terms": "Подбор позиций, размеров и оформление заказа через личного менеджера @BoutiqueDM_consultant.",
+    "trust": "Персональное сопровождение заказа и доставка по всему миру",
     "telegram": "https://t.me/BoutiqueDM",
     "channelLabel": "@BoutiqueDM",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Комплектация бутика (18–25 дн.)",
+      "Авиадоставка (7–10 дн.)",
+      "Доставка по всему миру"
+    ]
   },
   "products": [
     {
-      "id": "1117",
-      "name": "НОВОГОДНЯЯ АКЦИЯ В BOUTIQUE D&M",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "🎄 НОВОГОДНЯЯ АКЦИЯ В BOUTIQUE D&M 🎁\n\nС 10 по 20 декабря — наша особенная праздничная декада! ✨\n\nТолько раз в году, в преддверии Нового года, мы запускаем предложение, которое позволит порадовать себя или сделать приятный",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/boutiquedm/1117-0.jpg"
-      ],
-      "source": "https://t.me/BoutiqueDM/1117",
-      "sizes": [
-        "M"
-      ],
-      "since": 1117,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "1114",
-      "name": "️▪️▪️▪️▪️▪️▪️",
-      "line": "Платья и костюмы",
-      "color": "",
+      "name": "Бархатное платье Balmain с кристаллами",
+      "line": "Одежда",
+      "color": "Чёрный",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "▪️▪️▪️▪️▪️▪️▪️\n\nИзысканная интерпретация современной роскоши от Balmain\n\nГлубокий чёрный бархат, скульптурный силуэт и драгоценное сияние кристаллов создают образ, в котором безупречная элегантность встречается с чувстве",
-      "badge": "В наличии",
+      "description": "Скульптурное платье из глубокого чёрного бархата с высокой горловиной. Открытая спинка дополнена декором из сияющих кристаллов.",
+      "badge": "Под заказ",
       "photos": [
         "shop-media/boutiquedm/1114-0.jpg",
-        "shop-media/boutiquedm/1114-1.jpg"
+        "shop-media/boutiquedm/1114-1.jpg",
+        "shop-media/boutiquedm/1114-2.jpg"
       ],
       "source": "https://t.me/BoutiqueDM/1114",
-      "sizes": [
-        "M"
-      ],
+      "sizes": [],
       "since": 1114,
       "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "1113",
-      "name": "Barbie Pink — это не просто новый цвет. Это совершенно н",
-      "line": "Сумки и аксессуары",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "🍭 Barbie Pink — это не просто новый цвет. Это совершенно новое настроение Alhambra: яркое, женственное, современное и при этом узнаваемо элегантное.\n\nКоллекция выпущена в ограниченном количестве, что делает каждое украше",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/boutiquedm/1113-0.jpg"
-      ],
-      "source": "https://t.me/BoutiqueDM/1113",
-      "sizes": [
-        "M"
-      ],
-      "since": 1113,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "1112",
-      "name": "️▪️▪️ ▪️▪️▪️ ▪️▪️▪️▪️▪️▪️▪️▪️",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "▪️▪️▪️ ▪️▪️▪️ ▪️▪️▪️▪️▪️▪️▪️▪️\n\nDIAMONDS IN DUBAI с гордостью представляет эксклюзивную новинку — новую коллекцию Alhambra от Van Cleef & Arpels в редком и невероятно выразительном оттенке Barbie Pink. 🩷\n\nЗнаковый мотив",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/boutiquedm/1112-0.jpg"
-      ],
-      "source": "https://t.me/BoutiqueDM/1112",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 1112,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "1108",
-      "name": "️▪️▪️▪️▪️▪️ ▪️0️⃣▪️0️⃣ ▪️▪️▪️▪️▪️ 2️⃣0️⃣2️⃣6️⃣",
-      "line": "Худи и трикотаж",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "▪️▪️▪️▪️▪️▪️ ▪️0️⃣▪️0️⃣ ▪️▪️▪️▪️▪️ 2️⃣0️⃣2️⃣6️⃣\n\nКомплект из круизной коллекции — идеальный выбор для тех, кто ценит элегантность без перегруза. Полосатый костюм в расслабленном силуэте сочетает в себе непринуждённость и",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/boutiquedm/1108-0.jpg",
-        "shop-media/boutiquedm/1108-1.jpg"
-      ],
-      "source": "https://t.me/BoutiqueDM/1108",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 1108,
-      "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "1105",
-      "name": "️▫️▫️▪️▫️▪️▪️ ▪️’▫️▪️▪️ 2️⃣0️⃣2️⃣6️⃣",
-      "line": "Сумки и аксессуары",
-      "color": "",
+      "name": "Сумка Chanel 25 Mini Métiers d'Art",
+      "line": "Сумки",
+      "color": "Кремовый / чёрный",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "▫️▫️▫️▪️▫️▪️▪️ ▪️’▫️▪️▪️ 2️⃣0️⃣2️⃣6️⃣\n\nПредзаказ на эксклюзивную сумку CHANEL 25 MINI — успейте забронировать до конца июня 👜\n\nПредставляем роскошную модель в стиле культовой коллекции Métiers d’Art — сумка с фактурой по",
-      "badge": "В наличии",
+      "description": "Эксклюзивная модель в стиле коллекции Métiers d'Art с фактурой под мех, далматиновым принтом и фурнитурой золотого оттенка.",
+      "badge": "Под заказ",
       "photos": [
         "shop-media/boutiquedm/1105-0.jpg",
-        "shop-media/boutiquedm/1105-1.jpg"
+        "shop-media/boutiquedm/1105-1.jpg",
+        "shop-media/boutiquedm/1105-2.jpg"
       ],
       "source": "https://t.me/BoutiqueDM/1105",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 1105,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
-      "id": "1104",
-      "name": "️▪️▪️▪️▪️▪️",
-      "line": "Худи и трикотаж",
+      "id": "1080",
+      "name": "Сумка Bottega Veneta Intrecciato",
+      "line": "Сумки",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "▪️▪️▪️▪️▪️▪️\n\nНовый шелковый топ с цветовым блоковым принтом.\n\n100% шелк 🪡 \n\nДизайн с завязками на шее и свободный крой создают естественное ниспадающее полотно, свободно колыхающееся при каждом шаге \n\nИзлучает нежность,",
-      "badge": "В наличии",
+      "description": "Фирменная сумка Bottega Veneta из качественной кожи в знаковом плетении Intrecciato с удобной эргономичной ручкой.",
+      "badge": "Под заказ",
       "photos": [
-        "shop-media/boutiquedm/1104-0.jpg"
+        "shop-media/boutiquedm/1080-0.jpg",
+        "shop-media/boutiquedm/1080-1.jpg",
+        "shop-media/boutiquedm/1080-2.jpg"
       ],
-      "source": "https://t.me/BoutiqueDM/1104",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 1104,
+      "source": "https://t.me/BoutiqueDM/1080",
+      "sizes": [],
+      "since": 1080,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
-      "id": "1100",
-      "name": "️▪️▪️▪️▪️ ▪️▪️▪️▪️▪️",
-      "line": "Каталог",
+      "id": "1097",
+      "name": "Кружевное платье Self-Portrait",
+      "line": "Одежда",
       "color": "",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "▪️▪️▪️▪️▪️ 👜 ▪️▪️▪️▪️▪️\n\nПочувствуйте магию сочетания неподвластного времени чёрного цвета с фирменным стилем Gucci. Качество, которое ощущается в каждой детали, и дизайн, который завораживает.\n\nЧёрный цвет — основа любо",
-      "badge": "В наличии",
+      "description": "Утончённое платье из деликатного фактурного кружева с короткими рукавами и аккуратным силуэтным кроем.",
+      "badge": "Под заказ",
       "photos": [
-        "shop-media/boutiquedm/1100-0.jpg",
-        "shop-media/boutiquedm/1100-1.jpg"
+        "shop-media/boutiquedm/1097-0.jpg",
+        "shop-media/boutiquedm/1097-1.jpg",
+        "shop-media/boutiquedm/1097-2.jpg"
       ],
-      "source": "https://t.me/BoutiqueDM/1100",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 1100,
+      "source": "https://t.me/BoutiqueDM/1097",
+      "sizes": [],
+      "since": 1097,
       "hidden": false,
-      "preorder": false
+      "preorder": true
+    },
+    {
+      "id": "1088",
+      "name": "Шёлковый костюм Zimmermann Resort",
+      "line": "Одежда",
+      "color": "Mustard Stardust",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Летний комплект из коллекции Resort Swim 2026: свободная шёлковая рубашка с классическим воротником и шёлковые шорты с завязками на талии.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/boutiquedm/1088-0.jpg",
+        "shop-media/boutiquedm/1088-1.jpg",
+        "shop-media/boutiquedm/1088-2.jpg"
+      ],
+      "source": "https://t.me/BoutiqueDM/1088",
+      "sizes": [],
+      "since": 1088,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "1059",
+      "name": "Трикотажное поло Miu Miu",
+      "line": "Одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Поло мягкой фактурной вязки с контрастным белым воротником — хорошо держит форму и органично вписывается в повседневный гардероб.",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/boutiquedm/1059-0.jpg",
+        "shop-media/boutiquedm/1059-1.jpg",
+        "shop-media/boutiquedm/1059-2.jpg"
+      ],
+      "source": "https://t.me/BoutiqueDM/1059",
+      "sizes": [],
+      "since": 1059,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "1086",
+      "name": "Шаль Hermès с Пегасом",
+      "line": "Аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Шаль размером 136 × 137 см из 70% кашемира и 30% шёлка с легендарным графическим мотивом крылатого Пегаса.",
+      "badge": "Бестселлер",
+      "photos": [
+        "shop-media/boutiquedm/1086-0.jpg"
+      ],
+      "source": "https://t.me/BoutiqueDM/1086",
+      "sizes": [],
+      "since": 1086,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "1043",
+      "name": "Ботинки Hermès Jamie",
+      "line": "Обувь",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Ботинки из телячьей кожи с серебряной пряжкой на устойчивом каблуке 3,5 см. Ручное изготовление около 15 рабочих дней, доступны размеры 34–41 на заказ.",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/boutiquedm/1043-0.jpg"
+      ],
+      "source": "https://t.me/BoutiqueDM/1043",
+      "sizes": [],
+      "since": 1043,
+      "hidden": false,
+      "preorder": true
     }
   ],
-  "logo": "shop-media/boutiquedm/logo.jpg"
+  "logo": "shop-media/boutiquedm/logo.jpg",
+  "accent": "#6E4E2E",
+  "radius": 6
 }

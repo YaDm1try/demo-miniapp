@@ -1,50 +1,53 @@
 {
   "slug": "holden13_store-7c053e",
-  "brand": "HOLDEN13_STORE",
-  "subtitle": "TELEGRAM STORE",
-  "title": "HOLDEN13_STORE — витрина",
-  "demoBanner": "Демо-витрина для HOLDEN13_STORE · не официальный магазин",
+  "brand": "Holden13 Store",
+  "subtitle": "ВИНТАЖ И МЕРЧ",
+  "title": "Holden13 Store — витрина",
+  "demoBanner": "Демо-витрина для Holden13 Store · не официальный магазин",
   "lines": [
     "Футболки",
-    "Каталог"
+    "Толстовки и флис",
+    "Брюки"
   ],
-  "theme": "noir-luxury",
+  "theme": "thrift-zine",
   "sizeSystem": "unique",
   "manager": "holdencaulf13",
   "vk": "",
-  "promo": "HOLDEN13_STORE · Доставка по РФ",
+  "promo": "Работаем с 2016 года · 700+ отзывов · Авито Доставка",
   "layout": {
-    "gridStyle": "featured",
-    "headerStyle": "centered",
-    "heroStyle": "editorial",
-    "cardAspect": "portrait",
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "4:5",
     "cover": "shop-media/holden13_store/4372-0.jpg",
-    "city": ""
+    "city": "Краснодар"
   },
   "info": {
-    "title": "HOLDEN13_STORE",
-    "about": "✅\nSince 2016\nБолее 400 отзывов VK/Inst\nБолее 300 отзывов Avito\nДоставка по РФ/Авито Доставка есть\n🚚\nKrasnodar\n🌞\n/Luhansk\n⚒\nY2K/Sk8/outdoor/vintage/Casual",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Holden13 Store",
+    "about": "Винтаж, редкий официальный музыкальный мерч, Y2K, Sk8 и outdoor-позиции. Работаем с 2016 года.",
+    "delivery": "Доставка по всей России, доступна Авито Доставка. Отправка из Краснодара и Луганска.",
+    "showroom": "",
+    "address": "",
+    "terms": "Каждая позиция в единственном экземпляре. Для покупки пишите @HoldenCaulf13.",
+    "trust": "Работаем с 2016 года: более 400 отзывов в VK и Instagram, более 300 отзывов на Авито.",
     "telegram": "https://t.me/Holden13_Store",
     "channelLabel": "@Holden13_Store",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Доставка по РФ",
+      "Авито Доставка"
+    ]
   },
   "products": [
     {
       "id": "4372",
-      "name": "️My Chemical Romance The Black Parade vintage double sid",
+      "name": "Футболка My Chemical Romance The Black Parade",
       "line": "Футболки",
       "color": "",
       "sku": "",
       "price": 3500,
       "old": 0,
-      "description": "☠️My Chemical Romance The Black Parade vintage double sided promo merch shirt \nРазмер L \nСостояние: отличное \nЦена 3500р \n   \nДля покупки пишите - @HoldenCaulf13",
-      "badge": "1 шт.",
+      "description": "Винтажная двусторонняя промо-футболка My Chemical Romance The Black Parade. Отличное состояние.",
+      "badge": "Винтаж",
       "photos": [
         "shop-media/holden13_store/4372-0.jpg",
         "shop-media/holden13_store/4372-1.jpg"
@@ -58,56 +61,36 @@
       "preorder": false
     },
     {
-      "id": "4371",
-      "name": "GG Allin (I’m your enemy) vintage rare 00s American hard",
+      "id": "4285",
+      "name": "Футболка Liquid Blue Bulldog AOP 90s",
       "line": "Футболки",
       "color": "",
       "sku": "",
-      "price": 4000,
+      "price": 4500,
       "old": 0,
-      "description": "🔥GG Allin (I’m your enemy) vintage rare 00s American hardcore  promo merch shirt \nРазмер L \nСостояние: отличное \nЦена 4000р \nБланк Swan 🇺🇸 \n   \nДля покупки пишите - @HoldenCaulf13",
-      "badge": "1 шт.",
+      "description": "Винтажная футболка 90-х Liquid Blue с полным принтом (All Over Print) Bulldog. Отличное состояние.",
+      "badge": "Винтаж",
       "photos": [
-        "shop-media/holden13_store/4371-0.jpg"
+        "shop-media/holden13_store/4285-0.jpg",
+        "shop-media/holden13_store/4285-1.jpg"
       ],
-      "source": "https://t.me/Holden13_Store/4371",
+      "source": "https://t.me/Holden13_Store/4285",
       "sizes": [
-        "M"
+        "XL"
       ],
-      "since": 4371,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "4370",
-      "name": "️Bauhaus British post punk band promo merch shirt",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "♥️Bauhaus British post punk band  promo merch shirt \nРазмер M ( женский) \nСостояние: отличное \nПродано",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/holden13_store/4370-0.jpg"
-      ],
-      "source": "https://t.me/Holden13_Store/4370",
-      "sizes": [
-        "M"
-      ],
-      "since": 4370,
+      "since": 4285,
       "hidden": false,
       "preorder": false
     },
     {
       "id": "4368",
-      "name": "Mayhem 25 years anniversary double sided rare black meta",
+      "name": "Футболка Mayhem 25 Years Anniversary",
       "line": "Футболки",
       "color": "",
       "sku": "",
       "price": 4000,
       "old": 0,
-      "description": "😈Mayhem 25 years anniversary double sided rare black metal official promo merch shirt \nРазмер L/XL\nСостояние: отличное \nЦена 4000р \n   \nДля покупки пишите - @HoldenCaulf13",
+      "description": "Редкий официальный двусторонний промо-мерч Mayhem к 25-летию группы. Отличное состояние.",
       "badge": "1 шт.",
       "photos": [
         "shop-media/holden13_store/4368-0.jpg",
@@ -115,96 +98,122 @@
       ],
       "source": "https://t.me/Holden13_Store/4368",
       "sizes": [
-        "L"
+        "L/XL"
       ],
       "since": 4368,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "4367",
-      "name": "mgla Groza black metal official promo merch shirt",
-      "line": "Футболки",
+      "id": "4356",
+      "name": "Худи Metallica × H&M …And Justice for All",
+      "line": "Толстовки и флис",
       "color": "",
       "sku": "",
-      "price": 2300,
+      "price": 3200,
       "old": 0,
-      "description": "🌩mgla Groza black metal official promo merch shirt \nРазмер L \nСостояние: отличное \nЦена 2300р \n   \nДля покупки пишите - @HoldenCaulf13",
+      "description": "Лицензионное худи Metallica × H&M 2021 года с графикой …And Justice for All. Отличное состояние.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/holden13_store/4367-0.jpg"
+        "shop-media/holden13_store/4356-0.jpg",
+        "shop-media/holden13_store/4356-1.jpg"
       ],
-      "source": "https://t.me/Holden13_Store/4367",
+      "source": "https://t.me/Holden13_Store/4356",
+      "sizes": [
+        "L/XL"
+      ],
+      "since": 4356,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4288",
+      "name": "Свитшот Carhartt WIP Eagle Sweat",
+      "line": "Толстовки и флис",
+      "color": "",
+      "sku": "",
+      "price": 3000,
+      "old": 0,
+      "description": "Свитшот Carhartt WIP Eagle Sweat с графическим принтом и эффектом состаривания (distressed/faded). Отличное состояние.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/holden13_store/4288-0.jpg"
+      ],
+      "source": "https://t.me/Holden13_Store/4288",
+      "sizes": [
+        "M/L"
+      ],
+      "since": 4288,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4284",
+      "name": "Флис Jack Wolfskin 1990s Paw Print",
+      "line": "Толстовки и флис",
+      "color": "",
+      "sku": "",
+      "price": 4000,
+      "old": 0,
+      "description": "Винтажный флисовый пуловер Jack Wolfskin 1990-х с принтом лапы, производство Италия. Отличное состояние.",
+      "badge": "Винтаж",
+      "photos": [
+        "shop-media/holden13_store/4284-0.jpg"
+      ],
+      "source": "https://t.me/Holden13_Store/4284",
+      "sizes": [
+        "M"
+      ],
+      "since": 4284,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4340",
+      "name": "Карго Represent Utility Combat",
+      "line": "Брюки",
+      "color": "",
+      "sku": "",
+      "price": 5000,
+      "old": 0,
+      "description": "Мужские карго-брюки Represent Utility Combat, производство Великобритания. Отличное состояние.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/holden13_store/4340-0.jpg",
+        "shop-media/holden13_store/4340-1.jpg"
+      ],
+      "source": "https://t.me/Holden13_Store/4340",
       "sizes": [
         "L"
       ],
-      "since": 4367,
+      "since": 4340,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "4366",
-      "name": "Back to the Future official movie promo merch shirt",
-      "line": "Каталог",
-      "color": "",
+      "id": "4343",
+      "name": "Брюки Nike Club Chino",
+      "line": "Брюки",
+      "color": "Чёрный",
       "sku": "",
-      "price": 0,
+      "price": 4000,
       "old": 0,
-      "description": "🚘Back to the Future official movie promo merch shirt \nРазмер XL/XXL\nСостояние: отличное \nПродано",
+      "description": "Чёрные брюки чинос Nike Club Chino в отличном состоянии. Размер 32×34.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/holden13_store/4366-0.jpg"
+        "shop-media/holden13_store/4343-0.jpg",
+        "shop-media/holden13_store/4343-1.jpg"
       ],
-      "source": "https://t.me/Holden13_Store/4366",
+      "source": "https://t.me/Holden13_Store/4343",
       "sizes": [
-        "XL"
+        "32x34"
       ],
-      "since": 4366,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "4364",
-      "name": "️Zombie Makeout Club Hearltess Demon official manga shir",
-      "line": "Футболки",
-      "color": "",
-      "sku": "",
-      "price": 1900,
-      "old": 0,
-      "description": "♥️Zombie Makeout Club Hearltess Demon official manga shirt \nРазмер L \nСостояние отличное \nЦена 1900р \n   \nДля покупки пишите - @HoldenCaulf13",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/holden13_store/4364-0.jpg"
-      ],
-      "source": "https://t.me/Holden13_Store/4364",
-      "sizes": [
-        "L"
-      ],
-      "since": 4364,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "4363",
-      "name": "BeEr The essential element fun shirt",
-      "line": "Футболки",
-      "color": "",
-      "sku": "",
-      "price": 1900,
-      "old": 0,
-      "description": "🍺BeEr The essential element fun shirt \nРазмер XL \nСостояние отличное \nЦена 1900р \n   \nДля покупки пишите - @HoldenCaulf13",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/holden13_store/4363-0.jpg"
-      ],
-      "source": "https://t.me/Holden13_Store/4363",
-      "sizes": [
-        "XL"
-      ],
-      "since": 4363,
+      "since": 4343,
       "hidden": false,
       "preorder": false
     }
   ],
-  "logo": "shop-media/holden13_store/logo.jpg"
+  "logo": "shop-media/holden13_store/logo.jpg",
+  "accent": "#C92A2A",
+  "radius": 0
 }

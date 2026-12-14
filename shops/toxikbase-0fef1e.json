@@ -1,52 +1,56 @@
 {
   "slug": "toxikbase-0fef1e",
-  "brand": "TOXIK BASE SHOWROOM",
-  "subtitle": "TELEGRAM STORE",
-  "title": "TOXIK BASE SHOWROOM — витрина",
-  "demoBanner": "Демо-витрина для TOXIK BASE SHOWROOM · не официальный магазин",
+  "brand": "Toxik Base",
+  "subtitle": "АРХИВНЫЙ ШОУРУМ · МОСКВА",
+  "title": "Toxik Base — витрина",
+  "demoBanner": "Демо-витрина для Toxik Base · не официальный магазин",
   "lines": [
-    "Каталог"
+    "Верхняя одежда",
+    "Архив 90-х"
   ],
-  "theme": "noir-luxury",
+  "theme": "streetwear-dark",
   "sizeSystem": "unique",
   "manager": "vannoker",
   "vk": "",
-  "promo": "TOXIK BASE SHOWROOM · Заказ через Telegram",
+  "promo": "Отборный архив в центре Москвы · 1-й Басманный пер., 2/25",
   "layout": {
-    "gridStyle": "featured",
-    "headerStyle": "centered",
-    "heroStyle": "editorial",
-    "cardAspect": "portrait",
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "4:5",
     "cover": "shop-media/toxikbase/7474-0.jpg",
-    "city": ""
+    "city": "Москва"
   },
   "info": {
-    "title": "TOXIK BASE SHOWROOM",
-    "about": "Toxik base - шоурум в центре Москвы с самым отборным ассортиментом.\n👐🏻\nАдрес: 1 басманный переулок 2/25 (есть точка на Яндекс картах)\n-канал с наличием -",
-    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "title": "Toxik Base",
+    "about": "Шоурум отборного винтажа и архивной одежды в центре Москвы: редкие кожаные куртки, американский архив 90-х и коллекционные позиции.",
+    "delivery": "Примерка и покупка в шоуруме в центре Москвы (1-й Басманный переулок, 2/25). Связь и оформление через @vannoker.",
+    "showroom": "",
+    "address": "г. Москва, 1-й Басманный пер., 2/25",
+    "terms": "Актуальное наличие в @toxikonsale, все вопросы и покупка через @vannoker.",
+    "trust": "11 600 подписчиков · Точка на Яндекс Картах",
     "telegram": "https://t.me/toxikbase",
     "channelLabel": "@toxikbase",
     "deliveryOptions": [
-      "СДЭК",
-      "Почта РФ",
-      "Самовывоз / Курьер"
-    ],
-    "trust": "Актуальное наличие и размеры — прямо из канала"
+      "Шоурум в Москве",
+      "Заказ через @vannoker"
+    ]
   },
   "products": [
     {
       "id": "7474",
-      "name": "Versace 2007 (кожа телёнок )",
-      "line": "Каталог",
+      "name": "Кожаная куртка Versace 2007",
+      "line": "Верхняя одежда",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 24567,
       "old": 0,
-      "description": "Versace 2007 (кожа телёнок🐮) \nСостояние - 8/10 (подклад) \nРазмер - xl \n24.567 (в свое время стоила 5 месячных зарплат) \n📞@vannoker",
-      "badge": "1 шт.",
+      "description": "Архивная куртка Versace 2007 года из натуральной телячьей кожи. Состояние 8/10 (нюансы по подкладу), размер XL.",
+      "badge": "Винтаж",
       "photos": [
         "shop-media/toxikbase/7474-0.jpg",
-        "shop-media/toxikbase/7474-1.jpg"
+        "shop-media/toxikbase/7474-1.jpg",
+        "shop-media/toxikbase/7474-2.jpg"
       ],
       "source": "https://t.me/toxikbase/7474",
       "sizes": [
@@ -57,159 +61,76 @@
       "preorder": false
     },
     {
-      "id": "7472",
-      "name": "Это и то что выше только 1/10 часть того что есть в шопе",
-      "line": "Каталог",
+      "id": "7430",
+      "name": "Двусторонняя куртка Schott USA",
+      "line": "Верхняя одежда",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 33333,
       "old": 0,
-      "description": "Это и то что выше только 1/10 часть того что есть в шопе…😉",
+      "description": "Двусторонняя куртка Schott USA в идеальном состоянии 10/10. Редкая архивная позиция в размере XL.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/toxikbase/7472-0.jpg",
-        "shop-media/toxikbase/7472-1.jpg"
+        "shop-media/toxikbase/7430-0.jpg",
+        "shop-media/toxikbase/7430-1.jpg",
+        "shop-media/toxikbase/7430-2.jpg"
       ],
-      "source": "https://t.me/toxikbase/7472",
+      "source": "https://t.me/toxikbase/7430",
       "sizes": [
-        "1 шт."
+        "XL"
       ],
-      "since": 7472,
+      "since": 7430,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "7469",
-      "name": "Еще чуток",
-      "line": "Каталог",
+      "id": "7417",
+      "name": "Винтаж Pelle Pelle 90s",
+      "line": "Архив 90-х",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 14500,
       "old": 0,
-      "description": "Еще чуток",
-      "badge": "1 шт.",
+      "description": "Оригинальный архив Pelle Pelle 90-х годов в идеальном состоянии 10/10. Размер XXL, в единственном экземпляре.",
+      "badge": "Винтаж",
       "photos": [
-        "shop-media/toxikbase/7469-0.jpg",
-        "shop-media/toxikbase/7469-1.jpg"
+        "shop-media/toxikbase/7417-0.jpg",
+        "shop-media/toxikbase/7417-1.jpg",
+        "shop-media/toxikbase/7417-2.jpg"
       ],
-      "source": "https://t.me/toxikbase/7469",
+      "source": "https://t.me/toxikbase/7417",
       "sizes": [
-        "1 шт."
+        "XXL"
       ],
-      "since": 7469,
+      "since": 7417,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "7466",
-      "name": "Я могу так бесконечно…",
-      "line": "Каталог",
+      "id": "7412",
+      "name": "Комплект Pelle Pelle 90s",
+      "line": "Архив 90-х",
       "color": "",
       "sku": "",
-      "price": 0,
+      "price": 20000,
       "old": 0,
-      "description": "Я могу так бесконечно…",
-      "badge": "1 шт.",
+      "description": "Комплект Pelle Pelle 90-х в состоянии 10/10, размер XL / W34. Доступен целиком за 20 000 ₽ или отдельно: верх — 8 000 ₽, низ — 15 000 ₽.",
+      "badge": "Винтаж",
       "photos": [
-        "shop-media/toxikbase/7466-0.jpg",
-        "shop-media/toxikbase/7466-1.jpg"
+        "shop-media/toxikbase/7412-0.jpg",
+        "shop-media/toxikbase/7412-1.jpg",
+        "shop-media/toxikbase/7412-2.jpg"
       ],
-      "source": "https://t.me/toxikbase/7466",
+      "source": "https://t.me/toxikbase/7412",
       "sizes": [
-        "1 шт."
+        "XL / W34"
       ],
-      "since": 7466,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "7463",
-      "name": "Еще жирок",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Еще жирок",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/toxikbase/7463-0.jpg",
-        "shop-media/toxikbase/7463-1.jpg"
-      ],
-      "source": "https://t.me/toxikbase/7463",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 7463,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "7460",
-      "name": "Покупайте или выкину",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Покупайте или выкину",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/toxikbase/7460-0.jpg",
-        "shop-media/toxikbase/7460-1.jpg"
-      ],
-      "source": "https://t.me/toxikbase/7460",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 7460,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "7457",
-      "name": "Боже храни токсик бэйс",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Боже храни токсик бэйс",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/toxikbase/7457-0.jpg",
-        "shop-media/toxikbase/7457-1.jpg"
-      ],
-      "source": "https://t.me/toxikbase/7457",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 7457,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "7455",
-      "name": "Мал клоп да вонюч",
-      "line": "Каталог",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Мал клоп да вонюч",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/toxikbase/7455-0.jpg",
-        "shop-media/toxikbase/7455-1.jpg"
-      ],
-      "source": "https://t.me/toxikbase/7455",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 7455,
+      "since": 7412,
       "hidden": false,
       "preorder": false
     }
   ],
-  "logo": "shop-media/toxikbase/logo.jpg"
+  "logo": "shop-media/toxikbase/logo.jpg",
+  "accent": "#A3E635",
+  "radius": 4
 }
