@@ -12,7 +12,7 @@
     "Одежда"
   ],
   "theme": "soft-showroom",
-  "sizeSystem": "clothing",
+  "sizeSystem": "unique",
   "manager": "rhodecosmeticsru",
   "vk": "",
   "promo": "Лимитированные релизы и новинки Rhode",
@@ -57,7 +57,7 @@
       ],
       "source": "https://t.me/rhodecosmetics/5546",
       "sizes": [
-        "One Size"
+        "Оригинал"
       ],
       "since": 5546,
       "hidden": false,
@@ -80,7 +80,7 @@
       ],
       "source": "https://t.me/rhodecosmetics/5503",
       "sizes": [
-        "One Size"
+        "Оригинал"
       ],
       "since": 5503,
       "hidden": false,
@@ -103,7 +103,7 @@
       ],
       "source": "https://t.me/rhodecosmetics/5551",
       "sizes": [
-        "One Size"
+        "Оригинал"
       ],
       "since": 5551,
       "hidden": false,
@@ -126,7 +126,7 @@
       ],
       "source": "https://t.me/rhodecosmetics/5513",
       "sizes": [
-        "One Size"
+        "Оригинал"
       ],
       "since": 5513,
       "hidden": false,
@@ -149,7 +149,7 @@
       ],
       "source": "https://t.me/rhodecosmetics/5508",
       "sizes": [
-        "One Size"
+        "Оригинал"
       ],
       "since": 5508,
       "hidden": false,
@@ -172,7 +172,7 @@
       ],
       "source": "https://t.me/rhodecosmetics/5487",
       "sizes": [
-        "One Size"
+        "Оригинал"
       ],
       "since": 5487,
       "hidden": false,
@@ -195,7 +195,7 @@
       ],
       "source": "https://t.me/rhodecosmetics/5518",
       "sizes": [
-        "One Size"
+        "Оригинал"
       ],
       "since": 5518,
       "hidden": false,
@@ -217,10 +217,12 @@
         "shop-media/rhodecosmetics/5496-2.jpg"
       ],
       "source": "https://t.me/rhodecosmetics/5496",
-      "sizes": [],
+      "sizes": [
+        "Оригинал"
+      ],
       "since": 5496,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     }
   ],
   "logo": "shop-media/rhodecosmetics/logo.jpg",

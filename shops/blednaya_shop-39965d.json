@@ -10,7 +10,7 @@
     "Коллекции"
   ],
   "theme": "streetwear-dark",
-  "sizeSystem": "clothing",
+  "sizeSystem": "unique",
   "manager": "blednaya_manager",
   "vk": "",
   "promo": "Предзаказ официального мерча из Китая",
@@ -54,10 +54,12 @@
         "shop-media/blednaya_shop/18556-2.jpg"
       ],
       "source": "https://t.me/blednaya_shop/18556",
-      "sizes": [],
+      "sizes": [
+        "Под заказ"
+      ],
       "since": 18556,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
       "id": "18551",
@@ -75,10 +77,12 @@
         "shop-media/blednaya_shop/18551-2.jpg"
       ],
       "source": "https://t.me/blednaya_shop/18551",
-      "sizes": [],
+      "sizes": [
+        "Под заказ"
+      ],
       "since": 18551,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
       "id": "18510",
@@ -96,10 +100,12 @@
         "shop-media/blednaya_shop/18510-2.jpg"
       ],
       "source": "https://t.me/blednaya_shop/18510",
-      "sizes": [],
+      "sizes": [
+        "Под заказ"
+      ],
       "since": 18510,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
       "id": "18533",
@@ -117,10 +123,12 @@
         "shop-media/blednaya_shop/18533-2.jpg"
       ],
       "source": "https://t.me/blednaya_shop/18533",
-      "sizes": [],
+      "sizes": [
+        "Под заказ"
+      ],
       "since": 18533,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
       "id": "18518",
@@ -138,10 +146,12 @@
         "shop-media/blednaya_shop/18518-2.jpg"
       ],
       "source": "https://t.me/blednaya_shop/18518",
-      "sizes": [],
+      "sizes": [
+        "Под заказ"
+      ],
       "since": 18518,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
       "id": "18541",
@@ -159,10 +169,12 @@
         "shop-media/blednaya_shop/18541-2.jpg"
       ],
       "source": "https://t.me/blednaya_shop/18541",
-      "sizes": [],
+      "sizes": [
+        "Под заказ"
+      ],
       "since": 18541,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
       "id": "18525",
@@ -180,10 +192,12 @@
         "shop-media/blednaya_shop/18525-2.jpg"
       ],
       "source": "https://t.me/blednaya_shop/18525",
-      "sizes": [],
+      "sizes": [
+        "Под заказ"
+      ],
       "since": 18525,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
       "id": "18508",
@@ -200,10 +214,12 @@
         "shop-media/blednaya_shop/18508-1.jpg"
       ],
       "source": "https://t.me/blednaya_shop/18508",
-      "sizes": [],
+      "sizes": [
+        "Под заказ"
+      ],
       "since": 18508,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     }
   ],
   "logo": "shop-media/blednaya_shop/logo.jpg",

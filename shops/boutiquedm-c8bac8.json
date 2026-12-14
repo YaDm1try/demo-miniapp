@@ -76,10 +76,12 @@
         "shop-media/boutiquedm/1105-2.jpg"
       ],
       "source": "https://t.me/BoutiqueDM/1105",
-      "sizes": [],
+      "sizes": [
+        "One Size"
+      ],
       "since": 1105,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
       "id": "1080",
@@ -97,10 +99,12 @@
         "shop-media/boutiquedm/1080-2.jpg"
       ],
       "source": "https://t.me/BoutiqueDM/1080",
-      "sizes": [],
+      "sizes": [
+        "One Size"
+      ],
       "since": 1080,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
       "id": "1097",

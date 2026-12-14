@@ -74,10 +74,12 @@
         "shop-media/grabsomelux/6683-0.jpg"
       ],
       "source": "https://t.me/grabsomelux/6683",
-      "sizes": [],
+      "sizes": [
+        "One Size"
+      ],
       "since": 6683,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
       "id": "6690",
