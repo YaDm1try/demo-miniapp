@@ -1,0 +1,215 @@
+{
+  "slug": "okrugvintage-10b038",
+  "brand": "OKRUG.VINTAGE",
+  "subtitle": "КАЛИНИНГРАД",
+  "title": "OKRUG.VINTAGE — витрина",
+  "demoBanner": "Демо-витрина для OKRUG.VINTAGE · не официальный магазин",
+  "lines": [
+    "Каталог"
+  ],
+  "theme": "thrift-zine",
+  "sizeSystem": "unique",
+  "manager": "denisxxkorolev",
+  "vk": "",
+  "promo": "OKRUG.VINTAGE · Калининград · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "portrait",
+    "cover": "shop-media/okrugvintage/21730-0.jpg",
+    "city": "Калининград"
+  },
+  "info": {
+    "title": "OKRUG.VINTAGE",
+    "about": "VINTAGE & STOCK\nРаботаем ежедневно с 12:00 до 20:00 по адресу г. Калининград, ул. Носова, 5\n📍\nИнст:\ninstagram.com/okrug.vintage\nНа все вопросы ответим\n👉🏻\n@denisxxkorolev",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/okrugvintage",
+    "channelLabel": "@okrugvintage",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "21730",
+      "name": "Fred Perry Sweatshirt",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 6000,
+      "old": 0,
+      "description": "Fred Perry Sweatshirt 👕\n\nИдеальное состояние\nРазмер L\n\nЦена: 6000₽\n\nНа все вопросы ответим👉🏻 @denisxxkorolev",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/okrugvintage/21730-0.jpg",
+        "shop-media/okrugvintage/21730-1.jpg"
+      ],
+      "source": "https://t.me/okrugvintage/21730",
+      "sizes": [
+        "L"
+      ],
+      "since": 21730,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "21724",
+      "name": "Belstaff Motorcycle Nylon Vintage Jacket",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 8000,
+      "old": 0,
+      "description": "Belstaff Motorcycle Nylon Vintage Jacket \n\nИдеальное состояние \nРазмер S/M\n\nЦена: 8000₽\n\nНа все вопросы ответим👉🏻 @denisxxkorolev",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/okrugvintage/21724-0.jpg",
+        "shop-media/okrugvintage/21724-1.jpg"
+      ],
+      "source": "https://t.me/okrugvintage/21724",
+      "sizes": [
+        "S"
+      ],
+      "since": 21724,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "21722",
+      "name": "Fred Perry Track Top",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 6000,
+      "old": 0,
+      "description": "Fred Perry Track Top 👕\n\nMade in Portugal🇵🇹\nИдеальное состояние\nРазмер S\n\nЦена: 6000₽\n\nНа все вопросы ответим👉🏻 @denisxxkorolev",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/okrugvintage/21722-0.jpg",
+        "shop-media/okrugvintage/21722-1.jpg"
+      ],
+      "source": "https://t.me/okrugvintage/21722",
+      "sizes": [
+        "S"
+      ],
+      "since": 21722,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "21720",
+      "name": "Carhartt Pocket T-Shirt",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 3000,
+      "old": 0,
+      "description": "Carhartt Pocket T-Shirt👕\n\nИдеальное состояние \nРазмер L/XL\n\nЦена: 3000₽ \n\nНа все вопросы ответим👉🏻 @denisxxkorolev",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/okrugvintage/21720-0.jpg",
+        "shop-media/okrugvintage/21720-1.jpg"
+      ],
+      "source": "https://t.me/okrugvintage/21720",
+      "sizes": [
+        "L"
+      ],
+      "since": 21720,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "21716",
+      "name": "Dickies Quilted Urban Eisenhower Jacket",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 10000,
+      "old": 0,
+      "description": "Dickies Quilted Urban Eisenhower Jacket 👕\n\nИдеальное состояние \nРазмер S/M\n\nЦена: 10000₽\n\nНа все вопросы ответим👉🏻 @denisxxkorolev",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/okrugvintage/21716-0.jpg",
+        "shop-media/okrugvintage/21716-1.jpg"
+      ],
+      "source": "https://t.me/okrugvintage/21716",
+      "sizes": [
+        "S"
+      ],
+      "since": 21716,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "21712",
+      "name": "Guinness Official Merch Hoodie",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 4000,
+      "old": 0,
+      "description": "Guinness Official Merch Hoodie\n\nИдеальное состояние \nРазмер XL\n\nЦена: 4000₽\n\nНа все вопросы ответим👉🏻 @denisxxkorolev",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/okrugvintage/21712-0.jpg",
+        "shop-media/okrugvintage/21712-1.jpg"
+      ],
+      "source": "https://t.me/okrugvintage/21712",
+      "sizes": [
+        "XL"
+      ],
+      "since": 21712,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "21706",
+      "name": "Nirvana Merch T-Shirts in Stock",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 2500,
+      "old": 0,
+      "description": "Nirvana Merch T-Shirts in Stock 🎸\n\nРазмеры: S-L\nЦена: от 2500₽ до 3000₽\n\nНа все вопросы ответим👉🏻 @denisxxkorolev",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/okrugvintage/21706-0.jpg",
+        "shop-media/okrugvintage/21706-1.jpg"
+      ],
+      "source": "https://t.me/okrugvintage/21706",
+      "sizes": [
+        "S"
+      ],
+      "since": 21706,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "21700",
+      "name": "J.Keydge Wool Blazer",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 5000,
+      "old": 0,
+      "description": "J.Keydge Wool Blazer \n\nИдеальное состояние \nРазмер М\n\nЦена: 5000₽\n\nНа все вопросы ответим👉🏻 @denisxxkorolev",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/okrugvintage/21700-0.jpg",
+        "shop-media/okrugvintage/21700-1.jpg"
+      ],
+      "source": "https://t.me/okrugvintage/21700",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 21700,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/okrugvintage/logo.jpg"
+}

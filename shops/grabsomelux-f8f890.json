@@ -1,0 +1,211 @@
+{
+  "slug": "grabsomelux-f8f890",
+  "brand": "Luxe_me_baby (Байер Дубай)",
+  "subtitle": "TELEGRAM STORE",
+  "title": "Luxe_me_baby (Байер Дубай) — витрина",
+  "demoBanner": "Демо-витрина для Luxe_me_baby (Байер Дубай) · не официальный магазин",
+  "lines": [
+    "Каталог",
+    "Худи и трикотаж",
+    "Сумки и аксессуары"
+  ],
+  "theme": "editorial-boutique",
+  "sizeSystem": "clothing",
+  "manager": "pani_lenochka",
+  "vk": "",
+  "promo": "Luxe_me_baby (Байер Дубай) · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/grabsomelux/6695-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "Luxe_me_baby (Байер Дубай)",
+    "about": "Выкуп из бутиков Дубая и по всему миру. Только оригиналы! Все чеки предоставляю, а также фото и видео из бутика во время выкупа \nДля заказа: @pani_lenochka\nInst: pani_lenochka",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/grabsomelux",
+    "channelLabel": "@grabsomelux",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "6695",
+      "name": "Начинаю рабочую неделю красиво ️",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Начинаю рабочую неделю красиво❤️\n\n11 дней до финальной новогодней доставки!🛍️",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/grabsomelux/6695-0.jpg"
+      ],
+      "source": "https://t.me/grabsomelux/6695",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6695,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6690",
+      "name": "В Oysho найден классный свитер для отдыха в горах",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "В Oysho найден классный свитер для отдыха в горах 🗻\n11 тыс",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/grabsomelux/6690-0.jpg"
+      ],
+      "source": "https://t.me/grabsomelux/6690",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6690,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6683",
+      "name": "Девочки, срочный сбор! Кто хотел хайлайт Dior из новогод",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Девочки, срочный сбор! Кто хотел хайлайт Dior из новогодней лимитки? \nОн появился снова, его не было больше месяца в продаже. \nРазберут быстро я думаю \n\n11 тыс",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/grabsomelux/6683-0.jpg"
+      ],
+      "source": "https://t.me/grabsomelux/6683",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6683,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6682",
+      "name": "До финальной новогодней доставки ровно 2 недели! ️",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "До финальной новогодней доставки ровно 2 недели!🛍️",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/grabsomelux/6682-0.jpg"
+      ],
+      "source": "https://t.me/grabsomelux/6682",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6682,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6672",
+      "name": "Chanel today",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Chanel today",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/grabsomelux/6672-0.jpg",
+        "shop-media/grabsomelux/6672-1.jpg"
+      ],
+      "source": "https://t.me/grabsomelux/6672",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6672,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6667",
+      "name": "Для понимания размера",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Для понимания размера",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/grabsomelux/6667-0.jpg"
+      ],
+      "source": "https://t.me/grabsomelux/6667",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6667,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6664",
+      "name": "Еще варианты",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Еще варианты",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/grabsomelux/6664-0.jpg"
+      ],
+      "source": "https://t.me/grabsomelux/6664",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6664,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6657",
+      "name": "Понравился",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Понравился \n15 тыс",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/grabsomelux/6657-0.jpg",
+        "shop-media/grabsomelux/6657-1.jpg"
+      ],
+      "source": "https://t.me/grabsomelux/6657",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6657,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/grabsomelux/logo.jpg"
+}

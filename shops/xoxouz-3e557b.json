@@ -1,0 +1,213 @@
+{
+  "slug": "xoxouz-3e557b",
+  "brand": "XOXO__UZ ORIGINAL",
+  "subtitle": "TELEGRAM STORE",
+  "title": "XOXO__UZ ORIGINAL — витрина",
+  "demoBanner": "Демо-витрина для XOXO__UZ ORIGINAL · не официальный магазин",
+  "lines": [
+    "Сумки и аксессуары",
+    "Каталог"
+  ],
+  "theme": "minimal-mono",
+  "sizeSystem": "clothing",
+  "manager": "xoxoadmin",
+  "vk": "",
+  "promo": "XOXO__UZ ORIGINAL · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "minimal",
+    "cardAspect": "4:5",
+    "cover": "shop-media/xoxouz/14427-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "XOXO__UZ ORIGINAL",
+    "about": "ГЛАВНЫЙ СУМОЧНЫЙ МАГАЗИН\nsince 2020 | исключительно ОРИГИНАЛ\n————————————\n• ТЦ«Atrium» -1 этаж: с 10:00 до 20:00\n• Доставка по Узбекистану\n📞\n95 9800811\n💌\nПо вопросам заказа:\n@xoxoadmin",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/xoxouz",
+    "channelLabel": "@xoxouz",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "14427",
+      "name": "Тот самый кошелек из Pinterest 180° раскрытия ⭐️",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 446000,
+      "old": 0,
+      "description": "Тот самый кошелек из Pinterest 180° раскрытия ⭐️\nМатериал: натуральная кожа\nСАМЫЙ ВМЕСТИТЕЛЬНЫЙ 💰\nЦена: 446.000 сум\n*обвес «звезда» 189.000 сум\n\n**ХОХОЛАДКА ПРИЛАГАЕТСЯ К КАЖДОЙ ПОКУПКЕ\n———————————————\n• КОНСУЛЬТАЦИЯ\n• О",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/xoxouz/14427-0.jpg"
+      ],
+      "source": "https://t.me/xoxouz/14427",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 14427,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "14425",
+      "name": "Собрали для Вас комплекты из натуральной кожи и замши",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Собрали для Вас комплекты из натуральной кожи и замши ✨\n\nСумка и поясной ремень с подарочной упаковкой 🎁\n———————————————\n• КОНСУЛЬТАЦИЯ\n• ОФОРМИТЬ ЗАКАЗ",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/xoxouz/14425-0.jpg",
+        "shop-media/xoxouz/14425-1.jpg"
+      ],
+      "source": "https://t.me/xoxouz/14425",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 14425,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "14414",
+      "name": "Отмечайте на фото, подскажем цены и сделаем персональный",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Отмечайте на фото, подскажем цены и сделаем персональный обзор 🫶 ОРИГИНАЛ\n———————————————\n• КОНСУЛЬТАЦИЯ\n• ОФОРМИТЬ ЗАКАЗ",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/xoxouz/14414-0.jpg"
+      ],
+      "source": "https://t.me/xoxouz/14414",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 14414,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "14410",
+      "name": "Замшевая модель в коллекции американского бренда USPA ис",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Замшевая модель в коллекции американского бренда USPA 🐎 исключительно ОРИГИНАЛ\n\nС брендовой упаковкой\nБургунди, шоко, черный\nЦена со скидкой 584.000\n———————————————\n• КОНСУЛЬТАЦИЯ\n• ОФОРМИТЬ ЗАКАЗ",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/xoxouz/14410-0.jpg",
+        "shop-media/xoxouz/14410-1.jpg"
+      ],
+      "source": "https://t.me/xoxouz/14410",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 14410,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "14402",
+      "name": "Та сама модель в наличие",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Та сама модель в наличие 🐎\nБазовая, удобная и РОСКОШНАЯ. Исключительно оригинал 🇺🇸 \nЦена: 834.000 сум\n———————————————\n• КОНСУЛЬТАЦИЯ\n• ОФОРМИТЬ ЗАКАЗ",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/xoxouz/14402-0.jpg",
+        "shop-media/xoxouz/14402-1.jpg"
+      ],
+      "source": "https://t.me/xoxouz/14402",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 14402,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "14400",
+      "name": "модель BURGUNDY в коллекции Michael Kors Гарантируем ори",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "модель BURGUNDY в коллекции Michael Kors 💔 Гарантируем оригинальность с 2020 года\n\nМатериал: натуральная кожа\nРазмер: 24х15.5х5.5 см\nЦена со скидкой 1.990.000 сум\n———————————————\n• КОНСУЛЬТАЦИЯ\n• ОФОРМИТЬ ЗАКАЗ",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/xoxouz/14400-0.jpg"
+      ],
+      "source": "https://t.me/xoxouz/14400",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 14400,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "14397",
+      "name": "Эксклюзивная модель в коллекции Michael Kors в Ташкенте",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Эксклюзивная модель в коллекции Michael Kors в Ташкенте 🇺🇸\n\nМатериал: брендовая канва с монограммами\nРазмер: 36х24х11 см | на замке\nЦена: со скидкой 2.780.000 сум\n———————————————\n• КОНСУЛЬТАЦИЯ\n• ОФОРМИТЬ ЗАКАЗ",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/xoxouz/14397-0.jpg",
+        "shop-media/xoxouz/14397-1.jpg"
+      ],
+      "source": "https://t.me/xoxouz/14397",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 14397,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "14395",
+      "name": "Представляем комплекты от бренда MAlin из натуральной ко",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Представляем комплекты от бренда MAlin из натуральной кожи и 3-х годовой гарантией ✨\n———————————————\n• КОНСУЛЬТАЦИЯ\n• ОФОРМИТЬ ЗАКАЗ",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/xoxouz/14395-0.jpg",
+        "shop-media/xoxouz/14395-1.jpg"
+      ],
+      "source": "https://t.me/xoxouz/14395",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 14395,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/xoxouz/logo.jpg"
+}

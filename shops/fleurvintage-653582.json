@@ -1,0 +1,217 @@
+{
+  "slug": "fleurvintage-653582",
+  "brand": "Fleur vintage",
+  "subtitle": "TELEGRAM STORE",
+  "title": "Fleur vintage — витрина",
+  "demoBanner": "Демо-витрина для Fleur vintage · не официальный магазин",
+  "lines": [
+    "Каталог",
+    "Платья и костюмы",
+    "Верхняя одежда"
+  ],
+  "theme": "thrift-zine",
+  "sizeSystem": "unique",
+  "manager": "i_maginary",
+  "vk": "",
+  "promo": "Fleur vintage · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "portrait",
+    "cover": "shop-media/fleurvintage/19649-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "Fleur vintage",
+    "about": "Петербург,\nКовенский переулок 22-24\n12:00-21:00\ninst: fleur__co",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/fleurvintage",
+    "channelLabel": "@fleurvintage",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "19649",
+      "name": "19 декабря - СВОП",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 500,
+      "old": 0,
+      "description": "19 декабря - СВОП!\nЭто наш 41-й и последний своп в этом году!\n\nДоставайте из шкафов зимние сокровища — время утепляться красиво! 🍂\nМы обожаем этот процесс и делаем его максимально душевным. \nК этому свопу мы подготовили",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/fleurvintage/19649-0.jpg",
+        "shop-media/fleurvintage/19649-1.jpg"
+      ],
+      "source": "https://t.me/fleurvintage/19649",
+      "sizes": [
+        "EU 41"
+      ],
+      "since": 19649,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "19643",
+      "name": "Сегодня продолжу показывать японскую красоту",
+      "line": "Платья и костюмы",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Сегодня продолжу показывать японскую красоту!\n\n• бархатное темно-зеленое платье с рукавами-фонариками, пояском из плотного бархата\nXS\n5800.-\n\n• сумочка из кимоно с фотографией японцев в подарок 🤪\nSOLD \n\nпо заказу только",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/fleurvintage/19643-0.jpg",
+        "shop-media/fleurvintage/19643-1.jpg"
+      ],
+      "source": "https://t.me/fleurvintage/19643",
+      "sizes": [
+        "XS"
+      ],
+      "since": 19643,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "19640",
+      "name": "Сегодня продолжу показывать японскую красоту",
+      "line": "Платья и костюмы",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Сегодня продолжу показывать японскую красоту!\n\n• вельветовое пышное платье!\nтоже из токио, очень классный и приятный крой\n4200.-\n\n• клатч из кимоно! с журавлем!!\nпереливается \n3500.-\n\nпо заказу только @i_maginary",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/fleurvintage/19640-0.jpg",
+        "shop-media/fleurvintage/19640-1.jpg"
+      ],
+      "source": "https://t.me/fleurvintage/19640",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 19640,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "19637",
+      "name": "Сегодня продолжу показывать японскую красоту",
+      "line": "Платья и костюмы",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Сегодня продолжу показывать японскую красоту!\n\n• бархатное платье разноцветных темных оттенков, зацените какой край волнообразный рядом с пуговками!\nS\n5500.-\n\n• кожаная сумочка с цветиком, найдена в чикагском винтажном в",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/fleurvintage/19637-0.jpg",
+        "shop-media/fleurvintage/19637-1.jpg"
+      ],
+      "source": "https://t.me/fleurvintage/19637",
+      "sizes": [
+        "S"
+      ],
+      "since": 19637,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "19633",
+      "name": "Сегодня продолжу показывать японскую красоту",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Сегодня продолжу показывать японскую красоту!\n\n• невероятный двусторонний жакет, золотисто-бежевый и черный бархат\nSOLD\n\n• бисерная сумочка японский винтаж\nSOLD\n\nпо заказу только @i_maginary",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/fleurvintage/19633-0.jpg",
+        "shop-media/fleurvintage/19633-1.jpg"
+      ],
+      "source": "https://t.me/fleurvintage/19633",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 19633,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "19629",
+      "name": "Сегодня продолжу показывать японскую красоту",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Сегодня продолжу показывать японскую красоту!\n\n• бархатное чёрное платье с красивым оформлением спереди\nS-М\nSOLD\n\n• пиджак в китайском стиле\nSOLD\n\nпо заказу только @i_maginary",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/fleurvintage/19629-0.jpg",
+        "shop-media/fleurvintage/19629-1.jpg"
+      ],
+      "source": "https://t.me/fleurvintage/19629",
+      "sizes": [
+        "S"
+      ],
+      "since": 19629,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "19624",
+      "name": "Сегодня продолжу показывать японскую красоту",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Сегодня продолжу показывать японскую красоту!\n\n• бархатное винное платье на завязочке сзади, пуговки золотые и роскошь\nS-L\n5800.-\n\n• пиджак на пуговках из плотного очень красивого гобелена \n6500.-\n\nпо заказу только @i_ma",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/fleurvintage/19624-0.jpg",
+        "shop-media/fleurvintage/19624-1.jpg"
+      ],
+      "source": "https://t.me/fleurvintage/19624",
+      "sizes": [
+        "S"
+      ],
+      "since": 19624,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "19620",
+      "name": "кимоно без подклада ну очень красивой расцветки",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "• кимоно без подклада ну очень красивой расцветки!!\nвинтаж япония\n7500.-\n\n• и моя любовь: полностью бисерная сумочка с цветами\nSOLD\n\nпо заказу только @i_maginary",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/fleurvintage/19620-0.jpg",
+        "shop-media/fleurvintage/19620-1.jpg"
+      ],
+      "source": "https://t.me/fleurvintage/19620",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 19620,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/fleurvintage/logo.jpg"
+}

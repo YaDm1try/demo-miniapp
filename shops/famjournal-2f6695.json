@@ -1,0 +1,213 @@
+{
+  "slug": "famjournal-2f6695",
+  "brand": "FAM JOURNAL",
+  "subtitle": "TELEGRAM STORE",
+  "title": "FAM JOURNAL — витрина",
+  "demoBanner": "Демо-витрина для FAM JOURNAL · не официальный магазин",
+  "lines": [
+    "Худи и трикотаж",
+    "Каталог"
+  ],
+  "theme": "streetwear-dark",
+  "sizeSystem": "clothing",
+  "manager": "managerfamjournal",
+  "vk": "",
+  "promo": "FAM JOURNAL · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "portrait",
+    "cover": "shop-media/famjournal/5728-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "FAM JOURNAL",
+    "about": "Музыкальное сообщество и бренд одежды. \n\nМенеджер: @managerfamjournal \n\nКаталог: \n\nНаш второй проект: @famjournalcars",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/famjournal",
+    "channelLabel": "@famjournal",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "5728",
+      "name": "“ПАРНЫЕ ЛОНГСЛИВЫ”",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "“ПАРНЫЕ ЛОНГСЛИВЫ”\n\nНедавно выпустили парные лонгсливы. Теперь у нас можно заказать любые парные вещи, в том числе с вашим дизайном.\n\nНа данный момент все белые лонгсливы распроданы, независимо от принта.\n\nСпасибо Вам 🩶",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/famjournal/5728-0.jpg"
+      ],
+      "source": "https://t.me/famjournal/5728",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5728,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5722",
+      "name": "«БРАТ 2»: ОТ МОСКВЫ ДО ЧИКАГО ПОД РУССКИЙ РОК",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "«БРАТ 2»: ОТ МОСКВЫ ДО ЧИКАГО ПОД РУССКИЙ РОК\n\nСегодня решили немного отойти от привычных обзоров рэп-альбомов и поговорить о музыке в кино. О том, как Балабанов совместил русский рок с эстетикой американского кино, поче",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/famjournal/5722-0.jpg",
+        "shop-media/famjournal/5722-1.jpg"
+      ],
+      "source": "https://t.me/famjournal/5722",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5722,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5719",
+      "name": "4 АЛЬБОМА, КОТОРЫЕ ЗВУЧАТ КАК ЗИМА",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "4 АЛЬБОМА, КОТОРЫЕ ЗВУЧАТ КАК ЗИМА\n\n«SWEET DREAMS», «Опиаты круг», «Unknown Memory» и «808s & Heartbreak». Четыре альбома, которые особенно приятно переслушивать с наступлением холодов. Самое время добавить их в свой зим",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/famjournal/5719-0.jpg",
+        "shop-media/famjournal/5719-1.jpg"
+      ],
+      "source": "https://t.me/famjournal/5719",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5719,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5712",
+      "name": "Строчки на футболках, худи и лонгсливах",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 2290,
+      "old": 0,
+      "description": "Строчки на футболках, худи и лонгсливах. \n\nПервый зимний релиз мерча FAM JOURNAL\n\nМы собрали ваши любимые строчки из треков исполнителей - те, которые звучат в ваших наушниках по дороге домой. \n\nТеперь - они на вещах, пр",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/famjournal/5712-0.jpg",
+        "shop-media/famjournal/5712-1.jpg"
+      ],
+      "source": "https://t.me/famjournal/5712",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5712,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5706",
+      "name": "“GOODBYE & GOOD RIDDANCE”",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "“GOODBYE & GOOD RIDDANCE”\n\nВ 2018 году этот альбом можно было слушать чуть ли не каждый день. Сейчас отношение к дебютнику Juice WRLD немного изменилось. Решили переслушать его и разобраться, насколько он действительно х",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/famjournal/5706-0.jpg",
+        "shop-media/famjournal/5706-1.jpg"
+      ],
+      "source": "https://t.me/famjournal/5706",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5706,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5705",
+      "name": "Что бы ни случилось",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Что бы ни случилось \nНе смотри назад\n\n📸: dasha.maks",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/famjournal/5705-0.jpg"
+      ],
+      "source": "https://t.me/famjournal/5705",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5705,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5699",
+      "name": "“TESTING”",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "“TESTING”\n\nГлавная идея альбома - экспериментировать со звуком, выходить за рамки привычного звучания и не бояться ошибок. Не все эксперименты оказались удачными, но спустя годы «TESTING» воспринимается гораздо интересне",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/famjournal/5699-0.jpg",
+        "shop-media/famjournal/5699-1.jpg"
+      ],
+      "source": "https://t.me/famjournal/5699",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5699,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5698",
+      "name": "Отправили ещё одну часть ваших заказов с распродажи",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Отправили ещё одну часть ваших заказов с распродажи.\n\nСпасибо каждому 🩶\n\nЕсли ваш заказ ещё не отправлен - не переживайте, всё в процессе.\n\nКому уже пришёл трек-номер скоро ваши вещи будут у вас.\n\n@managerfamjournal",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/famjournal/5698-0.jpg"
+      ],
+      "source": "https://t.me/famjournal/5698",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5698,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/famjournal/logo.jpg"
+}

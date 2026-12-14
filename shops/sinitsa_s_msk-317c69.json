@@ -1,0 +1,201 @@
+{
+  "slug": "sinitsa_s_msk-317c69",
+  "brand": "Секонд Синица",
+  "subtitle": "TELEGRAM STORE",
+  "title": "Секонд Синица — витрина",
+  "demoBanner": "Демо-витрина для Секонд Синица · не официальный магазин",
+  "lines": [
+    "Каталог",
+    "Худи и трикотаж",
+    "Верхняя одежда"
+  ],
+  "theme": "streetwear-light",
+  "sizeSystem": "eu",
+  "manager": "endji_s",
+  "vk": "https://vk.com/sinitsa_s_msk",
+  "promo": "Секонд Синица · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "square",
+    "cover": "shop-media/sinitsa_s_msk/11775-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "Секонд Синица",
+    "about": "Для связи @endji_s \nВК - \n\nКачественный винтаж из Европы и США. Бренды и редкий винтаж 🧳\nПоступления 3-4 раза в месяц.  \n📍ул. Долгоруковская 39/6 (цокольный этаж, м. Новослободская)",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/sinitsa_s_msk",
+    "channelLabel": "@sinitsa_s_msk",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "11775",
+      "name": "Завоз гобеленов",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Завоз гобеленов 🧵\n\nПривезли пледы и гобелены с новогодними сюжетами, винтажный американский мерч и классические пейзажи.\n\n🧨ВАЖНО: все позиции из завоза можно смотреть прямо в комментариях под постом! А также в ВК \n\nДля з",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/sinitsa_s_msk/11775-0.jpg",
+        "shop-media/sinitsa_s_msk/11775-1.jpg"
+      ],
+      "source": "https://t.me/sinitsa_s_msk/11775",
+      "sizes": [],
+      "since": 11775,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "11769",
+      "name": "Новый завоз",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новый завоз 👕\n\nСегодня в наличии: футболки, брендовые лонгсливы, худи и рубашки.\n\n🧨ВАЖНО: все позиции из завоза можно смотреть прямо в комментариях под постом! А также в ВК \n\nДля заказа и бронирования пишите @endji_s 📩",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/sinitsa_s_msk/11769-0.jpg",
+        "shop-media/sinitsa_s_msk/11769-1.jpg"
+      ],
+      "source": "https://t.me/sinitsa_s_msk/11769",
+      "sizes": [],
+      "since": 11769,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "11762",
+      "name": "Новый завоз ️",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новый завоз❄️\nКуртки и шерстяные бомберы\n\n🧨ВАЖНО: все позиции из завоза можно смотреть прямо в комментариях под постом! А также в ВК \n\nДля заказа и бронирования пишите @endji_s 📩",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/sinitsa_s_msk/11762-0.jpg",
+        "shop-media/sinitsa_s_msk/11762-1.jpg"
+      ],
+      "source": "https://t.me/sinitsa_s_msk/11762",
+      "sizes": [],
+      "since": 11762,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "11757",
+      "name": "Небольшой завоз",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Небольшой завоз 🧶\n\nУтепляемся ❄️\n- дубленки и теплые кожаные куртки \n- кофты в мексиканском стиле\n\n🧨ВАЖНО: все позиции из завоза можно смотреть прямо в комментариях под постом! А также в ВК  \n\nДля заказа и бронирования п",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/sinitsa_s_msk/11757-0.jpg",
+        "shop-media/sinitsa_s_msk/11757-1.jpg"
+      ],
+      "source": "https://t.me/sinitsa_s_msk/11757",
+      "sizes": [],
+      "since": 11757,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "11750",
+      "name": "Новый ЗАВОЗ теплых курток",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новый ЗАВОЗ 🆕 теплых курток\n\n🧨ВАЖНО: все позиции из завоза можно смотреть прямо в комментариях под постом! А также в ВК  \n\nДля заказа и бронирования пишите @endji_s 📩",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/sinitsa_s_msk/11750-0.jpg",
+        "shop-media/sinitsa_s_msk/11750-1.jpg"
+      ],
+      "source": "https://t.me/sinitsa_s_msk/11750",
+      "sizes": [],
+      "since": 11750,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "11745",
+      "name": "Небольшой завоз вельвета",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Небольшой завоз вельвета 🧳\n\nВельветовые пиджаки и жилетки.\n🧨ВАЖНО: все позиции из завоза можно смотреть прямо в комментариях под постом! А также в ВК  \n\nДля заказа и бронирования пишите @endji_s 📩",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/sinitsa_s_msk/11745-0.jpg",
+        "shop-media/sinitsa_s_msk/11745-1.jpg"
+      ],
+      "source": "https://t.me/sinitsa_s_msk/11745",
+      "sizes": [],
+      "since": 11745,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "11739",
+      "name": "НОВЫЙ ЗАВОЗ",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "НОВЫЙ ЗАВОЗ 🎵\n\nЧерные худи с принтами. Классический мерч и винтаж.\n\nДля тех дней, когда настроение и вещь наконец совпадают 🖤\n\n🧨ВАЖНО: все позиции из завоза можно смотреть прямо в комментариях под постом! А также в ВК",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/sinitsa_s_msk/11739-0.jpg",
+        "shop-media/sinitsa_s_msk/11739-1.jpg"
+      ],
+      "source": "https://t.me/sinitsa_s_msk/11739",
+      "sizes": [],
+      "since": 11739,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "11733",
+      "name": "Новый ЗАВОЗ",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новый ЗАВОЗ🧵🧳\n\n- Шерстяные пальто\n- Вельветовые штаны \n- Брюки Dickies\n- Винтажные шерстяные свитера\n\n🧨ВАЖНО: все позиции из завоза можно смотреть прямо в комментариях под постом! А также в ВК  \n\nДля заказа и бронировани",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/sinitsa_s_msk/11733-0.jpg",
+        "shop-media/sinitsa_s_msk/11733-1.jpg"
+      ],
+      "source": "https://t.me/sinitsa_s_msk/11733",
+      "sizes": [],
+      "since": 11733,
+      "hidden": false,
+      "preorder": true
+    }
+  ],
+  "logo": "shop-media/sinitsa_s_msk/logo.jpg"
+}

@@ -1,0 +1,231 @@
+{
+  "slug": "bruxstore-48fb44",
+  "brand": "Brux",
+  "subtitle": "TELEGRAM STORE",
+  "title": "Brux — витрина",
+  "demoBanner": "Демо-витрина для Brux · не официальный магазин",
+  "lines": [
+    "Кроссовки и обувь"
+  ],
+  "theme": "streetwear-light",
+  "sizeSystem": "eu",
+  "manager": "simasyzdykova",
+  "vk": "",
+  "promo": "Brux · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "square",
+    "cover": "shop-media/bruxstore/20272-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "Brux",
+    "about": "Это Telegram канал магазина BRUX.\n\nЗдесь можно найти анонсы новых поступлений и следить за событиями.",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/bruxstore",
+    "channelLabel": "@bruxstore",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "20272",
+      "name": "Худи JORDAN BLACK CAT HOODIE ‍⬛",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Худи JORDAN BLACK CAT HOODIE 🐈‍⬛\n\nУ Майкла Джордана было прозвище Black Cat — «Чёрная пантера». Оно отражало его невероятную скорость, ловкость и непредсказуемость на баскетбольной площадке.\n\nИменно этому образу посвящен",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/bruxstore/20272-0.jpg",
+        "shop-media/bruxstore/20272-1.jpg"
+      ],
+      "source": "https://t.me/bruxstore/20272",
+      "sizes": [],
+      "since": 20272,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "20270",
+      "name": "Лонгслив JORDAN BLACK CAT — LONG SLEEVE ‍⬛",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Лонгслив JORDAN BLACK CAT — LONG SLEEVE 🐈‍⬛\n\nУ Майкла Джордана было прозвище, которое идеально отражало его стиль игры, — Black Cat.\n\nСкорость, невероятная координация, точность движений и умение появляться в нужный моме",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/bruxstore/20270-0.jpg",
+        "shop-media/bruxstore/20270-1.jpg"
+      ],
+      "source": "https://t.me/bruxstore/20270",
+      "sizes": [
+        42
+      ],
+      "since": 20270,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20268",
+      "name": "Мужская футболка JORDAN Black Cat Graphic Tee",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Мужская футболка JORDAN Black Cat Graphic Tee\n\nНеобычная история Майкла Джордана, воплощённая в дизайне!\n\nФутболка из коллекции NBHD посвящена одному из самых известных прозвищ MJ — Black Cat («Чёрная пантера»).\n\nТак Май",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/bruxstore/20268-0.jpg",
+        "shop-media/bruxstore/20268-1.jpg"
+      ],
+      "source": "https://t.me/bruxstore/20268",
+      "sizes": [
+        39
+      ],
+      "since": 20268,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20265",
+      "name": "JORDAN × LEVI’S — Graphic Long-Sleeve",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "🖤 JORDAN × LEVI’S — Graphic Long-Sleeve \n\nКогда баскетбольное наследие встречается с деним-культурой!\n\nЛонгслив из совместной коллекции Jordan Brand × Levi’s FW26 — модель, в которой минималистичный перед сочетается с вы",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/bruxstore/20265-0.jpg",
+        "shop-media/bruxstore/20265-1.jpg"
+      ],
+      "source": "https://t.me/bruxstore/20265",
+      "sizes": [
+        39
+      ],
+      "since": 20265,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20262",
+      "name": "Худи JORDAN × LEVI’S — Graphic Zip Hoodie | Gym Red",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Худи 🔥 JORDAN × LEVI’S — Graphic Zip Hoodie | Gym Red\n\nДве легенды американской культуры объединились в одной вещи — Jordan Brand и Levi’s!\n\nХуди из совместной коллекции FW26 привлекает внимание насыщенным красным цветом",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/bruxstore/20262-0.jpg",
+        "shop-media/bruxstore/20262-1.jpg"
+      ],
+      "source": "https://t.me/bruxstore/20262",
+      "sizes": [],
+      "since": 20262,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "20260",
+      "name": "Всем привет! У нас действительно крутая новость для покл",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "👋 Всем привет! У нас действительно крутая новость для поклонников Jordan и Levi’s! 🔥\n\nJORDAN × LEVI’S — впервые в BRUX!\n\n5 декабря 2026 года во всём мире состоялся релиз долгожданной коллаборации Jordan Brand × Levi’s из",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/bruxstore/20260-0.jpg",
+        "shop-media/bruxstore/20260-1.jpg"
+      ],
+      "source": "https://t.me/bruxstore/20260",
+      "sizes": [],
+      "since": 20260,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "20259",
+      "name": "Кроссовки Mizuno Wave Mujin Lifestyle Gore-Tex",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Кроссовки Mizuno Wave Mujin Lifestyle Gore-Tex \n\nТрейловое наследие Mizuno в городском исполнении!\nМодель создана на базе Wave Mujin 10 и объединяет функциональность outdoor-обуви с современным lifestyle-дизайном.\n\nМембр",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/bruxstore/20259-0.jpg"
+      ],
+      "source": "https://t.me/bruxstore/20259",
+      "sizes": [
+        36.5,
+        37,
+        38,
+        38.5,
+        39,
+        40,
+        40.5,
+        41,
+        42,
+        42.5,
+        43,
+        44,
+        44.5,
+        45
+      ],
+      "since": 20259,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20255",
+      "name": "Кроссовки Mizuno Wave Mujin Lifestyle Gore-Tex",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Кроссовки Mizuno Wave Mujin Lifestyle Gore-Tex \n\nТрейловое наследие Mizuno в городском исполнении!\nМодель создана на базе Wave Mujin 10 и объединяет функциональность outdoor-обуви с современным lifestyle-дизайном.\n\nМембр",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/bruxstore/20255-0.jpg",
+        "shop-media/bruxstore/20255-1.jpg"
+      ],
+      "source": "https://t.me/bruxstore/20255",
+      "sizes": [
+        38.5,
+        39,
+        40,
+        40.5,
+        41,
+        42,
+        42.5,
+        43,
+        44,
+        44.5,
+        45
+      ],
+      "since": 20255,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/bruxstore/logo.jpg"
+}

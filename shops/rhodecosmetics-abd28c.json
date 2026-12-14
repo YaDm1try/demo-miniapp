@@ -1,0 +1,218 @@
+{
+  "slug": "rhodecosmetics-abd28c",
+  "brand": "Лили Байер",
+  "subtitle": "TELEGRAM STORE",
+  "title": "Лили Байер — витрина",
+  "demoBanner": "Демо-витрина для Лили Байер · не официальный магазин",
+  "lines": [
+    "Каталог",
+    "Верхняя одежда",
+    "Сумки и аксессуары"
+  ],
+  "theme": "nordic-linen",
+  "sizeSystem": "clothing",
+  "manager": "rhodecosmeticsru",
+  "vk": "",
+  "promo": "Лили Байер · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "portrait",
+    "cover": "shop-media/rhodecosmetics/5551-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "Лили Байер",
+    "about": "Менеджер:\n@rhodecosmeticsru\nАдмин канала:\n@evilpixielilichka\nНаш Яндекс Маркет:",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/rhodecosmetics",
+    "channelLabel": "@rhodecosmetics",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "5551",
+      "name": "ЛИМИТИРОВАННЫЙ ПРАЗДНИЧНЫЙ НАБОР ️",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 13590,
+      "old": 0,
+      "description": "🎀 ЛИМИТИРОВАННЫЙ ПРАЗДНИЧНЫЙ НАБОР ❄️\n\n(Rhode нас услышал и красивая упаковка не только для инфлюенсеров, но и для покупателей)\n\nЧто внутри?\nМиниатюрки для сияющей зимней кожи, упакованные в подарочную коробку с блесткам",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/rhodecosmetics/5551-0.jpg",
+        "shop-media/rhodecosmetics/5551-1.jpg"
+      ],
+      "source": "https://t.me/rhodecosmetics/5551",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5551,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5546",
+      "name": "ЗИМНИЕ НОВИНКИ RHODE ️ ️",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 3990,
+      "old": 0,
+      "description": "🎀 ЗИМНИЕ НОВИНКИ RHODE ❄️☃️\n\nХейли и команда Rhode нас услышали и вернули легендарные запахи Cinamon roll 👄, Rhode Vanilla, Lemontini 🍋🍸и самый первый запах Passionfruit jelly 🍋‍🟩\n\nОттенки новых лимитированных Peptide Li",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/rhodecosmetics/5546-0.jpg",
+        "shop-media/rhodecosmetics/5546-1.jpg"
+      ],
+      "source": "https://t.me/rhodecosmetics/5546",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5546,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5538",
+      "name": "ЛУЧШИЙ БАЙЕРСКИЙ СЕРВИС",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "🎀 ЛУЧШИЙ БАЙЕРСКИЙ СЕРВИС\n\nУже на протяжении 3-х лет осуществляем доставки любых зарубежных брендов для наших подписчиков 🧋💓\n\nВ частности бренд Rhode, но не только\n\nУ нас в наличии прямо сейчас:\n— Sol de Janeiro \n— Rare",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/rhodecosmetics/5538-0.jpg",
+        "shop-media/rhodecosmetics/5538-1.jpg"
+      ],
+      "source": "https://t.me/rhodecosmetics/5538",
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "since": 5538,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5535",
+      "name": "ХЕЙЛИ БИБЕР ГЛУПАЯ",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "🎀 ХЕЙЛИ БИБЕР ГЛУПАЯ???\n\nКонтекст:\n\nВ сети сейчас активно обсуждают недавнее интервью Хейли Бибер для New York Times. Пользователи считают, что миссис Бибер провалила диалог с журналистом: она не смогла внятно ответить н",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/rhodecosmetics/5535-0.jpg",
+        "shop-media/rhodecosmetics/5535-1.jpg"
+      ],
+      "source": "https://t.me/rhodecosmetics/5535",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5535,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5529",
+      "name": "ХЕЙЛИ В ОБРАЗЕ КЭРОЛИН БЕССЕТТ-КЕННЕДИ",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "🎀 ХЕЙЛИ В ОБРАЗЕ КЭРОЛИН БЕССЕТТ-КЕННЕДИ\n\n• Самое интересное, что Хейли имеет схожесть с Кэролин — это любовь к минимализму и общественный хейт в связи с отношениями с завидным женихом \n\n• С актрисой Сарой Пижон, сыгравш",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/rhodecosmetics/5529-0.jpg",
+        "shop-media/rhodecosmetics/5529-1.jpg"
+      ],
+      "source": "https://t.me/rhodecosmetics/5529",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5529,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5527",
+      "name": "ЛИМИТКИ RHODE РАСПРОДАНЫ",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 3790,
+      "old": 0,
+      "description": "🎀 ЛИМИТКИ RHODE РАСПРОДАНЫ\n\nОсталось в наличии:\n— Миниатюрные румяна в оттенке Baldwin 3.790₽\n— Peptide lip boost Cherry vanilla cola🍒 3.990₽\n— Патчи hearts и r-icon (6 пар) 4.290₽\n— Чехол Magsafe 6.100₽\n— Дорожная сумка",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/rhodecosmetics/5527-0.jpg",
+        "shop-media/rhodecosmetics/5527-1.jpg"
+      ],
+      "source": "https://t.me/rhodecosmetics/5527",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5527,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5522",
+      "name": "НАШ МАГАЗИН НА ЯНДЕКС МАРКЕТЕ LILI BUYER",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "🎀 НАШ МАГАЗИН НА ЯНДЕКС МАРКЕТЕ LILI BUYER\n\nВсе товары, которые представлены на Маркете можно заказать через телеграмм (выйдет сильно дешевле!!) 💓\n\nЧерез Яндекс можете оплачивать Сплитом и также получать баллы экосистемы",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/rhodecosmetics/5522-0.jpg",
+        "shop-media/rhodecosmetics/5522-1.jpg"
+      ],
+      "source": "https://t.me/rhodecosmetics/5522",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5522,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5518",
+      "name": "ЛИМИТИРОВАННАЯ СПОРТИВНАЯ КОСМЕТИЧКА CARRY CASE",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 6990,
+      "old": 0,
+      "description": "🎀 ЛИМИТИРОВАННАЯ СПОРТИВНАЯ КОСМЕТИЧКА CARRY CASE\n\n• Идеально подходит для упаковки необходимых в путешествии вещей и их транспортировки куда бы вы ни отправились\n\n• Логотип r с принтом и магнитная застежка \n\n• Два внутр",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/rhodecosmetics/5518-0.jpg",
+        "shop-media/rhodecosmetics/5518-1.jpg"
+      ],
+      "source": "https://t.me/rhodecosmetics/5518",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5518,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/rhodecosmetics/logo.jpg"
+}

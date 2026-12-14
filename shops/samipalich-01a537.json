@@ -1,0 +1,212 @@
+{
+  "slug": "samipalich-01a537",
+  "brand": "Самопальные козявки",
+  "subtitle": "TELEGRAM STORE",
+  "title": "Самопальные козявки — витрина",
+  "demoBanner": "Демо-витрина для Самопальные козявки · не официальный магазин",
+  "lines": [
+    "Каталог",
+    "Сумки и аксессуары",
+    "Футболки"
+  ],
+  "theme": "editorial-boutique",
+  "sizeSystem": "clothing",
+  "manager": "wuvirchik",
+  "vk": "",
+  "promo": "Самопальные козявки · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/samipalich/6559-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "Самопальные козявки",
+    "about": "Товар возврату не подлежит\nПокупка/сотрудничество:\n@Wuvirchik\nАктуальные вещи\n\nКанал с наличием :\n\nЧат:\n\nКанал с отзывами:\n\n?q=%23%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B5",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/samipalich",
+    "channelLabel": "@samipalich",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "6559",
+      "name": "В новом канале обнова скоро",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "В новом канале обнова скоро",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/samipalich/6559-0.jpg",
+        "shop-media/samipalich/6559-1.jpg"
+      ],
+      "source": "https://t.me/samipalich/6559",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6559,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6530",
+      "name": "Sold…",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Sold…\n\nШапка tribal gear легендарная",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/samipalich/6530-0.jpg"
+      ],
+      "source": "https://t.me/samipalich/6530",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6530,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6527",
+      "name": "Sold…",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Sold…\n\nMMA elite very rare long",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/samipalich/6527-0.jpg"
+      ],
+      "source": "https://t.me/samipalich/6527",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6527,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6526",
+      "name": "Archive tee giant",
+      "line": "Футболки",
+      "color": "",
+      "sku": "",
+      "price": 3000,
+      "old": 0,
+      "description": "Archive tee giant\n-архивная тишка на бирках giant с редким принтом\nРазмер М-Л\n\nЦена: 3000🔠\n\n-@Wuvirchik",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/samipalich/6526-0.jpg"
+      ],
+      "source": "https://t.me/samipalich/6526",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6526,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6524",
+      "name": "Ecko Unltd",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 700,
+      "old": 0,
+      "description": "Ecko Unltd \n- хорошая плотная\nРазмер М-Л\n\nЦена: 700🔠\n\n-@Wuvirchik",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/samipalich/6524-0.jpg",
+        "shop-media/samipalich/6524-1.jpg"
+      ],
+      "source": "https://t.me/samipalich/6524",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6524,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6493",
+      "name": "Sold… Rocawear vintage straight faded studded jeans",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Sold…  Rocawear vintage straight faded studded jeans",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/samipalich/6493-0.jpg"
+      ],
+      "source": "https://t.me/samipalich/6493",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6493,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6488",
+      "name": "Sold…",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Sold…\n\nRocawear vintage straight faded studded jeans",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/samipalich/6488-0.jpg",
+        "shop-media/samipalich/6488-1.jpg"
+      ],
+      "source": "https://t.me/samipalich/6488",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6488,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6395",
+      "name": "Sold… Rare Southpole Jesse Pinkman jeans",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Sold…  Rare Southpole Jesse Pinkman jeans",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/samipalich/6395-0.jpg"
+      ],
+      "source": "https://t.me/samipalich/6395",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6395,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/samipalich/logo.jpg"
+}

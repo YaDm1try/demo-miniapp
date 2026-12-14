@@ -1,0 +1,211 @@
+{
+  "slug": "kingsofdenim-595611",
+  "brand": "KINGS OF DENIM",
+  "subtitle": "TELEGRAM STORE",
+  "title": "KINGS OF DENIM — витрина",
+  "demoBanner": "Демо-витрина для KINGS OF DENIM · не официальный магазин",
+  "lines": [
+    "Каталог"
+  ],
+  "theme": "nordic-linen",
+  "sizeSystem": "clothing",
+  "manager": "novik_valya",
+  "vk": "",
+  "promo": "KINGS OF DENIM · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "portrait",
+    "cover": "shop-media/kingsofdenim/6149-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "KINGS OF DENIM",
+    "about": "Покровский бульвар 16/10 стр 1\n8-968-879-39-22\n8-903-011-19-43\nПо всем вопросам пишите\n@mikikin",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/kingsofdenim",
+    "channelLabel": "@kingsofdenim",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "6149",
+      "name": "Ring with old mirror",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 9000,
+      "old": 0,
+      "description": "Ring with old mirror\n \n-hand crafted\n-size ~20mm\n-Price 9.000₽\n\nКупить / Спросить @novik_valya",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/kingsofdenim/6149-0.jpg",
+        "shop-media/kingsofdenim/6149-1.jpg"
+      ],
+      "source": "https://t.me/kingsofdenim/6149",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6149,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6147",
+      "name": "Navajo style Pendant",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 14000,
+      "old": 0,
+      "description": "Navajo style Pendant \n\n-made of silver with turquoise agate and red jasper\n-hand crafted\n-Price 14.000₽\n\nКупить / Спросить @novik_valya",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/kingsofdenim/6147-0.jpg",
+        "shop-media/kingsofdenim/6147-1.jpg"
+      ],
+      "source": "https://t.me/kingsofdenim/6147",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6147,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6145",
+      "name": "Navajo style beads",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 4000,
+      "old": 0,
+      "description": "Navajo style beads \n\n-made of vintage bead\n-Price 4.000₽\n-длина ~71см\n\nКупить / Спросить @novik_valya",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/kingsofdenim/6145-0.jpg",
+        "shop-media/kingsofdenim/6145-1.jpg"
+      ],
+      "source": "https://t.me/kingsofdenim/6145",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6145,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6143",
+      "name": "OPEN TODAY 14.00-18.00",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "OPEN TODAY 14.00-18.00\n\nПо всем вопросам звоните 🫶",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/kingsofdenim/6143-0.jpg"
+      ],
+      "source": "https://t.me/kingsofdenim/6143",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6143,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6137",
+      "name": "HELLO, WE ARE OPEN",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "HELLO, WE ARE OPEN \n\nПо всем вопросам звоните 🫶",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/kingsofdenim/6137-0.jpg"
+      ],
+      "source": "https://t.me/kingsofdenim/6137",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6137,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6136",
+      "name": "HELLO, WE ARE OPEN",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "HELLO, WE ARE OPEN \n\nПо всем вопросам звоните 🫶",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/kingsofdenim/6136-0.jpg"
+      ],
+      "source": "https://t.me/kingsofdenim/6136",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6136,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6133",
+      "name": "DENIM",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 4900,
+      "old": 0,
+      "description": "DENIM\n\n-W24-W44\n-Любая пара с фото 4.900₽\n\nКупить / Спросить @novik_valya",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/kingsofdenim/6133-0.jpg"
+      ],
+      "source": "https://t.me/kingsofdenim/6133",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6133,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6127",
+      "name": "ESPECIALLY FOR KIDS",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 3500,
+      "old": 0,
+      "description": "ESPECIALLY FOR KIDS\n\n-Wrangler Cowboy shirt 90’ size 5 years\nprice 3.500₽\n-Wrangler western shirt 6years\nprice 2.500₽\n-Wrangler denim shirt size 6 years\n price 2.500₽\n-Navajo shirt 80’ size 12 years\nprice 3.000₽\n-Big Mac",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/kingsofdenim/6127-0.jpg",
+        "shop-media/kingsofdenim/6127-1.jpg"
+      ],
+      "source": "https://t.me/kingsofdenim/6127",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 6127,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/kingsofdenim/logo.jpg"
+}

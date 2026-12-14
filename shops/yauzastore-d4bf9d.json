@@ -1,0 +1,216 @@
+{
+  "slug": "yauzastore-d4bf9d",
+  "brand": "YAUZA STORE",
+  "subtitle": "TELEGRAM STORE",
+  "title": "YAUZA STORE — витрина",
+  "demoBanner": "Демо-витрина для YAUZA STORE · не официальный магазин",
+  "lines": [
+    "Каталог",
+    "Верхняя одежда",
+    "Кроссовки и обувь"
+  ],
+  "theme": "vintage-archive",
+  "sizeSystem": "unique",
+  "manager": "yauza_store",
+  "vk": "",
+  "promo": "YAUZA STORE · Доставка по РФ",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/yauzastore/4605-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "YAUZA STORE",
+    "about": "🍒 CUSTOM / MOSCOW/DESIGNERS/ NEW/ VINTAGE \n📲 Instagram: \n🐾 шоурум работает ежедневно 12:00-21:00. Лучников переулок 4\n🏃🏻‍♂️доставка по Москве и России (300₽)\nЗаказать онлайн: @yauza_store",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/yauzastore",
+    "channelLabel": "@yauzastore",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "4605",
+      "name": "Новинки новинки",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новинки новинки! \nЗавезли много всего нового и интересного в преддверии нового года 🎄",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/yauzastore/4605-0.jpg",
+        "shop-media/yauzastore/4605-1.jpg"
+      ],
+      "source": "https://t.me/yauzastore/4605",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 4605,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4603",
+      "name": "Друзья, нам недавно завезли много натуральных винтажных",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Друзья, нам недавно завезли много натуральных винтажных шуб 😍",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/yauzastore/4603-0.jpg",
+        "shop-media/yauzastore/4603-1.jpg"
+      ],
+      "source": "https://t.me/yauzastore/4603",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 4603,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4597",
+      "name": "Новинки",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новинки 🔥🔥🔥\n\nТеплые зимние куртки! В наличии черный, графитовый и изумрудный цвет. \nUnisex, onesize \n\n11 000",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/yauzastore/4597-0.jpg",
+        "shop-media/yauzastore/4597-1.jpg"
+      ],
+      "source": "https://t.me/yauzastore/4597",
+      "sizes": [
+        "ONESIZE"
+      ],
+      "since": 4597,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4596",
+      "name": "GARAGE SALE BY SASHEL COCO",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "GARAGE SALE BY SASHEL COCO\n\n14–15 ноября в YAUZA STORE — два дня модной охоты, которую нельзя пропустить!\n\nSashel Coco открывает свои гардеробные сокровища и устраивает большую гаражную распродажу.\n\nЯркие находки, неожид",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/yauzastore/4596-0.jpg"
+      ],
+      "source": "https://t.me/yauzastore/4596",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 4596,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4594",
+      "name": "Подкрадухи, бугерли, крысы, копыта - называйте как хотит",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Подкрадухи, бугерли, крысы, копыта - называйте как хотите!\n\nУ нас в YAUZA STORE большой выбор сууупер разной обуви от тапочек, до гротескных сапог 🫶🏼",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/yauzastore/4594-0.jpg",
+        "shop-media/yauzastore/4594-1.jpg"
+      ],
+      "source": "https://t.me/yauzastore/4594",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 4594,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4585",
+      "name": "У нас дропчик от Bugera",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "У нас дропчик от Bugera \n\nЗаглядывайте за новинками с 12:00 до 21:00\nМосква, лучников переулок 4",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/yauzastore/4585-0.jpg",
+        "shop-media/yauzastore/4585-1.jpg"
+      ],
+      "source": "https://t.me/yauzastore/4585",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 4585,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4580",
+      "name": "Куртка утепленная",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 9900,
+      "old": 0,
+      "description": "Куртка утепленная \n\nНаружный материал 100% хлопок, подклад 100% полиэстер, наполнитель холлофайбер.\nТемпературный режим до -10/-15\n\nЦена 9900",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/yauzastore/4580-0.jpg",
+        "shop-media/yauzastore/4580-1.jpg"
+      ],
+      "source": "https://t.me/yauzastore/4580",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 4580,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4578",
+      "name": "Теплая комуфляжная куртка в двух расцветках",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 6500,
+      "old": 0,
+      "description": "Теплая комуфляжная куртка в двух расцветках \nИдеально на миниатюрную девушку \n\nНаружный материал 100% полиэстер, подклад 100% полиэстер, наполнитель холлофайбер.\nТемпературный режим до -10/-15\n\nРазмер: S \nЦена: 6500\n\n👈🏼-",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/yauzastore/4578-0.jpg",
+        "shop-media/yauzastore/4578-1.jpg"
+      ],
+      "source": "https://t.me/yauzastore/4578",
+      "sizes": [
+        "S"
+      ],
+      "since": 4578,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/yauzastore/logo.jpg"
+}

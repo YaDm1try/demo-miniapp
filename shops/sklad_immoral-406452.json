@@ -1,0 +1,215 @@
+{
+  "slug": "sklad_immoral-406452",
+  "brand": "SKLAD",
+  "subtitle": "КРАСНОДАР",
+  "title": "SKLAD — витрина",
+  "demoBanner": "Демо-витрина для SKLAD · не официальный магазин",
+  "lines": [
+    "Каталог"
+  ],
+  "theme": "vintage-archive",
+  "sizeSystem": "unique",
+  "manager": "sklad_vintage",
+  "vk": "",
+  "promo": "SKLAD · Краснодар · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/sklad_immoral/8748-0.jpg",
+    "city": "Краснодар"
+  },
+  "info": {
+    "title": "SKLAD",
+    "about": "•Оффлайн магазин - Краснодар Рашпилевская 127\nС 12:00 до 19:00\n•Для покупки писать сюда\n⬇️\n@sklad_vintage\nВещи в наличии\n⤵️\n\nЛайв\n⬇️",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/sklad_immoral",
+    "channelLabel": "@sklad_immoral",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "8748",
+      "name": "У нас для вас классные новости",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "У нас для вас классные новости!\n\n🎄В продаже появились подарочные сертификаты к Новому году🎄\n\nСкоро Новый Год, порадуйте своих близких сертификатом на любую сумму в нашем магазине на Рашпилевской 127🎁📯🌟🤩\n\nПодарочные серти",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/sklad_immoral/8748-0.jpg",
+        "shop-media/sklad_immoral/8748-1.jpg"
+      ],
+      "source": "https://t.me/sklad_immoral/8748",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 8748,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8746",
+      "name": "Фотоаппарат Samsung",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 5000,
+      "old": 0,
+      "description": "Фотоаппарат Samsung \n\n•В комплекте:\n-фотоаппарат\n-батарея\n-шнурок \n-провод для передачи фото\n\n•Много режимов, так же видеосъемка \n\n•Состояние отличное\n\n•Цена - 5000 ₽\n\nПРОДАНО\n\nКупить - @sklad_vintage",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/sklad_immoral/8746-0.jpg",
+        "shop-media/sklad_immoral/8746-1.jpg"
+      ],
+      "source": "https://t.me/sklad_immoral/8746",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 8746,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8744",
+      "name": "Фотоаппарат Olympus fe-270",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 3500,
+      "old": 0,
+      "description": "Фотоаппарат Olympus fe-270\n\n•В комплекте:\n-фотоаппарат\n-батарейки \n-шнурок \n-провод для передачи фото\n\n•Много режимов, так же видеосъемка \n\n•Состояние отличное\n\n•Цена - 3500 ₽\n\nКупить - @sklad_vintage",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/sklad_immoral/8744-0.jpg",
+        "shop-media/sklad_immoral/8744-1.jpg"
+      ],
+      "source": "https://t.me/sklad_immoral/8744",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 8744,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8741",
+      "name": "Фотоаппарат Kodak Zx1",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 3500,
+      "old": 0,
+      "description": "Фотоаппарат Kodak Zx1\n\n•В комплекте:\n-фотоаппарат\n-батарейки \n-шнурок \n-провод для передачи фото -коробка\n\n•Много режимов, так же видеосъемка \n\n•Состояние отличное\n\n•Цена - 3500 ₽\n\nКупить - @sklad_vintage",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/sklad_immoral/8741-0.jpg",
+        "shop-media/sklad_immoral/8741-1.jpg"
+      ],
+      "source": "https://t.me/sklad_immoral/8741",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 8741,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8739",
+      "name": "Видеокамера Samsung hmx-f90",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 7000,
+      "old": 0,
+      "description": "Видеокамера Samsung hmx-f90\n\n•В комплекте:\n-камера\n-зарядка \n-шнурок \n-провод для передачи фото\n\n•Много режимов, так же фоткает \n\n•Состояние отличное\n\n•Цена - 7000 ₽ \n\nПРОДАНО\n\nКупить - @sklad_vintage",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/sklad_immoral/8739-0.jpg",
+        "shop-media/sklad_immoral/8739-1.jpg"
+      ],
+      "source": "https://t.me/sklad_immoral/8739",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 8739,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8737",
+      "name": "Видеокамера genius 5133",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 4000,
+      "old": 0,
+      "description": "Видеокамера genius 5133\n\n•В комплекте:\n-камера\n-батарейки \n-шнурок \n-провод для передачи фото\n\n•Много режимов, так же фоткает \n\n•Состояние отличное\n\n•Цена - 4000 ₽\n\nКупить - @sklad_vintage",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/sklad_immoral/8737-0.jpg",
+        "shop-media/sklad_immoral/8737-1.jpg"
+      ],
+      "source": "https://t.me/sklad_immoral/8737",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 8737,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8735",
+      "name": "Фотоаппарат Recam presto 54i",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 3000,
+      "old": 0,
+      "description": "Фотоаппарат Recam presto 54i\n\n•В комплекте:\n-фотоаппарат\n-батарейки \n-шнурок \n-провод для передачи фото\n\n•Много режимов, так же видеосъемка \n\n•Состояние отличное\n\n•Цена - 3000 ₽\n\nКупить - @sklad_vintage",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/sklad_immoral/8735-0.jpg",
+        "shop-media/sklad_immoral/8735-1.jpg"
+      ],
+      "source": "https://t.me/sklad_immoral/8735",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 8735,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8733",
+      "name": "Фотоаппарат Kodak c913",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 4000,
+      "old": 0,
+      "description": "Фотоаппарат Kodak c913\n\n•В комплекте:\n-фотоаппарат\n-батарейки \n-шнурок \n-провод для передачи фото\n\n•Много режимов, так же видеосъемка \n\n•Состояние отличное\n\n•Цена - 4000 ₽\n\nПРОДАНО \n\nКупить - @sklad_vintage",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/sklad_immoral/8733-0.jpg",
+        "shop-media/sklad_immoral/8733-1.jpg"
+      ],
+      "source": "https://t.me/sklad_immoral/8733",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 8733,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/sklad_immoral/logo.jpg"
+}

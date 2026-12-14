@@ -1,0 +1,208 @@
+{
+  "slug": "resale_z-77af89",
+  "brand": "re:sale",
+  "subtitle": "TELEGRAM STORE",
+  "title": "re:sale — витрина",
+  "demoBanner": "Демо-витрина для re:sale · не официальный магазин",
+  "lines": [
+    "Верхняя одежда",
+    "Платья и костюмы",
+    "Кроссовки и обувь",
+    "Каталог"
+  ],
+  "theme": "streetwear-light",
+  "sizeSystem": "eu",
+  "manager": "madinakhoon23",
+  "vk": "",
+  "promo": "re:sale · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "square",
+    "cover": "shop-media/resale_z/31744-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "re:sale",
+    "about": "УСЛОВИЯ В ЗАКРЕПЕ\n📌\nПо всем вопросам:\n@resale_zz",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/resale_z",
+    "channelLabel": "@resale_z",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "31744",
+      "name": "Новое ‼️",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 350,
+      "old": 0,
+      "description": "Новое ‼️\nПлатье-жакет Self-Portrait 🤍\n\nКомплект из жакета и  плиссированной юбки с кружевной отделкой ✨\n\nБирки имеются ✅\nРазмер: UK 14\n\nЦена: 350$ ❤️‍🔥❤️‍🔥❤️‍🔥",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/resale_z/31744-0.jpg",
+        "shop-media/resale_z/31744-1.jpg"
+      ],
+      "source": "https://t.me/resale_z/31744",
+      "sizes": [],
+      "since": 31744,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "31741",
+      "name": "Костюм Christian Dior",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 4200,
+      "old": 0,
+      "description": "Костюм Christian Dior 🤍\n\nРоскошный жакет с изысканным золотистым цветочным узором и юбка в молочном оттенке 😍\n\nОдин выход 👌🏻\nРазмер: UK 16 \n\nПервоначальная стоимость: 4 200$\n\nЦена: 1600$ 🔥🔥🔥\nТорг уместен ✅",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/resale_z/31741-0.jpg",
+        "shop-media/resale_z/31741-1.jpg"
+      ],
+      "source": "https://t.me/resale_z/31741",
+      "sizes": [],
+      "since": 31741,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "31735",
+      "name": "Новое‼️",
+      "line": "Платья и костюмы",
+      "color": "",
+      "sku": "",
+      "price": 280,
+      "old": 0,
+      "description": "Новое‼️\nПлатье Self-Portrait 🖤\n\nЧёрное платье с пайетками и изящными бантиками со стразами✨\n\nБирки имеются ✅\nРазмер: UK 6\n\nЦена: 280$ ❤️‍🔥❤️‍🔥❤️‍🔥\nПисать: @IM2409",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/resale_z/31735-0.jpg",
+        "shop-media/resale_z/31735-1.jpg"
+      ],
+      "source": "https://t.me/resale_z/31735",
+      "sizes": [],
+      "since": 31735,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "31731",
+      "name": "Новые‼️",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новые‼️ \nСапоги Vivian Royal 🖤\n\nОчень теплые и стильные ✨\n\nПыльник имеется ✅\nРазмер: 38–38,5\n\nЦена: 150$ 🔥🔥🔥",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/resale_z/31731-0.jpg",
+        "shop-media/resale_z/31731-1.jpg"
+      ],
+      "source": "https://t.me/resale_z/31731",
+      "sizes": [
+        38,
+        38.5
+      ],
+      "since": 31731,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "31723",
+      "name": "Новые ‼️",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новые ‼️\nКроссовки Adidas 🖤 \n\nУниверсальная классика, которая отлично дополнит повседневные образы 👌🏻\n\nРазмер: 40\nПолный комплект: коробка, бирки имеются ✅\n\nЦена: 45$ ❤️‍🔥❤️‍🔥❤️‍🔥\nПисать: @madinakhoon23",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/resale_z/31723-0.jpg",
+        "shop-media/resale_z/31723-1.jpg"
+      ],
+      "source": "https://t.me/resale_z/31723",
+      "sizes": [
+        40,
+        45
+      ],
+      "since": 31723,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "31721",
+      "name": "Новый‼️",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новый‼️\nОчищающий гель для лица ELEMIS 🤍\n\nГель деликатно очищает кожу от загрязнений и излишков себума, мягко отшелушивает ороговевшие клетки, способствует обновлению кожи и улучшению её текстуры. Помогает сделать кожу б",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/resale_z/31721-0.jpg",
+        "shop-media/resale_z/31721-1.jpg"
+      ],
+      "source": "https://t.me/resale_z/31721",
+      "sizes": [],
+      "since": 31721,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "31718",
+      "name": "Новый‼️",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новый‼️\nНовогодний комплект Story Loris ❤️\n\nОчень милый и праздничный комплект для малыша!\n\nБирки имеются ✅\nРазмер: 3 месяца\n\nПервоначальная цена: 180 £\n\nЦена: 100$❤️‍🔥❤️‍🔥❤️‍🔥\nПисать: @zulish99",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/resale_z/31718-0.jpg",
+        "shop-media/resale_z/31718-1.jpg"
+      ],
+      "source": "https://t.me/resale_z/31718",
+      "sizes": [],
+      "since": 31718,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "31714",
+      "name": "Новый ‼️",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новый ‼️\nПиджак Lime 🖤\n\nОтлично дополнит как повседневные, так и более строгие образы.\n\nБирки имеются ✅\nРазмер: S\n\nЦена: 150$ ❤️‍🔥❤️‍🔥",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/resale_z/31714-0.jpg",
+        "shop-media/resale_z/31714-1.jpg"
+      ],
+      "source": "https://t.me/resale_z/31714",
+      "sizes": [],
+      "since": 31714,
+      "hidden": false,
+      "preorder": true
+    }
+  ],
+  "logo": "shop-media/resale_z/logo.jpg"
+}

@@ -1,0 +1,174 @@
+{
+  "slug": "yushas_showroom-4e347e",
+  "brand": "YUSHAS",
+  "subtitle": "TELEGRAM STORE",
+  "title": "YUSHAS — витрина",
+  "demoBanner": "Демо-витрина для YUSHAS · не официальный магазин",
+  "lines": [
+    "Кроссовки и обувь",
+    "Худи и трикотаж",
+    "Верхняя одежда",
+    "Джинсы и брюки"
+  ],
+  "theme": "editorial-boutique",
+  "sizeSystem": "clothing",
+  "manager": "kostrovaulia",
+  "vk": "",
+  "promo": "YUSHAS · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/yushas_showroom/32124-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "YUSHAS",
+    "about": "Магазин, в котором ты найдешь ту одежду, которую так давно искала!🖤\n\n•ТРК «Фантастика»\n•ТЦ «Муравей» на Ленина\n•ТРК «Рио»\n•ТЦ «Автозавод.универмаг»\n•ТРК «Небо»\n•ТЦ «Седьмое Небо»\n\nОформление заказа только через нашего ме",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/yushas_showroom",
+    "channelLabel": "@yushas_showroom",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "32124",
+      "name": "Вы посмотрите на этот окрас",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Вы посмотрите на этот окрас😍🍪\n\nдоступна в едином размере ~ до 48\nБрюки вельветовые представлены в бежевом и кофейном (как на фото цветах)\nСумка в наличии \nУгги -30%",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/yushas_showroom/32124-0.jpg",
+        "shop-media/yushas_showroom/32124-1.jpg"
+      ],
+      "source": "https://t.me/yushas_showroom/32124",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 32124,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "32114",
+      "name": "Этот образ полон какой-то аристократичности и изыска…сог",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Этот образ полон какой-то аристократичности и изыска…согласны, девчат?🫦\n\nБлуза из гипюра представлена в бордо,шоко и черном цветах \nБрюки клеш: белые, черные, шоко, беж",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/yushas_showroom/32114-0.jpg",
+        "shop-media/yushas_showroom/32114-1.jpg"
+      ],
+      "source": "https://t.me/yushas_showroom/32114",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 32114,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "32103",
+      "name": "Наша роскошная новинка - кружевной пиджак с меховой отде",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Наша роскошная новинка - кружевной пиджак с меховой отделкой…ну🫦😈 \n\nЧерный,коричневый\n(Арт 559)",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/yushas_showroom/32103-0.jpg",
+        "shop-media/yushas_showroom/32103-1.jpg"
+      ],
+      "source": "https://t.me/yushas_showroom/32103",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 32103,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "32099",
+      "name": "Эко шубка с густым мехом в красивом сером окрасе",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Эко шубка с густым мехом в красивом сером окрасе🩶\n42/45/46\n(Арт 5506)\nСумка и шапка в наличии",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/yushas_showroom/32099-0.jpg",
+        "shop-media/yushas_showroom/32099-1.jpg"
+      ],
+      "source": "https://t.me/yushas_showroom/32099",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 32099,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "32090",
+      "name": "Ну шик же",
+      "line": "Джинсы и брюки",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Ну шик же?🫦\nКрасивое боди из сияющей ткани с люрексом✨ \nОтлично тянется, не сковывает \n\nЧерное/серебристое\n(Арт 553)\nДжинсы клеш от 25-30\n(3Z308-1)",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/yushas_showroom/32090-0.jpg",
+        "shop-media/yushas_showroom/32090-1.jpg"
+      ],
+      "source": "https://t.me/yushas_showroom/32090",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 32090,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "32084",
+      "name": "Ну какая онааа",
+      "line": "Джинсы и брюки",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Ну какая онааа😌 \nАккуратная и не сильно объемная☁️\n\nГладкий и в меру блестящий эко мех под норочку \nПредставлена в классическом черном и благородном шоколадном цвете.  \n\nЕдиный размер \nБрюки в коричневом и черном цветах",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/yushas_showroom/32084-0.jpg",
+        "shop-media/yushas_showroom/32084-1.jpg"
+      ],
+      "source": "https://t.me/yushas_showroom/32084",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 32084,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/yushas_showroom/logo.jpg"
+}

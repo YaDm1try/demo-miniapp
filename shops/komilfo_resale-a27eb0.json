@@ -1,0 +1,215 @@
+{
+  "slug": "komilfo_resale-a27eb0",
+  "brand": "KOMILFO resale boutique",
+  "subtitle": "СПБ",
+  "title": "KOMILFO resale boutique — витрина",
+  "demoBanner": "Демо-витрина для KOMILFO resale boutique · не официальный магазин",
+  "lines": [
+    "Верхняя одежда"
+  ],
+  "theme": "editorial-boutique",
+  "sizeSystem": "clothing",
+  "manager": "komilfo_sadovaya",
+  "vk": "",
+  "promo": "KOMILFO resale boutique · СПб · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/komilfo_resale/16033-0.jpg",
+    "city": "СПб"
+  },
+  "info": {
+    "title": "KOMILFO resale boutique",
+    "about": "Включите уведомления, чтобы\nне пропустить новинки\ninfo\n@KOMILFO_resale_bot\n❣️\nСПб\nул. Малая Посадская, 2\nул. Садовая, 28-30",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/komilfo_resale",
+    "channelLabel": "@komilfo_resale",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "16033",
+      "name": "Норковая шуба Obsession с капюшоном",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 139990,
+      "old": 0,
+      "description": "Норковая шуба Obsession с капюшоном😍\n\nРазмер: XL\n139 990 р.\n*цена указана без учета скидки-дня -15%\n\nДля заказа, подробных фото/видео писать 👉🏼\n@KOMILFO_sadovaya",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/komilfo_resale/16033-0.jpg",
+        "shop-media/komilfo_resale/16033-1.jpg"
+      ],
+      "source": "https://t.me/komilfo_resale/16033",
+      "sizes": [
+        "XL"
+      ],
+      "since": 16033,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "16026",
+      "name": "Ярко-алая легкая шуба для самых смелых ️‍",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 135990,
+      "old": 0,
+      "description": "Ярко-алая легкая шуба для самых смелых❤️‍🔥\n\nРазмер: S\n135 990 р.\n*цена указана без учета скидки-дня -15%\n\nДля заказа, подробных фото/видео писать 👉🏼\n@KOMILFO_sadovaya",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/komilfo_resale/16026-0.jpg",
+        "shop-media/komilfo_resale/16026-1.jpg"
+      ],
+      "source": "https://t.me/komilfo_resale/16026",
+      "sizes": [
+        "S"
+      ],
+      "since": 16026,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "16019",
+      "name": "Пальто Ferre из меха козлика",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 39990,
+      "old": 0,
+      "description": "Пальто Ferre из меха козлика\nРазмер: S\n\n39 990 р.\n*цена указана без учета скидки-дня -15%\n\nДля заказа, подробных фото/видео писать 👉🏼\n@KOMILFO_sadovaya",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/komilfo_resale/16019-0.jpg",
+        "shop-media/komilfo_resale/16019-1.jpg"
+      ],
+      "source": "https://t.me/komilfo_resale/16019",
+      "sizes": [
+        "S"
+      ],
+      "since": 16019,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "16014",
+      "name": "Норковая шуба Blackglama в темно-коричневом цвете",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 179990,
+      "old": 0,
+      "description": "Норковая шуба Blackglama в темно-коричневом цвете \n\nРазмер: S\n179 990 р.\n*цена указана без учета скидки-дня -15%\n\nТот самый момент, когда шубку нужно забирать без раздумий🤭\n\nДля заказа, подробных фото/видео писать 👉🏼\n@KO",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/komilfo_resale/16014-0.jpg",
+        "shop-media/komilfo_resale/16014-1.jpg"
+      ],
+      "source": "https://t.me/komilfo_resale/16014",
+      "sizes": [
+        "S"
+      ],
+      "since": 16014,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "16009",
+      "name": "Шикарное пальто Sportmax глубокого синего оттенка",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 49990,
+      "old": 0,
+      "description": "Шикарное пальто Sportmax глубокого синего оттенка\nРазмер: XL\n\n49 990 р. вместо 120 000 р.\n*цена указана без учета скидки-дня -15%\n\nШарф Brunello Cucinelli\nСостав: кашемир\n\n29 990 р. вместо 80 000 р. \n\nДля заказа, подробн",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/komilfo_resale/16009-0.jpg",
+        "shop-media/komilfo_resale/16009-1.jpg"
+      ],
+      "source": "https://t.me/komilfo_resale/16009",
+      "sizes": [
+        "XL"
+      ],
+      "since": 16009,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "16006",
+      "name": "Самый желанный черный пуховик Prada из фирменного нейлон",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 199990,
+      "old": 0,
+      "description": "Самый желанный черный пуховик Prada из фирменного нейлона Re-Nylon с эмалированным треугольным логотипом представлен в Komilfo в двух экземплярах в двух длинах❤️‍🔥 \n\nПуховики все еще с нами и ждут владелиц, которые хотят",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/komilfo_resale/16006-0.jpg",
+        "shop-media/komilfo_resale/16006-1.jpg"
+      ],
+      "source": "https://t.me/komilfo_resale/16006",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 16006,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "16000",
+      "name": "Очень стильный жилет Brunello Cucinelli",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 139990,
+      "old": 0,
+      "description": "Очень стильный жилет Brunello Cucinelli\n\nРазмер: S\n139 990 р. вместо 450 000 р.\n*цена указана без скидки-дня -15% \n\nДля заказа, подробных фото/видео писать 👉🏼\n@KOMILFO_posadskaya",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/komilfo_resale/16000-0.jpg",
+        "shop-media/komilfo_resale/16000-1.jpg"
+      ],
+      "source": "https://t.me/komilfo_resale/16000",
+      "sizes": [
+        "S"
+      ],
+      "since": 16000,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "15994",
+      "name": "Куртка Pennyblack",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 39990,
+      "old": 0,
+      "description": "Куртка Pennyblack\n\nРазмер: S\n39 990 р.\n*цена указана без скидки-дня -15% \n\nДля заказа, подробных фото/видео писать 👉🏼\n@KOMILFO_posadskaya",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/komilfo_resale/15994-0.jpg",
+        "shop-media/komilfo_resale/15994-1.jpg"
+      ],
+      "source": "https://t.me/komilfo_resale/15994",
+      "sizes": [
+        "S"
+      ],
+      "since": 15994,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/komilfo_resale/logo.jpg"
+}

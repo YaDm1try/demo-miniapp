@@ -1,0 +1,173 @@
+{
+  "slug": "bigsisterboots-a2696a",
+  "brand": "сапоги старшей сестры",
+  "subtitle": "TELEGRAM STORE",
+  "title": "сапоги старшей сестры — витрина",
+  "demoBanner": "Демо-витрина для сапоги старшей сестры · не официальный магазин",
+  "lines": [
+    "Каталог",
+    "Верхняя одежда",
+    "Кроссовки и обувь"
+  ],
+  "theme": "noir-luxury",
+  "sizeSystem": "unique",
+  "manager": "artsvetaa",
+  "vk": "",
+  "promo": "сапоги старшей сестры · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/bigsisterboots/10559-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "сапоги старшей сестры",
+    "about": "Винтаж/секонд. Информация для покупки в закрепе🤍",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/bigsisterboots",
+    "channelLabel": "@bigsisterboots",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "10559",
+      "name": "продано",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 6000,
+      "old": 0,
+      "description": "продано\n\nвинтажные ботильоны из натуральной кожи с острым мысом и градиентом, каблук 9,5см, loretta pettinary\n\n38 размер (на стопу ~24-24,5см)\n\n6000руб",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/bigsisterboots/10559-0.jpg",
+        "shop-media/bigsisterboots/10559-1.jpg"
+      ],
+      "source": "https://t.me/bigsisterboots/10559",
+      "sizes": [
+        "EU 38"
+      ],
+      "since": 10559,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "10549",
+      "name": "продано",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 3500,
+      "old": 0,
+      "description": "продано\n\nвинтажная укороченная байкерская куртка из натуральной кожи, небольшие потертости на белых вставках (последнее фото), XS-S \n\nдлина по спинке с воротником 50см\nширина в плечах 43см (между швами)\nширина в груди (о",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/bigsisterboots/10549-0.jpg",
+        "shop-media/bigsisterboots/10549-1.jpg"
+      ],
+      "source": "https://t.me/bigsisterboots/10549",
+      "sizes": [
+        "XS"
+      ],
+      "since": 10549,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "10541",
+      "name": "винтажные туфли из натуральной кожи, хорошо держатся на",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 2200,
+      "old": 0,
+      "description": "винтажные туфли из натуральной кожи, хорошо держатся на ноге за счет ремешка, оттенок серый хаки, на каблуке 9,5см, 36р (на стопу 23-23,5см), alba\n\n2200₽",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/bigsisterboots/10541-0.jpg",
+        "shop-media/bigsisterboots/10541-1.jpg"
+      ],
+      "source": "https://t.me/bigsisterboots/10541",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 10541,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "10533",
+      "name": "продано",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 3300,
+      "old": 0,
+      "description": "продано\n\nвинтажные ботильоны из натуральной кожи с острым мысом, каблук 9см, g.eronea \n\n38 размер (на стопу ~24см)\n\n3300руб",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/bigsisterboots/10533-0.jpg",
+        "shop-media/bigsisterboots/10533-1.jpg"
+      ],
+      "source": "https://t.me/bigsisterboots/10533",
+      "sizes": [
+        "EU 38"
+      ],
+      "since": 10533,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "10526",
+      "name": "продано",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 2600,
+      "old": 0,
+      "description": "продано\n\nвинтажный приталенный жакет из натуральной мягкой кожи, небольшие общие потертости (в основном на крях), XS-S \n\nдлина по спинке с воротником 58см\nширина в плечах 40см (между швами)\nширина в груди (от проймы до п",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/bigsisterboots/10526-0.jpg",
+        "shop-media/bigsisterboots/10526-1.jpg"
+      ],
+      "source": "https://t.me/bigsisterboots/10526",
+      "sizes": [
+        "XS"
+      ],
+      "since": 10526,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "10521",
+      "name": "продано",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 1100,
+      "old": 0,
+      "description": "продано\n\njelly-вьетнамки, 35-36 размер (на стопу до 23см), как новые, H&M\n\n 1100₽",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/bigsisterboots/10521-0.jpg",
+        "shop-media/bigsisterboots/10521-1.jpg"
+      ],
+      "source": "https://t.me/bigsisterboots/10521",
+      "sizes": [
+        "M"
+      ],
+      "since": 10521,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/bigsisterboots/logo.jpg"
+}

@@ -1,0 +1,206 @@
+{
+  "slug": "specialoffersmob-e89af4",
+  "brand": "SPECIAL OFFERS",
+  "subtitle": "TELEGRAM STORE",
+  "title": "SPECIAL OFFERS — витрина",
+  "demoBanner": "Демо-витрина для SPECIAL OFFERS · не официальный магазин",
+  "lines": [
+    "Каталог",
+    "Верхняя одежда",
+    "Кроссовки и обувь"
+  ],
+  "theme": "classic-tailor",
+  "sizeSystem": "numeric",
+  "manager": "so_mob",
+  "vk": "",
+  "promo": "SPECIAL OFFERS · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/specialoffersmob/74553-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "SPECIAL OFFERS",
+    "about": "Витрина канала @specialoffersmob",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/specialoffersmob",
+    "channelLabel": "@specialoffersmob",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "74553",
+      "name": "СЕГОДНЯ ЗАКРЫТЫ",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "❌СЕГОДНЯ ЗАКРЫТЫ❌\n\n- РАБОТАЕМ СЕГОДНЯ ОНЛАЙН\n- ЗАВТРА С 14 ДО 21\n\nКУПИТЬ:\n@SO_MOB",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/specialoffersmob/74553-0.jpg"
+      ],
+      "source": "https://t.me/specialoffersmob/74553",
+      "sizes": [],
+      "since": 74553,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "74547",
+      "name": "️ ️ ️ ️ ️ ️ ️ ️ ️",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 60000,
+      "old": 0,
+      "description": "♥️♥️♥️♥️♥️♥️♥️♥️♥️\nC.P. COMPANY x PALACE\n\n- 2022 ГОД\n- ЕБЕЙШИЙ КОЛЛАБ\n- РЕДКИЙ ЛОТ\n- 100% ШЕРСТЬ\n\n 🇮🇹MADE IN ITALY🇮🇹\n\nРАЗМЕР:\n✅XS\n✅L\n✅XL\n\nRRP: 450€ + НАЛОГ + ДОСТАВКА = 60 000₽\n\nSTOCKX: 1200€\n\n💜НАША ЦЕНА: 40 000₽💜\n\nКУПИТ",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/specialoffersmob/74547-0.jpg",
+        "shop-media/specialoffersmob/74547-1.jpg"
+      ],
+      "source": "https://t.me/specialoffersmob/74547",
+      "sizes": [
+        40
+      ],
+      "since": 74547,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "74546",
+      "name": "C. P. COMPANY - ПУХОВИК - НАБИВКА ПУХ ПЕРО - ДО -20* СМЕ",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 90000,
+      "old": 0,
+      "description": "🔥🔥🔥🔥🔥 C. P. COMPANY  - ПУХОВИК - НАБИВКА ПУХ ПЕРО - ДО -20* СМЕЛО - РЕДКИЙ ЦВЕТ - МАТЕРИАЛ CHROME-R  РАЗМЕРЫ: ❌L❌ ❌XXL❌  RRP: 700£ + НАЛОГ + ДОСТАВКА = 90 000₽  ♥️НАША ЦЕНА: 55 000₽♥️  КУПИТЬ: @SO_MOB",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/specialoffersmob/74546-0.jpg"
+      ],
+      "source": "https://t.me/specialoffersmob/74546",
+      "sizes": [],
+      "since": 74546,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "74543",
+      "name": "️НАПОМИНАЕМ ️",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "💎☺️НАПОМИНАЕМ☺️💎\n\n- МЫ ВОЗИМ ЛЮКС\n- 100 % СТРАХОВКА\n- НАЙДЁМ И ПРИВЕЗЁМ ДЛЯ ВАС ЛЮБОЙ ЛОТ\n\n- ПРИСЫЛАЕМ ФОТО/ВИДЕО ОТЧЕТ ПОКУПКИ\n\n- НИКАКИХ ДОСТАВОК ДЛИНОЮ В МЕСЯЦ\n- САМАЯ БЫСТРАЯ ДОСТАВКА\n- НАШ РЕКОРД 4 ДНЯ\n\nДЛЯ ЗАКАЗА П",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/specialoffersmob/74543-0.jpg"
+      ],
+      "source": "https://t.me/specialoffersmob/74543",
+      "sizes": [],
+      "since": 74543,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "74538",
+      "name": "C. P. COMPANY x DIEMME x PALACE - 2022 ГОД - РЕДКАЯ ПАРА",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 70000,
+      "old": 0,
+      "description": "🇮🇹🇮🇹🇮🇹🇮🇹🇮🇹🇮🇹🇮🇹🇮🇹🇮🇹 C. P. COMPANY x DIEMME x PALACE  - 2022 ГОД - РЕДКАЯ ПАРА - ЖИРНАЯ РАСЦВЕТКА  РАЗМЕРЫ: - 37  ❌38❌ ❌39❌ ❌40❌ ❌41❌ ❌42❌ ❌43❌  - 44  RRP: 500€ + НАЛОГ + ДОСТАВКА = 70 000₽  💜НАША ЦЕНА: 45 000₽💜  КУПИТЬ: @",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/specialoffersmob/74538-0.jpg",
+        "shop-media/specialoffersmob/74538-1.jpg"
+      ],
+      "source": "https://t.me/specialoffersmob/74538",
+      "sizes": [
+        40,
+        42,
+        44
+      ],
+      "since": 74538,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "74537",
+      "name": "TEN C ITALY - ПУХОВИК - НЕВЕСОМЫЙ - ДО -30% ЛЕГКО - 100%",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 85000,
+      "old": 0,
+      "description": "🇮🇹🇮🇹🇮🇹🇮🇹 TEN C ITALY  - ПУХОВИК - НЕВЕСОМЫЙ - ДО -30% ЛЕГКО - 100% УТИНЫЙ ПУХ - ОКРАСКА GARMET DYED - СЪЁМНЫЙ КАПЮШОН - КУЧА УТЯЖЕК   РАЗМЕРЫ: ❌50 (M-L)❌ ❌52 (L-XL)❌  🇮🇹RRP: 726€ + НАЛОГ + ДОСТАВКА = 85 000₽🇮🇹  🖤НАША ЦЕН",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/specialoffersmob/74537-0.jpg"
+      ],
+      "source": "https://t.me/specialoffersmob/74537",
+      "sizes": [
+        40,
+        50,
+        52
+      ],
+      "since": 74537,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "74529",
+      "name": "️ ️ ️ ️ ️ ️ ️ ️ ️",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 200000,
+      "old": 0,
+      "description": "❄️❄️❄️❄️❄️❄️❄️❄️❄️\nC. P. COMPANY X ADIDAS\n\n- ЕБЕЙШИЙ КОЛЛАБ\n- ПИЛОТНАЯ КУРТКА\n- НАБИВКА ПУХ ПЕРО\n- ДО -20* СМЕЛО\n- СЪЁМНЫЙ МЕХ\n\n❌СРАЗУ SOLD OUT❌\n\nРАЗМЕРЫ:\n✅S\n✅M\n✅L\n✅XL\n\nSTOCKX: 1600€ + НАЛОГ + ДОСТАВКА = 200 000₽\n\n♥️НАША",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/specialoffersmob/74529-0.jpg",
+        "shop-media/specialoffersmob/74529-1.jpg"
+      ],
+      "source": "https://t.me/specialoffersmob/74529",
+      "sizes": [],
+      "since": 74529,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "74527",
+      "name": "️ ️ ️ ️ ️ ️ ️ ️ ️",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 120000,
+      "old": 0,
+      "description": "❄️❄️❄️❄️❄️❄️❄️❄️❄️\nC. P. COMPANY X ADIDAS\n\n🇬🇧ВЫБОР LIAM GALLAGHER🇬🇧\n\n- ЕБЕЙШИЙ КОЛЛАБ\n- РЕДКАЯ ПАРКА\n- НАБИВКА ПУХ ПЕРО\n- ДО -30* СМЕЛО\n- КУЧА КАРМАНОВ И УТЯЖЕК\n\n❌СРАЗУ SOLD OUT❌\n\nРАЗМЕРЫ:\n✅S\n✅M\n✅L\n✅XL\n✅XXL\n\nRRP: 900€ +",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/specialoffersmob/74527-0.jpg"
+      ],
+      "source": "https://t.me/specialoffersmob/74527",
+      "sizes": [],
+      "since": 74527,
+      "hidden": false,
+      "preorder": true
+    }
+  ],
+  "logo": "shop-media/specialoffersmob/logo.jpg"
+}

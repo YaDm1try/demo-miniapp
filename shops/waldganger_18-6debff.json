@@ -1,0 +1,222 @@
+{
+  "slug": "waldganger_18-6debff",
+  "brand": "WALDGANGER_18",
+  "subtitle": "TELEGRAM STORE",
+  "title": "WALDGANGER_18 — витрина",
+  "demoBanner": "Демо-витрина для WALDGANGER_18 · не официальный магазин",
+  "lines": [
+    "Каталог",
+    "Худи и трикотаж",
+    "Футболки"
+  ],
+  "theme": "minimal-mono",
+  "sizeSystem": "clothing",
+  "manager": "gunther_todes",
+  "vk": "https://vk.com/waldganger_18",
+  "promo": "WALDGANGER_18 · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "minimal",
+    "cardAspect": "4:5",
+    "cover": "shop-media/waldganger_18/2214-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "WALDGANGER_18",
+    "about": "✖️𝔯𝔲𝔰𝔰𝔩𝔞𝔫𝔡 𝔲𝔫𝔡𝔢𝔯𝔤𝔯𝔬𝔲𝔫𝔡 𝔡𝔦𝔰𝔱𝔯𝔬✖️\n__________________________\nКонтакт для связи/ link for communication  ➡️ @Gunther_todes",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/Waldganger_18",
+    "channelLabel": "@Waldganger_18",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "2214",
+      "name": "Размеры только S и XXXL",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 1600,
+      "old": 0,
+      "description": "Размеры только S и XXXL \nСветоотражающая печать!\nЦена -1600",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/waldganger_18/2214-0.jpg",
+        "shop-media/waldganger_18/2214-1.jpg"
+      ],
+      "source": "https://t.me/Waldganger_18/2214",
+      "sizes": [
+        "S"
+      ],
+      "since": 2214,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2205",
+      "name": "Hoodie",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 5500,
+      "old": 0,
+      "description": "Hoodie \n“Riots, Russian Style”\n\nДалее переносимся в Москву начала нулевых.\n\nФутбол и беспорядки . Разбитые витрины, перевёрнутые машины и улицы, на несколько часов потерявшие привычный порядок.\n\nМосква. 9 июня 2002 года.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/waldganger_18/2205-0.jpg",
+        "shop-media/waldganger_18/2205-1.jpg"
+      ],
+      "source": "https://t.me/Waldganger_18/2205",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 2205,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2201",
+      "name": "Плотная 100% хлопковая ткань - 240 гр/м изображение -выш",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 2300,
+      "old": 0,
+      "description": "Плотная 100% хлопковая ткань - 240 гр/м изображение -вышивка. \nСвободный крой. \nFrom Russland.\nS, XL и XXXL размеры в наличии.\nЦена 2300₽",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/waldganger_18/2201-0.jpg",
+        "shop-media/waldganger_18/2201-1.jpg"
+      ],
+      "source": "https://t.me/Waldganger_18/2201",
+      "sizes": [
+        "S",
+        "XL"
+      ],
+      "since": 2201,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2198",
+      "name": "Hoodie",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 5500,
+      "old": 0,
+      "description": "Hoodie\n«Democracy, Russian-Style»\n\nПродолжая архивную линейку, погружаемся в историю — в самое начало русской демократии.\n\nКак у нас принято: дыма без огня не бывает. А огня — без бунта.\n\nМосква. Октябрь 1993 года.\nБелый",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/waldganger_18/2198-0.jpg",
+        "shop-media/waldganger_18/2198-1.jpg"
+      ],
+      "source": "https://t.me/Waldganger_18/2198",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 2198,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2194",
+      "name": "Футболка “Years and Kilometers”",
+      "line": "Футболки",
+      "color": "",
+      "sku": "",
+      "price": 2500,
+      "old": 0,
+      "description": "Футболка “Years and Kilometers”\n\nОставляем за собой след дружбы, верности и свободы. \nПуть — не просто дорога, а история, написанная ветром и временем.\n\nКлассические лекала \n100% хлопок \n\nЦена 2500₽",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/waldganger_18/2194-0.jpg",
+        "shop-media/waldganger_18/2194-1.jpg"
+      ],
+      "source": "https://t.me/Waldganger_18/2194",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 2194,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2191",
+      "name": "Осталось немного футболок с мероприятия, стоимость -2300",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 2300,
+      "old": 0,
+      "description": "Осталось немного футболок с мероприятия, стоимость -2300.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/waldganger_18/2191-0.jpg",
+        "shop-media/waldganger_18/2191-1.jpg"
+      ],
+      "source": "https://t.me/Waldganger_18/2191",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 2191,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2188",
+      "name": "Ремейк классического дизайна! В наличии S,M,L, XL, XXL",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 2800,
+      "old": 0,
+      "description": "Ремейк классического дизайна! В наличии S,M,L, XL, XXL, XXXL размеры! Стоимость 2800.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/waldganger_18/2188-0.jpg",
+        "shop-media/waldganger_18/2188-1.jpg"
+      ],
+      "source": "https://t.me/Waldganger_18/2188",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "since": 2188,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2185",
+      "name": "Футболка ”Hard Trek”",
+      "line": "Футболки",
+      "color": "",
+      "sku": "",
+      "price": 2700,
+      "old": 0,
+      "description": "Футболка ”Hard Trek”\n\nПуть в горы — это путь внутрь себя. Каждый шаг вверх — борьба со слабостью, каждый вдох — напоминание, что вершины существуют лишь для тех, кто не останавливается\n\nКлассические лекала\n100% хлопок",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/waldganger_18/2185-0.jpg",
+        "shop-media/waldganger_18/2185-1.jpg"
+      ],
+      "source": "https://t.me/Waldganger_18/2185",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 2185,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/waldganger_18/logo.jpg"
+}

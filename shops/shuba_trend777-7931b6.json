@@ -1,0 +1,129 @@
+{
+  "slug": "shuba_trend777-7931b6",
+  "brand": "Шубный тренд",
+  "subtitle": "TELEGRAM STORE",
+  "title": "Шубный тренд — витрина",
+  "demoBanner": "Демо-витрина для Шубный тренд · не официальный магазин",
+  "lines": [
+    "Верхняя одежда",
+    "Каталог"
+  ],
+  "theme": "noir-luxury",
+  "sizeSystem": "clothing",
+  "manager": "katrin_shuba",
+  "vk": "",
+  "promo": "Шубный тренд · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/shuba_trend777/1914-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "Шубный тренд",
+    "about": "🔸\nШубы из эко меха от 1 шт.\n🔸\nЦены окончательны без % от 1 шт ДЛЯ ВСЕХ\n💎\nРаботаем более 3 лет\n🔸\nБолее 600 отзывов на Авито\n\n🔸\nПо всем вопросам\n@Katrin_shuba\n🔸\nWhatsApp\nwa.me/89031435111",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/shuba_trend777",
+    "channelLabel": "@shuba_trend777",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "1914",
+      "name": "Парка с натуральным мехом",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Парка с натуральным мехом \nВ наличии",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/shuba_trend777/1914-0.jpg",
+        "shop-media/shuba_trend777/1914-1.jpg"
+      ],
+      "source": "https://t.me/shuba_trend777/1914",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 1914,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1902",
+      "name": "Новая модель",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новая модель \nКуртка с натуральным мехом ❤️❤️❤️",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/shuba_trend777/1902-0.jpg",
+        "shop-media/shuba_trend777/1902-1.jpg"
+      ],
+      "source": "https://t.me/shuba_trend777/1902",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 1902,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1891",
+      "name": "Мех песец",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Мех песец\n\nРазмер 42-46\n\nВ наличии ❤️❤️❤️\n\nЭксклюзивная модель",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/shuba_trend777/1891-0.jpg",
+        "shop-media/shuba_trend777/1891-1.jpg"
+      ],
+      "source": "https://t.me/shuba_trend777/1891",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 1891,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1880",
+      "name": "ТРЕНД СЕЗОНА! Куртка парка Max Mara ️",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "🔥 ТРЕНД СЕЗОНА! 💣 Куртка парка Max Mara ❄️\n🎨 Цвет: молочный белый\n📏 Размеры: M-L (42–46, 46–52)\n📐 Длина: 70 см\n🌡️ До −20 °C\n💎 ПРЕМИУМ КАЧЕСТВО 🖤\n✅ Плотная ветрозащитная ткань\n✅ Воротник из натурального меха песца 🐾\n✅ Вну",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/shuba_trend777/1880-0.jpg",
+        "shop-media/shuba_trend777/1880-1.jpg"
+      ],
+      "source": "https://t.me/shuba_trend777/1880",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "since": 1880,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/shuba_trend777/logo.jpg"
+}

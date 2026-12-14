@@ -1,0 +1,174 @@
+{
+  "slug": "bez_birok_vintage-8530a6",
+  "brand": "БЕЗ БИРОК ВИНТАЖ",
+  "subtitle": "TELEGRAM STORE",
+  "title": "БЕЗ БИРОК ВИНТАЖ — витрина",
+  "demoBanner": "Демо-витрина для БЕЗ БИРОК ВИНТАЖ · не официальный магазин",
+  "lines": [
+    "Платья и костюмы",
+    "Каталог",
+    "Сумки и аксессуары",
+    "Верхняя одежда"
+  ],
+  "theme": "thrift-zine",
+  "sizeSystem": "unique",
+  "manager": "manager_bez_birok",
+  "vk": "https://vk.com/club215957974",
+  "promo": "БЕЗ БИРОК ВИНТАЖ · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "portrait",
+    "cover": "shop-media/bez_birok_vintage/17743-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "БЕЗ БИРОК ВИНТАЖ",
+    "about": "Винтажный магазин \n• чат @manager_bez_birok\n• ШОУРУМ: Виленский переулок,7, вход с улицы, ежедневно 14-21\n• каталог \n• BK \n\nИП МЕЛЬНИКОВА АЛЁНА ДМИТРИЕВНА \nИНН\n164812006950\nОГРНИП\n324169000089762",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/bez_birok_vintage",
+    "channelLabel": "@bez_birok_vintage",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "17743",
+      "name": "New Year 2027 ⭐️",
+      "line": "Платья и костюмы",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "New Year 2027 ⭐️\n\nподготовили для вас новогодние образы - пайетки, бисерные сумочки, бусы, струящиеся платья и натуральные меха \nвсё, чтобы почувствовать себя настоящей принцессой \n\ncoming soon…⭐️",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/bez_birok_vintage/17743-0.jpg",
+        "shop-media/bez_birok_vintage/17743-1.jpg"
+      ],
+      "source": "https://t.me/bez_birok_vintage/17743",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 17743,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "17729",
+      "name": "Coach",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 18500,
+      "old": 0,
+      "description": "Coach\nмодель 2005 года \nвыполнена из натуральной кожи шоколадного цвета \nотличное состояние \nцена 18.500",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/bez_birok_vintage/17729-0.jpg",
+        "shop-media/bez_birok_vintage/17729-1.jpg"
+      ],
+      "source": "https://t.me/bez_birok_vintage/17729",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 17729,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "17720",
+      "name": "Coach",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 17500,
+      "old": 0,
+      "description": "Coach \nмодель 2013 года\nвыполнена из канваса и натуральной кожи \nпрактичная сумка с множеством отделений \nдлинный ремешок и брелок бренда в комплекте\nхорошее состояние, присутствуют следы носки на уголках \nцена 17.500",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/bez_birok_vintage/17720-0.jpg",
+        "shop-media/bez_birok_vintage/17720-1.jpg"
+      ],
+      "source": "https://t.me/bez_birok_vintage/17720",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 17720,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "17713",
+      "name": "Снижение цен на шубы из натурального меха ⭐️",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Снижение цен на шубы из натурального меха ⭐️\n\nдобавили в раздел SALE\n\n• доставка сдэком по РФ \n• примерка и покупка в шоуруме \n• покупка в Яндекс Сплит или рассрочку от т-банка",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/bez_birok_vintage/17713-0.jpg",
+        "shop-media/bez_birok_vintage/17713-1.jpg"
+      ],
+      "source": "https://t.me/bez_birok_vintage/17713",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 17713,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "17704",
+      "name": "Coach",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 17500,
+      "old": 0,
+      "description": "Coach\nмодель 2011 года \nвыполнена из лаковой натуральной кожи \nэффектная позиция ⭐️\nв комплекте длинный ремешок и брелок бренда \nотличное состояние \nцена 17.500",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/bez_birok_vintage/17704-0.jpg",
+        "shop-media/bez_birok_vintage/17704-1.jpg"
+      ],
+      "source": "https://t.me/bez_birok_vintage/17704",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 17704,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "17695",
+      "name": "Шарфики от Vivienne Westwood",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Шарфики от Vivienne Westwood \nвдохновляемся пинтерест 💋\n\nу нас в наличии сейчас 3 шарфа от VW\n\n• доставка сдэком по РФ \n• примерка и покупка в шоуруме \n• покупка в Яндекс Сплит или рассрочку от т-банка",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/bez_birok_vintage/17695-0.jpg",
+        "shop-media/bez_birok_vintage/17695-1.jpg"
+      ],
+      "source": "https://t.me/bez_birok_vintage/17695",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 17695,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/bez_birok_vintage/logo.jpg"
+}

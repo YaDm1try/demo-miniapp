@@ -1,0 +1,210 @@
+{
+  "slug": "hendy_uzz-1f3918",
+  "brand": "hendy_uz",
+  "subtitle": "ТАШКЕНТ",
+  "title": "hendy_uz — витрина",
+  "demoBanner": "Демо-витрина для hendy_uz · не официальный магазин",
+  "lines": [
+    "Платья и костюмы",
+    "Кроссовки и обувь",
+    "Верхняя одежда",
+    "Каталог"
+  ],
+  "theme": "streetwear-dark",
+  "sizeSystem": "eu",
+  "manager": "gul_aya",
+  "vk": "",
+  "promo": "hendy_uz · Ташкент · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "square",
+    "cover": "shop-media/hendy_uzz/19193-0.jpg",
+    "city": "Ташкент"
+  },
+  "info": {
+    "title": "hendy_uz",
+    "about": "Всё в наличии,вещи новые и в идеальном состоянии (Б/У) Ташкент. По всем вопросам обращаться в инстаграмме в Direct страницы Hendy_uz\n📩\n📍\nВозврата нет\n❌",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/hendy_uzz",
+    "channelLabel": "@hendy_uzz",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "19193",
+      "name": "Платье Club original",
+      "line": "Платья и костюмы",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Платье Club original\nРазмер М/38\nЦена 1 млн\n1 выход\nКонтакт: 95 7070035",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/hendy_uzz/19193-0.jpg",
+        "shop-media/hendy_uzz/19193-1.jpg"
+      ],
+      "source": "https://t.me/hendy_uzz/19193",
+      "sizes": [
+        38
+      ],
+      "since": 19193,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "19190",
+      "name": "Nike original",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 500000,
+      "old": 0,
+      "description": "Nike original\nРазмер М/38\nЦена 500.000\nСостояние идеальное \nКонтакт: 95 7070035",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/hendy_uzz/19190-0.jpg",
+        "shop-media/hendy_uzz/19190-1.jpg"
+      ],
+      "source": "https://t.me/hendy_uzz/19190",
+      "sizes": [
+        38
+      ],
+      "since": 19190,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "19186",
+      "name": "Туфли Mango",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 400000,
+      "old": 0,
+      "description": "Туфли Mango \nРазмер 38\nСостояние: Один выход, идеальное \nЦена: 400 000 сум \n@mm_nezi99 (Instagram)",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/hendy_uzz/19186-0.jpg",
+        "shop-media/hendy_uzz/19186-1.jpg"
+      ],
+      "source": "https://t.me/hendy_uzz/19186",
+      "sizes": [
+        38
+      ],
+      "since": 19186,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "19182",
+      "name": "Дубленка Mango новая, с биркой",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Дубленка Mango новая, с биркой \nРазмер M/L\n❌ Цена покупки: 145$ \n✅Цена продажи: 100$\n⚜️Telegram ник: @ZSh_077\n📍 Город Ташкент",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/hendy_uzz/19182-0.jpg",
+        "shop-media/hendy_uzz/19182-1.jpg"
+      ],
+      "source": "https://t.me/hendy_uzz/19182",
+      "sizes": [],
+      "since": 19182,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "19179",
+      "name": "Ormonde Jayne Privé Eau de Parfum",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 200,
+      "old": 0,
+      "description": "Ormonde Jayne Privé Eau de Parfum\nОбъем 120ml (новые, пару пшиков,в коробке)\nЦена 200$ (Брали за 220$)\nТелеграмм: @kamuwaa\nКонтакт: +998971002036",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/hendy_uzz/19179-0.jpg",
+        "shop-media/hendy_uzz/19179-1.jpg"
+      ],
+      "source": "https://t.me/hendy_uzz/19179",
+      "sizes": [],
+      "since": 19179,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "19172",
+      "name": "Mango новый,с биркой",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Mango новый,с биркой \nРазмер S (большемерит на М/L)\nЦена 90$\nКонтакт: 971391888\nТелеграмм: @ladyfotima",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/hendy_uzz/19172-0.jpg",
+        "shop-media/hendy_uzz/19172-1.jpg"
+      ],
+      "source": "https://t.me/hendy_uzz/19172",
+      "sizes": [],
+      "since": 19172,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "19168",
+      "name": "Zara Riding Boots",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 500000,
+      "old": 0,
+      "description": "Zara Riding Boots \nРазмер 38 \nЦена 500.000\nЦвет: Коричневый \nСостояние: Идеальное\n@mm_nezi99 (Instagram)",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/hendy_uzz/19168-0.jpg",
+        "shop-media/hendy_uzz/19168-1.jpg"
+      ],
+      "source": "https://t.me/hendy_uzz/19168",
+      "sizes": [
+        38
+      ],
+      "since": 19168,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "19166",
+      "name": "Пуховик женский “NB” новый,с биркой",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Пуховик женский “NB” новый,с биркой \n100%Оригинал\nРазмер Л-ХЛ\nЦена 100$\nТелеграмм: @Gul_aya\nКонтакт: 971004554",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/hendy_uzz/19166-0.jpg",
+        "shop-media/hendy_uzz/19166-1.jpg"
+      ],
+      "source": "https://t.me/hendy_uzz/19166",
+      "sizes": [],
+      "since": 19166,
+      "hidden": false,
+      "preorder": true
+    }
+  ],
+  "logo": "shop-media/hendy_uzz/logo.jpg"
+}

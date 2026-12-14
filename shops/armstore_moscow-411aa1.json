@@ -1,0 +1,209 @@
+{
+  "slug": "armstore_moscow-411aa1",
+  "brand": "Магазин кроссовок",
+  "subtitle": "МОСКВА",
+  "title": "Магазин кроссовок — витрина",
+  "demoBanner": "Демо-витрина для Магазин кроссовок · не официальный магазин",
+  "lines": [
+    "Кроссовки и обувь",
+    "Верхняя одежда",
+    "Сумки и аксессуары",
+    "Худи и трикотаж",
+    "Каталог"
+  ],
+  "theme": "streetwear-light",
+  "sizeSystem": "eu",
+  "manager": "daily_blind",
+  "vk": "",
+  "promo": "Магазин кроссовок · Москва · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "square",
+    "cover": "shop-media/armstore_moscow/6463-0.jpg",
+    "city": "Москва"
+  },
+  "info": {
+    "title": "Магазин кроссовок",
+    "about": "ARM STORE - команда экспертов в области кроссовок, с глубокими знаниями по проверке любой вещи на оригинальность.\n@Daily_Blind\n📍\nНаш Магазин оффлайн\nМосква, метро Сокол\nЛенинградский проспект 80к19\nКаждый день с 11до21\n‼",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/armstore_moscow",
+    "channelLabel": "@armstore_moscow",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "6463",
+      "name": "Перчатки Nike Academy Therma Fit",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 5000,
+      "old": 0,
+      "description": "Перчатки Nike Academy Therma Fit \n\nНовые, оригинал\nСроки до 10 дней \n\n2 цвета \n\nВсе размеры \n\nЦена 5.000 \n\nСвязь @Daily_Blind",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/armstore_moscow/6463-0.jpg",
+        "shop-media/armstore_moscow/6463-1.jpg"
+      ],
+      "source": "https://t.me/armstore_moscow/6463",
+      "sizes": [],
+      "since": 6463,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "6458",
+      "name": "Пуховик Musinsa Standard",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 18500,
+      "old": 0,
+      "description": "Пуховик Musinsa Standard\n\nНовый, оригинал\nОтправка в любую точку мира \n\nШикарная 800-набивка, очень плотный с идеальной посадкой\n\nТехнология DD Shell для тех, кто не хочет тратить 50-60к на куртку \n\nДоступны все размеры",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/armstore_moscow/6458-0.jpg",
+        "shop-media/armstore_moscow/6458-1.jpg"
+      ],
+      "source": "https://t.me/armstore_moscow/6458",
+      "sizes": [],
+      "since": 6458,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "6453",
+      "name": "Скидка 50 процентов только на 1 размер",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 25000,
+      "old": 0,
+      "description": "Скидка 50 процентов только на 1 размер \n\nNike Air Max TN Plus 2025 \n\nНовые, оригинал \n\nДоступны в размере 44 EUR \n\nЦена 25.000 14.000\n\nСвязь @Daily_Blind",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/armstore_moscow/6453-0.jpg",
+        "shop-media/armstore_moscow/6453-1.jpg"
+      ],
+      "source": "https://t.me/armstore_moscow/6453",
+      "sizes": [
+        44
+      ],
+      "since": 6453,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6447",
+      "name": "Мужские кварцевые швейцарские часы Tissot PRX 40мм",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 25990,
+      "old": 0,
+      "description": "Мужские кварцевые швейцарские часы Tissot PRX 40мм. \n\nНовые, оригинал, в коробках\nВ наличии в Москве! \n\nОтправка в любую точку мира в день оплаты \n\nШикарный подарок или покупка для себя \n\nВ магазинах цена 45-50 тысяч\n\nНо",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/armstore_moscow/6447-0.jpg",
+        "shop-media/armstore_moscow/6447-1.jpg"
+      ],
+      "source": "https://t.me/armstore_moscow/6447",
+      "sizes": [
+        45
+      ],
+      "since": 6447,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6441",
+      "name": "ДНки на скидке 30 процентов",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 13000,
+      "old": 0,
+      "description": "ДНки на скидке 30 процентов \n\nNike Air Max DN8 \n\nНовые, оригинал\nСроки до 10 дней‼️\n\nДоступны все размеры \n\nЦена 13.000(кроме 45-47) \n\nСвязь @Daily_Blind",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/armstore_moscow/6441-0.jpg",
+        "shop-media/armstore_moscow/6441-1.jpg"
+      ],
+      "source": "https://t.me/armstore_moscow/6441",
+      "sizes": [
+        45
+      ],
+      "since": 6441,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6437",
+      "name": "Только 1 час",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 18000,
+      "old": 0,
+      "description": "Только 1 час\n\nТолько 1 размер\n\nТолько 1 большая скидка \n\nЗипка Corteiz Rose SS2026 \n\nНовая, оригинал\nСроки 2-3 недели до РФ \n\nЦена 18.000 вместо 30.000‼️\n\nДоступна только в размере L \n\nСвязь @Daily_Blind",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/armstore_moscow/6437-0.jpg",
+        "shop-media/armstore_moscow/6437-1.jpg"
+      ],
+      "source": "https://t.me/armstore_moscow/6437",
+      "sizes": [],
+      "since": 6437,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "6432",
+      "name": "Сегодняшняя поставка",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Сегодняшняя поставка\n\nВ этот раз абсолютно все позиции приехали за 4 дня‼️\n\nТо есть с момента оплаты до момента получения в Москве-так мало дней💥\n\nСпасибо за ваши покупки и приятные слова \n\nНе забывайте, что на носу Новы",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/armstore_moscow/6432-0.jpg",
+        "shop-media/armstore_moscow/6432-1.jpg"
+      ],
+      "source": "https://t.me/armstore_moscow/6432",
+      "sizes": [],
+      "since": 6432,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "6427",
+      "name": "Также не забывайте, что скоро Новый год, и нужно порадов",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Также не забывайте, что скоро Новый год, и нужно порадовать своих женщин \n\nМогу привезти такую сумку в несколько раз дешевле чем в РФ \n\nLouis Vuitton Neverfull \n\nЕсть возможность привезти как из магазина, так и с дисконт",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/armstore_moscow/6427-0.jpg",
+        "shop-media/armstore_moscow/6427-1.jpg"
+      ],
+      "source": "https://t.me/armstore_moscow/6427",
+      "sizes": [],
+      "since": 6427,
+      "hidden": false,
+      "preorder": true
+    }
+  ],
+  "logo": "shop-media/armstore_moscow/logo.jpg"
+}

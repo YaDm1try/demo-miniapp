@@ -1,0 +1,217 @@
+{
+  "slug": "yougotshop-03b54f",
+  "brand": "YOU GOT",
+  "subtitle": "МОСКВА",
+  "title": "YOU GOT — витрина",
+  "demoBanner": "Демо-витрина для YOU GOT · не официальный магазин",
+  "lines": [
+    "Кроссовки и обувь",
+    "Верхняя одежда",
+    "Платья и костюмы"
+  ],
+  "theme": "soft-showroom",
+  "sizeSystem": "clothing",
+  "manager": "yougot2",
+  "vk": "",
+  "promo": "YOU GOT · Москва · Доставка по РФ",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/yougotshop/5168-0.jpg",
+    "city": "Москва"
+  },
+  "info": {
+    "title": "YOU GOT",
+    "about": "Для заказа пишите менеджеру -\n@yougot2\nШоурум женской одежды г. Москва\nМосква, м. Бауманская\n• график работы 12:00-22:00\n• доставка курьером по Москве\n• отправка СДЭК/Почта России",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/yougotshop",
+    "channelLabel": "@yougotshop",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "5168",
+      "name": "NEW NEW NEW",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 5990,
+      "old": 0,
+      "description": "NEW NEW NEW \n\nМягкий флисовый костюм с укороченной толстовкой на молнии и свободными брюками. Теплый и очень приятный к телу 🤩\n\nПредставлен в бежевом и шоколадном цвете. \n\n «MELLOW» — 5990₽\n «MEGAN» — 4990₽\n «SNOWY» — 39",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/yougotshop/5168-0.jpg",
+        "shop-media/yougotshop/5168-1.jpg"
+      ],
+      "source": "https://t.me/yougotshop/5168",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5168,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5162",
+      "name": "ВАУ НОВОСТЬ",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 10990,
+      "old": 0,
+      "description": "ВАУ НОВОСТЬ 💔\n\nШубка «AURA», наш бестселлер, теперь в наличии еще и в шикарном бежевом цвете!\n\n «AURA» — 10990₽\n «MEGAN» — 4990₽\n «LOUNA» — 5490₽\n______________________\nЗаказать: \nTelegram @yougot2\nInstagram @yougot.shop",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/yougotshop/5162-0.jpg",
+        "shop-media/yougotshop/5162-1.jpg"
+      ],
+      "source": "https://t.me/yougotshop/5162",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5162,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5157",
+      "name": "NEW NEW NEW",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 8490,
+      "old": 0,
+      "description": "NEW NEW NEW \n\nТеплый шерстяной бомбер с объёмным воротником из эко-меха 🩶\n\n «FROST» — 8490₽\n______________________\nЗаказать: \nTelegram @yougot2\nInstagram @yougot.shop",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/yougotshop/5157-0.jpg",
+        "shop-media/yougotshop/5157-1.jpg"
+      ],
+      "source": "https://t.me/yougotshop/5157",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5157,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5152",
+      "name": "NEW NEW NEW",
+      "line": "Платья и костюмы",
+      "color": "",
+      "sku": "",
+      "price": 3690,
+      "old": 0,
+      "description": "NEW NEW NEW \n\nВязаный топ с открытой спиной и пайетками 🩶 \n\nБелый/серый \n\n «ALLURE» — 3690₽\n «NOIR» — 4490₽\n______________________\nЗаказать: \nTelegram @yougot2\nInstagram @yougot.shop",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/yougotshop/5152-0.jpg",
+        "shop-media/yougotshop/5152-1.jpg"
+      ],
+      "source": "https://t.me/yougotshop/5152",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5152,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5147",
+      "name": "NEW NEW NEW",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 5490,
+      "old": 0,
+      "description": "NEW NEW NEW \n\nТвидовый молочный жакет с цветочной вышивкой 🤩\n\n «FLORAL» — 5490₽\n______________________\nЗаказать: \nTelegram @yougot2\nInstagram @yougot.shop",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/yougotshop/5147-0.jpg",
+        "shop-media/yougotshop/5147-1.jpg"
+      ],
+      "source": "https://t.me/yougotshop/5147",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5147,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5142",
+      "name": "NEW NEW NEW",
+      "line": "Платья и костюмы",
+      "color": "",
+      "sku": "",
+      "price": 6990,
+      "old": 0,
+      "description": "NEW NEW NEW \n\nШикарная кружевная блуза с мехом и чёрные кожаные брюки 🖤\n\n «L’AMOUR» — 6990₽\n «NOIR» — 4490₽\n______________________\nЗаказать: \nTelegram @yougot2\nInstagram @yougot.shop",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/yougotshop/5142-0.jpg",
+        "shop-media/yougotshop/5142-1.jpg"
+      ],
+      "source": "https://t.me/yougotshop/5142",
+      "sizes": [
+        "L"
+      ],
+      "since": 5142,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5137",
+      "name": "NEW NEW NEW",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 6490,
+      "old": 0,
+      "description": "NEW NEW NEW \n\nТеплый флисовый костюм в кремовом оттенке с кулиской на талии 🤍\n\n «CREAMY» — 6490₽\n «SNOWY» — 3990₽\n______________________\nЗаказать: \nTelegram @yougot2\nInstagram @yougot.shop",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/yougotshop/5137-0.jpg",
+        "shop-media/yougotshop/5137-1.jpg"
+      ],
+      "source": "https://t.me/yougotshop/5137",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5137,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5134",
+      "name": "Бестселлер, с которого для многих началось знакомство с",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 10990,
+      "old": 0,
+      "description": "Бестселлер, с которого для многих началось знакомство с нашим брендом. Роскошная фактура соболя в искусственном мехе 💔\n\n «AURA» — 10.990₽\n______________________\nЗаказать: \nTelegram @yougot2\nInstagram @yougot.shop",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/yougotshop/5134-0.jpg",
+        "shop-media/yougotshop/5134-1.jpg"
+      ],
+      "source": "https://t.me/yougotshop/5134",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5134,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/yougotshop/logo.jpg"
+}

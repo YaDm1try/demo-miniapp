@@ -1,0 +1,194 @@
+{
+  "slug": "enolamagazine-d3332c",
+  "brand": "ENOLAMAGAZINE",
+  "subtitle": "САНКТ-ПЕТЕРБУРГ",
+  "title": "ENOLAMAGAZINE — витрина",
+  "demoBanner": "Демо-витрина для ENOLAMAGAZINE · не официальный магазин",
+  "lines": [
+    "Худи и трикотаж",
+    "Платья и костюмы"
+  ],
+  "theme": "thrift-zine",
+  "sizeSystem": "unique",
+  "manager": "groningenjenya",
+  "vk": "",
+  "promo": "ENOLAMAGAZINE · Санкт-Петербург · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "portrait",
+    "cover": "shop-media/enolamagazine/20346-0.jpg",
+    "city": "Санкт-Петербург"
+  },
+  "info": {
+    "title": "ENOLAMAGAZINE",
+    "about": "Работаем с 2018 года ↻\nЕЖЕДНЕВНЫЕ ОБНОВЛЕНИЯ\nVintage & second-hand\nОснователь магазина\n@groningenjenya\nБрони/возврата нет. Доставка по всему миру. Примерка по договоренности в личные сообщения.\n📍\nСамовывоз Санкт-Петербур",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/enolamagazine",
+    "channelLabel": "@enolamagazine",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "20346",
+      "name": "В НАЛИЧИИ: лонгсливы",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 2500,
+      "old": 0,
+      "description": "В НАЛИЧИИ: лонгсливы\n\nНажимайте на цену, чтобы перейти к публикации\n\n1) Синий лонгслив американского бренда Croft & Barrow — 2500₽\n2) Двухцветный лонгслив американского бренда Decrum — 2500₽\n3) Укороченный лонгслив испан",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/enolamagazine/20346-0.jpg",
+        "shop-media/enolamagazine/20346-1.jpg"
+      ],
+      "source": "https://t.me/enolamagazine/20346",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 20346,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20342",
+      "name": "В НАЛИЧИИ: рубашки с длинным рукавом 2 часть",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 2700,
+      "old": 0,
+      "description": "В НАЛИЧИИ: рубашки с длинным рукавом 2 часть\n\nНажимайте на цену, чтобы перейти к публикации\n\n1) Рубашка американского бренда Eddie Baue, новая — 2700₽\n2) Рубашка в полоску немецкого бренда Black Tulip — 2600₽\n3) Классиче",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/enolamagazine/20342-0.jpg",
+        "shop-media/enolamagazine/20342-1.jpg"
+      ],
+      "source": "https://t.me/enolamagazine/20342",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 20342,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20329",
+      "name": "В НАЛИЧИИ: рубашки с длинным рукавом",
+      "line": "Платья и костюмы",
+      "color": "",
+      "sku": "",
+      "price": 2700,
+      "old": 0,
+      "description": "В НАЛИЧИИ: рубашки с длинным рукавом\n\nНажимайте на цену, чтобы перейти к публикации\n\n1) Хлопковая рубашка немецкого бренда C&A — 2700₽\n2) Хлопковая рубашка датского бренда RVLT Revolution — 2700₽\n3) Вельветовая рубашка б",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/enolamagazine/20329-0.jpg",
+        "shop-media/enolamagazine/20329-1.jpg"
+      ],
+      "source": "https://t.me/enolamagazine/20329",
+      "sizes": [
+        "M"
+      ],
+      "since": 20329,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20320",
+      "name": "В НАЛИЧИИ: свитеры",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 2500,
+      "old": 0,
+      "description": "В НАЛИЧИИ: свитеры\n\nНажимайте на цену, чтобы перейти к публикации\n\n1) Фактурный тонкий шерстяной свитер — 2500₽\n2) Винтажный свитер американского бренда BDG (Urban Outfitters) — 2100₽\n3) Базовая утеплённая кофта канадско",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/enolamagazine/20320-0.jpg",
+        "shop-media/enolamagazine/20320-1.jpg"
+      ],
+      "source": "https://t.me/enolamagazine/20320",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 20320,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20311",
+      "name": "В НАЛИЧИИ: джемперы",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 2500,
+      "old": 0,
+      "description": "В НАЛИЧИИ: джемперы\n\nНажимайте на цену, чтобы перейти к публикации\n\n1) Фактурный хлопковый джемпер испанского бренда Zara — 2500₽\n2) Джемпер с высоким горлом на молнии американского бренда True Rock — 2900₽\n3) Вязаный дж",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/enolamagazine/20311-0.jpg",
+        "shop-media/enolamagazine/20311-1.jpg"
+      ],
+      "source": "https://t.me/enolamagazine/20311",
+      "sizes": [
+        "S"
+      ],
+      "since": 20311,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20294",
+      "name": "Красная блузка с рюшами испанского бренда Mango",
+      "line": "Платья и костюмы",
+      "color": "",
+      "sku": "",
+      "price": 2300,
+      "old": 0,
+      "description": "Красная блузка с рюшами испанского бренда Mango\n\nПриталенный силуэт с вытачками спереди и на спинке, красиво подчёркивает талию, не создавая лишнего объёма. Отлично смотрится как навыпуск, так и заправленной в джинсы с н",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/enolamagazine/20294-0.jpg",
+        "shop-media/enolamagazine/20294-1.jpg"
+      ],
+      "source": "https://t.me/enolamagazine/20294",
+      "sizes": [
+        "S"
+      ],
+      "since": 20294,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20278",
+      "name": "Ажурный винтажный вязаный кардиган немецкого бренда Cell",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 3000,
+      "old": 0,
+      "description": "Ажурный винтажный вязаный кардиган немецкого бренда Cellar Fashion\n\nКрупная ажурная вязка-сетка, шоколадный/хаки оттенок, глубокий V-образный вырез и завязки на груди вместо пуговиц. Круто смотрится поверх базовых кроп-т",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/enolamagazine/20278-0.jpg",
+        "shop-media/enolamagazine/20278-1.jpg"
+      ],
+      "source": "https://t.me/enolamagazine/20278",
+      "sizes": [
+        "L"
+      ],
+      "since": 20278,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/enolamagazine/logo.jpg"
+}

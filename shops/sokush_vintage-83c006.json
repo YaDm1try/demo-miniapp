@@ -1,0 +1,216 @@
+{
+  "slug": "sokush_vintage-83c006",
+  "brand": "sokush.vintage",
+  "subtitle": "САНКТ-ПЕТЕРБУРГ",
+  "title": "sokush.vintage — витрина",
+  "demoBanner": "Демо-витрина для sokush.vintage · не официальный магазин",
+  "lines": [
+    "Сумки и аксессуары",
+    "Каталог"
+  ],
+  "theme": "noir-luxury",
+  "sizeSystem": "unique",
+  "manager": "sokush",
+  "vk": "",
+  "promo": "sokush.vintage · Санкт-Петербург · Доставка по РФ",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/sokush_vintage/12558-0.jpg",
+    "city": "Санкт-Петербург"
+  },
+  "info": {
+    "title": "sokush.vintage",
+    "about": "Винтажный магазин\nСанкт-Петербург:\n★ Поварской переулок 5\n★ Лиговский пр-т 43-45, 4 этаж, офисы 404 и 435 (внизу вход между МТС и Столовой№1)\nЕжедневно с 13:00 до 21:00\nДоставка по России\nАктуальное наличие для заказа:",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/sokush_vintage",
+    "channelLabel": "@sokush_vintage",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "12558",
+      "name": "Сумка из натуральной кожи, Италия, состояние хорошее, 64",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Сумка из натуральной кожи, Италия, состояние хорошее, 6400\n\nСанкт-Петербург,\nЛиговский пр-т 43-45\nДоставка по России\nДля заказа и по всем вопросам писать @sokush",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/sokush_vintage/12558-0.jpg",
+        "shop-media/sokush_vintage/12558-1.jpg"
+      ],
+      "source": "https://t.me/sokush_vintage/12558",
+      "sizes": [
+        "EU 43"
+      ],
+      "since": 12558,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12549",
+      "name": "Сумка Karen Millen из натуральной кожи, состояние хороше",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Сумка Karen Millen из натуральной кожи, состояние хорошее, 7800\n\nСанкт-Петербург,\nЛиговский пр-т 43-45\nДоставка по России\nДля заказа и по всем вопросам писать @sokush",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/sokush_vintage/12549-0.jpg",
+        "shop-media/sokush_vintage/12549-1.jpg"
+      ],
+      "source": "https://t.me/sokush_vintage/12549",
+      "sizes": [
+        "EU 43"
+      ],
+      "since": 12549,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12544",
+      "name": "Сумочка из натуральной кожи, состояние хорошее, 6100",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Сумочка из натуральной кожи, состояние хорошее, 6100\n\nСанкт-Петербург,\nЛиговский пр-т 43-45\nДоставка по России\nДля заказа и по всем вопросам писать @sokush",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/sokush_vintage/12544-0.jpg",
+        "shop-media/sokush_vintage/12544-1.jpg"
+      ],
+      "source": "https://t.me/sokush_vintage/12544",
+      "sizes": [
+        "EU 43"
+      ],
+      "since": 12544,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12539",
+      "name": "Сумка Furla из натуральной кожи, состояние хорошее, 11.2",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Сумка Furla из натуральной кожи, состояние хорошее, 11.200\n\nСанкт-Петербург,\nЛиговский пр-т 43-45\nДоставка по России\nДля заказа и по всем вопросам писать @sokush",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/sokush_vintage/12539-0.jpg",
+        "shop-media/sokush_vintage/12539-1.jpg"
+      ],
+      "source": "https://t.me/sokush_vintage/12539",
+      "sizes": [
+        "EU 43"
+      ],
+      "since": 12539,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12534",
+      "name": "Сумка из натуральной кожи, состояние хорошее, 6900",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Сумка из натуральной кожи, состояние хорошее, 6900\n\nСанкт-Петербург,\nЛиговский пр-т 43-45\nДоставка по России\nДля заказа и по всем вопросам писать @sokush",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/sokush_vintage/12534-0.jpg",
+        "shop-media/sokush_vintage/12534-1.jpg"
+      ],
+      "source": "https://t.me/sokush_vintage/12534",
+      "sizes": [
+        "EU 43"
+      ],
+      "since": 12534,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12529",
+      "name": "Сумка Guess со вставками, состояние хорошее, 14.600",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Сумка Guess со вставками, состояние хорошее, 14.600\n\nСанкт-Петербург,\nЛиговский пр-т 43-45\nДоставка по России\nДля заказа и по всем вопросам писать @sokush",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/sokush_vintage/12529-0.jpg",
+        "shop-media/sokush_vintage/12529-1.jpg"
+      ],
+      "source": "https://t.me/sokush_vintage/12529",
+      "sizes": [
+        "EU 43"
+      ],
+      "since": 12529,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12524",
+      "name": "Сумка из натуральной кожи, Италия, состояние хорошее, 62",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Сумка из натуральной кожи, Италия, состояние хорошее, 6200\n\nСанкт-Петербург,\nЛиговский пр-т 43-45\nДоставка по России\nДля заказа и по всем вопросам писать @sokush",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/sokush_vintage/12524-0.jpg",
+        "shop-media/sokush_vintage/12524-1.jpg"
+      ],
+      "source": "https://t.me/sokush_vintage/12524",
+      "sizes": [
+        "EU 43"
+      ],
+      "since": 12524,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12515",
+      "name": "Новинки",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новинки 🍫",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/sokush_vintage/12515-0.jpg",
+        "shop-media/sokush_vintage/12515-1.jpg"
+      ],
+      "source": "https://t.me/sokush_vintage/12515",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 12515,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/sokush_vintage/logo.jpg"
+}

@@ -1,0 +1,173 @@
+{
+  "slug": "milkonskaya_vintagestore-d2f399",
+  "brand": "milko.store.vintage",
+  "subtitle": "TELEGRAM STORE",
+  "title": "milko.store.vintage — витрина",
+  "demoBanner": "Демо-витрина для milko.store.vintage · не официальный магазин",
+  "lines": [
+    "Верхняя одежда",
+    "Худи и трикотаж",
+    "Каталог"
+  ],
+  "theme": "thrift-zine",
+  "sizeSystem": "unique",
+  "manager": "evamilkonskaya",
+  "vk": "",
+  "promo": "milko.store.vintage · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "portrait",
+    "cover": "shop-media/milkonskaya_vintagestore/8919-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "milko.store.vintage",
+    "about": "Домашний магазин винтажной одежды и не только 🤍\n\nВся информация в закрепах. \nДля заказа пишите в комментарии или мне лично: @evamilkonskaya\n\n• личный канал: @milkonskaya_svalka",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/milkonskaya_vintagestore",
+    "channelLabel": "@milkonskaya_vintagestore",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "8919",
+      "name": "В НАЛИЧИИ",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 19000,
+      "old": 0,
+      "description": "В НАЛИЧИИ ✨\n\nУникальная вещь. Винтажное двухслойное пальто-трансформер Anna K. Состоит из двух самостоятельных предметов: \n\n1. Пальто из 90% кашемира, на подкладке. Тёмно-серый цвет, свободный фасон А-силуэта, спущенная",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/milkonskaya_vintagestore/8919-0.jpg",
+        "shop-media/milkonskaya_vintagestore/8919-1.jpg"
+      ],
+      "source": "https://t.me/milkonskaya_vintagestore/8919",
+      "sizes": [
+        "XS"
+      ],
+      "since": 8919,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8913",
+      "name": "В НАЛИЧИИ",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 5400,
+      "old": 0,
+      "description": "В НАЛИЧИИ ✨\n\nКомплект из шерсти Sela (топ и джемпер), новый с бирками. Цвет серый с лиловым отливом. Состав: 47% шерсть, 20% мохер, 33% полиамид (на ощупь будто 100% мохер). Топ в размере S, джемпер XS (большемерят, можн",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/milkonskaya_vintagestore/8913-0.jpg",
+        "shop-media/milkonskaya_vintagestore/8913-1.jpg"
+      ],
+      "source": "https://t.me/milkonskaya_vintagestore/8913",
+      "sizes": [
+        "S"
+      ],
+      "since": 8913,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8904",
+      "name": "В НАЛИЧИИ",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 29000,
+      "old": 0,
+      "description": "В НАЛИЧИИ ✨\n\nВинтажное пальто Hugo Boss из 100% шёлка 🤯💔 Цвет тёмно-синий. Ориентировочно 70-80-е года. Производство Италия. \n\n100% натуральный шёлк — очень редкий состав для пальто. Плотная матовая ткань итальянской ман",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/milkonskaya_vintagestore/8904-0.jpg",
+        "shop-media/milkonskaya_vintagestore/8904-1.jpg"
+      ],
+      "source": "https://t.me/milkonskaya_vintagestore/8904",
+      "sizes": [
+        "XS"
+      ],
+      "since": 8904,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8895",
+      "name": "В НАЛИЧИИ",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 16000,
+      "old": 0,
+      "description": "В НАЛИЧИИ ✨\n\nВинтажная дублёнка Sagitta из натуральной испанской овчины (предположительно меринос или меринильо) 2000-х годов.\n\nХолодный тёмно-шоколадный оттенок, бархатистая поверхность мехового велюра и густой короткос",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/milkonskaya_vintagestore/8895-0.jpg",
+        "shop-media/milkonskaya_vintagestore/8895-1.jpg"
+      ],
+      "source": "https://t.me/milkonskaya_vintagestore/8895",
+      "sizes": [
+        "S"
+      ],
+      "since": 8895,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8886",
+      "name": "В НАЛИЧИИ",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 1200,
+      "old": 0,
+      "description": "В НАЛИЧИИ ✨\n\nЧепчик из ангоры, новый. 60% ангора, 40% нейлон. \n🏷️ 1.200₽ \n\nзабрать подарок к заказу 🎁\n\nДля заказа пишите мне лично: @evamilkonskaya ❤️",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/milkonskaya_vintagestore/8886-0.jpg",
+        "shop-media/milkonskaya_vintagestore/8886-1.jpg"
+      ],
+      "source": "https://t.me/milkonskaya_vintagestore/8886",
+      "sizes": [
+        "RU 40"
+      ],
+      "since": 8886,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8877",
+      "name": "ПРОДАНО",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 24000,
+      "old": 0,
+      "description": "ПРОДАНО\n\nВинтажная натуральная дублёнка Création Berolina Berlin. Немецкий бренд с историей, специализирующийся на производстве кожаной одежды с 1936 года.\n\nБлагородный табачно-коричневый оттенок замши в сочетании с тёмн",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/milkonskaya_vintagestore/8877-0.jpg",
+        "shop-media/milkonskaya_vintagestore/8877-1.jpg"
+      ],
+      "source": "https://t.me/milkonskaya_vintagestore/8877",
+      "sizes": [
+        "XS"
+      ],
+      "since": 8877,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/milkonskaya_vintagestore/logo.jpg"
+}

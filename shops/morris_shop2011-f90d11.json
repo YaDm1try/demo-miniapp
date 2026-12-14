@@ -1,0 +1,210 @@
+{
+  "slug": "morris_shop2011-f90d11",
+  "brand": "MORRIS SHOP",
+  "subtitle": "ЕКАТЕРИНБУРГ",
+  "title": "MORRIS SHOP — витрина",
+  "demoBanner": "Демо-витрина для MORRIS SHOP · не официальный магазин",
+  "lines": [
+    "Джинсы и брюки",
+    "Верхняя одежда",
+    "Худи и трикотаж",
+    "Каталог"
+  ],
+  "theme": "classic-tailor",
+  "sizeSystem": "clothing",
+  "manager": "morris_shop",
+  "vk": "https://vk.com/morrisshop",
+  "promo": "MORRIS SHOP · ЕКАТЕРИНБУРГ · Доставка по РФ",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "4:5",
+    "cover": "shop-media/morris_shop2011/5978-0.jpg",
+    "city": "ЕКАТЕРИНБУРГ"
+  },
+  "info": {
+    "title": "MORRIS SHOP",
+    "about": "MORRIS-SHOP —  твоя стильная одежда. ТК СИТИ-ЦЕНТР, 3 этаж, бутик 310 (эскалаторная зона).\n✅\nНам доверяют уже более 15 лет.\n✅\nВесь товар в наличии.\n✅\nОтправка по РФ почтой, СДЭК.\nПо всем вопросам:\n👉\n@Morris_shop\n👉",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/morris_shop2011",
+    "channelLabel": "@morris_shop2011",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "5978",
+      "name": "‼ Ограниченное количество ️‼️",
+      "line": "Джинсы и брюки",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "‼ Ограниченное количество ️‼️\n‼Джинсы 56/58 размера по скидке — 35ООр️‼️\n\n📱 Написать менеджеру TG",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/morris_shop2011/5978-0.jpg"
+      ],
+      "source": "https://t.me/morris_shop2011/5978",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5978,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5977",
+      "name": "Бомбовые куртки ARMANI EXCHANGE снова в наличии",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Бомбовые куртки ARMANI EXCHANGE снова в наличии!\n\n📱 Написать менеджеру TG",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/morris_shop2011/5977-0.jpg"
+      ],
+      "source": "https://t.me/morris_shop2011/5977",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5977,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5976",
+      "name": "Новое поступление свитшотов",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новое поступление свитшотов!\n\n📱 Написать менеджеру TG",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/morris_shop2011/5976-0.jpg"
+      ],
+      "source": "https://t.me/morris_shop2011/5976",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5976,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5975",
+      "name": "Новое поступление свитшотов",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новое поступление свитшотов!\n\n📱 Написать менеджеру TG",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/morris_shop2011/5975-0.jpg"
+      ],
+      "source": "https://t.me/morris_shop2011/5975",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5975,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5974",
+      "name": "Новое поступление свитшотов",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новое поступление свитшотов!\n\n📱 Написать менеджеру TG",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/morris_shop2011/5974-0.jpg"
+      ],
+      "source": "https://t.me/morris_shop2011/5974",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5974,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5973",
+      "name": "Новое поступление свитшотов DIESEL",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новое поступление свитшотов DIESEL!\n\n📱 Написать менеджеру TG",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/morris_shop2011/5973-0.jpg"
+      ],
+      "source": "https://t.me/morris_shop2011/5973",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5973,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5972",
+      "name": "Новое поступление свитшотов DIESEL",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новое поступление свитшотов DIESEL!\n\n📱 Написать менеджеру TG",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/morris_shop2011/5972-0.jpg"
+      ],
+      "source": "https://t.me/morris_shop2011/5972",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5972,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5971",
+      "name": "Новое поступление сумок-слинг HUGO BOSS",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новое поступление сумок-слинг HUGO BOSS!\n\n📱 Написать менеджеру TG",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/morris_shop2011/5971-0.jpg"
+      ],
+      "source": "https://t.me/morris_shop2011/5971",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 5971,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/morris_shop2011/logo.jpg"
+}

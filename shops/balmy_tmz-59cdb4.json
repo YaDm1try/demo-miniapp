@@ -1,0 +1,219 @@
+{
+  "slug": "balmy_tmz-59cdb4",
+  "brand": "BALMY SHOP",
+  "subtitle": "ТУЙМАЗЫ",
+  "title": "BALMY SHOP — витрина",
+  "demoBanner": "Демо-витрина для BALMY SHOP · не официальный магазин",
+  "lines": [
+    "Кроссовки и обувь",
+    "Сумки и аксессуары",
+    "Верхняя одежда",
+    "Худи и трикотаж",
+    "Каталог"
+  ],
+  "theme": "soft-showroom",
+  "sizeSystem": "clothing",
+  "manager": "balmy_tmz1",
+  "vk": "",
+  "promo": "BALMY SHOP · ТУЙМАЗЫ · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/balmy_tmz/78608-0.jpg",
+    "city": "ТУЙМАЗЫ"
+  },
+  "info": {
+    "title": "BALMY SHOP",
+    "about": "БАЛМИ — твой магазин одежды\n🩵\nЖенская одежда и обувь. Новинки и идеи, с чем их носить\n🩵\n📍\nТуймазы, 70 лет Октября, 1 · напротив автовокзала\nПримерка ежедневно с 10:00 до 19:00\nПодписчикам телеграмм канала и Max  скидка 1",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/balmy_tmz",
+    "channelLabel": "@balmy_tmz",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "78608",
+      "name": "Зимние ботинки",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 2190,
+      "old": 0,
+      "description": "Зимние ботинки🪽\nВаша идеальная теплая пара ☺️\n\nПоследний 40 размер\nВсего 2190₽\n\nУспейте забрать себе🤍",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/balmy_tmz/78608-0.jpg",
+        "shop-media/balmy_tmz/78608-1.jpg"
+      ],
+      "source": "https://t.me/balmy_tmz/78608",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 78608,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "78606",
+      "name": "Меховые шапочки⭐️",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 1699,
+      "old": 0,
+      "description": "Меховые шапочки⭐️\nВ которых тепло и комфортно даже в самые холодные морозы❄️\n\nОттенки: белый, черный\nСтоимость: 1699₽(1530₽)\n\n* в скобках стоимость для подписчиков нашего канала",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/balmy_tmz/78606-0.jpg",
+        "shop-media/balmy_tmz/78606-1.jpg"
+      ],
+      "source": "https://t.me/balmy_tmz/78606",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 78606,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "78599",
+      "name": "Подборка готовых образов с пиджаками",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Подборка готовых образов с пиджаками🔥\n\nЖакеты, которые сочетаются со всем: от джинсов до вечерних платьев💗\n\nПо стоимости и расцветкам уточняйте, а лучше сразу приходите на примерку🫶🏻\n@balmy_tmz1",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/balmy_tmz/78599-0.jpg",
+        "shop-media/balmy_tmz/78599-1.jpg"
+      ],
+      "source": "https://t.me/balmy_tmz/78599",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 78599,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "78596",
+      "name": "Кружевной лонгслив",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 2190,
+      "old": 0,
+      "description": "Кружевной лонгслив😍\n \nОттенки: молочный, бежевый, графит\nРазмер единый: 40-46\nСтоимость: 2190₽(1971₽)\n\nДоставка в другие города также осуществляется: почтой/сдэк/✨",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/balmy_tmz/78596-0.jpg",
+        "shop-media/balmy_tmz/78596-1.jpg"
+      ],
+      "source": "https://t.me/balmy_tmz/78596",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 78596,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "78593",
+      "name": "Зимняя куртка ️",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 9999,
+      "old": 0,
+      "description": "Зимняя куртка❄️\n\nШикарная модель с мехом, в которой вы точно не замёрзнете этой зимой😍\n\n•9999₽(8999₽) \n\nВ скобках стоимость для подписчиков канала ТГ и МАХ 🤍",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/balmy_tmz/78593-0.jpg",
+        "shop-media/balmy_tmz/78593-1.jpg"
+      ],
+      "source": "https://t.me/balmy_tmz/78593",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 78593,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "78590",
+      "name": "Капор",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 1590,
+      "old": 0,
+      "description": "Капор🔝\n\nЗаменит вам шапку и шарф🫶🏻\n\nОттенки: белый, бежевый, черный, серый, шоколад\n•1590₽ (1431₽)\n\n✔️в скобках стоимость только для подписчиков телеграмм канала и Мах",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/balmy_tmz/78590-0.jpg",
+        "shop-media/balmy_tmz/78590-1.jpg"
+      ],
+      "source": "https://t.me/balmy_tmz/78590",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 78590,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "78581",
+      "name": "В нашем магазине большой ассортимент носочков и гольфов",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "В нашем магазине большой ассортимент носочков и гольфов🧦 \nЧАСТЬ 2\n\nУспевайте приобрести❄️🤍",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/balmy_tmz/78581-0.jpg",
+        "shop-media/balmy_tmz/78581-1.jpg"
+      ],
+      "source": "https://t.me/balmy_tmz/78581",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 78581,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "78573",
+      "name": "В нашем магазине большой ассортимент носочков и гольфов",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "В нашем магазине большой ассортимент носочков и гольфов 🧦\nЧАСТЬ 1\n\nУспевайте приобрести❄️🤍",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/balmy_tmz/78573-0.jpg",
+        "shop-media/balmy_tmz/78573-1.jpg"
+      ],
+      "source": "https://t.me/balmy_tmz/78573",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 78573,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/balmy_tmz/logo.jpg"
+}

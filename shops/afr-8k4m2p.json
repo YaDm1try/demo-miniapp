@@ -15,6 +15,126 @@
     "Nike Dunk",
     "Кастом"
   ],
+  "theme": "streetwear-light",
+  "sizeSystem": "eu",
+  "customLine": "Кастом",
+  "poster": "afr/5055-1.jpg",
+  "layout": {
+    "heroStyle": "banner",
+    "cardAspect": "classic",
+    "promoLine": "Кастом",
+    "campaign": {
+      "shoe": "afr/4171-0.jpg",
+      "label": "Оригинальные Force, Dunk, Jordan",
+      "headline": "На 30–40%\nдешевле",
+      "delivery": "Доставка по РФ",
+      "action": "Кастомная роспись",
+      "image": "afr/4718-0.jpg",
+      "secondLabel": "AFR Custom",
+      "secondHeadline": "Роспись\nна заказ",
+      "secondCaption": "Ваш рисунок на Air Force 1",
+      "secondAction": "Смотреть работы"
+    }
+  },
+  "info": {
+    "title": "О магазине AFR",
+    "about": "Air Force Russia — оригинальные Nike Air Force 1, Dunk и Air Jordan. Проверяем пары перед отправкой. Доставляем по России СДЭК и Почтой РФ.",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Курьер"
+    ],
+    "trust": "Оригинал · Доставка по всей РФ (СДЭК / Почта) · Проверка перед отправкой",
+    "telegram": "https://t.me/airforcerussia",
+    "channelLabel": "Канал AFR",
+    "feature": {
+      "title": "Кастомная роспись",
+      "description": "Выберите пару и размер, опишите рисунок и цвета. В чате с менеджером приложите пример и уточните стоимость.",
+      "action": "Смотреть кастомы",
+      "line": "Кастом",
+      "image": "afr/4718-0.jpg"
+    },
+    "chart": {
+      "title": "Размеры Nike",
+      "description": "Измерьте обе стопы от пятки до самого длинного пальца. Ориентируйтесь на бо́льшую длину. Посадку конкретной пары уточните у менеджера.",
+      "columns": [
+        "EU",
+        "Длина стопы, см"
+      ],
+      "rows": [
+        [
+          36,
+          22
+        ],
+        [
+          36.5,
+          22.4
+        ],
+        [
+          37.5,
+          22.9
+        ],
+        [
+          38,
+          23.3
+        ],
+        [
+          38.5,
+          23.7
+        ],
+        [
+          39,
+          24.1
+        ],
+        [
+          40,
+          24.5
+        ],
+        [
+          40.5,
+          25
+        ],
+        [
+          41,
+          25.4
+        ],
+        [
+          42,
+          25.8
+        ],
+        [
+          42.5,
+          26.2
+        ],
+        [
+          43,
+          26.7
+        ],
+        [
+          44,
+          27.1
+        ],
+        [
+          44.5,
+          27.5
+        ],
+        [
+          45,
+          27.9
+        ],
+        [
+          45.5,
+          28.3
+        ],
+        [
+          46,
+          28.8
+        ]
+      ],
+      "url": "https://www.nike.com/gb/size-fit/mens-footwear",
+      "label": "Мужская размерная сетка Nike"
+    }
+  },
   "products": [
     {
       "id": "4682",
@@ -47,7 +167,8 @@
       "badge": "",
       "hidden": false,
       "preorder": false,
-      "since": 4682
+      "since": 4682,
+      "priceFrom": true
     },
     {
       "id": "4171",
@@ -74,7 +195,8 @@
       "badge": "",
       "hidden": false,
       "preorder": false,
-      "since": 4171
+      "since": 4171,
+      "priceFrom": true
     },
     {
       "id": "5055",
@@ -99,7 +221,8 @@
       "badge": "",
       "hidden": false,
       "preorder": false,
-      "since": 5055
+      "since": 5055,
+      "priceFrom": false
     },
     {
       "id": "3975",
@@ -131,7 +254,8 @@
       "badge": "",
       "hidden": false,
       "preorder": false,
-      "since": 3975
+      "since": 3975,
+      "priceFrom": true
     },
     {
       "id": "4718",
@@ -150,7 +274,8 @@
       "badge": "",
       "hidden": false,
       "preorder": true,
-      "since": 4718
+      "since": 4718,
+      "priceFrom": false
     },
     {
       "id": "4657",
@@ -178,7 +303,8 @@
       "badge": "",
       "hidden": false,
       "preorder": false,
-      "since": 4657
+      "since": 4657,
+      "priceFrom": true
     },
     {
       "id": "4722",
@@ -204,7 +330,8 @@
       "badge": "",
       "hidden": false,
       "preorder": false,
-      "since": 4722
+      "since": 4722,
+      "priceFrom": true
     },
     {
       "id": "3999",
@@ -236,7 +363,8 @@
       "badge": "",
       "hidden": false,
       "preorder": false,
-      "since": 3999
+      "since": 3999,
+      "priceFrom": true
     },
     {
       "id": "3888",
@@ -255,7 +383,8 @@
       "badge": "",
       "hidden": false,
       "preorder": true,
-      "since": 3888
+      "since": 3888,
+      "priceFrom": false
     },
     {
       "id": "4183",
@@ -284,7 +413,8 @@
       "badge": "",
       "hidden": false,
       "preorder": false,
-      "since": 4183
+      "since": 4183,
+      "priceFrom": true
     },
     {
       "id": "4050",
@@ -313,7 +443,8 @@
       "badge": "",
       "hidden": false,
       "preorder": false,
-      "since": 4050
+      "since": 4050,
+      "priceFrom": true
     },
     {
       "id": "4663",
@@ -332,7 +463,8 @@
       "badge": "",
       "hidden": false,
       "preorder": true,
-      "since": 4663
+      "since": 4663,
+      "priceFrom": false
     }
   ]
 }

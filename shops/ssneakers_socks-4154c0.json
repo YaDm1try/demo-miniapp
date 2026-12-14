@@ -1,0 +1,152 @@
+{
+  "slug": "ssneakers_socks-4154c0",
+  "brand": "SSNEAKERS",
+  "subtitle": "ОРЕНБУРГ",
+  "title": "SSNEAKERS — витрина",
+  "demoBanner": "Демо-витрина для SSNEAKERS · не официальный магазин",
+  "lines": [
+    "Кроссовки и обувь",
+    "Верхняя одежда",
+    "Сумки и аксессуары",
+    "Каталог"
+  ],
+  "theme": "streetwear-dark",
+  "sizeSystem": "eu",
+  "manager": "felistrue",
+  "vk": "",
+  "promo": "SSNEAKERS · Оренбург · Доставка по РФ",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "square",
+    "cover": "shop-media/ssneakers_socks/7958-0.jpg",
+    "city": "Оренбург"
+  },
+  "info": {
+    "title": "SSNEAKERS",
+    "about": "Магазин кроссовок и хайповой одежды I Оренбург\n• отправляем по всей России\n• кладём носочки в подарок\n🤍\nадрес:\nСоветская 40/1 ЦУМ Меридиан 11:00-20:00\n@felistrue\n- для связи\n8(987)872-57-85",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/ssneakers_socks",
+    "channelLabel": "@ssneakers_socks",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "7958",
+      "name": "у нас приехала очень крутая модель от Rick Owens",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 4990,
+      "old": 0,
+      "description": "у нас приехала очень крутая модель от Rick Owens 🗿 \n\nсразу расскажем про сезонность. модель идёт без меха и мембраны, но верх выполнен из кожи, которая не пропускает влагу. поэтому носить их можно не только осенью и весн",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/ssneakers_socks/7958-0.jpg",
+        "shop-media/ssneakers_socks/7958-1.jpg"
+      ],
+      "source": "https://t.me/ssneakers_socks/7958",
+      "sizes": [
+        40,
+        44
+      ],
+      "since": 7958,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7948",
+      "name": "недавно получили еще несколько моделей курток, жилеток и",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 5990,
+      "old": 0,
+      "description": "недавно получили еще несколько моделей курток, жилеток и балаклав 💥\n\nкуртки:\nMoncler Batman \nчерная 46-52\nсиняя 46-50\n5990₽\n\nCanada Goose \nчерная 46-50\nсиняя 48\n5990₽\n\nжилетки:\nMoncler Batman \nчерная 46-52\nсиняя 46-50\n39",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/ssneakers_socks/7948-0.jpg",
+        "shop-media/ssneakers_socks/7948-1.jpg"
+      ],
+      "source": "https://t.me/ssneakers_socks/7948",
+      "sizes": [
+        44,
+        46
+      ],
+      "since": 7948,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7938",
+      "name": "Chrome Hearts: больше, чем просто бренд",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "🖤Chrome Hearts: больше, чем просто бренд\n\nподготовили для вас небольшой обзор на один из самых узнаваемых брендов, рассказали немного о его истории и особенностях.\n\nа теперь к самому интересному: в нашем магазине предста",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/ssneakers_socks/7938-0.jpg",
+        "shop-media/ssneakers_socks/7938-1.jpg"
+      ],
+      "source": "https://t.me/ssneakers_socks/7938",
+      "sizes": [
+        40
+      ],
+      "since": 7938,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7925",
+      "name": "дождались",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "дождались! 🔥\n\nвстречайте долгожданную поставку Timberland 👟\n\nполучили модели как с мехом, так и без. та самая беспроигрышная классика, которая уже много лет не теряет актуальности. отлично вписываются в осенние и зимние",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/ssneakers_socks/7925-0.jpg",
+        "shop-media/ssneakers_socks/7925-1.jpg"
+      ],
+      "source": "https://t.me/ssneakers_socks/7925",
+      "sizes": [],
+      "since": 7925,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "7914",
+      "name": "ну и заключительная 7-я часть нашего обзора",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "ну и заключительная 7-я часть нашего обзора!\nцены и размеры в комментариях\n\nспециально загружали каждую фотографию отдельно, без коллажей, чтобы вы могли приблизить и внимательно рассмотреть каждую модель и все детали 🔍",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/ssneakers_socks/7914-0.jpg",
+        "shop-media/ssneakers_socks/7914-1.jpg"
+      ],
+      "source": "https://t.me/ssneakers_socks/7914",
+      "sizes": [
+        40
+      ],
+      "since": 7914,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/ssneakers_socks/logo.jpg"
+}

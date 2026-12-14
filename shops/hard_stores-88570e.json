@@ -1,0 +1,215 @@
+{
+  "slug": "hard_stores-88570e",
+  "brand": "Hard Store ️",
+  "subtitle": "TELEGRAM STORE",
+  "title": "Hard Store ️ — витрина",
+  "demoBanner": "Демо-витрина для Hard Store ️ · не официальный магазин",
+  "lines": [
+    "Верхняя одежда",
+    "Кроссовки и обувь",
+    "Джинсы и брюки"
+  ],
+  "theme": "streetwear-light",
+  "sizeSystem": "eu",
+  "manager": "hards_manager",
+  "vk": "",
+  "promo": "Hard Store ️ · Доставка по РФ",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "square",
+    "cover": "shop-media/hard_stores/3418-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "Hard Store ️",
+    "about": "💜\nМагазин качественных реплик брендовой одежды и кроссовок\n\n📦\nДоставляем по РФ и СНГ\n🕖\nРаботаем онлайн:\n07:00-23:59\n🕖\nГрафик магазина:\n10:00-19:00\n👨‍💻\nНаш продавец:\n@hards_manager\n💬\nОтзывы:\n@hard_otzivi",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/hard_stores",
+    "channelLabel": "@hard_stores",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "3418",
+      "name": "Ветровка - Mertra",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 3490,
+      "old": 0,
+      "description": "💥 Ветровка - Mertra 🤯\n\n🔥 Размеры XS-2XL ( 6 размеров в наличии ) \n\nЦена: 3.490₽ 😏\n\n🔸В пакете\n🔸Отличное, оригинальное качество (LUX РЕПЛИКА)\n🔸Все бирки имеются\n🔸Подходит для повседневной носки осенью\n\nНавигация по магазин",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/hard_stores/3418-0.jpg",
+        "shop-media/hard_stores/3418-1.jpg"
+      ],
+      "source": "https://t.me/hard_stores/3418",
+      "sizes": [],
+      "since": 3418,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "3413",
+      "name": "Nike Air Force 1 High",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 4090,
+      "old": 0,
+      "description": "👕 Nike Air Force 1 High 🤯\n\nРазмеры: 36-46📐\n\nЦена: 4.090₽ 😏\n\n🔸В фирменной коробке\n🔸Отличное, оригинальное качество  \n🔸Все QR-коды и бирки имеются\n🔸Обувь для повседневной \nноски зимой ❄️\n\nНавигация по магазину 😮\n\n✉️ Заказа",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/hard_stores/3413-0.jpg",
+        "shop-media/hard_stores/3413-1.jpg"
+      ],
+      "source": "https://t.me/hard_stores/3413",
+      "sizes": [
+        36,
+        46
+      ],
+      "since": 3413,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "3408",
+      "name": "Nike Air Jordan 13",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 4190,
+      "old": 0,
+      "description": "👿 Nike Air Jordan 13 \n\nРазмеры: 36-48📐\n\nЦена: 4.190₽ 😏\n\n🔸В фирменной коробке\n🔸Отличное, оригинальное качество (LUX РЕПЛИКА)\n🔸Все QR коды и бирки имеются\n🔸Отличная поддержка ступни\n🔸Подходит для повседневной носки\n\nНавига",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/hard_stores/3408-0.jpg",
+        "shop-media/hard_stores/3408-1.jpg"
+      ],
+      "source": "https://t.me/hard_stores/3408",
+      "sizes": [
+        36
+      ],
+      "since": 3408,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "3403",
+      "name": "Lanvin Curb",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 4290,
+      "old": 0,
+      "description": "💄 Lanvin Curb 🥰\n\nРазмеры: 36-48📐\n\nЦена: 4.290₽ 😏\n\n🔸В фирменной коробке\n🔸Отличное, оригинальное качество (LUX РЕПЛИКА)\n🔸Все QR коды и бирки имеются\n🔸Отличная поддержка ступни\n🔸Подходит для повседневной носки \n\nНавигация п",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/hard_stores/3403-0.jpg",
+        "shop-media/hard_stores/3403-1.jpg"
+      ],
+      "source": "https://t.me/hard_stores/3403",
+      "sizes": [
+        36
+      ],
+      "since": 3403,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "3398",
+      "name": "Nike P-6000",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 3890,
+      "old": 0,
+      "description": "👕 Nike P-6000 🧛\n\nРазмеры: 36-46📐\n\nЦена: 3.890₽ 😏\n\n🔸В фирменной коробке\n🔸Отличное, оригинальное качество (LUX РЕПЛИКА)\n🔸Все QR коды и бирки имеются\n🔸Отличная поддержка ступни\n🔸Подходит для повседневной носки\n\nНавигация по",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/hard_stores/3398-0.jpg",
+        "shop-media/hard_stores/3398-1.jpg"
+      ],
+      "source": "https://t.me/hard_stores/3398",
+      "sizes": [
+        36,
+        46
+      ],
+      "since": 3398,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "3393",
+      "name": "Lanvin Curb",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 4290,
+      "old": 0,
+      "description": "💄 Lanvin Curb 🥰\n\nРазмеры: 36-48📐\n\nЦена: 4.290₽ 😏\n\n🔸В фирменной коробке\n🔸Отличное, оригинальное качество (LUX РЕПЛИКА)\n🔸Все QR коды и бирки имеются\n🔸Отличная поддержка ступни\n🔸Подходит для повседневной носки \n\nНавигация п",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/hard_stores/3393-0.jpg",
+        "shop-media/hard_stores/3393-1.jpg"
+      ],
+      "source": "https://t.me/hard_stores/3393",
+      "sizes": [
+        36
+      ],
+      "since": 3393,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "3388",
+      "name": "Джинсы - Зимние",
+      "line": "Джинсы и брюки",
+      "color": "",
+      "sku": "",
+      "price": 2190,
+      "old": 0,
+      "description": "💥 Джинсы - Зимние 😡\n\n🔥 Размеры S-2XL ( 5 размеров в наличии ) \n\nЦена: 2.190₽ 😏\n\n🔸В пакете\n🔸Уплотнитель - синтепон\n🔸Отличное, оригинальное качество (LUX РЕПЛИКА)\n🔸Все бирки имеются\n🔸Подходит для повседневной носки \n\nНавиг",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/hard_stores/3388-0.jpg",
+        "shop-media/hard_stores/3388-1.jpg"
+      ],
+      "source": "https://t.me/hard_stores/3388",
+      "sizes": [],
+      "since": 3388,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "3383",
+      "name": "Ботинки - Timberland",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 4690,
+      "old": 0,
+      "description": "🍸 Ботинки - Timberland 💥\n\nРазмеры: 38-48📐\n\nЦена: 4.690₽ 😏\n\n🔸В фирменной коробке\n🔸Отличное, оригинальное качество (LUX РЕПЛИКА)\n🔸Все QR коды и бирки имеются\n🔸Отличная поддержка ступни\n🔸Подходит для повседневной носки\n\nНав",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/hard_stores/3383-0.jpg",
+        "shop-media/hard_stores/3383-1.jpg"
+      ],
+      "source": "https://t.me/hard_stores/3383",
+      "sizes": [
+        38
+      ],
+      "since": 3383,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/hard_stores/logo.jpg"
+}

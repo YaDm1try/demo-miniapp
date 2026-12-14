@@ -1,0 +1,210 @@
+{
+  "slug": "holden13_store-7c053e",
+  "brand": "HOLDEN13_STORE",
+  "subtitle": "TELEGRAM STORE",
+  "title": "HOLDEN13_STORE — витрина",
+  "demoBanner": "Демо-витрина для HOLDEN13_STORE · не официальный магазин",
+  "lines": [
+    "Футболки",
+    "Каталог"
+  ],
+  "theme": "noir-luxury",
+  "sizeSystem": "unique",
+  "manager": "holdencaulf13",
+  "vk": "",
+  "promo": "HOLDEN13_STORE · Доставка по РФ",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/holden13_store/4372-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "HOLDEN13_STORE",
+    "about": "✅\nSince 2016\nБолее 400 отзывов VK/Inst\nБолее 300 отзывов Avito\nДоставка по РФ/Авито Доставка есть\n🚚\nKrasnodar\n🌞\n/Luhansk\n⚒\nY2K/Sk8/outdoor/vintage/Casual",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/Holden13_Store",
+    "channelLabel": "@Holden13_Store",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "4372",
+      "name": "️My Chemical Romance The Black Parade vintage double sid",
+      "line": "Футболки",
+      "color": "",
+      "sku": "",
+      "price": 3500,
+      "old": 0,
+      "description": "☠️My Chemical Romance The Black Parade vintage double sided promo merch shirt \nРазмер L \nСостояние: отличное \nЦена 3500р \n   \nДля покупки пишите - @HoldenCaulf13",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/holden13_store/4372-0.jpg",
+        "shop-media/holden13_store/4372-1.jpg"
+      ],
+      "source": "https://t.me/Holden13_Store/4372",
+      "sizes": [
+        "L"
+      ],
+      "since": 4372,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4371",
+      "name": "GG Allin (I’m your enemy) vintage rare 00s American hard",
+      "line": "Футболки",
+      "color": "",
+      "sku": "",
+      "price": 4000,
+      "old": 0,
+      "description": "🔥GG Allin (I’m your enemy) vintage rare 00s American hardcore  promo merch shirt \nРазмер L \nСостояние: отличное \nЦена 4000р \nБланк Swan 🇺🇸 \n   \nДля покупки пишите - @HoldenCaulf13",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/holden13_store/4371-0.jpg"
+      ],
+      "source": "https://t.me/Holden13_Store/4371",
+      "sizes": [
+        "M"
+      ],
+      "since": 4371,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4370",
+      "name": "️Bauhaus British post punk band promo merch shirt",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "♥️Bauhaus British post punk band  promo merch shirt \nРазмер M ( женский) \nСостояние: отличное \nПродано",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/holden13_store/4370-0.jpg"
+      ],
+      "source": "https://t.me/Holden13_Store/4370",
+      "sizes": [
+        "M"
+      ],
+      "since": 4370,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4368",
+      "name": "Mayhem 25 years anniversary double sided rare black meta",
+      "line": "Футболки",
+      "color": "",
+      "sku": "",
+      "price": 4000,
+      "old": 0,
+      "description": "😈Mayhem 25 years anniversary double sided rare black metal official promo merch shirt \nРазмер L/XL\nСостояние: отличное \nЦена 4000р \n   \nДля покупки пишите - @HoldenCaulf13",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/holden13_store/4368-0.jpg",
+        "shop-media/holden13_store/4368-1.jpg"
+      ],
+      "source": "https://t.me/Holden13_Store/4368",
+      "sizes": [
+        "L"
+      ],
+      "since": 4368,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4367",
+      "name": "mgla Groza black metal official promo merch shirt",
+      "line": "Футболки",
+      "color": "",
+      "sku": "",
+      "price": 2300,
+      "old": 0,
+      "description": "🌩mgla Groza black metal official promo merch shirt \nРазмер L \nСостояние: отличное \nЦена 2300р \n   \nДля покупки пишите - @HoldenCaulf13",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/holden13_store/4367-0.jpg"
+      ],
+      "source": "https://t.me/Holden13_Store/4367",
+      "sizes": [
+        "L"
+      ],
+      "since": 4367,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4366",
+      "name": "Back to the Future official movie promo merch shirt",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "🚘Back to the Future official movie promo merch shirt \nРазмер XL/XXL\nСостояние: отличное \nПродано",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/holden13_store/4366-0.jpg"
+      ],
+      "source": "https://t.me/Holden13_Store/4366",
+      "sizes": [
+        "XL"
+      ],
+      "since": 4366,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4364",
+      "name": "️Zombie Makeout Club Hearltess Demon official manga shir",
+      "line": "Футболки",
+      "color": "",
+      "sku": "",
+      "price": 1900,
+      "old": 0,
+      "description": "♥️Zombie Makeout Club Hearltess Demon official manga shirt \nРазмер L \nСостояние отличное \nЦена 1900р \n   \nДля покупки пишите - @HoldenCaulf13",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/holden13_store/4364-0.jpg"
+      ],
+      "source": "https://t.me/Holden13_Store/4364",
+      "sizes": [
+        "L"
+      ],
+      "since": 4364,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4363",
+      "name": "BeEr The essential element fun shirt",
+      "line": "Футболки",
+      "color": "",
+      "sku": "",
+      "price": 1900,
+      "old": 0,
+      "description": "🍺BeEr The essential element fun shirt \nРазмер XL \nСостояние отличное \nЦена 1900р \n   \nДля покупки пишите - @HoldenCaulf13",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/holden13_store/4363-0.jpg"
+      ],
+      "source": "https://t.me/Holden13_Store/4363",
+      "sizes": [
+        "XL"
+      ],
+      "since": 4363,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/holden13_store/logo.jpg"
+}

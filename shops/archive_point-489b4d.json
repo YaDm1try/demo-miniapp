@@ -1,0 +1,192 @@
+{
+  "slug": "archive_point-489b4d",
+  "brand": "ARCHIVE.POINT",
+  "subtitle": "КАЗАНЬ",
+  "title": "ARCHIVE.POINT — витрина",
+  "demoBanner": "Демо-витрина для ARCHIVE.POINT · не официальный магазин",
+  "lines": [
+    "Сумки и аксессуары",
+    "Каталог",
+    "Худи и трикотаж"
+  ],
+  "theme": "heritage-denim",
+  "sizeSystem": "unique",
+  "manager": "muted_chaos",
+  "vk": "",
+  "promo": "ARCHIVE.POINT · Казань · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "portrait",
+    "cover": "shop-media/archive_point/6613-0.jpg",
+    "city": "Казань"
+  },
+  "info": {
+    "title": "ARCHIVE.POINT",
+    "about": "Архив. Винтаж. Ресейл.\n•шоурум работает по предзаписи на Пушкина 52, 2 этаж, офис 209/3, Казань\n•Для связи\n@muted_chaos\n•мы на Авито и OSKELLY\n•инстаграм\n@archive\n.point",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/archive_point",
+    "channelLabel": "@archive_point",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "6613",
+      "name": "проведем инвентаризацию по прошлым видео",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "проведем инвентаризацию по прошлым видео🤓\nи дополнительно снизим цену!\n\nв наличии остались:\n\nсумка Scervino 6000  5000\nсумка Gucci черная 11000  8000\nсумка Braccialini 7000  5000 продана\n\nклипсы крыжовник 5000  3500\nклип",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/archive_point/6613-0.jpg",
+        "shop-media/archive_point/6613-1.jpg"
+      ],
+      "source": "https://t.me/archive_point/6613",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 6613,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6601",
+      "name": "АПДЕЙТ ПО СЕЙЛУ ️",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "АПДЕЙТ ПО СЕЙЛУ⚡️\n\nрекомендую не откладывать задуманное 🌸",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/archive_point/6601-0.jpg",
+        "shop-media/archive_point/6601-1.jpg"
+      ],
+      "source": "https://t.me/archive_point/6601",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 6601,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6599",
+      "name": "ОБРАТИТЕ ПОЖАЛУЙСТА ВНИМАНИЕ ‼️",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "ОБРАТИТЕ ПОЖАЛУЙСТА ВНИМАНИЕ ‼️ \nорудуют какие-то мошенники!\n\nпожалуйста, ни с кем не договаривайтесь, в архиве кроме меня (Кати) на аккаунте @muted_chaos никого больше нет. никаких сотрудников и тд\n\nПожалуйста, будьте в",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/archive_point/6599-0.jpg"
+      ],
+      "source": "https://t.me/archive_point/6599",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 6599,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6591",
+      "name": "20 июня встречаемся на Винтажном маркете от",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "20 июня встречаемся на Винтажном маркете от @moscowmarketkzn\n\nС 10:00 до 19:00 привезём любимый винтаж, интересные аксессуары и много классных находок.\n\nЕсли давно хотели познакомиться с нами лично, примерить понравившие",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/archive_point/6591-0.jpg"
+      ],
+      "source": "https://t.me/archive_point/6591",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 6591,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6590",
+      "name": "Если вы в Казани в эти выходные и не придумали, чем заня",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Если вы в Казани в эти выходные и не придумали, чем заняться, эта афиша для вас!🥬🍅🫑🌽",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/archive_point/6590-0.jpg"
+      ],
+      "source": "https://t.me/archive_point/6590",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 6590,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6586",
+      "name": "Пепельница-икорница «Ракушка»",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 10500,
+      "old": 0,
+      "description": "Пепельница-икорница «Ракушка»\nИталия 1950е\n10500₽\n\nКоллекционный архив: изящный предмет интерьера с историей — винтажная пепельница-икорница в форме морского гребешка\n\nИзделие выполнено из тяжелого высококачественного пр",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/archive_point/6586-0.jpg",
+        "shop-media/archive_point/6586-1.jpg"
+      ],
+      "source": "https://t.me/archive_point/6586",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 6586,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6581",
+      "name": "Кольчужная сумочка",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 17000,
+      "old": 0,
+      "description": "Кольчужная сумочка\nMüller & Söhne\n1890–1920-е гг.\n17000₽\n\nантикварная кольчужная сумочка эпохи позднего модерна / раннего арт-деко. Настоящий арт-объект, изготовленный в знаменитом ювелирном центре Германии — Пфорцхайме.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/archive_point/6581-0.jpg",
+        "shop-media/archive_point/6581-1.jpg"
+      ],
+      "source": "https://t.me/archive_point/6581",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 6581,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/archive_point/logo.jpg"
+}

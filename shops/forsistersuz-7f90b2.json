@@ -1,0 +1,216 @@
+{
+  "slug": "forsistersuz-7f90b2",
+  "brand": "4SISTERS.UZ",
+  "subtitle": "ТАШКЕНТ",
+  "title": "4SISTERS.UZ — витрина",
+  "demoBanner": "Демо-витрина для 4SISTERS.UZ · не официальный магазин",
+  "lines": [
+    "Платья и костюмы",
+    "Сумки и аксессуары"
+  ],
+  "theme": "editorial-boutique",
+  "sizeSystem": "clothing",
+  "manager": "forsistersadmin",
+  "vk": "",
+  "promo": "4SISTERS.UZ · Ташкент · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/forsistersuz/40870-0.jpg",
+    "city": "Ташкент"
+  },
+  "info": {
+    "title": "4SISTERS.UZ",
+    "about": "💞\n4SISTERS — сеть женской одежды, обуви и сумок\n👗\n🥿\n👜\n📍\nг. Ташкент\n📞\n+998 99 365 75 00\n👩‍💻\nАдмин:\n@forsistersadmin\n🏬\nНаши филиалы:\n1️⃣\nТРЦ Atlas, Чиланзар, 3-этаж\n2️⃣\nMagic City, 23-магазин",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/forsistersuz",
+    "channelLabel": "@forsistersuz",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "40870",
+      "name": "Платье «Аристократка»",
+      "line": "Платья и костюмы",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "✨Платье «Аристократка»\n🧵 Ткань: хлопок+эластан\n📏 Длина: 130см\n📐 Размеры: M,L,XL,2XL\n📌Пр-во: Китай\n💵 Цена: 995.000 сум\n\n✅ Есть в наличии:\n• Atlas, Чиланзар, 3-этаж\n\n✍️ Связь: @forsistersadmin\n📦 Доставка по всему Узбекиста",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/forsistersuz/40870-0.jpg"
+      ],
+      "source": "https://t.me/forsistersuz/40870",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "since": 40870,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "40869",
+      "name": "Платье «Аристократка»",
+      "line": "Платья и костюмы",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "✨Платье «Аристократка»\n🧵 Ткань: хлопок+эластан\n📏 Длина: 130см\n📐 Размеры: M,L,XL,2XL\n📌Пр-во: Китай\n💵 Цена: 995.000 сум\n\n✅ Есть в наличии:\n• Atlas, Чиланзар, 3-этаж\n\n✍️ Связь: @forsistersadmin\n📦 Доставка по всему Узбекиста",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/forsistersuz/40869-0.jpg"
+      ],
+      "source": "https://t.me/forsistersuz/40869",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "since": 40869,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "40867",
+      "name": "Платье «Хюррем Султан»",
+      "line": "Платья и костюмы",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "✨Платье «Хюррем Султан»\n🧵 Ткань: хлопок+эластан\n📏 Длина: 133-135см\n📐 Размеры: M,L,XL,2XL\n📌Пр-во: Китай\n💵 Цена: 995.000 сум\n\n✅ Есть в наличии:\n• Atlas, Чиланзар, 3-этаж\n\n✍️ Связь: @forsistersadmin\n📦 Доставка по всему Узбе",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/forsistersuz/40867-0.jpg"
+      ],
+      "source": "https://t.me/forsistersuz/40867",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "since": 40867,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "40865",
+      "name": "Платье с мелкими стразами по всей поверхности и декорати",
+      "line": "Платья и костюмы",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "✨ Платье с мелкими стразами по всей поверхности и декоративными пуговицами\n🧵 Ткань: хлопок+эластан\n📏 Длина: 140см\n📐 Размеры: M,L,XL,2XL\n📌Пр-во: Китай\n💵 Цена: 855.000 сум\n\n✅ Есть в наличии:\n• Atlas, Чиланзар, 3-этаж\n\n✍️ С",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/forsistersuz/40865-0.jpg"
+      ],
+      "source": "https://t.me/forsistersuz/40865",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "since": 40865,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "40863",
+      "name": "Агар тополмай юрган бўсейиз, Атласда примерочныйда унути",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Агар тополмай юрган бўсейиз, Атласда примерочныйда унутиб қолдирибсиз. Кассага олиб қўйдик\n\nДевочки, кто-то из вас забыл бижу в примерочной в Атласе. Мы убрали  ее на кассу.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/forsistersuz/40863-0.jpg"
+      ],
+      "source": "https://t.me/forsistersuz/40863",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 40863,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "40862",
+      "name": "️ Юбка-плиссе из экокожи",
+      "line": "Платья и костюмы",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "⚡️ Юбка-плиссе из экокожи\n📏 Размер: СТАНДАРТ\n📐 Длина: 80см\n🇨🇳 Пр-во: Китай\n💵 Цена: 550.000 сум\n✅ Есть в наличии:\n\n• Atlas, Чиланзар, 3-этаж\n• Magic City, 23-магазин\n\n⸻\n✍️ @forsistersadmin\n🚚 Доставка по всему Узбекистану",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/forsistersuz/40862-0.jpg"
+      ],
+      "source": "https://t.me/forsistersuz/40862",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 40862,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "40861",
+      "name": "️ Юбка-плиссе из экокожи",
+      "line": "Платья и костюмы",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "⚡️ Юбка-плиссе из экокожи\n📏 Размер: СТАНДАРТ\n📐 Длина: 80см\n🇨🇳 Пр-во: Китай\n💵 Цена: 550.000 сум\n✅ Есть в наличии:\n\n• Atlas, Чиланзар, 3-этаж\n• Magic City, 23-магазин\n\n⸻\n✍️ @forsistersadmin\n🚚 Доставка по всему Узбекистану",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/forsistersuz/40861-0.jpg"
+      ],
+      "source": "https://t.me/forsistersuz/40861",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 40861,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "40860",
+      "name": "️ Юбка-плиссе из экокожи",
+      "line": "Платья и костюмы",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "⚡️ Юбка-плиссе из экокожи\n📏 Размер: СТАНДАРТ\n📐 Длина: 80см\n🇨🇳 Пр-во: Китай\n💵 Цена: 550.000 сум\n✅ Есть в наличии:\n\n• Atlas, Чиланзар, 3-этаж\n• Magic City, 23-магазин\n\n⸻\n✍️ @forsistersadmin\n🚚 Доставка по всему Узбекистану",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/forsistersuz/40860-0.jpg"
+      ],
+      "source": "https://t.me/forsistersuz/40860",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 40860,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/forsistersuz/logo.jpg"
+}

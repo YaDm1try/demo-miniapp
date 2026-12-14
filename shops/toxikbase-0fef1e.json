@@ -1,0 +1,215 @@
+{
+  "slug": "toxikbase-0fef1e",
+  "brand": "TOXIK BASE SHOWROOM",
+  "subtitle": "TELEGRAM STORE",
+  "title": "TOXIK BASE SHOWROOM — витрина",
+  "demoBanner": "Демо-витрина для TOXIK BASE SHOWROOM · не официальный магазин",
+  "lines": [
+    "Каталог"
+  ],
+  "theme": "noir-luxury",
+  "sizeSystem": "unique",
+  "manager": "vannoker",
+  "vk": "",
+  "promo": "TOXIK BASE SHOWROOM · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/toxikbase/7474-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "TOXIK BASE SHOWROOM",
+    "about": "Toxik base - шоурум в центре Москвы с самым отборным ассортиментом.\n👐🏻\nАдрес: 1 басманный переулок 2/25 (есть точка на Яндекс картах)\n-канал с наличием -",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/toxikbase",
+    "channelLabel": "@toxikbase",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "7474",
+      "name": "Versace 2007 (кожа телёнок )",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Versace 2007 (кожа телёнок🐮) \nСостояние - 8/10 (подклад) \nРазмер - xl \n24.567 (в свое время стоила 5 месячных зарплат) \n📞@vannoker",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/toxikbase/7474-0.jpg",
+        "shop-media/toxikbase/7474-1.jpg"
+      ],
+      "source": "https://t.me/toxikbase/7474",
+      "sizes": [
+        "XL"
+      ],
+      "since": 7474,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7472",
+      "name": "Это и то что выше только 1/10 часть того что есть в шопе",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Это и то что выше только 1/10 часть того что есть в шопе…😉",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/toxikbase/7472-0.jpg",
+        "shop-media/toxikbase/7472-1.jpg"
+      ],
+      "source": "https://t.me/toxikbase/7472",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 7472,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7469",
+      "name": "Еще чуток",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Еще чуток",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/toxikbase/7469-0.jpg",
+        "shop-media/toxikbase/7469-1.jpg"
+      ],
+      "source": "https://t.me/toxikbase/7469",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 7469,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7466",
+      "name": "Я могу так бесконечно…",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Я могу так бесконечно…",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/toxikbase/7466-0.jpg",
+        "shop-media/toxikbase/7466-1.jpg"
+      ],
+      "source": "https://t.me/toxikbase/7466",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 7466,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7463",
+      "name": "Еще жирок",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Еще жирок",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/toxikbase/7463-0.jpg",
+        "shop-media/toxikbase/7463-1.jpg"
+      ],
+      "source": "https://t.me/toxikbase/7463",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 7463,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7460",
+      "name": "Покупайте или выкину",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Покупайте или выкину",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/toxikbase/7460-0.jpg",
+        "shop-media/toxikbase/7460-1.jpg"
+      ],
+      "source": "https://t.me/toxikbase/7460",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 7460,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7457",
+      "name": "Боже храни токсик бэйс",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Боже храни токсик бэйс",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/toxikbase/7457-0.jpg",
+        "shop-media/toxikbase/7457-1.jpg"
+      ],
+      "source": "https://t.me/toxikbase/7457",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 7457,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7455",
+      "name": "Мал клоп да вонюч",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Мал клоп да вонюч",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/toxikbase/7455-0.jpg",
+        "shop-media/toxikbase/7455-1.jpg"
+      ],
+      "source": "https://t.me/toxikbase/7455",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 7455,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/toxikbase/logo.jpg"
+}

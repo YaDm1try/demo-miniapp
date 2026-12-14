@@ -1,0 +1,194 @@
+{
+  "slug": "egoisthypeshop-afe4c4",
+  "brand": "ЭГОИСТ - магазин одежды и крос",
+  "subtitle": "TELEGRAM STORE",
+  "title": "ЭГОИСТ - магазин одежды и крос — витрина",
+  "demoBanner": "Демо-витрина для ЭГОИСТ - магазин одежды и крос · не официальный магазин",
+  "lines": [
+    "Каталог",
+    "Кроссовки и обувь",
+    "Верхняя одежда"
+  ],
+  "theme": "streetwear-dark",
+  "sizeSystem": "eu",
+  "manager": "marsel_u",
+  "vk": "",
+  "promo": "ЭГОИСТ - магазин одежды и крос · Доставка по РФ",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "square",
+    "cover": "shop-media/egoisthypeshop/3634-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "ЭГОИСТ - магазин одежды и крос",
+    "about": "Эгоист Хайп Шоп\nДоставка по Уфе и всей России 🔥\nПо поводу консультации / оформления заказа писать: @marsel_u",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/egoisthypeshop",
+    "channelLabel": "@egoisthypeshop",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "3634",
+      "name": "ЗАКРЫТИЕ МАГАЗИНА И ЛИКВИДАЦИЯ ТОВАРА -50% К сожалению э",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "ЗАКРЫТИЕ МАГАЗИНА И ЛИКВИДАЦИЯ ТОВАРА -50% К сожалению это не байт и не прикол. Мы долго держались, но обстоятельства сложились так что этот год стал для Эгоиста последним. Будем рады если вы приедете за покупками и подд",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/egoisthypeshop/3634-0.jpg",
+        "shop-media/egoisthypeshop/3634-1.jpg"
+      ],
+      "source": "https://t.me/egoisthypeshop/3634",
+      "sizes": [],
+      "since": 3634,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "3632",
+      "name": "У нас новая вывеска",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "У нас новая вывеска 🔥",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/egoisthypeshop/3632-0.jpg"
+      ],
+      "source": "https://t.me/egoisthypeshop/3632",
+      "sizes": [],
+      "since": 3632,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "3631",
+      "name": "КОНЕЦ ИСТОРИИ",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "КОНЕЦ ИСТОРИИ",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/egoisthypeshop/3631-0.jpg"
+      ],
+      "source": "https://t.me/egoisthypeshop/3631",
+      "sizes": [],
+      "since": 3631,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "3630",
+      "name": "Черная пятница в Эгоисте",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Черная пятница в Эгоисте!\nСкидка -30% на все товары магазина.\nДействует только 27, 28, 29 ноября.\nКроссовки, зимние куртки, теплые костюмы, теплые штаны, аксессуары, толстовки и многое другое.\n\nПо промокоду: ЧЕРНАЯ ПЯТНИ",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/egoisthypeshop/3630-0.jpg"
+      ],
+      "source": "https://t.me/egoisthypeshop/3630",
+      "sizes": [],
+      "since": 3630,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "3629",
+      "name": "Успевайте выгодно купить куртку к предстоящим холодам",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Успевайте выгодно купить куртку к предстоящим холодам 🔥",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/egoisthypeshop/3629-0.jpg"
+      ],
+      "source": "https://t.me/egoisthypeshop/3629",
+      "sizes": [],
+      "since": 3629,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "3628",
+      "name": "Черная пятница в Эгоисте",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Черная пятница в Эгоисте!\nСкидка -25% на все товары магазина.\nДействует только 12, 13, 14, 15 ноября.\nКроссовки, зимние куртки, теплые костюмы, теплые штаны, аксессуары, толстовки и многое другое.\n\nПо промокоду: ЧЕРНАЯ П",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/egoisthypeshop/3628-0.jpg"
+      ],
+      "source": "https://t.me/egoisthypeshop/3628",
+      "sizes": [],
+      "since": 3628,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "3627",
+      "name": "СКИДКА -20% или АКЦИЯ 1+1=3",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "СКИДКА -20% или АКЦИЯ 1+1=3 🔥\nСкинь другу или подруге этот пост!\nДействует только 9, 10, 11 ноября.\nПо промокоду: «ЭГОИСТ НОЯБРЬ»\nУспейте выгодно закупиться.\n\n* в подарок идёт товар который дешевле двух других в вашей по",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/egoisthypeshop/3627-0.jpg"
+      ],
+      "source": "https://t.me/egoisthypeshop/3627",
+      "sizes": [],
+      "since": 3627,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "3626",
+      "name": "Нам сказали сделать рекламу, мы сделали",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Нам сказали сделать рекламу, мы сделали.",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/egoisthypeshop/3626-0.jpg"
+      ],
+      "source": "https://t.me/egoisthypeshop/3626",
+      "sizes": [],
+      "since": 3626,
+      "hidden": false,
+      "preorder": true
+    }
+  ],
+  "logo": "shop-media/egoisthypeshop/logo.jpg"
+}

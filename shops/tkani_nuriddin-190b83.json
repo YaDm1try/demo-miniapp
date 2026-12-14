@@ -1,0 +1,105 @@
+{
+  "slug": "tkani_nuriddin-190b83",
+  "brand": "TKANI_NURIDDIN ДОСТАВКА ТКАНИ",
+  "subtitle": "TELEGRAM STORE",
+  "title": "TKANI_NURIDDIN ДОСТАВКА ТКАНИ — витрина",
+  "demoBanner": "Демо-витрина для TKANI_NURIDDIN ДОСТАВКА ТКАНИ · не официальный магазин",
+  "lines": [
+    "Каталог",
+    "Худи и трикотаж"
+  ],
+  "theme": "soft-showroom",
+  "sizeSystem": "clothing",
+  "manager": "textile8",
+  "vk": "",
+  "promo": "TKANI_NURIDDIN ДОСТАВКА ТКАНИ · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/tkani_nuriddin/22362-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "TKANI_NURIDDIN ДОСТАВКА ТКАНИ",
+    "about": "🛵\nЗаказать:\n@TEXTILE8\nПонедельник выходной\n⚜\n|Ткани Нуриддин|\n⚜\nOffice E ряд 51 shop\n🌷\nМагазин Тканей!\n🌷\n⚠️\nУсловия Доставки\n⚠️\n‼️\nУказать адрес ( локация ) и тел номер. Доставка по всему Узбекистану .\n+99894 618-1212",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/TKANI_NURIDDIN",
+    "channelLabel": "@TKANI_NURIDDIN",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "22362",
+      "name": "Однотонный Бархат",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 40000,
+      "old": 0,
+      "description": "Однотонный Бархат \nШирина : 1.50 м \nЦена : 40 000\n\nДля заказа : @textile8 \n📞+998 94618 1212",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/tkani_nuriddin/22362-0.jpg",
+        "shop-media/tkani_nuriddin/22362-1.jpg"
+      ],
+      "source": "https://t.me/TKANI_NURIDDIN/22362",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 22362,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "22353",
+      "name": "Супрем - Трикотаж",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 42000,
+      "old": 0,
+      "description": "Супрем - Трикотаж \n\nСтоимость : 42 000 сум / м \nЭни : Ширина : 1.90 метр\nСтрана : Узбекистан 🇺🇿 \n\nДля заказа : @textile8 \n📞+998 94618 1212",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/tkani_nuriddin/22353-0.jpg",
+        "shop-media/tkani_nuriddin/22353-1.jpg"
+      ],
+      "source": "https://t.me/TKANI_NURIDDIN/22353",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 22353,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "22346",
+      "name": "Фасон",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Фасон😍😍\nDvoyka kostyum-yubka\nDvoyka shimli kostyum\nUzun kardigan\nKalta kardigan\nKlassik pidjak\nBelbog‘li uzun pidjak",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/tkani_nuriddin/22346-0.jpg"
+      ],
+      "source": "https://t.me/TKANI_NURIDDIN/22346",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 22346,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/tkani_nuriddin/logo.jpg"
+}

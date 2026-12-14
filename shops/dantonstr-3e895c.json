@@ -1,0 +1,214 @@
+{
+  "slug": "dantonstr-3e895c",
+  "brand": "Danton Store",
+  "subtitle": "TELEGRAM STORE",
+  "title": "Danton Store — витрина",
+  "demoBanner": "Демо-витрина для Danton Store · не официальный магазин",
+  "lines": [
+    "Каталог"
+  ],
+  "theme": "nordic-linen",
+  "sizeSystem": "clothing",
+  "manager": "gkgkdanton",
+  "vk": "",
+  "promo": "Danton Store · Доставка по РФ",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "portrait",
+    "cover": "shop-media/dantonstr/5113-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "Danton Store",
+    "about": "Магазин с правильными ценностями!\nВсе вещи - оригинал\nОтправка почта/сдэк\nВсе, что есть на канале - в наличии.\nПриятных покупок!\n@jacques1141",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/dantonstr",
+    "channelLabel": "@dantonstr",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "5113",
+      "name": "Stone Island Hoody",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 18600,
+      "old": 0,
+      "description": "Stone Island Hoody\nРазмеры: XL; XXL\nЦена: 25600p\nЦена: 18600р\n\nПо всем вопросам обращаться: @gkgkdanton",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/dantonstr/5113-0.jpg"
+      ],
+      "source": "https://t.me/dantonstr/5113",
+      "sizes": [
+        "XL",
+        "XXL"
+      ],
+      "since": 5113,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5112",
+      "name": "Stone Island Jacket",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 42600,
+      "old": 0,
+      "description": "Stone Island Jacket\nРазмеры:  L; XXL\nЦена: 42600р\nЦена: 31600р\n\nПо всем вопросам обращаться: @gkgkdanton",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/dantonstr/5112-0.jpg"
+      ],
+      "source": "https://t.me/dantonstr/5112",
+      "sizes": [
+        "L",
+        "XXL"
+      ],
+      "since": 5112,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5111",
+      "name": "Stone Island Jacket",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 46400,
+      "old": 0,
+      "description": "Stone Island Jacket\nРазмеры:  XL\nЦена: 46400р\nЦена: 31400р\n\nПо всем вопросам обращаться: @gkgkdanton",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/dantonstr/5111-0.jpg"
+      ],
+      "source": "https://t.me/dantonstr/5111",
+      "sizes": [
+        "XL"
+      ],
+      "since": 5111,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5107",
+      "name": "Stone Island Hoodie",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 18200,
+      "old": 0,
+      "description": "Stone Island Hoodie\nРазмеры: M; XL\nЦена: 26200p\nЦена: 18200р\n\nПо всем вопросам обращаться: @gkgkdanton",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/dantonstr/5107-0.jpg",
+        "shop-media/dantonstr/5107-1.jpg"
+      ],
+      "source": "https://t.me/dantonstr/5107",
+      "sizes": [
+        "M",
+        "XL"
+      ],
+      "since": 5107,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5104",
+      "name": "Stone Island Ripstop OverShirt",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 35600,
+      "old": 0,
+      "description": "Stone Island Ripstop OverShirt\nРазмеры:  L; XXL\nЦена: 35600р\nЦена: 25600р\n\nПо всем вопросам обращаться: @gkgkdanton",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/dantonstr/5104-0.jpg",
+        "shop-media/dantonstr/5104-1.jpg"
+      ],
+      "source": "https://t.me/dantonstr/5104",
+      "sizes": [
+        "L",
+        "XXL"
+      ],
+      "since": 5104,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5103",
+      "name": "Stone Island Rip Stop Overshirt",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 44600,
+      "old": 0,
+      "description": "Stone Island Rip Stop Overshirt\nРазмеры:  XL\nЦена: 44600р\nЦена: 34600р\n\nПо всем вопросам обращаться: @gkgkdanton",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/dantonstr/5103-0.jpg"
+      ],
+      "source": "https://t.me/dantonstr/5103",
+      "sizes": [
+        "XL"
+      ],
+      "since": 5103,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5102",
+      "name": "Stone Island Overshirt",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 34600,
+      "old": 0,
+      "description": "Stone Island Overshirt\nРазмеры:  M; L\nЦена: 34600р\nЦена: 25600р\n\nПо всем вопросам обращаться: @gkgkdanton",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/dantonstr/5102-0.jpg"
+      ],
+      "source": "https://t.me/dantonstr/5102",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "since": 5102,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5101",
+      "name": "Stone Island Jacket",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 59600,
+      "old": 0,
+      "description": "Stone Island Jacket\nРазмеры:  L\nЦена: 59600р\nЦена: 44600р\n\nПо всем вопросам обращаться: @gkgkdanton",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/dantonstr/5101-0.jpg"
+      ],
+      "source": "https://t.me/dantonstr/5101",
+      "sizes": [
+        "L"
+      ],
+      "since": 5101,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/dantonstr/logo.jpg"
+}

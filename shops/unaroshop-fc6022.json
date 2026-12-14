@@ -1,0 +1,198 @@
+{
+  "slug": "unaroshop-fc6022",
+  "brand": "UNAROSHOP",
+  "subtitle": "TELEGRAM STORE",
+  "title": "UNAROSHOP — витрина",
+  "demoBanner": "Демо-витрина для UNAROSHOP · не официальный магазин",
+  "lines": [
+    "Худи и трикотаж",
+    "Кроссовки и обувь",
+    "Джинсы и брюки",
+    "Платья и костюмы",
+    "Каталог"
+  ],
+  "theme": "streetwear-dark",
+  "sizeSystem": "eu",
+  "manager": "vvoonr",
+  "vk": "",
+  "promo": "UNAROSHOP · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "square",
+    "cover": "shop-media/unaroshop/1724-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "UNAROSHOP",
+    "about": "UNAROSHOP\n㊙️\nЯкутск\nОдежда | Кроссовки | розыгрыши |\nPoizon | 95 | Goofish | TaoBao | PinDuoDuo | 1688\nНаилучшее качество товара\n💯\nБыстрая доставка 20 дней\n🚚\nUNAROSHOP\n💜\nТОЛЬКО САМОВЫЗОВ!\nотзывы:\nt.me/Otziviunaroshop",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/unaroshop",
+    "channelLabel": "@unaroshop",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "1724",
+      "name": "В наличии (г. Якутск)",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 2500,
+      "old": 0,
+      "description": "В наличии (г. Якутск)\n\nКофта Guess\n\nsize: M\n\nprice: 2500₽ торг\n\nза покупкой писать: @otctanbcyka\n\nLegit",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/unaroshop/1724-0.jpg",
+        "shop-media/unaroshop/1724-1.jpg"
+      ],
+      "source": "https://t.me/unaroshop/1724",
+      "sizes": [],
+      "since": 1724,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "1723",
+      "name": "в наличии (г.Якутск)",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 1050,
+      "old": 0,
+      "description": "в наличии (г.Якутск)\n\nЗипка CHAMPION\n\nsize:M\n\nprice: 1050₽\n\nза покупкой писать:@vvoonr",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/unaroshop/1723-0.jpg"
+      ],
+      "source": "https://t.me/unaroshop/1723",
+      "sizes": [],
+      "since": 1723,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "1722",
+      "name": "в наличии (г. Якутск)",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "в наличии (г. Якутск)\n\nHoodie Timberland \n\nprice: 1500\n\nsize: xl\n\nLEGIT✅\n\nза заказом писать: @endless097",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/unaroshop/1722-0.jpg"
+      ],
+      "source": "https://t.me/unaroshop/1722",
+      "sizes": [],
+      "since": 1722,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "1720",
+      "name": "В наличии (г.Якутск)",
+      "line": "Джинсы и брюки",
+      "color": "",
+      "sku": "",
+      "price": 1500,
+      "old": 0,
+      "description": "В наличии (г.Якутск)\n\nШтаны POLO RALPH LAUREN\n\nsize: S,M\n\nprice: 1500₽\n\nза покупкой писать:@vvoonr",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/unaroshop/1720-0.jpg",
+        "shop-media/unaroshop/1720-1.jpg"
+      ],
+      "source": "https://t.me/unaroshop/1720",
+      "sizes": [],
+      "since": 1720,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "1710",
+      "name": "В наличии (г.Якутск)",
+      "line": "Платья и костюмы",
+      "color": "",
+      "sku": "",
+      "price": 2000,
+      "old": 0,
+      "description": "В наличии (г.Якутск)\n\nКостюм ~ PUMA Black Geometric Print Tracksuit \n\nsize: M - L\n\nprice: 2,000₽\n\nза покупкой писать:@vvoonr",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/unaroshop/1710-0.jpg"
+      ],
+      "source": "https://t.me/unaroshop/1710",
+      "sizes": [],
+      "since": 1710,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "1684",
+      "name": "в наличии (г. Якутск)",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 2550,
+      "old": 0,
+      "description": "в наличии (г. Якутск)\n\nStone Island sweater\n\nsize: L\n\nprice: 2550₽\n\nза покупкой писать:@vvoonr\n\nесть доставка в улусы",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/unaroshop/1684-0.jpg"
+      ],
+      "source": "https://t.me/unaroshop/1684",
+      "sizes": [],
+      "since": 1684,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "1678",
+      "name": "В наличии (г.Якутск)",
+      "line": "Джинсы и брюки",
+      "color": "",
+      "sku": "",
+      "price": 1500,
+      "old": 0,
+      "description": "В наличии (г.Якутск)\n\nШтаны POLO RALPH LAUREN\n\nsize: S,M\n\nprice: 1500₽\n\nза покупкой писать:@vvoonr",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/unaroshop/1678-0.jpg",
+        "shop-media/unaroshop/1678-1.jpg"
+      ],
+      "source": "https://t.me/unaroshop/1678",
+      "sizes": [],
+      "since": 1678,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "1676",
+      "name": "в наличии (г.Якутск)",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 1050,
+      "old": 0,
+      "description": "в наличии (г.Якутск)\n\nЗипка CHAMPION\n\nsize:M\n\nprice: 1050₽\n\nза покупкой писать:@vvoonr",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/unaroshop/1676-0.jpg"
+      ],
+      "source": "https://t.me/unaroshop/1676",
+      "sizes": [],
+      "since": 1676,
+      "hidden": false,
+      "preorder": true
+    }
+  ],
+  "logo": "shop-media/unaroshop/logo.jpg"
+}

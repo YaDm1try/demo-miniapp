@@ -1,0 +1,194 @@
+{
+  "slug": "oh_my_vintage-344717",
+  "brand": "Oh, my vintage",
+  "subtitle": "TELEGRAM STORE",
+  "title": "Oh, my vintage — витрина",
+  "demoBanner": "Демо-витрина для Oh, my vintage · не официальный магазин",
+  "lines": [
+    "Каталог",
+    "Верхняя одежда",
+    "Сумки и аксессуары"
+  ],
+  "theme": "vintage-archive",
+  "sizeSystem": "unique",
+  "manager": "ohmy_vintage",
+  "vk": "",
+  "promo": "Oh, my vintage · Доставка по РФ",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/oh_my_vintage/1089-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "Oh, my vintage",
+    "about": "Винтажные брендовые сумки и аксессуары из Японии\nТолько оригиналы, уже в наличии, доставка по РФ и СНГ\nВсегда актуальное наличие в закрепленном посте\n📤\nПо всем вопросам ->\n@ohmy_vintage",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/oh_my_vintage",
+    "channelLabel": "@oh_my_vintage",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "1089",
+      "name": "Продолжим в начале следующей недели",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Продолжим в начале следующей недели 💚\n\nСпойлер: будет один очень интересный и редкий лот, связанный с Санкт-Петербургом 🌁",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/oh_my_vintage/1089-0.jpg"
+      ],
+      "source": "https://t.me/oh_my_vintage/1089",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 1089,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1081",
+      "name": "Забронирована",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 53500,
+      "old": 0,
+      "description": "Забронирована\nБрошь Chanel\nв наличии 🐾\n\nБезумно красивая брошь от Chanel в виде классического логотипа Дома с коробочкой в комплекте, идеально на подарок 🎁🎁\n\nВыпуск из постоянной коллекции 2009 года. Вневременной аксессу",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/oh_my_vintage/1081-0.jpg",
+        "shop-media/oh_my_vintage/1081-1.jpg"
+      ],
+      "source": "https://t.me/oh_my_vintage/1081",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 1081,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1074",
+      "name": "Винтажные клипсы Chanel Camelia",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 49000,
+      "old": 0,
+      "description": "Винтажные клипсы Chanel Camelia\nв наличии 🪙\n\nРедкие архивные клипсы от Chanel из коллекции Весна 1998 эпохи Карла Лагерфельда. \n\nЦветочный силуэт, вдохновлённый культовой камелией с объёмным переплетающимся логотипом Cha",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/oh_my_vintage/1074-0.jpg",
+        "shop-media/oh_my_vintage/1074-1.jpg"
+      ],
+      "source": "https://t.me/oh_my_vintage/1074",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 1074,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1067",
+      "name": "Продано",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 32000,
+      "old": 0,
+      "description": "Продано 💚\nКофейная пара Hermès Patchwork\n«Karaja & Brazil» \n\nРедкая коллекционная кофейная пара от Дома Hermès из давно снятой с производства архивной серии Patchwork 1990-2000 годов. \n\nСерия Patchwork получила название",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/oh_my_vintage/1067-0.jpg",
+        "shop-media/oh_my_vintage/1067-1.jpg"
+      ],
+      "source": "https://t.me/oh_my_vintage/1067",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 1067,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1058",
+      "name": "Кашемировый шарф Louis Vuitton",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 38500,
+      "old": 0,
+      "description": "Кашемировый шарф Louis Vuitton\nв наличии ❤\n\nАкцентный шарф от Louis Vuitton, как и Hermes произведенный на мануфактуре в Шотландии. \nИзначально приобретён в официальном бутике LV Yokohama Motomachi, о чем внутри крышки у",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/oh_my_vintage/1058-0.jpg",
+        "shop-media/oh_my_vintage/1058-1.jpg"
+      ],
+      "source": "https://t.me/oh_my_vintage/1058",
+      "sizes": [
+        "EU 38"
+      ],
+      "since": 1058,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1052",
+      "name": "Кашемировый шарф Hermes",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 34000,
+      "old": 0,
+      "description": "Кашемировый шарф Hermes \nв наличии ❤\n\nКлассический винтажный шарф от Дома Hermès, изготовленный в Шотландии в период 1990-х годов. В то время модный Дом создавал кашемировые аксессуары на исторических шотландских мануфак",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/oh_my_vintage/1052-0.jpg",
+        "shop-media/oh_my_vintage/1052-1.jpg"
+      ],
+      "source": "https://t.me/oh_my_vintage/1052",
+      "sizes": [
+        "RU 40"
+      ],
+      "since": 1052,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1044",
+      "name": "Продано",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 16000,
+      "old": 0,
+      "description": "Продано 💚\nПлаток Salvatore Ferragamo\n\nВинтажный шёлковый платок от итальянского Дома Salvatore Ferragamo, выпуск 1990-х годов, эпоха классического итальянского шёлка. Сложный, детализированный сюжет в ориентальном стиле:",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/oh_my_vintage/1044-0.jpg",
+        "shop-media/oh_my_vintage/1044-1.jpg"
+      ],
+      "source": "https://t.me/oh_my_vintage/1044",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 1044,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/oh_my_vintage/logo.jpg"
+}

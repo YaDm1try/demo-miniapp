@@ -1,0 +1,218 @@
+{
+  "slug": "dmvintage-f49836",
+  "brand": "Dm Vintage",
+  "subtitle": "МОСКВА",
+  "title": "Dm Vintage — витрина",
+  "demoBanner": "Демо-витрина для Dm Vintage · не официальный магазин",
+  "lines": [
+    "Верхняя одежда",
+    "Кроссовки и обувь",
+    "Платья и костюмы",
+    "Худи и трикотаж"
+  ],
+  "theme": "noir-luxury",
+  "sizeSystem": "unique",
+  "manager": "dm_vintage",
+  "vk": "",
+  "promo": "Dm Vintage · Москва · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/dmvintage/18446-0.jpg",
+    "city": "Москва"
+  },
+  "info": {
+    "title": "Dm Vintage",
+    "about": "Секонд DM VINTAGE 💚\n\nШоурум ➡️ Москва, Ольховская 14с3, 12:00-21:00\n\n+7 (929) 683-47-35\n\nИнст ➡️",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/dmvintage",
+    "channelLabel": "@dmvintage",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "18446",
+      "name": "Куртка Diesel ️ШОК НАХОДКА",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 3800,
+      "old": 0,
+      "description": "Куртка Diesel ❗️ШОК НАХОДКА \n⭐️3800 ₽",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/dmvintage/18446-0.jpg",
+        "shop-media/dmvintage/18446-1.jpg"
+      ],
+      "source": "https://t.me/dmvintage/18446",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 18446,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "18444",
+      "name": "Пуховик TNF ️ШОК НАХОДКА",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 5500,
+      "old": 0,
+      "description": "Пуховик TNF ❗️ШОК НАХОДКА \n⭐️5500 ₽",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/dmvintage/18444-0.jpg",
+        "shop-media/dmvintage/18444-1.jpg"
+      ],
+      "source": "https://t.me/dmvintage/18444",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 18444,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "18440",
+      "name": "Олимпийка Adidas",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 1800,
+      "old": 0,
+      "description": "Олимпийка Adidas  \n⭐️ 1800 ₽",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/dmvintage/18440-0.jpg",
+        "shop-media/dmvintage/18440-1.jpg"
+      ],
+      "source": "https://t.me/dmvintage/18440",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 18440,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "18438",
+      "name": "Ветровка Bugatti",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 2800,
+      "old": 0,
+      "description": "Ветровка Bugatti \n⭐️ 2800 ₽",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/dmvintage/18438-0.jpg",
+        "shop-media/dmvintage/18438-1.jpg"
+      ],
+      "source": "https://t.me/dmvintage/18438",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 18438,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "18436",
+      "name": "Жилетка Gant",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 1500,
+      "old": 0,
+      "description": "Жилетка Gant \n⭐️  1500 ₽",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/dmvintage/18436-0.jpg",
+        "shop-media/dmvintage/18436-1.jpg"
+      ],
+      "source": "https://t.me/dmvintage/18436",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 18436,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "18434",
+      "name": "Рубашка Tommy Hilfiger",
+      "line": "Платья и костюмы",
+      "color": "",
+      "sku": "",
+      "price": 1500,
+      "old": 0,
+      "description": "Рубашка Tommy Hilfiger \n⭐️ 1500 ₽",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/dmvintage/18434-0.jpg",
+        "shop-media/dmvintage/18434-1.jpg"
+      ],
+      "source": "https://t.me/dmvintage/18434",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 18434,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "18431",
+      "name": "Жилетка Y2K",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 1700,
+      "old": 0,
+      "description": "Жилетка Y2K \n⭐️ 1700 ₽",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/dmvintage/18431-0.jpg",
+        "shop-media/dmvintage/18431-1.jpg"
+      ],
+      "source": "https://t.me/dmvintage/18431",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 18431,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "18429",
+      "name": "Джемпер Hugo Boss",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 2300,
+      "old": 0,
+      "description": "Джемпер Hugo Boss\n⭐️ 2300 ₽",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/dmvintage/18429-0.jpg",
+        "shop-media/dmvintage/18429-1.jpg"
+      ],
+      "source": "https://t.me/dmvintage/18429",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 18429,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/dmvintage/logo.jpg"
+}

@@ -1,0 +1,182 @@
+{
+  "slug": "nicedunks-f8f1fc",
+  "brand": "NiceDunks",
+  "subtitle": "TELEGRAM STORE",
+  "title": "NiceDunks — витрина",
+  "demoBanner": "Демо-витрина для NiceDunks · не официальный магазин",
+  "lines": [
+    "Худи и трикотаж",
+    "Верхняя одежда",
+    "Каталог",
+    "Кроссовки и обувь"
+  ],
+  "theme": "streetwear-dark",
+  "sizeSystem": "eu",
+  "manager": "nicedunksmanager",
+  "vk": "",
+  "promo": "NiceDunks · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "square",
+    "cover": "shop-media/nicedunks/21373-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "NiceDunks",
+    "about": "Продаю интересные кроссовки и пишу об историях, которые стоят за их созданием.\nЧитайте закреплённые посты!\nПо всем вопросам пишите лично мне:\n@goba38\nВсе товары из личной коллекции.",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/NiceDunks",
+    "channelLabel": "@NiceDunks",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "21373",
+      "name": "Подборка красивых худи из наличия в Москве",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 4000,
+      "old": 0,
+      "description": "Подборка красивых худи из наличия в Москве \n\nНа какие-то из них, возможно, смогу сделать дополнительную скидочку 🤭\n\nСвязь: @goba38 \n\n1. Зелёный зип стоника M-L🧭 \n\n2. Приятный кавчик M 🇯🇵 \n\n3. Фрагмент Дизайн х Трэвис х Д",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/nicedunks/21373-0.jpg",
+        "shop-media/nicedunks/21373-1.jpg"
+      ],
+      "source": "https://t.me/NiceDunks/21373",
+      "sizes": [],
+      "since": 21373,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "21367",
+      "name": "FPA Down Jacket 800 “Black” L size 18 000 ₽ Новый Москва",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 18000,
+      "old": 0,
+      "description": "FPA Down Jacket 800 “Black”  L size  18 000 ₽  Новый Москва / Отправка   Тёплый и лёгкий пуховик от Китайского бренда Future Pattern Archieve с водоотталкивающей и ветрозащитной тканью, утиным пухом 95%, и 800 показателе",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/nicedunks/21367-0.jpg",
+        "shop-media/nicedunks/21367-1.jpg"
+      ],
+      "source": "https://t.me/NiceDunks/21367",
+      "sizes": [],
+      "since": 21367,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "21361",
+      "name": "FPA Down Jacket 800 “Blue” XL size 18 000 ₽ Новый Москва",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 18000,
+      "old": 0,
+      "description": "FPA Down Jacket 800 “Blue”  XL size  18 000 ₽  Новый Москва / Отправка   Тёплый и лёгкий пуховик от Китайского бренда Future Pattern Archieve с водоотталкивающей и ветрозащитной тканью, утиным пухом 95%, и 800 показателе",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/nicedunks/21361-0.jpg",
+        "shop-media/nicedunks/21361-1.jpg"
+      ],
+      "source": "https://t.me/NiceDunks/21361",
+      "sizes": [],
+      "since": 21361,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "21356",
+      "name": "Supreme x MF Doom Tee (FW23) Black - M White - XL 9.990₽",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 9990,
+      "old": 0,
+      "description": "Supreme x MF Doom Tee (FW23) Black - M White - XL  9.990₽ 10/10, новое Москва / Отправка  Посмертный трибьют одному из самых самобытных рэперов этого века - MF Doom.  Сам Рэпер удостоился даже своей собственной расцветки",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/nicedunks/21356-0.jpg",
+        "shop-media/nicedunks/21356-1.jpg"
+      ],
+      "source": "https://t.me/NiceDunks/21356",
+      "sizes": [],
+      "since": 21356,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "21351",
+      "name": "FPA Down Jacket 800 “Purple” M ; L size 18 000 ₽ Новые с",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 18000,
+      "old": 0,
+      "description": "FPA Down Jacket 800 “Purple”  M ; L size  18 000 ₽  Новые с бирками  Москва / Отправка   Тёплый и лёгкий пуховик от Китайского бренда Future Pattern Archieve с водоотталкивающей и ветрозащитной тканью, утиным пухом 95%,",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/nicedunks/21351-0.jpg",
+        "shop-media/nicedunks/21351-1.jpg"
+      ],
+      "source": "https://t.me/NiceDunks/21351",
+      "sizes": [],
+      "since": 21351,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "21344",
+      "name": "FPA Down Jacket 800 “Purple”",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 18000,
+      "old": 0,
+      "description": "FPA Down Jacket 800 “Purple” \nM ; L size \n18 000 ₽ \nНовые с бирками \nМосква / Отправка \n\nТёплый и лёгкий пуховик от Китайского бренда Future Pattern Archieve с водоотталкивающей и ветрозащитной тканью, утиным пухом 95%,",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/nicedunks/21344-0.jpg",
+        "shop-media/nicedunks/21344-1.jpg"
+      ],
+      "source": "https://t.me/NiceDunks/21344",
+      "sizes": [],
+      "since": 21344,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "21339",
+      "name": "Levi’s Vintage Clothing 501 1954 33х32 36х32 10 000 ₽",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 10000,
+      "old": 0,
+      "description": "Levi’s Vintage Clothing 501  1954 33х32 36х32   10 000 ₽ , ритейл 300$ Новые Москва / Отправка Артикул: PC9-50154-0098  Замеры обязательно уточняйте @goba38  Премиальный плотный селвидж деним, крой 1954 года. Патч красив",
+      "badge": "Под заказ",
+      "photos": [
+        "shop-media/nicedunks/21339-0.jpg",
+        "shop-media/nicedunks/21339-1.jpg"
+      ],
+      "source": "https://t.me/NiceDunks/21339",
+      "sizes": [],
+      "since": 21339,
+      "hidden": false,
+      "preorder": true
+    }
+  ],
+  "logo": "shop-media/nicedunks/logo.jpg"
+}

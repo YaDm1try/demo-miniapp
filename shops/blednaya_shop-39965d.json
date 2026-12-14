@@ -1,0 +1,214 @@
+{
+  "slug": "blednaya_shop-39965d",
+  "brand": "Магазин от Бледной",
+  "subtitle": "TELEGRAM STORE",
+  "title": "Магазин от Бледной — витрина",
+  "demoBanner": "Демо-витрина для Магазин от Бледной · не официальный магазин",
+  "lines": [
+    "Каталог",
+    "Худи и трикотаж",
+    "Сумки и аксессуары"
+  ],
+  "theme": "classic-tailor",
+  "sizeSystem": "clothing",
+  "manager": "blednaya_manager",
+  "vk": "",
+  "promo": "Магазин от Бледной · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "4:5",
+    "cover": "shop-media/blednaya_shop/18565-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "Магазин от Бледной",
+    "about": "🛒\n🪄\nДоставляем официальный и авторский мерча из Китая\n• Владелица —\n@blednayagirl\n[не отвечает в лс, специально закрыто звездами]\n• Помощница [оформить предзаказ] —\n@blednaya_manager\n№ 6001097373",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/blednaya_shop",
+    "channelLabel": "@blednaya_shop",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "18565",
+      "name": "Ранний анонс мерча по ззз",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Ранний анонс мерча по ззз",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/blednaya_shop/18565-0.jpg",
+        "shop-media/blednaya_shop/18565-1.jpg"
+      ],
+      "source": "https://t.me/blednaya_shop/18565",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 18565,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "18564",
+      "name": "Ищем человека или небольшую команду для разовой отправки",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Ищем человека или небольшую команду для разовой отправки мерча клиентам — только Сочи или Краснодар\n\nЧто нам надо?\n• Для нашего байер-сервиса нужен исполнитель на оплачиваемый разовый проект: разобрать уже поступивший ме",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/blednaya_shop/18564-0.jpg"
+      ],
+      "source": "https://t.me/blednaya_shop/18564",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 18564,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "18563",
+      "name": "Предзаказ • Промокод на планер, новую именную карточку и",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 1600,
+      "old": 0,
+      "description": "Предзаказ • Промокод на планер, новую именную карточку и рецепт\nЦифровой мерч | Геншин Импакт х McDonald’s в Японии\n\nЧто дает промокод?\n• ⭐ • «Планер безмятежной встречи» х1\n• ⭐ • Именная карточка «Изысканное лакомство»",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/blednaya_shop/18563-0.jpg"
+      ],
+      "source": "https://t.me/blednaya_shop/18563",
+      "sizes": [
+        "S"
+      ],
+      "since": 18563,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "18562",
+      "name": "Ранний анонс четвертой волны кудзи-гачи по ХСР",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Ранний анонс четвертой волны кудзи-гачи по ХСР",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/blednaya_shop/18562-0.jpg"
+      ],
+      "source": "https://t.me/blednaya_shop/18562",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 18562,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "18556",
+      "name": "Предзаказ • Нендороид Леон С. Кеннеди",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 7100,
+      "old": 0,
+      "description": "Предзаказ • Нендороид Леон С. Кеннеди\nResident Evil 4 | Официальный мерч | Ререлиз\n\nПерсонаж\n• 🌟 • Леон С. Кеннеди\n\nДата релиза\n⭐ | Июнь 2027\n\n• Дата релиза — это ориентировочный срок, когда мерч изготовят и подготовят к",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/blednaya_shop/18556-0.jpg",
+        "shop-media/blednaya_shop/18556-1.jpg"
+      ],
+      "source": "https://t.me/blednaya_shop/18556",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 18556,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "18551",
+      "name": "Предзаказ • Нендороид Гилберта",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 7300,
+      "old": 0,
+      "description": "Предзаказ • Нендороид Гилберта\nArknights: Endfield | Официальный мерч\n\nПерсонаж\n• ❤️ • Гилберта\n\nДата релиза\n⭐ | Июль 2027\n\n• Дата релиза — это ориентировочный срок, когда мерч изготовят и подготовят к отправке по домам",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/blednaya_shop/18551-0.jpg",
+        "shop-media/blednaya_shop/18551-1.jpg"
+      ],
+      "source": "https://t.me/blednaya_shop/18551",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 18551,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "18541",
+      "name": "Предзаказ • Бокс коллекционных карточек VOL.3",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 3100,
+      "old": 0,
+      "description": "Предзаказ • Бокс коллекционных карточек VOL.3\nРеверс: 1999 х Shining Soul | Официальный мерч \n\nПродаем только целыми боксами! Также, к этим карточкам можно докупить аксессуары, смотрите посты выше \n\nИгра \n• 😎 • Reverse:",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/blednaya_shop/18541-0.jpg",
+        "shop-media/blednaya_shop/18541-1.jpg"
+      ],
+      "source": "https://t.me/blednaya_shop/18541",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 18541,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "18533",
+      "name": "Предзаказ • Акриловые чехлы-рамки для коллекционной карт",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 1000,
+      "old": 0,
+      "description": "Предзаказ • Акриловые чехлы-рамки для коллекционной карточки UTTU и значка в стиле персонажей\nРеверс: 1999 x Shining Soul | Официальный мерч\n\nПерсонаж\n• 😎 • Вертин\n• 😎 • Сонетто\n• 🌟 • Наутика\n• 🌟 • Энигма\n\nДата релиза\n⭐",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/blednaya_shop/18533-0.jpg",
+        "shop-media/blednaya_shop/18533-1.jpg"
+      ],
+      "source": "https://t.me/blednaya_shop/18533",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 18533,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/blednaya_shop/logo.jpg"
+}

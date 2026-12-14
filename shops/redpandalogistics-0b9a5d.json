@@ -1,0 +1,128 @@
+{
+  "slug": "redpandalogistics-0b9a5d",
+  "brand": "РЭД PANDA",
+  "subtitle": "TELEGRAM STORE",
+  "title": "РЭД PANDA — витрина",
+  "demoBanner": "Демо-витрина для РЭД PANDA · не официальный магазин",
+  "lines": [
+    "Кроссовки и обувь"
+  ],
+  "theme": "streetwear-dark",
+  "sizeSystem": "eu",
+  "manager": "redpandalogistic",
+  "vk": "",
+  "promo": "РЭД PANDA · Доставка по РФ",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "square",
+    "cover": "shop-media/redpandalogistics/3567-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "РЭД PANDA",
+    "about": "Выкупаем и доставляем любые товары с Poizon, по всей России.\nДоставляем только оригинал, новое, с бирками и в упаковке.\nДля заказа и по любым вопросам писать:\n@redpandalogistic\n@redpandalogistic2",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/redpandalogistics",
+    "channelLabel": "@redpandalogistics",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "3567",
+      "name": "Air Jordan 4 «Thunder»",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 19900,
+      "old": 0,
+      "description": "👕Air Jordan 4  «Thunder» \n\nАртикул Poizon🛒: 408452-017\n\n— Размеры  в наличии в Москве 🔥: \n— 6 US / 5.5UK / 38.5 EUR / 24 СМ СТЕЛЬКА                                                                                \n— 6.5 US",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/redpandalogistics/3567-0.jpg",
+        "shop-media/redpandalogistics/3567-1.jpg"
+      ],
+      "source": "https://t.me/redpandalogistics/3567",
+      "sizes": [
+        38.5,
+        39
+      ],
+      "since": 3567,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "3548",
+      "name": "Timberland Classic 6-Inch Wheat Nubuck",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 11900,
+      "old": 0,
+      "description": "👟Timberland Classic 6-Inch Wheat Nubuck\n\nАртикул Poizon🛒: A27TPW\n\n— Размер в наличии в Москве 🔥: \n\n— 10.5 US / 10UK / 44.5 EUR / 28,5 СМ СТЕЛЬКА",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/redpandalogistics/3548-0.jpg",
+        "shop-media/redpandalogistics/3548-1.jpg"
+      ],
+      "source": "https://t.me/redpandalogistics/3548",
+      "sizes": [
+        44.5
+      ],
+      "since": 3548,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "3539",
+      "name": "Adidas Yeezy Boost 500 High “Tyrian”",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 11900,
+      "old": 0,
+      "description": "👕Adidas Yeezy Boost 500 High “Tyrian”\n\nАртикул Poizon🛒: FY4269\n\n— Размер в наличии в Москве 🔥: \n\n— 11 US / 10.5UK / 45 EUR / 29 СМ СТЕЛЬКА",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/redpandalogistics/3539-0.jpg",
+        "shop-media/redpandalogistics/3539-1.jpg"
+      ],
+      "source": "https://t.me/redpandalogistics/3539",
+      "sizes": [
+        45
+      ],
+      "since": 3539,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "3530",
+      "name": "️Nike Air Force 1 Low Luxe «Black Gum»",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 12990,
+      "old": 0,
+      "description": "✔️Nike Air Force 1 Low Luxe «Black Gum» \n\nАртикул Poizon🛒: DB4109-001\n\n— Размер в наличии в Москве 🔥: \n\n— 8.5 US / 7.5UK / 42 EUR / 26.5СМ СТЕЛЬКА",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/redpandalogistics/3530-0.jpg",
+        "shop-media/redpandalogistics/3530-1.jpg"
+      ],
+      "source": "https://t.me/redpandalogistics/3530",
+      "sizes": [
+        42
+      ],
+      "since": 3530,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/redpandalogistics/logo.jpg"
+}

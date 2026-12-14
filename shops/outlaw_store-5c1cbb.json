@@ -1,0 +1,219 @@
+{
+  "slug": "outlaw_store-5c1cbb",
+  "brand": "АУТЛО",
+  "subtitle": "TELEGRAM STORE",
+  "title": "АУТЛО — витрина",
+  "demoBanner": "Демо-витрина для АУТЛО · не официальный магазин",
+  "lines": [
+    "Каталог",
+    "Кроссовки и обувь",
+    "Верхняя одежда",
+    "Платья и костюмы",
+    "Футболки",
+    "Худи и трикотаж"
+  ],
+  "theme": "noir-luxury",
+  "sizeSystem": "unique",
+  "manager": "outlawstore_admin",
+  "vk": "https://vk.com/outlawstore",
+  "promo": "АУТЛО · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/outlaw_store/23929-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "АУТЛО",
+    "about": "Селективный винтажный магазин в Санкт-Петербурге.\n\nадмин: @outlawstore_admin\ninst: outlaw_store\nvk: \nтел: +7(963)320-50-66\n\nАдрес шоурума: ул. Жуковского 2, 12:00-21:00 ежедневно",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/outlaw_store",
+    "channelLabel": "@outlaw_store",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "23929",
+      "name": "Последний день скидок в магазинчике",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Последний день скидок в магазинчике!!! 🫪🥊",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/outlaw_store/23929-0.jpg"
+      ],
+      "source": "https://t.me/outlaw_store/23929",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 23929,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "23923",
+      "name": "Новые кроссовки New Balance m1500ggy made in England",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 19990,
+      "old": 0,
+      "description": "Новые кроссовки New Balance m1500ggy made in England.\nРазмер: 6.5 UK, 7 US, 40 EU, 25 cm\nЦена: 19 990  15 990\n(цена актуальна до конца распродажи)\n\n🖇️Для покупки и получения\nдоп. информации – пишите @outlawstore_admin",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/outlaw_store/23923-0.jpg",
+        "shop-media/outlaw_store/23923-1.jpg"
+      ],
+      "source": "https://t.me/outlaw_store/23923",
+      "sizes": [
+        "RU 40"
+      ],
+      "since": 23923,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "23914",
+      "name": "Выбери своё новогоднее настроение",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Выбери своё новогоднее настроение🎄",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/outlaw_store/23914-0.jpg",
+        "shop-media/outlaw_store/23914-1.jpg"
+      ],
+      "source": "https://t.me/outlaw_store/23914",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 23914,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "23911",
+      "name": "Новая теплая куртка Dickies на синтетическом утеплителе",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 14990,
+      "old": 0,
+      "description": "Новая теплая куртка Dickies на синтетическом утеплителе. \nРазмер: XL свободный\nЦена: 14 990  11 990\n(цена актуальна до конца распродажи)\n\n🖇️Для покупки и получения\nдоп. информации – пишите @outlawstore_admin",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/outlaw_store/23911-0.jpg",
+        "shop-media/outlaw_store/23911-1.jpg"
+      ],
+      "source": "https://t.me/outlaw_store/23911",
+      "sizes": [
+        "XL"
+      ],
+      "since": 23911,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "23905",
+      "name": "Фланелевая рубашка Dickies в черно-красной расцветке",
+      "line": "Платья и костюмы",
+      "color": "",
+      "sku": "",
+      "price": 4490,
+      "old": 0,
+      "description": "Фланелевая рубашка Dickies в черно-красной расцветке.\nРазмер: M\nЦена: 4 490  3 590\n(цена актуальна до конца распродажи)\n\nФланелевая рубашка Dickies в черно-белой расцветке.\nРазмер: M\nЦена: 4 490  3 590\n(цена актуальна до",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/outlaw_store/23905-0.jpg",
+        "shop-media/outlaw_store/23905-1.jpg"
+      ],
+      "source": "https://t.me/outlaw_store/23905",
+      "sizes": [
+        "M"
+      ],
+      "since": 23905,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "23902",
+      "name": "Новая чёрная футболка с принтом из коллаборации McDonald",
+      "line": "Футболки",
+      "color": "",
+      "sku": "",
+      "price": 4990,
+      "old": 0,
+      "description": "Новая чёрная футболка с принтом из коллаборации McDonald's x Palace.\nРазмер: XL\nЦена: 4 990  3 990\n(цена актуальна до конца распродажи)\n\n🖇️Для покупки и получения\nдоп. информации – пишите @outlawstore_admin",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/outlaw_store/23902-0.jpg",
+        "shop-media/outlaw_store/23902-1.jpg"
+      ],
+      "source": "https://t.me/outlaw_store/23902",
+      "sizes": [
+        "S"
+      ],
+      "since": 23902,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "23896",
+      "name": "Классический джемпер Fred Perry с благородным паттерном",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 4990,
+      "old": 0,
+      "description": "Классический джемпер Fred Perry с благородным паттерном в ромб.\nРазмер: XL\nЦена: 4 990  3 990\n(цена актуальна до конца распродажи)\n\nСвитшот Fred Perry с контрастными манжетами.\nРазмер: L\nЦена: 5 490  4 390\n(цена актуальн",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/outlaw_store/23896-0.jpg",
+        "shop-media/outlaw_store/23896-1.jpg"
+      ],
+      "source": "https://t.me/outlaw_store/23896",
+      "sizes": [
+        "XL"
+      ],
+      "since": 23896,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "23891",
+      "name": "Новые кроссовки New Balance m576pp made in England",
+      "line": "Кроссовки и обувь",
+      "color": "",
+      "sku": "",
+      "price": 19990,
+      "old": 0,
+      "description": "Новые кроссовки New Balance m576pp made in England.\nЛимитированная модель.\nРазмер: \n1) 8 UK, 8.5 US, 42 EU, 26.5 cm\n2) 9 UK, 9.5 US, 43 EU, 27.5\nЦена: 19 990  15 990 \n(цена актуальна до конца распродажи)\n\n🖇️Для покупки и",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/outlaw_store/23891-0.jpg",
+        "shop-media/outlaw_store/23891-1.jpg"
+      ],
+      "source": "https://t.me/outlaw_store/23891",
+      "sizes": [
+        "RU 42"
+      ],
+      "since": 23891,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/outlaw_store/logo.jpg"
+}

@@ -1,0 +1,210 @@
+{
+  "slug": "leshyonline-623bc8",
+  "brand": "Леший.онлайн",
+  "subtitle": "НОВОСИБИРСК",
+  "title": "Леший.онлайн — витрина",
+  "demoBanner": "Демо-витрина для Леший.онлайн · не официальный магазин",
+  "lines": [
+    "Худи и трикотаж",
+    "Верхняя одежда",
+    "Сумки и аксессуары",
+    "Каталог"
+  ],
+  "theme": "classic-tailor",
+  "sizeSystem": "clothing",
+  "manager": "misha_borov",
+  "vk": "",
+  "promo": "Леший.онлайн · Новосибирск · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "4:5",
+    "cover": "shop-media/leshyonline/4962-0.jpg",
+    "city": "Новосибирск"
+  },
+  "info": {
+    "title": "Леший.онлайн",
+    "about": "Тактическая одежда и снаряжение.\nАдрес шоурума - Новосибирск, Демьяна Бедного 58а\n+7(383)212-78-77\n+79538810010",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/leshyonline",
+    "channelLabel": "@leshyonline",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "4962",
+      "name": "УСТАЛИ ОТ ТАКТИКУЛЬЩИНЫ? ЕСТЬ ЧТО-ТО ПОМОЩНЕЕ",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 4200,
+      "old": 0,
+      "description": "🔥 УСТАЛИ ОТ ТАКТИКУЛЬЩИНЫ? ЕСТЬ ЧТО-ТО ПОМОЩНЕЕ!\n\nИногда хочется просто надеть удобный, тёплый и добротный спортивный костюм. Без камуфляжа, лишних карманов и прочей экипировочной романтики.\n\nБренд АТАМ из Новосибирска п",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/leshyonline/4962-0.jpg"
+      ],
+      "source": "https://t.me/leshyonline/4962",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 4962,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4961",
+      "name": "Тактическая сумка через плечо Helikon-Tex Bushcraft Satc",
+      "line": "Худи и трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 8200,
+      "old": 0,
+      "description": "Тактическая сумка через плечо Helikon-Tex Bushcraft Satchel Bag 17L TB-BST-CD.\n\nУниверсальная функциональная сумка через плечо объемом 17 литров, сшитая из прочной и износостойкой ткани Cordura®. Эргономичный дизайн в со",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/leshyonline/4961-0.jpg"
+      ],
+      "source": "https://t.me/leshyonline/4961",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 4961,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4960",
+      "name": "Новинка этого сезона - куртки Полюс от Zaslon",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 7900,
+      "old": 0,
+      "description": "Новинка этого сезона - куртки Полюс от Zaslon.\n\nЭто дополненная и улучшенная версия прошлогодней Level 7 Premium.\n\nДобавлены внутренние карманы, велкро-панели остались только на мультикаме.\n\nА так - всё тот же утеплитель",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/leshyonline/4960-0.jpg"
+      ],
+      "source": "https://t.me/leshyonline/4960",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 4960,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4959",
+      "name": "Helikon-Tex Bergen Backpack — компактный рюкзак из линей",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 12300,
+      "old": 0,
+      "description": "Helikon-Tex Bergen Backpack — компактный рюкзак из линейки Bushcraft объёмом 25 л (основной отсек — 18,7 л). Он создан для однодневных выходов, бушкрафта, коротких походов и повседневного ношения.\nОсновные характеристики",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/leshyonline/4959-0.jpg"
+      ],
+      "source": "https://t.me/leshyonline/4959",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 4959,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4958",
+      "name": "Helikon-Tex Urban Courier Bag. Это классическая городска",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 9200,
+      "old": 0,
+      "description": "Helikon-Tex Urban Courier Bag. Это классическая городская сумка курьерского типа, но с возможностью организовать внутреннее пространство под повседневные вещи и снаряжение.\n\nГлавная фишка модели — она не просто вместител",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/leshyonline/4958-0.jpg"
+      ],
+      "source": "https://t.me/leshyonline/4958",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 4958,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4955",
+      "name": "АТАМ: твой второй слой для города, дачи и леса",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 4500,
+      "old": 0,
+      "description": "🌲 АТАМ: твой второй слой для города, дачи и леса\n\nЗабудьте про тонкую спортивку, в которой дует в поясницу. Костюм АТАМ — это плотный мужской флис, который создан для реальной жизни за пределами офиса. \n\nЭто униформа для",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/leshyonline/4955-0.jpg"
+      ],
+      "source": "https://t.me/leshyonline/4955",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 4955,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4954",
+      "name": "Зимние модели Mechanix в наличии",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Зимние модели Mechanix в наличии\n\n❄️Работа с сенсором телефона\n❄️Надёжная фиксация даже в мокром и замёрзшие состоянии\n❄️Отличный уровень сохранения тепла\n\nЦена от 4.200, количество ограничено",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/leshyonline/4954-0.jpg"
+      ],
+      "source": "https://t.me/leshyonline/4954",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 4954,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4953",
+      "name": "Отечественные шлема - реальность",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 49900,
+      "old": 0,
+      "description": "Отечественные шлема - реальность.\n\n12ка - это одна из немногих компаний в России, кто изготавливает баллистические шлема самостоятельно на отлаженных мощностях. \n\n◽️ \"МШФ-32.1 Ушанка\" — шлем собственного производства по",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/leshyonline/4953-0.jpg"
+      ],
+      "source": "https://t.me/leshyonline/4953",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 4953,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/leshyonline/logo.jpg"
+}

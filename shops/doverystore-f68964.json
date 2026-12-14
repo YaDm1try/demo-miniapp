@@ -1,0 +1,149 @@
+{
+  "slug": "doverystore-f68964",
+  "brand": "Dovery Store",
+  "subtitle": "TELEGRAM STORE",
+  "title": "Dovery Store — витрина",
+  "demoBanner": "Демо-витрина для Dovery Store · не официальный магазин",
+  "lines": [
+    "Каталог",
+    "Сумки и аксессуары"
+  ],
+  "theme": "soft-showroom",
+  "sizeSystem": "clothing",
+  "manager": "dovery_manager",
+  "vk": "",
+  "promo": "Dovery Store · Заказ через Telegram",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/doverystore/2384-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "Dovery Store",
+    "about": "Проект аутентификатора Полины Сергеенко, создательницы тг-канала «Доверяй, но проверяй»\nВсе сумки проходят аутентик и с большой любовью подбираются для вас\n🤎\nДля связи/заказа:\n@dovery_manager\nНомер заявления в РКН №84585",
+    "delivery": "Условия доставки и оплаты уточняйте у менеджера в Telegram.",
+    "telegram": "https://t.me/DoveryStore",
+    "channelLabel": "@DoveryStore",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "Самовывоз / Курьер"
+    ],
+    "trust": "Актуальное наличие и размеры — прямо из канала"
+  },
+  "products": [
+    {
+      "id": "2384",
+      "name": "Chanel 2.55 Reissue 226 Large",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Chanel 2.55 Reissue 226 Large\n\n→ чёрная состаренная кожа телёнка\n→ золотистая фурнитура\n→ размер: 28 × 18 см\n→ серия 20, 2014–2015 год\n\n240.000 + доставка по РФ❤️\nДля заказа @dovery_manager\n\n*без брони, кто первый написа",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/doverystore/2384-0.jpg",
+        "shop-media/doverystore/2384-1.jpg"
+      ],
+      "source": "https://t.me/DoveryStore/2384",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 2384,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2382",
+      "name": "совсем забыла вам рассказать про -1 позицию из wishlist’",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "совсем забыла вам рассказать про -1 позицию из wishlist’a — мой подарок мне на Новый год ❤️\n\nархивная модель сумочки Chanel — рюкзачок Gabrielle, который уже не выпускается \n\nименно эта модель не выходит у меня из головы",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/doverystore/2382-0.jpg"
+      ],
+      "source": "https://t.me/DoveryStore/2382",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 2382,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2375",
+      "name": "Новинки уже доступны на канале Stock",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новинки уже доступны на канале Stock💓😇\n\nСвязаться сразу с нами — @dovery_manager🪄",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/doverystore/2375-0.jpg",
+        "shop-media/doverystore/2375-1.jpg"
+      ],
+      "source": "https://t.me/DoveryStore/2375",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 2375,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2373",
+      "name": "My new vintage baby",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "My new vintage baby🤍\nМоя первая Chanel и это винтаж",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/doverystore/2373-0.jpg",
+        "shop-media/doverystore/2373-1.jpg"
+      ],
+      "source": "https://t.me/DoveryStore/2373",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 2373,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2364",
+      "name": "Кто ждал Herbag",
+      "line": "Каталог",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Кто ждал Herbag?🤭🫶\n\n4 красотки будут выложены сегодня на канале Stock в 16:00\n\nТри из них долгожданные винтажные со сменным мешком: две черные и одна коричневая💔",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/doverystore/2364-0.jpg",
+        "shop-media/doverystore/2364-1.jpg"
+      ],
+      "source": "https://t.me/DoveryStore/2364",
+      "sizes": [
+        "One Size"
+      ],
+      "since": 2364,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/doverystore/logo.jpg"
+}
