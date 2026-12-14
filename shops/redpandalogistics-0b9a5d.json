@@ -1,7 +1,7 @@
 {
   "slug": "redpandalogistics-0b9a5d",
   "brand": "Рэд Panda",
-  "subtitle": "БАЙЕР POIZON · МОСКВА",
+  "subtitle": "POIZON · МОСКВА",
   "title": "Рэд Panda — витрина",
   "demoBanner": "Демо-витрина для Рэд Panda · не официальный магазин",
   "lines": [
@@ -28,13 +28,12 @@
     "showroom": "",
     "address": "",
     "terms": "Для заказа и расчёта стоимости обращайтесь к менеджерам @redpandalogistic и @redpandalogistic2.",
-    "trust": "Более 3 лет работы · Только оригинал с проверками и пломбами Poizon",
+    "trust": "Только оригинал · Новые пары с бирками и пломбами Poizon",
     "telegram": "https://t.me/redpandalogistics",
     "channelLabel": "@redpandalogistics",
     "deliveryOptions": [
-      "В наличии в Москве",
-      "Доставка по всей России",
-      "Выкуп с Poizon под заказ"
+      "Доставка по РФ",
+      "Уточнить у менеджера"
     ]
   },
   "products": [
@@ -44,7 +43,7 @@
       "line": "Кроссовки",
       "color": "Чёрно-жёлтый",
       "sku": "",
-      "price": 0,
+      "price": 19900,
       "old": 0,
       "description": "Новые оригинальные кроссовки в состоянии 10/10, артикул Poizon 408452-017. Доступны в наличии в Москве в размерах 38.5 и 39 EU (стелька 24 и 24,5 см).",
       "badge": "В наличии",

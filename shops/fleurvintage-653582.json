@@ -1,11 +1,13 @@
 {
   "slug": "fleurvintage-653582",
   "brand": "Fleur Vintage",
-  "subtitle": "ВИНТАЖНЫЙ ШОУРУМ · СПБ",
+  "subtitle": "ВИНТАЖ · ПЕТЕРБУРГ",
   "title": "Fleur Vintage — витрина",
   "demoBanner": "Демо-витрина для Fleur Vintage · не официальный магазин",
   "lines": [
     "Платья",
+    "Пиджаки",
+    "Сумки и аксессуары",
     "Кимоно"
   ],
   "theme": "vintage-archive",
@@ -23,38 +25,58 @@
   },
   "info": {
     "title": "Fleur Vintage",
-    "about": "Винтажный магазин в центре Петербурга с коллекцией японских кимоно, бархатных платьев и редких находок в единственном экземпляре.",
-    "delivery": "Примерка и самовывоз в шоуруме в Петербурге, онлайн-заказ через менеджера.",
-    "showroom": "Ежедневно 12:00–21:00",
+    "about": "Винтажный магазин в Петербурге с коллекцией японских кимоно, бархатных платьев, пиджаков и редких аксессуаров в единственном экземпляре.",
+    "delivery": "Самовывоз из шоурума в Петербурге, условия доставки уточняйте у @i_maginary.",
+    "showroom": "12:00–21:00",
     "address": "Санкт-Петербург, Ковенский пер., 22–24",
     "terms": "Для заказа и уточнения деталей пишите @i_maginary",
-    "trust": "Селективный японский и европейский винтаж в 1 экземпляре",
+    "trust": "Селективный винтаж в единственном экземпляре, офлайн-магазин в Петербурге.",
     "telegram": "https://t.me/fleurvintage",
     "channelLabel": "@fleurvintage",
     "deliveryOptions": [
-      "Шоурум в Петербурге",
-      "Онлайн-заказ через менеджера"
+      "Самовывоз из шоурума (СПб)",
+      "Уточнить у менеджера"
     ]
   },
   "products": [
     {
-      "id": "19624",
+      "id": "19624-dress",
       "name": "Бархатное винное платье",
       "line": "Платья",
       "color": "Винный",
       "sku": "",
       "price": 5800,
       "old": 0,
-      "description": "Винтажное платье из винного бархата с золотыми пуговицами и завязкой на спине. В этом же образе представлен гобеленовый жакет (6 500 ₽).",
+      "description": "Винтажное платье из винного бархата с золотыми пуговицами и завязкой сзади.",
       "badge": "Винтаж",
       "photos": [
         "shop-media/fleurvintage/19624-0.jpg",
-        "shop-media/fleurvintage/19624-1.jpg",
-        "shop-media/fleurvintage/19624-2.jpg"
+        "shop-media/fleurvintage/19624-1.jpg"
       ],
       "source": "https://t.me/fleurvintage/19624",
       "sizes": [
         "S–L"
+      ],
+      "since": 19624,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "19624-jacket",
+      "name": "Гобеленовый пиджак на пуговицах",
+      "line": "Пиджаки",
+      "color": "",
+      "sku": "",
+      "price": 6500,
+      "old": 0,
+      "description": "Винтажный пиджак на пуговицах из плотного гобелена. Японская коллекция.",
+      "badge": "Винтаж",
+      "photos": [
+        "shop-media/fleurvintage/19624-2.jpg"
+      ],
+      "source": "https://t.me/fleurvintage/19624",
+      "sizes": [
+        "1 шт."
       ],
       "since": 19624,
       "hidden": false,
@@ -83,18 +105,17 @@
       "preorder": false
     },
     {
-      "id": "19637",
+      "id": "19637-dress",
       "name": "Бархатное платье с фигурным краем",
       "line": "Платья",
       "color": "",
       "sku": "",
       "price": 5500,
       "old": 0,
-      "description": "Японское бархатное платье в глубоких тёмных оттенках с фигурным волнообразным краем вдоль планки с пуговицами.",
+      "description": "Винтажное бархатное платье в глубоких тёмных оттенках с волнообразным краем вдоль планки с пуговицами.",
       "badge": "Винтаж",
       "photos": [
-        "shop-media/fleurvintage/19637-0.jpg",
-        "shop-media/fleurvintage/19637-1.jpg"
+        "shop-media/fleurvintage/19637-0.jpg"
       ],
       "source": "https://t.me/fleurvintage/19637",
       "sizes": [
@@ -105,17 +126,58 @@
       "preorder": false
     },
     {
-      "id": "19640",
+      "id": "19637-bag",
+      "name": "Кожаная винтажная сумочка с цветком",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 4500,
+      "old": 0,
+      "description": "Кожаная винтажная сумочка с цветочным декором, найденная в винтажном магазине в Токио.",
+      "badge": "Винтаж",
+      "photos": [
+        "shop-media/fleurvintage/19637-1.jpg"
+      ],
+      "source": "https://t.me/fleurvintage/19637",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 19637,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "19640-dress",
       "name": "Вельветовое пышное платье",
       "line": "Платья",
       "color": "",
       "sku": "",
       "price": 4200,
       "old": 0,
-      "description": "Винтажное вельветовое платье пышного кроя, найденное в Токио. Можно дополнить клатчем из ткани кимоно с журавлём (3 500 ₽).",
+      "description": "Винтажное вельветовое платье пышного кроя, найденное в Токио.",
       "badge": "Винтаж",
       "photos": [
-        "shop-media/fleurvintage/19640-0.jpg",
+        "shop-media/fleurvintage/19640-0.jpg"
+      ],
+      "source": "https://t.me/fleurvintage/19640",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 19640,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "19640-clutch",
+      "name": "Клатч из кимоно с журавлём",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 3500,
+      "old": 0,
+      "description": "Переливающийся винтажный клатч из ткани кимоно с рисунком журавля.",
+      "badge": "Япония",
+      "photos": [
         "shop-media/fleurvintage/19640-1.jpg"
       ],
       "source": "https://t.me/fleurvintage/19640",
@@ -150,17 +212,37 @@
       "preorder": false
     },
     {
-      "id": "19606",
+      "id": "19606-kimono",
       "name": "Шёлковое кимоно с веерами",
       "line": "Кимоно",
       "color": "Горчичный",
       "sku": "",
       "price": 9500,
       "old": 0,
-      "description": "Шёлковое винтажное кимоно горчичного оттенка с традиционным принтом в виде вееров. Производство Япония.",
+      "description": "Шёлковое винтажное кимоно горчичного оттенка с традиционным принтом в виде вееров. Винтаж, Япония.",
       "badge": "Япония",
       "photos": [
-        "shop-media/fleurvintage/19606-0.jpg",
+        "shop-media/fleurvintage/19606-0.jpg"
+      ],
+      "source": "https://t.me/fleurvintage/19606",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 19606,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "19606-mirror",
+      "name": "Винтажное зеркальце с вышивкой",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 2500,
+      "old": 0,
+      "description": "Компактное винтажное зеркальце с декоративной вышивкой.",
+      "badge": "Винтаж",
+      "photos": [
         "shop-media/fleurvintage/19606-1.jpg"
       ],
       "source": "https://t.me/fleurvintage/19606",
@@ -195,18 +277,38 @@
       "preorder": false
     },
     {
-      "id": "19591",
+      "id": "19591-kimono",
       "name": "Длинное винтажное кимоно",
       "line": "Кимоно",
       "color": "",
       "sku": "",
       "price": 12500,
       "old": 0,
-      "description": "Длинное винтажное японское кимоно с шёлковым подкладом. В комплекте к образу доступна винтажная бисерная сумочка (4 500 ₽).",
-      "badge": "1 шт.",
+      "description": "Длинное винтажное японское кимоно на шёлковом подкладе.",
+      "badge": "Япония",
       "photos": [
         "shop-media/fleurvintage/19591-0.jpg",
-        "shop-media/fleurvintage/19591-1.jpg",
+        "shop-media/fleurvintage/19591-1.jpg"
+      ],
+      "source": "https://t.me/fleurvintage/19591",
+      "sizes": [
+        "1 шт."
+      ],
+      "since": 19591,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "19591-bag",
+      "name": "Бисерная японская сумочка",
+      "line": "Сумки и аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 4500,
+      "old": 0,
+      "description": "Винтажная японская сумочка, расшитая бисером.",
+      "badge": "Япония",
+      "photos": [
         "shop-media/fleurvintage/19591-2.jpg"
       ],
       "source": "https://t.me/fleurvintage/19591",

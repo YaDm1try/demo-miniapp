@@ -1,9 +1,9 @@
 {
   "slug": "ssneakers_socks-4154c0",
-  "brand": "SSNEAKERS | SOCKS",
-  "subtitle": "КРОССОВКИ И СТРИТВИР · ОРЕНБУРГ",
-  "title": "SSNEAKERS | SOCKS — витрина",
-  "demoBanner": "Демо-витрина для SSNEAKERS | SOCKS · не официальный магазин",
+  "brand": "SSNEAKERS|SOCKS",
+  "subtitle": "КРОССОВКИ · ОРЕНБУРГ",
+  "title": "SSNEAKERS|SOCKS — витрина",
+  "demoBanner": "Демо-витрина для SSNEAKERS|SOCKS · не официальный магазин",
   "lines": [
     "Обувь",
     "Верхняя одежда",
@@ -23,13 +23,13 @@
     "city": "Оренбург"
   },
   "info": {
-    "title": "SSNEAKERS | SOCKS",
-    "about": "Магазин кроссовок и стритвир-одежды в Оренбурге с примеркой в ЦУМ «Меридиан» и отправкой заказов по всей России.",
-    "delivery": "Отправка по всей России, а также примерка и самовывоз в магазине в Оренбурге. К заказам кладём носки в подарок.",
+    "title": "SSNEAKERS|SOCKS",
+    "about": "Магазин кроссовок и хайповой одежды в Оренбурге (ЦУМ «Меридиан») с примеркой и отправкой заказов по всей России.",
+    "delivery": "Отправка по всей России, а также примерка и самовывоз в магазине в Оренбурге. К заказам кладём носочки в подарок.",
     "showroom": "С 11:00 до 20:00",
     "address": "Оренбург, ул. Советская, 40/1, ЦУМ «Меридиан»",
     "terms": "Для заказа и уточнения наличия размеров пишите @felistrue или звоните +7 (987) 872-57-85.",
-    "trust": "Оффлайн-магазин в центре Оренбурга, более 3 300 подписчиков в Telegram и подарок к каждому заказу.",
+    "trust": "Офлайн-магазин в Оренбурге (ЦУМ «Меридиан»), доставка по всей России и носочки в подарок к каждому заказу.",
     "telegram": "https://t.me/ssneakers_socks",
     "channelLabel": "@ssneakers_socks",
     "deliveryOptions": [
@@ -67,7 +67,7 @@
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Классические ботинки Timberland из новой поставки — доступны версии как с мехом, так и без меха. Наличие размеров и цену уточняйте у менеджера.",
+      "description": "Классические ботинки Timberland из новой поставки — доступны версии с мехом и без меха. Наличие размеров и цену уточняйте у менеджера.",
       "badge": "Новинка",
       "photos": [
         "shop-media/ssneakers_socks/7925-0.jpg",
@@ -81,18 +81,63 @@
       "preorder": true
     },
     {
-      "id": "7948",
+      "id": "7948-moncler",
       "name": "Куртка Moncler Batman",
       "line": "Верхняя одежда",
       "color": "Чёрный / синий",
       "sku": "",
       "price": 5990,
       "old": 0,
-      "description": "Куртка Moncler Batman в чёрном (46–52) и синем (46–50) цветах. В этой же поставке доступны жилетки (3 990 ₽) и куртки Canada Goose (5 990 ₽).",
+      "description": "Куртка Moncler Batman в чёрном (размеры 46–52) и синем (размеры 46–50) цветах. В наличии в магазине в Оренбурге и с отправкой по РФ.",
       "badge": "Новинка",
       "photos": [
-        "shop-media/ssneakers_socks/7948-0.jpg",
-        "shop-media/ssneakers_socks/7948-1.jpg",
+        "shop-media/ssneakers_socks/7948-0.jpg"
+      ],
+      "source": "https://t.me/ssneakers_socks/7948",
+      "sizes": [
+        46,
+        48,
+        50,
+        52
+      ],
+      "since": 7948,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7948-cg",
+      "name": "Куртка Canada Goose",
+      "line": "Верхняя одежда",
+      "color": "Чёрный / синий",
+      "sku": "",
+      "price": 5990,
+      "old": 0,
+      "description": "Куртка Canada Goose в чёрном (размеры 46–50) и синем (размер 48) цветах. В наличии в магазине в Оренбурге и с отправкой по РФ.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/ssneakers_socks/7948-1.jpg"
+      ],
+      "source": "https://t.me/ssneakers_socks/7948",
+      "sizes": [
+        46,
+        48,
+        50
+      ],
+      "since": 7948,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7948-vest",
+      "name": "Жилетка Moncler Batman",
+      "line": "Верхняя одежда",
+      "color": "Чёрный / синий",
+      "sku": "",
+      "price": 3990,
+      "old": 0,
+      "description": "Жилетка Moncler Batman в чёрном (размеры 46–52) и синем (размеры 46–50) цветах. В наличии в магазине в Оренбурге и с отправкой по РФ.",
+      "badge": "Новинка",
+      "photos": [
         "shop-media/ssneakers_socks/7948-2.jpg"
       ],
       "source": "https://t.me/ssneakers_socks/7948",
@@ -107,25 +152,69 @@
       "preorder": false
     },
     {
-      "id": "7894",
+      "id": "7894-trapstar",
       "name": "Пуховик Trapstar Logo",
       "line": "Верхняя одежда",
       "color": "Чёрный",
       "sku": "",
       "price": 4990,
       "old": 0,
-      "description": "Чёрные пуховики Trapstar с логотипом (размеры 44–48). В подборке также представлены матовые (4 990 ₽) и глянцевые (5 990 ₽) пуховики Polo Ralph Lauren.",
+      "description": "Чёрные пуховики Trapstar: модель с логотипом сзади (44), модель с T в кружке спереди и названием сзади (46, 48) и Trapstar Shooters (44).",
       "badge": "",
       "photos": [
-        "shop-media/ssneakers_socks/7894-0.jpg",
-        "shop-media/ssneakers_socks/7894-1.jpg",
-        "shop-media/ssneakers_socks/7894-2.jpg"
+        "shop-media/ssneakers_socks/7894-0.jpg"
       ],
       "source": "https://t.me/ssneakers_socks/7894",
       "sizes": [
         44,
         46,
         48
+      ],
+      "since": 7894,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7894-ralph",
+      "name": "Пуховик Polo Ralph Lauren глянцевый",
+      "line": "Верхняя одежда",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 5990,
+      "old": 0,
+      "description": "Чёрный глянцевый пуховик Polo Ralph Lauren в размерах 44–52 (также доступна матовая версия в размерах 44–48 за 4 990 ₽).",
+      "badge": "",
+      "photos": [
+        "shop-media/ssneakers_socks/7894-1.jpg"
+      ],
+      "source": "https://t.me/ssneakers_socks/7894",
+      "sizes": [
+        44,
+        46,
+        48,
+        50,
+        52
+      ],
+      "since": 7894,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7894-cg",
+      "name": "Пуховик Canada Goose глянцевый",
+      "line": "Верхняя одежда",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 6990,
+      "old": 0,
+      "description": "Чёрный умеренно глянцевый пуховик Canada Goose в размере 50.",
+      "badge": "",
+      "photos": [
+        "shop-media/ssneakers_socks/7894-2.jpg"
+      ],
+      "source": "https://t.me/ssneakers_socks/7894",
+      "sizes": [
+        50
       ],
       "since": 7894,
       "hidden": false,
@@ -139,7 +228,7 @@
       "sku": "",
       "price": 2990,
       "old": 0,
-      "description": "Широкие джинсы Nirben прямого и зауженного книзу кроя в чёрном, потёртом чёрном, сером и голубом цветах. Размеры 42–50 в наличии.",
+      "description": "Широкие джинсы Nirben прямого, зауженного книзу и фларед-кроя в чёрном, потёртом чёрном, сером и голубом цветах. Размеры 42–50 в наличии.",
       "badge": "",
       "photos": [
         "shop-media/ssneakers_socks/7904-0.jpg",

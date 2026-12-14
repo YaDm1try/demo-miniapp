@@ -1,7 +1,7 @@
 {
   "slug": "viva_dress_vintage-204a22",
   "brand": "Viva Dress Vintage",
-  "subtitle": "ВИНТАЖ И АНТИКВАРИАТ · МОСКВА",
+  "subtitle": "ВИНТАЖ · АНТИКВАРИАТ",
   "title": "Viva Dress Vintage — витрина",
   "demoBanner": "Демо-витрина для Viva Dress Vintage · не официальный магазин",
   "lines": [
@@ -24,7 +24,7 @@
   "info": {
     "title": "Viva Dress Vintage",
     "about": "Бутик винтажной одежды, обуви, аксессуаров и антикварной посуды в Москве. Редкие коллекционные вещи с историей в единственном экземпляре.",
-    "delivery": "Примерка и покупка в бутике на Кузнецком мосту, бронь и вопросы по доставке — в @vivadressvintage.",
+    "delivery": "Покупка и примерка в шоуруме по адресу Кузнецкий мост, 19с1. Условия доставки уточняйте у менеджера @vivadressvintage.",
     "showroom": "",
     "address": "Москва, Кузнецкий мост, 19с1",
     "terms": "Стоимость коллекционных позиций уточняется по запросу. Единственный официальный аккаунт для связи: @vivadressvintage.",
@@ -32,8 +32,8 @@
     "telegram": "https://t.me/viva_dress_vintage",
     "channelLabel": "@viva_dress_vintage",
     "deliveryOptions": [
-      "Самовывоз и примерка в бутике (Москва)",
-      "Оформление через @vivadressvintage"
+      "Самовывоз из шоурума",
+      "Уточнить у менеджера"
     ]
   },
   "products": [

@@ -63,19 +63,17 @@
       "preorder": false
     },
     {
-      "id": "936",
+      "id": "936-assos",
       "name": "Дублёнка Assos с принтом питона",
       "line": "Верхняя одежда",
       "color": "Питон",
       "sku": "",
       "price": 2500,
       "old": 0,
-      "description": "Верх из искусственной кожи, подклад из овчины, воротник из меха лисы; есть потёртости на рукаве и у кармана. В этой же подборке доступны шуба из мутона с песцом (S/M, 4500 ₽) и дублёнка Imperio (S/M).",
+      "description": "Верх из искусственной кожи, подклад из овчины, воротник из меха лисы. Удовлетворительное состояние: есть потёртость на рукаве и возле кармана.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/seshkaexx/936-0.jpg",
-        "shop-media/seshkaexx/936-1.jpg",
-        "shop-media/seshkaexx/936-2.jpg"
+        "shop-media/seshkaexx/936-0.jpg"
       ],
       "source": "https://t.me/seshkaexx/936",
       "sizes": [
@@ -86,23 +84,105 @@
       "preorder": false
     },
     {
-      "id": "930",
+      "id": "936-shuba",
+      "name": "Шуба из мутона с песцом",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 4500,
+      "old": 0,
+      "description": "Основа из мутона, воротник и рукава из меха песца. Размер S/M (ближе к M). Хорошее состояние, реставрировались стразы на карманах.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/seshkaexx/936-1.jpg"
+      ],
+      "source": "https://t.me/seshkaexx/936",
+      "sizes": [
+        "S/M"
+      ],
+      "since": 936,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "936-imperio",
+      "name": "Дублёнка Imperio by Veronica",
+      "line": "Верхняя одежда",
+      "color": "",
+      "sku": "",
+      "price": 6500,
+      "old": 0,
+      "description": "Натуральная замша, подклад из овчины, воротник из меха ламы. Размер S/M (ближе к M). Отличное состояние.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/seshkaexx/936-2.jpg"
+      ],
+      "source": "https://t.me/seshkaexx/936",
+      "sizes": [
+        "S/M"
+      ],
+      "since": 936,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "930-mara",
       "name": "Замшевая обувь MARA (Италия)",
       "line": "Обувь",
       "color": "",
       "sku": "",
       "price": 3150,
       "old": 0,
-      "description": "Демисезонная пара итальянского бренда MARA из натуральной замши в отличном состоянии, размер 38. В посте также в наличии Romanelli (EU 40, 1900 ₽), Noto Collection (EU 39, 3590 ₽) и IDENTITY (EU 40, 750 ₽).",
+      "description": "Демисезонная пара итальянского бренда MARA из натуральной замши. Отличное состояние, размер 38.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/seshkaexx/930-0.jpg",
-        "shop-media/seshkaexx/930-1.jpg",
-        "shop-media/seshkaexx/930-2.jpg"
+        "shop-media/seshkaexx/930-0.jpg"
       ],
       "source": "https://t.me/seshkaexx/930",
       "sizes": [
         "EU 38"
+      ],
+      "since": 930,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "930-romanelli",
+      "name": "Зимняя обувь Romanelli (Италия)",
+      "line": "Обувь",
+      "color": "",
+      "sku": "",
+      "price": 1900,
+      "old": 0,
+      "description": "Зимняя пара итальянского бренда Romanelli из натуральной кожи с натуральным мехом. Хорошее состояние, размер 40.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/seshkaexx/930-1.jpg"
+      ],
+      "source": "https://t.me/seshkaexx/930",
+      "sizes": [
+        "EU 40"
+      ],
+      "since": 930,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "930-noto",
+      "name": "Обувь Noto Collection",
+      "line": "Обувь",
+      "color": "",
+      "sku": "",
+      "price": 3590,
+      "old": 0,
+      "description": "Демисезонная пара Noto Collection (натуральная кожа и замша). Новое состояние, размер 39.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/seshkaexx/930-2.jpg"
+      ],
+      "source": "https://t.me/seshkaexx/930",
+      "sizes": [
+        "EU 39"
       ],
       "since": 930,
       "hidden": false,

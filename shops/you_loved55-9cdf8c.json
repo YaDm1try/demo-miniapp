@@ -1,13 +1,13 @@
 {
   "slug": "you_loved55-9cdf8c",
   "brand": "ТЕБЯ ЛЮБЯТ",
-  "subtitle": "БРЕНД ТРИКОТАЖНОЙ ОДЕЖДЫ",
+  "subtitle": "ТРИКОТАЖНАЯ ОДЕЖДА",
   "title": "ТЕБЯ ЛЮБЯТ — витрина",
   "demoBanner": "Демо-витрина для ТЕБЯ ЛЮБЯТ · не официальный магазин",
   "lines": [
     "Трикотаж",
-    "Платья и юбки",
-    "Аксессуары"
+    "Аксессуары",
+    "Платья и юбки"
   ],
   "theme": "soft-showroom",
   "sizeSystem": "clothing",
@@ -33,24 +33,41 @@
     "telegram": "https://t.me/you_loved55",
     "channelLabel": "@you_loved55",
     "deliveryOptions": [
-      "Онлайн-заказ через @you_loved3",
-      "Доставка по согласованию с менеджером"
+      "Уточнить у менеджера"
     ]
   },
   "products": [
     {
-      "id": "4162",
+      "id": "4162-sweater",
       "name": "Объёмный свитер крупной вязки",
       "line": "Трикотаж",
       "color": "Красный",
       "sku": "",
       "price": 9900,
       "old": 0,
-      "description": "Объёмный джемпер крупной вязки в насыщенном красном цвете для зимнего гардероба. В тон к свитеру также доступна красная вязаная шапка (2 900 ₽).",
+      "description": "Объёмный джемпер крупной вязки в насыщенном красном цвете для зимнего гардероба.",
       "badge": "",
       "photos": [
         "shop-media/you_loved55/4162-0.jpg",
-        "shop-media/you_loved55/4162-1.jpg",
+        "shop-media/you_loved55/4162-1.jpg"
+      ],
+      "source": "https://t.me/you_loved55/4162",
+      "sizes": [],
+      "since": 4162,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "4162-beanie",
+      "name": "Вязаная шапка красная",
+      "line": "Аксессуары",
+      "color": "Красный",
+      "sku": "",
+      "price": 2900,
+      "old": 0,
+      "description": "Вязаная шапка в насыщенном красном цвете для зимнего гардероба.",
+      "badge": "",
+      "photos": [
         "shop-media/you_loved55/4162-2.jpg"
       ],
       "source": "https://t.me/you_loved55/4162",
@@ -77,12 +94,10 @@
         "shop-media/you_loved55/4139-2.jpg"
       ],
       "source": "https://t.me/you_loved55/4139",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 4139,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "4148",
@@ -92,7 +107,7 @@
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Приталенное вязаное платье с диагональной вязкой, акцентом в зоне декольте и декором в виде воланов-«крыльев» на плечах. В наличии в красном, шоколадном и чёрном цветах.",
+      "description": "Приталенное вязаное платье из итальянской вискозы с диагональной вязкой, акцентом в зоне декольте и декором в виде воланов-«крыльев» на плечах. В наличии в красном, шоколадном и чёрном цветах.",
       "badge": "",
       "photos": [
         "shop-media/you_loved55/4148-0.jpg",
@@ -100,12 +115,10 @@
         "shop-media/you_loved55/4148-2.jpg"
       ],
       "source": "https://t.me/you_loved55/4148",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 4148,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "4186",
@@ -123,26 +136,44 @@
         "shop-media/you_loved55/4186-2.jpg"
       ],
       "source": "https://t.me/you_loved55/4186",
+      "sizes": [],
+      "since": 4186,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "4157-scarf",
+      "name": "Шарф из натуральной шерсти",
+      "line": "Аксессуары",
+      "color": "Бургунди / Чёрный / Какао / Изумруд / Гр",
+      "sku": "",
+      "price": 3900,
+      "old": 0,
+      "description": "Мягкий тёплый шарф из натуральной шерсти для морозных дней. Представлен в оттенках бургунди, чёрном, какао, изумрудном и графитовом.",
+      "badge": "",
+      "photos": [
+        "shop-media/you_loved55/4157-0.jpg",
+        "shop-media/you_loved55/4157-1.jpg"
+      ],
+      "source": "https://t.me/you_loved55/4157",
       "sizes": [
         "One Size"
       ],
-      "since": 4186,
+      "since": 4157,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "4157",
-      "name": "Шарф из натуральной шерсти",
+      "id": "4157-stole",
+      "name": "Палантин из хлопка",
       "line": "Аксессуары",
-      "color": "Бургунди / Чёрный / Какао / Изумруд",
+      "color": "",
       "sku": "",
-      "price": 3900,
+      "price": 5900,
       "old": 0,
-      "description": "Мягкий тёплый шарф из натуральной шерсти для морозных дней. Представлен в оттенках бургунди, чёрном, какао, изумрудном и других расцветках.",
+      "description": "Тёплый палантин из хлопка для холодного сезона. Количество ограничено — актуальные расцветки уточняйте у менеджера.",
       "badge": "",
       "photos": [
-        "shop-media/you_loved55/4157-0.jpg",
-        "shop-media/you_loved55/4157-1.jpg",
         "shop-media/you_loved55/4157-2.jpg"
       ],
       "source": "https://t.me/you_loved55/4157",

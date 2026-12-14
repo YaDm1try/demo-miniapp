@@ -1,21 +1,20 @@
 {
   "slug": "egoisthypeshop-afe4c4",
   "brand": "Эгоист",
-  "subtitle": "СТРИТВИР И КРОССОВКИ · УФА",
+  "subtitle": "СТРИТВИР · УФА",
   "title": "Эгоист — витрина",
   "demoBanner": "Демо-витрина для Эгоист · не официальный магазин",
   "lines": [
-    "Толстовки и костюмы",
+    "Толстовки",
+    "Костюмы",
     "Джинсы",
-    "Верхняя одежда",
-    "Обувь",
     "Аксессуары"
   ],
   "theme": "streetwear-light",
   "sizeSystem": "clothing",
   "manager": "marsel_u",
   "vk": "",
-  "promo": "Финальная ликвидация ассортимента -50%",
+  "promo": "Магазин в Уфе · Доставка по всей России",
   "layout": {
     "gridStyle": "2col",
     "headerStyle": "left",
@@ -26,33 +25,80 @@
   },
   "info": {
     "title": "Эгоист",
-    "about": "Эгоист Хайп Шоп — магазин повседневной одежды, курток, джинсов, кроссовок и аксессуаров с доставкой из Уфы по всей России.",
-    "delivery": "Доставка по Уфе и всей России. Консультация по наличию и оформление заказа — через @marsel_u.",
-    "showroom": "",
-    "address": "",
-    "terms": "Наличие размеров и итоговую стоимость с учётом ликвидации уточняйте перед заказом у менеджера @marsel_u.",
-    "trust": "Позиции в наличии, подбор размера перед отправкой.",
+    "about": "Эгоист Хайп Шоп — магазин повседневной одежды, курток, джинсов, кроссовок и аксессуаров в Уфе с доставкой по всей России.",
+    "delivery": "Самовывоз из магазина в Уфе, доставка по Уфе и всей России. Консультация по наличию и оформление заказа — через @marsel_u.",
+    "showroom": "Ежедневно 12:00–21:00",
+    "address": "г. Уфа, Проспект Октября, 150",
+    "terms": "Наличие размеров и актуальные позиции уточняйте перед заказом у менеджера @marsel_u.",
+    "trust": "Магазин в Уфе (Проспект Октября, 150), подбор размера перед отправкой.",
     "telegram": "https://t.me/egoisthypeshop",
     "channelLabel": "@egoisthypeshop",
     "deliveryOptions": [
+      "Самовывоз в Уфе",
       "Доставка по Уфе",
       "Доставка по всей России"
     ]
   },
   "products": [
     {
-      "id": "3575",
-      "name": "Зип-худи, полузамки и костюмы",
-      "line": "Толстовки и костюмы",
-      "color": "",
+      "id": "3575-1",
+      "name": "Свитшот на полузамке Supreme Milano",
+      "line": "Толстовки",
+      "color": "Чёрный / Серый",
       "sku": "",
-      "price": 2600,
+      "price": 3100,
       "old": 0,
-      "description": "Осенняя линейка зип-худи, свитшотов на полузамке и костюмов в размерах S–XL (44–54). Стоимость позиций в подборке — от 2 600 до 5 800 ₽.",
-      "badge": "Ликвидация",
+      "description": "Осенний свитшот на полузамке Supreme Milano в чёрном и сером цветах. Размеры S–XL (44–54).",
+      "badge": "",
       "photos": [
-        "shop-media/egoisthypeshop/3575-0.jpg",
-        "shop-media/egoisthypeshop/3575-1.jpg",
+        "shop-media/egoisthypeshop/3575-0.jpg"
+      ],
+      "source": "https://t.me/egoisthypeshop/3575",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "since": 3575,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "3575-2",
+      "name": "Костюм на полузамке Balenciaga",
+      "line": "Костюмы",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 5800,
+      "old": 0,
+      "description": "Чёрный осенний спортивный костюм Balenciaga (верх на полузамке и брюки с контрастным кантом). Размеры S–XL (44–54).",
+      "badge": "",
+      "photos": [
+        "shop-media/egoisthypeshop/3575-1.jpg"
+      ],
+      "source": "https://t.me/egoisthypeshop/3575",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "since": 3575,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "3575-3",
+      "name": "Костюм со свитшотом Balenciaga",
+      "line": "Костюмы",
+      "color": "Серый",
+      "sku": "",
+      "price": 5400,
+      "old": 0,
+      "description": "Серый осенний спортивный костюм Balenciaga (свитшот и брюки с контрастным кантом). Размеры S–XL (44–54).",
+      "badge": "",
+      "photos": [
         "shop-media/egoisthypeshop/3575-2.jpg"
       ],
       "source": "https://t.me/egoisthypeshop/3575",
@@ -64,18 +110,17 @@
       ],
       "since": 3575,
       "hidden": false,
-      "preorder": false,
-      "priceFrom": true
+      "preorder": false
     },
     {
       "id": "3598",
-      "name": "Джинсы тёплые с начёсом и базовые",
+      "name": "Тёплые джинсы с начёсом",
       "line": "Джинсы",
-      "color": "",
+      "color": "Тёмно-синий / Чёрный / Графит",
       "sku": "",
-      "price": 2200,
+      "price": 2500,
       "old": 0,
-      "description": "Утеплённые джинсы с начёсом (2 500 ₽) и тонкие повседневные модели (2 200 ₽). Размерный ряд S–XXL (28–36).",
+      "description": "Утеплённые джинсы с начёсом в трёх расцветках (тёмно-синий, чёрный, графит). Размерный ряд S–XXL (28–36). В наличии также тонкие модели по 2 200 ₽.",
       "badge": "С начёсом",
       "photos": [
         "shop-media/egoisthypeshop/3598-0.jpg",
@@ -92,59 +137,13 @@
       ],
       "since": 3598,
       "hidden": false,
-      "preorder": false,
-      "priceFrom": true
-    },
-    {
-      "id": "3613",
-      "name": "Куртки коллекции осень-зима",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Сезонное поступление утеплённых курток на осень и зиму. Наличие моделей, размеры и точную цену уточняйте у менеджера.",
-      "badge": "Новинка",
-      "photos": [
-        "shop-media/egoisthypeshop/3613-0.jpg",
-        "shop-media/egoisthypeshop/3613-1.jpg",
-        "shop-media/egoisthypeshop/3613-2.jpg"
-      ],
-      "source": "https://t.me/egoisthypeshop/3613",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 3613,
-      "hidden": false,
       "preorder": false
-    },
-    {
-      "id": "3624",
-      "name": "Зимние кроссовки",
-      "line": "Обувь",
-      "color": "",
-      "sku": "",
-      "price": 2000,
-      "old": 0,
-      "description": "Утеплённые кроссовки на холодный сезон в размерном ряду от 36 до 46. Наличие нужной пары уточняйте у менеджера.",
-      "badge": "",
-      "photos": [
-        "shop-media/egoisthypeshop/3624-0.jpg"
-      ],
-      "source": "https://t.me/egoisthypeshop/3624",
-      "sizes": [
-        "One Size"
-      ],
-      "since": 3624,
-      "hidden": false,
-      "preorder": false,
-      "priceFrom": true
     },
     {
       "id": "3565",
       "name": "Сумка на плечо",
       "line": "Аксессуары",
-      "color": "",
+      "color": "Чёрный / Графит",
       "sku": "",
       "price": 1400,
       "old": 0,

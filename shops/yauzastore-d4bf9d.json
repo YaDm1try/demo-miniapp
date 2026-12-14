@@ -1,7 +1,7 @@
 {
   "slug": "yauzastore-d4bf9d",
   "brand": "YAUZA STORE",
-  "subtitle": "ДИЗАЙНЕРЫ И ВИНТАЖ · МОСКВА",
+  "subtitle": "ДИЗАЙНЕРЫ · ВИНТАЖ",
   "title": "YAUZA STORE — витрина",
   "demoBanner": "Демо-витрина для YAUZA STORE · не официальный магазин",
   "lines": [
@@ -32,8 +32,8 @@
     "telegram": "https://t.me/yauzastore",
     "channelLabel": "@yauzastore",
     "deliveryOptions": [
-      "Самовывоз и примерка — Лучников пер., 4",
-      "Доставка по Москве и России — 300 ₽"
+      "Самовывоз — Лучников пер., 4",
+      "Доставка по Москве и РФ — 300 ₽"
     ]
   },
   "products": [
@@ -76,12 +76,10 @@
         "shop-media/yauzastore/4580-2.jpg"
       ],
       "source": "https://t.me/yauzastore/4580",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 4580,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "4578",

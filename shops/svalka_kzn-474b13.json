@@ -6,15 +6,13 @@
   "demoBanner": "Демо-витрина для Свалка Казань · не официальный магазин",
   "lines": [
     "Трикотаж",
-    "Мужское",
-    "Аксессуары",
-    "Украшения"
+    "Мужское"
   ],
   "theme": "thrift-zine",
   "sizeSystem": "unique",
   "manager": "svalkakazan",
   "vk": "",
-  "promo": "Бесплатная бронь на сутки · Счастливые часы по будням",
+  "promo": "Бесплатная бронь на сутки · Секонд-хенд в Казани",
   "layout": {
     "gridStyle": "2col",
     "headerStyle": "left",
@@ -26,33 +24,30 @@
   "info": {
     "title": "Свалка Казань",
     "about": "Экологичный секонд-хенд в Казани: одежда, обувь, сумки, украшения, аксессуары, книги, посуда и пластинки. Принимаем ваши вещи и даём им вторую жизнь.",
-    "delivery": "Самовывоз в Казани и бесплатная бронь на сутки через личные сообщения @svalkaKazan.",
+    "delivery": "Самовывоз в Казани (ул. Бурхана Шахиди, 9а, 1 эт. и ул. Тукая, 1). Доступна бесплатная бронь через @svalkaKazan.",
     "showroom": "",
     "address": "г. Казань, ул. Бурхана Шахиди, 9а, 1 эт.",
-    "terms": "Вопросы и оформление брони — только через официальный аккаунт @svalkaKazan.",
-    "trust": "3 690 подписчиков · Экологичный секонд-хенд в Казани",
+    "terms": "Вопросы и оформление брони — только через официальный аккаунт @svalkaKazan (оплата брони по QR-коду строго с этого аккаунта).",
+    "trust": "Экологичный секонд-хенд в Казани · Принимаем вещи и даём им вторую жизнь",
     "telegram": "https://t.me/svalka_kzn",
     "channelLabel": "@svalka_kzn",
     "deliveryOptions": [
-      "Самовывоз в Казани",
-      "Бронь на сутки"
+      "Самовывоз в Казани"
     ]
   },
   "products": [
     {
-      "id": "12132",
+      "id": "12132-1",
       "name": "Мужской свитер Zara",
       "line": "Трикотаж",
       "color": "",
       "sku": "",
       "price": 950,
       "old": 0,
-      "description": "Мужской свитер Zara (L, 950 ₽) в подборке классики на Бурхана Шахиди, 9а. В этой же поставке: кардиган M, свитер с воротником S/M и пиджак Koton 46 (по 850 ₽).",
+      "description": "Мужской свитер Zara в размере L. Позиция доступна на ул. Бурхана Шахиди, 9а, возможна бесплатная бронь через @svalkaKazan.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/svalka_kzn/12132-0.jpg",
-        "shop-media/svalka_kzn/12132-1.jpg",
-        "shop-media/svalka_kzn/12132-2.jpg"
+        "shop-media/svalka_kzn/12132-0.jpg"
       ],
       "source": "https://t.me/svalka_kzn/12132",
       "sizes": [
@@ -63,18 +58,100 @@
       "preorder": false
     },
     {
-      "id": "12122",
+      "id": "12132-2",
+      "name": "Классический кардиган",
+      "line": "Трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 850,
+      "old": 0,
+      "description": "Классический кардиган в размере M. Позиция доступна на ул. Бурхана Шахиди, 9а, возможна бесплатная бронь через @svalkaKazan.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/svalka_kzn/12132-1.jpg"
+      ],
+      "source": "https://t.me/svalka_kzn/12132",
+      "sizes": [
+        "M"
+      ],
+      "since": 12132,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12132-3",
+      "name": "Свитер с воротником",
+      "line": "Трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 850,
+      "old": 0,
+      "description": "Свитер с воротником в размере S/M. Позиция доступна на ул. Бурхана Шахиди, 9а, возможна бесплатная бронь через @svalkaKazan.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/svalka_kzn/12132-2.jpg"
+      ],
+      "source": "https://t.me/svalka_kzn/12132",
+      "sizes": [
+        "S/M"
+      ],
+      "since": 12132,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12122-1",
       "name": "Шерстяной свитер",
       "line": "Трикотаж",
       "color": "",
       "sku": "",
       "price": 850,
       "old": 0,
-      "description": "Тёплый свитер из шерсти (M, 850 ₽) из зимнего обновления на Бурхана Шахиди, 9а. В поставке также кардиганы Cropp и Sela, водолазка Zara, жилет и флиска (600–850 ₽).",
+      "description": "Тёплый свитер из шерсти в размере M. Доступен на ул. Бурхана Шахиди, 9а, возможна бесплатная бронь через @svalkaKazan.",
       "badge": "1 шт.",
       "photos": [
-        "shop-media/svalka_kzn/12122-0.jpg",
-        "shop-media/svalka_kzn/12122-1.jpg",
+        "shop-media/svalka_kzn/12122-0.jpg"
+      ],
+      "source": "https://t.me/svalka_kzn/12122",
+      "sizes": [
+        "M"
+      ],
+      "since": 12122,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12122-2",
+      "name": "Кардиган с принтом Cropp",
+      "line": "Трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 600,
+      "old": 0,
+      "description": "Кардиган с принтом Cropp в размере S/XS. Доступен на ул. Бурхана Шахиди, 9а, возможна бесплатная бронь через @svalkaKazan.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/svalka_kzn/12122-1.jpg"
+      ],
+      "source": "https://t.me/svalka_kzn/12122",
+      "sizes": [
+        "S/XS"
+      ],
+      "since": 12122,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12122-3",
+      "name": "Вязаный жилет",
+      "line": "Трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 850,
+      "old": 0,
+      "description": "Вязаный жилет в размере M. Доступен на ул. Бурхана Шахиди, 9а, возможна бесплатная бронь через @svalkaKazan.",
+      "badge": "1 шт.",
+      "photos": [
         "shop-media/svalka_kzn/12122-2.jpg"
       ],
       "source": "https://t.me/svalka_kzn/12122",
@@ -86,19 +163,17 @@
       "preorder": false
     },
     {
-      "id": "12111",
+      "id": "12111-1",
       "name": "Винтажная мужская водолазка",
       "line": "Мужское",
       "color": "",
       "sku": "",
       "price": 650,
       "old": 0,
-      "description": "Мужская винтажная водолазка (M, 650 ₽) из новой поставки на Тукая, 1. В этом дропе также куртка Zara (XL, 1 900 ₽), тёплая рубашка в клетку (XL, 1 100 ₽) и свитера.",
+      "description": "Мужская винтажная водолазка в размере M. Доступна на ул. Тукая, 1, возможна бесплатная бронь.",
       "badge": "Винтаж",
       "photos": [
-        "shop-media/svalka_kzn/12111-0.jpg",
-        "shop-media/svalka_kzn/12111-1.jpg",
-        "shop-media/svalka_kzn/12111-2.jpg"
+        "shop-media/svalka_kzn/12111-0.jpg"
       ],
       "source": "https://t.me/svalka_kzn/12111",
       "sizes": [
@@ -109,73 +184,44 @@
       "preorder": false
     },
     {
-      "id": "12136",
-      "name": "Зимние аксессуары",
-      "line": "Аксессуары",
+      "id": "12111-2",
+      "name": "Мужская куртка Zara",
+      "line": "Мужское",
       "color": "",
       "sku": "",
-      "price": 300,
+      "price": 1900,
       "old": 0,
-      "description": "Новая поставка тёплых зимних аксессуаров, доступных для примерки и бесплатной брони на сутки. Позиции представлены по адресу ул. Тукая, 1.",
-      "badge": "Новинка",
+      "description": "Мужская куртка Zara в размере XL. Доступна на ул. Тукая, 1, возможна бесплатная бронь.",
+      "badge": "1 шт.",
       "photos": [
-        "shop-media/svalka_kzn/12136-0.jpg",
-        "shop-media/svalka_kzn/12136-1.jpg",
-        "shop-media/svalka_kzn/12136-2.jpg"
+        "shop-media/svalka_kzn/12111-1.jpg"
       ],
-      "source": "https://t.me/svalka_kzn/12136",
+      "source": "https://t.me/svalka_kzn/12111",
       "sizes": [
-        "1 шт."
+        "XL"
       ],
-      "since": 12136,
+      "since": 12111,
       "hidden": false,
-      "preorder": false,
-      "priceFrom": true
+      "preorder": false
     },
     {
-      "id": "12163",
-      "name": "Серьги и цепочки",
-      "line": "Украшения",
+      "id": "12111-3",
+      "name": "Тёплая мужская рубашка в клетку",
+      "line": "Мужское",
       "color": "",
       "sku": "",
-      "price": 200,
+      "price": 1100,
       "old": 0,
-      "description": "Крупная поставка украшений: серьги, цепочки и другие находки. Позиции доступны на Бурхана Шахиди, 9а, действует бесплатная бронь на сутки.",
-      "badge": "Новинка",
+      "description": "Тёплая мужская рубашка в клетку в размере XL. Доступна на ул. Тукая, 1, возможна бесплатная бронь.",
+      "badge": "1 шт.",
       "photos": [
-        "shop-media/svalka_kzn/12163-0.jpg",
-        "shop-media/svalka_kzn/12163-1.jpg",
-        "shop-media/svalka_kzn/12163-2.jpg"
+        "shop-media/svalka_kzn/12111-2.jpg"
       ],
-      "source": "https://t.me/svalka_kzn/12163",
+      "source": "https://t.me/svalka_kzn/12111",
       "sizes": [
-        "1 шт."
+        "XL"
       ],
-      "since": 12163,
-      "hidden": false,
-      "preorder": false,
-      "priceFrom": true
-    },
-    {
-      "id": "12185",
-      "name": "Винтажная бижутерия",
-      "line": "Украшения",
-      "color": "",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Новая партия винтажной бижутерии в стиле «сокровищ из шкатулки». Доступна в магазине на ул. Тукая, 1.",
-      "badge": "Винтаж",
-      "photos": [
-        "shop-media/svalka_kzn/12185-0.jpg",
-        "shop-media/svalka_kzn/12185-1.jpg",
-        "shop-media/svalka_kzn/12185-2.jpg"
-      ],
-      "source": "https://t.me/svalka_kzn/12185",
-      "sizes": [
-        "1 шт."
-      ],
-      "since": 12185,
+      "since": 12111,
       "hidden": false,
       "preorder": false
     }

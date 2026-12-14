@@ -1,7 +1,7 @@
 {
   "slug": "balmy_tmz-59cdb4",
   "brand": "BALMY SHOP",
-  "subtitle": "ЖЕНСКИЙ ШОУРУМ · ТУЙМАЗЫ",
+  "subtitle": "ШОУРУМ · ТУЙМАЗЫ",
   "title": "BALMY SHOP — витрина",
   "demoBanner": "Демо-витрина для BALMY SHOP · не официальный магазин",
   "lines": [
@@ -34,7 +34,7 @@
     "telegram": "https://t.me/balmy_tmz",
     "channelLabel": "@balmy_tmz",
     "deliveryOptions": [
-      "Примерка в шоуруме",
+      "Самовывоз из шоурума",
       "СДЭК",
       "Почта России"
     ]

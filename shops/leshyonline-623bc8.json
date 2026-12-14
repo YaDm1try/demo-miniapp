@@ -1,7 +1,7 @@
 {
   "slug": "leshyonline-623bc8",
   "brand": "Леший.онлайн",
-  "subtitle": "ТАКТИКА И СНАРЯЖЕНИЕ · НСК",
+  "subtitle": "ТАКТИКА · НСК",
   "title": "Леший.онлайн — витрина",
   "demoBanner": "Демо-витрина для Леший.онлайн · не официальный магазин",
   "lines": [
@@ -25,16 +25,16 @@
   "info": {
     "title": "Леший.онлайн",
     "about": "Магазин тактической одежды, рюкзаков и снаряжения в Новосибирске. Модели Helikon-Tex, 5.11 Tactical, Mechanix, Emerson Gear, Zaslon и собственного производства.",
-    "delivery": "Самовывоз из шоурума в Новосибирске и отправка заказов по России.",
+    "delivery": "Самовывоз из шоурума в Новосибирске (ул. Демьяна Бедного, 58а). Условия доставки уточняйте у менеджера или по телефонам +7 (383) 212-78-77, +7 953 881-00-10.",
     "showroom": "",
     "address": "г. Новосибирск, ул. Демьяна Бедного, 58а",
     "terms": "Наличие размеров и актуальные цены на модели без ценника уточняйте у менеджера.",
-    "trust": "1 330+ подписчиков · Шоурум на Демьяна Бедного, 58а",
+    "trust": "Шоурум в Новосибирске: ул. Демьяна Бедного, 58а",
     "telegram": "https://t.me/leshyonline",
     "channelLabel": "@leshyonline",
     "deliveryOptions": [
-      "Шоурум в Новосибирске",
-      "Доставка по России"
+      "Самовывоз из шоурума",
+      "Уточнить у менеджера"
     ]
   },
   "products": [
@@ -71,12 +71,10 @@
         "shop-media/leshyonline/4924-0.jpg"
       ],
       "source": "https://t.me/leshyonline/4924",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 4924,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "4900",
@@ -94,12 +92,10 @@
         "shop-media/leshyonline/4900-2.jpg"
       ],
       "source": "https://t.me/leshyonline/4900",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 4900,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "4959",
@@ -159,12 +155,10 @@
         "shop-media/leshyonline/4954-0.jpg"
       ],
       "source": "https://t.me/leshyonline/4954",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 4954,
       "hidden": false,
-      "preorder": false,
+      "preorder": true,
       "priceFrom": true
     },
     {

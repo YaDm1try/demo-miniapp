@@ -1,7 +1,7 @@
 {
   "slug": "armstore_moscow-411aa1",
   "brand": "ARM STORE",
-  "subtitle": "КРОССОВКИ И ОРИГИНАЛ · МОСКВА",
+  "subtitle": "КРОССОВКИ · МОСКВА",
   "title": "ARM STORE — витрина",
   "demoBanner": "Демо-витрина для ARM STORE · не официальный магазин",
   "lines": [
@@ -33,9 +33,8 @@
     "telegram": "https://t.me/armstore_moscow",
     "channelLabel": "@armstore_moscow",
     "deliveryOptions": [
-      "Магазин в Москве (м. Сокол)",
-      "Доставка по России и миру",
-      "Под заказ до 10 дней"
+      "Самовывоз (м. Сокол)",
+      "Доставка по РФ и миру"
     ]
   },
   "products": [

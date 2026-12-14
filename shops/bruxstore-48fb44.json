@@ -1,7 +1,7 @@
 {
   "slug": "bruxstore-48fb44",
   "brand": "BRUX",
-  "subtitle": "СНИКЕРШОП · КАЗАХСТАН",
+  "subtitle": "СНИКЕРЫ · СТРИТВИР",
   "title": "BRUX — витрина",
   "demoBanner": "Демо-витрина для BRUX · не официальный магазин",
   "lines": [
@@ -25,16 +25,16 @@
   },
   "info": {
     "title": "BRUX",
-    "about": "Магазин оригинальных кроссовок, стритвира и аксессуаров: релизы Jordan Brand, Nike и японской линейки Mizuno Sportstyle.",
+    "about": "Магазин кроссовок, стритвира и аксессуаров: релизы Jordan Brand, Nike и Mizuno Sportstyle.",
     "delivery": "Актуальное наличие размеров и условия доставки уточняйте при оформлении заказа.",
     "showroom": "",
     "address": "",
     "terms": "Доступна оплата в 4 платежа с Kaspi Red+ и рассрочка 0-0-12 без переплат. Цены магазина указаны в тенге — точную стоимость уточняйте при заказе.",
-    "trust": "Оригинальные релизы Jordan Brand, Nike и Mizuno Sportstyle",
+    "trust": "Релизы Jordan Brand, Nike и Mizuno Sportstyle",
     "telegram": "https://t.me/bruxstore",
     "channelLabel": "@bruxstore",
     "deliveryOptions": [
-      "Доставка по Казахстану (уточняйте)"
+      "Уточнить у менеджера"
     ]
   },
   "products": [
@@ -54,12 +54,10 @@
         "shop-media/bruxstore/20262-2.jpg"
       ],
       "source": "https://t.me/bruxstore/20262",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 20262,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "20265",
@@ -77,12 +75,10 @@
         "shop-media/bruxstore/20265-2.jpg"
       ],
       "source": "https://t.me/bruxstore/20265",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 20265,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "20255",
@@ -100,12 +96,10 @@
         "shop-media/bruxstore/20255-2.jpg"
       ],
       "source": "https://t.me/bruxstore/20255",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 20255,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "20246",
@@ -122,12 +116,10 @@
         "shop-media/bruxstore/20246-1.jpg"
       ],
       "source": "https://t.me/bruxstore/20246",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 20246,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "20215",
@@ -137,7 +129,7 @@
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Женское худи Jordan Brooklyn из мягкого смесового футера. Состав: 73% хлопок, 27% полиэстер.",
+      "description": "Женское худи Jordan Brooklyn из мягкого смесового футера. Состав: 73% хлопок, 27% полиэстер. Цена в магазине: 43 900 ₸.",
       "badge": "",
       "photos": [
         "shop-media/bruxstore/20215-0.jpg",
@@ -162,7 +154,7 @@
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Женские повседневные брюки Jordan Brooklyn. Состав: 73% хлопок, 27% полиэстер.",
+      "description": "Женские повседневные брюки Jordan Brooklyn. Состав: 73% хлопок, 27% полиэстер. Цена в магазине: 39 900 ₸.",
       "badge": "",
       "photos": [
         "shop-media/bruxstore/20219-0.jpg",
@@ -188,7 +180,7 @@
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Женская футболка укороченного boxy-силуэта из линейки Nike Sportswear. Состав: 100% хлопок.",
+      "description": "Женская футболка укороченного boxy-силуэта из линейки Nike Sportswear. Состав: 100% хлопок. Цена в магазине: 25 900 ₸.",
       "badge": "",
       "photos": [
         "shop-media/bruxstore/20229-0.jpg",

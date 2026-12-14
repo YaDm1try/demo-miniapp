@@ -1,13 +1,14 @@
 {
   "slug": "angeltearscouture-99e430",
   "brand": "Слёзы Ангелов Кутюр",
-  "subtitle": "АПСАЙКЛ И КАСТОМ · МОСКВА",
+  "subtitle": "КАСТОМ · МОСКВА",
   "title": "Слёзы Ангелов Кутюр — витрина",
   "demoBanner": "Демо-витрина для Слёзы Ангелов Кутюр · не официальный магазин",
   "lines": [
     "Зип-худи",
     "Лонгсливы",
-    "Худи"
+    "Худи",
+    "Свитера"
   ],
   "theme": "noir-luxury",
   "sizeSystem": "clothing",
@@ -29,7 +30,7 @@
     "showroom": "Будни 14:00–21:00 · Выходные 12:00–21:00",
     "address": "Москва, м. Красные Ворота, ул. Новая Басманная, 31с1, чёрный ход 4, 1 этаж",
     "terms": "Для заказа напишите @amenrarrih, по общим вопросам — @angeltearsmanager.",
-    "trust": "Офлайн-магазин у м. Красные Ворота · более 26 000 подписчиков в Telegram.",
+    "trust": "Офлайн-магазин у м. Красные Ворота · самовывоз и доставка по РФ",
     "telegram": "https://t.me/angeltearscouture",
     "channelLabel": "@angeltearscouture",
     "deliveryOptions": [
@@ -44,7 +45,7 @@
       "id": "5909",
       "name": "Кастомная зип-худи «Тетрадь Смерти» / «Нана»",
       "line": "Зип-худи",
-      "color": "Мультиколор",
+      "color": "",
       "sku": "",
       "price": 22500,
       "old": 0,
@@ -153,17 +154,37 @@
       "preorder": false
     },
     {
-      "id": "5974",
+      "id": "5974-zip",
       "name": "Кастомная зип-худи New Custom",
       "line": "Зип-худи",
       "color": "",
       "sku": "",
       "price": 17600,
       "old": 0,
-      "description": "Свежий кастомный дроп: зип-худи в размере L (17 600 ₽). В этом же дропе доступен кастомный свитер размера L за 15 500 ₽.",
+      "description": "Кастомная зип-худи из свежего дропа в размере L. В наличии в московском магазине и с доставкой по РФ.",
       "badge": "Новинка",
       "photos": [
-        "shop-media/angeltearscouture/5974-0.jpg",
+        "shop-media/angeltearscouture/5974-0.jpg"
+      ],
+      "source": "https://t.me/angeltearscouture/5974",
+      "sizes": [
+        "L"
+      ],
+      "since": 5974,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "5974-sweater",
+      "name": "Кастомный свитер New Custom",
+      "line": "Свитера",
+      "color": "",
+      "sku": "",
+      "price": 15500,
+      "old": 0,
+      "description": "Кастомный свитер из свежего дропа в размере L. В наличии в московском магазине и с доставкой по РФ.",
+      "badge": "Новинка",
+      "photos": [
         "shop-media/angeltearscouture/5974-1.jpg"
       ],
       "source": "https://t.me/angeltearscouture/5974",

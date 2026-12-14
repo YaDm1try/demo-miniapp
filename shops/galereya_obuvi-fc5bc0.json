@@ -1,7 +1,7 @@
 {
   "slug": "galereya_obuvi-fc5bc0",
   "brand": "Галерея Обуви",
-  "subtitle": "ОБУВЬ И СУМКИ · ИВАНОВО",
+  "subtitle": "ОБУВЬ И СУМКИ",
   "title": "Галерея Обуви — витрина",
   "demoBanner": "Демо-витрина для Галерея Обуви · не официальный магазин",
   "lines": [
@@ -15,7 +15,7 @@
   "sizeSystem": "eu",
   "manager": "golubeva_i",
   "vk": "",
-  "promo": "Скидка 20% на все сапоги",
+  "promo": "Доставка по всей России · 2 магазина в Иваново",
   "layout": {
     "gridStyle": "2col",
     "headerStyle": "centered",
@@ -35,9 +35,9 @@
     "telegram": "https://t.me/galereya_obuvi",
     "channelLabel": "@galereya_obuvi",
     "deliveryOptions": [
-      "ТРЦ «Серебряный город»",
-      "ТЦ «Воздвиженка»",
-      "Доставка по всей России"
+      "Самовывоз: ТРЦ «Серебряный город»",
+      "Самовывоз: ТЦ «Воздвиженка»",
+      "Доставка по РФ"
     ]
   },
   "products": [

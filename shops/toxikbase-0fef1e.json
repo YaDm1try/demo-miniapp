@@ -1,7 +1,7 @@
 {
   "slug": "toxikbase-0fef1e",
   "brand": "Toxik Base",
-  "subtitle": "АРХИВНЫЙ ШОУРУМ · МОСКВА",
+  "subtitle": "ШОУРУМ · МОСКВА",
   "title": "Toxik Base — витрина",
   "demoBanner": "Демо-витрина для Toxik Base · не официальный магазин",
   "lines": [
@@ -24,7 +24,7 @@
   "info": {
     "title": "Toxik Base",
     "about": "Шоурум отборного винтажа и архивной одежды в центре Москвы: редкие кожаные куртки, американский архив 90-х и коллекционные позиции.",
-    "delivery": "Примерка и покупка в шоуруме в центре Москвы (1-й Басманный переулок, 2/25). Связь и оформление через @vannoker.",
+    "delivery": "Самовывоз из шоурума в центре Москвы (1-й Басманный пер., 2/25). Условия отправки уточняйте у @vannoker.",
     "showroom": "",
     "address": "г. Москва, 1-й Басманный пер., 2/25",
     "terms": "Актуальное наличие в @toxikonsale, все вопросы и покупка через @vannoker.",
@@ -32,8 +32,8 @@
     "telegram": "https://t.me/toxikbase",
     "channelLabel": "@toxikbase",
     "deliveryOptions": [
-      "Шоурум в Москве",
-      "Заказ через @vannoker"
+      "Самовывоз из шоурума",
+      "Уточнить у менеджера"
     ]
   },
   "products": [
@@ -107,23 +107,44 @@
       "preorder": false
     },
     {
-      "id": "7412",
-      "name": "Комплект Pelle Pelle 90s",
+      "id": "7412-top",
+      "name": "Верх Pelle Pelle 90s",
       "line": "Архив 90-х",
       "color": "",
       "sku": "",
-      "price": 20000,
+      "price": 8000,
       "old": 0,
-      "description": "Комплект Pelle Pelle 90-х в состоянии 10/10, размер XL / W34. Доступен целиком за 20 000 ₽ или отдельно: верх — 8 000 ₽, низ — 15 000 ₽.",
+      "description": "Архивный верх Pelle Pelle 90-х годов в состоянии 10/10, размер XL. При покупке комплектом с низом (W34) — 20 000 ₽ за комплект.",
       "badge": "Винтаж",
       "photos": [
         "shop-media/toxikbase/7412-0.jpg",
-        "shop-media/toxikbase/7412-1.jpg",
-        "shop-media/toxikbase/7412-2.jpg"
+        "shop-media/toxikbase/7412-1.jpg"
       ],
       "source": "https://t.me/toxikbase/7412",
       "sizes": [
-        "XL / W34"
+        "XL"
+      ],
+      "since": 7412,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7412-bottom",
+      "name": "Низ Pelle Pelle 90s",
+      "line": "Архив 90-х",
+      "color": "",
+      "sku": "",
+      "price": 15000,
+      "old": 0,
+      "description": "Архивный низ Pelle Pelle 90-х годов в состоянии 10/10, размер W34. При покупке комплектом с верхом (XL) — 20 000 ₽ за комплект.",
+      "badge": "Винтаж",
+      "photos": [
+        "shop-media/toxikbase/7412-2.jpg",
+        "shop-media/toxikbase/7412-0.jpg"
+      ],
+      "source": "https://t.me/toxikbase/7412",
+      "sizes": [
+        "W34"
       ],
       "since": 7412,
       "hidden": false,

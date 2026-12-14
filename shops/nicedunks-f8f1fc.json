@@ -1,7 +1,7 @@
 {
   "slug": "nicedunks-f8f1fc",
   "brand": "NiceDunks",
-  "subtitle": "РЕДКИЕ КРОССОВКИ · МОСКВА",
+  "subtitle": "КРОССОВКИ · МОСКВА",
   "title": "NiceDunks — витрина",
   "demoBanner": "Демо-витрина для NiceDunks · не официальный магазин",
   "lines": [
@@ -55,35 +55,49 @@
         "shop-media/nicedunks/21326-2.jpg"
       ],
       "source": "https://t.me/nicedunks/21326",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 21326,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
-      "id": "21333",
-      "name": "Jordan 1 Retro High OG Court Purple 1.0",
+      "id": "21333-95us",
+      "name": "Jordan 1 High OG Court Purple 1.0 (9.5 US)",
       "line": "Кроссовки",
       "color": "Court Purple 1.0",
       "sku": "",
       "price": 3000,
       "old": 0,
-      "description": "Релиз 2018 года, полностью выполнены из мягкой кожи. В наличии две пары: 9.5 US (состояние 6/10) — 3 000 ₽ и 11.5 US (9/10) — 16 000 ₽.",
-      "badge": "Архив 2018",
+      "description": "Релиз 2018 года, полностью выполнены из мягкой кожи. Размер 9.5 US, состояние 6/10.",
+      "badge": "9.5 US · 6/10",
       "photos": [
         "shop-media/nicedunks/21333-0.jpg",
-        "shop-media/nicedunks/21333-1.jpg",
+        "shop-media/nicedunks/21333-1.jpg"
+      ],
+      "source": "https://t.me/nicedunks/21333",
+      "sizes": [],
+      "since": 21333,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "21333-115us",
+      "name": "Jordan 1 High OG Court Purple 1.0 (11.5 US)",
+      "line": "Кроссовки",
+      "color": "Court Purple 1.0",
+      "sku": "",
+      "price": 16000,
+      "old": 0,
+      "description": "Релиз 2018 года, полностью выполнены из мягкой кожи. Размер 11.5 US, состояние 9/10.",
+      "badge": "11.5 US · 9/10",
+      "photos": [
         "shop-media/nicedunks/21333-2.jpg"
       ],
       "source": "https://t.me/nicedunks/21333",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 21333,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "21356",
@@ -117,7 +131,7 @@
       "sku": "",
       "price": 10000,
       "old": 0,
-      "description": "Плотный премиальный селвидж-деним кроя 1954 года с затёртым патчем, арт. PC9-50154-0098. Новые, в наличии размеры 33×32 и 36×32.",
+      "description": "Плотный премиальный селвидж-деним кроя 1954 года с затёртым патчем, арт. PC9-50154-0098. Новые, в наличии размеры 33×32 и 36×32 (замеры уточняйте у @goba38).",
       "badge": "Селвидж",
       "photos": [
         "shop-media/nicedunks/21339-0.jpg",
@@ -125,12 +139,10 @@
         "shop-media/nicedunks/21339-2.jpg"
       ],
       "source": "https://t.me/nicedunks/21339",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 21339,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "21367",

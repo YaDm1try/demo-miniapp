@@ -12,7 +12,7 @@
   "sizeSystem": "unique",
   "manager": "kkkosov",
   "vk": "",
-  "promo": "При покупке 2 вещей — скидка 15%",
+  "promo": "Винтажные вещи · Заказ через @kkkosov",
   "layout": {
     "gridStyle": "featured",
     "headerStyle": "left",
@@ -23,16 +23,16 @@
   },
   "info": {
     "title": "VINTAGESTAFF",
-    "about": "Магазин винтажных вещей 90-х и 00-х от культовых спортивных и стритвир-брендов. Каждая позиция — в единственном экземпляре.",
+    "about": "Магазин винтажных вещей от различных брендов. Каждая позиция — в единственном экземпляре.",
     "delivery": "Оформление заказа и согласование отправки — через менеджера @kkkosov.",
     "showroom": "",
     "address": "",
-    "terms": "Возврата нет. При покупке 2 вещей действует скидка 15%.",
+    "terms": "Возврата нет. Для оформления заказа пишите @kkkosov.",
     "trust": "Канал с отзывами: t.me/vintagestafffeedback. Полное наличие: t.me/vintagestaff2.",
     "telegram": "https://t.me/vintagestaffmsc",
     "channelLabel": "@vintagestaffmsc",
     "deliveryOptions": [
-      "Заказ и доставка через @kkkosov"
+      "Уточнить у менеджера"
     ]
   },
   "products": [

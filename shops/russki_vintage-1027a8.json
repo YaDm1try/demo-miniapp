@@ -1,7 +1,7 @@
 {
   "slug": "russki_vintage-1027a8",
   "brand": "Russki Vintage",
-  "subtitle": "МЕХА И ВИНТАЖ · МОСКВА",
+  "subtitle": "МЕХА И ВИНТАЖ · МСК",
   "title": "Russki Vintage — витрина",
   "demoBanner": "Демо-витрина для Russki Vintage · не официальный магазин",
   "lines": [
@@ -25,8 +25,8 @@
   },
   "info": {
     "title": "Russki Vintage",
-    "about": "Бутик натурального меха европейского производства и оригинальных винтажных аксессуаров. Изделия из лимитированных дропов и редкие архивные позиции в наличии.",
-    "delivery": "Условия примерки и доставки согласовываются индивидуально с менеджером @mademoisellealina.",
+    "about": "Натуральные меха и оригинальные винтажные аксессуары. Изделия из наличия и лимитированных дропов.",
+    "delivery": "Условия покупки и доставки согласовываются индивидуально с менеджером @mademoisellealina.",
     "showroom": "",
     "address": "",
     "terms": "Для заказа и уточнения наличия размеров обращайтесь только к официальному контакту @mademoisellealina.",
@@ -34,8 +34,7 @@
     "telegram": "https://t.me/russki_vintage",
     "channelLabel": "@russki_vintage",
     "deliveryOptions": [
-      "Примерка в Москве",
-      "Доставка по согласованию"
+      "Уточнить у менеджера"
     ]
   },
   "products": [
@@ -45,7 +44,7 @@
       "line": "Соболь",
       "color": "С сединой",
       "sku": "",
-      "price": 0,
+      "price": 1590000,
       "old": 0,
       "description": "Шуба из натурального меха соболя (самцы) с благородной сединой. Изделие из наличия.",
       "badge": "Премиум",
@@ -55,12 +54,10 @@
         "shop-media/russki_vintage/3465-2.jpg"
       ],
       "source": "https://t.me/russki_vintage/3465",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 3465,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "3502",
@@ -78,12 +75,10 @@
         "shop-media/russki_vintage/3502-2.jpg"
       ],
       "source": "https://t.me/russki_vintage/3502",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 3502,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "3491",
@@ -101,12 +96,10 @@
         "shop-media/russki_vintage/3491-2.jpg"
       ],
       "source": "https://t.me/russki_vintage/3491",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 3491,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "3462",
@@ -116,7 +109,7 @@
       "sku": "",
       "price": 350000,
       "old": 0,
-      "description": "Шуба из натурального меха норки нежного молочного оттенка. Доступна к примерке и покупке из наличия.",
+      "description": "Шуба из натурального меха норки нежного молочного оттенка. Наличие размера уточняйте у менеджера.",
       "badge": "",
       "photos": [
         "shop-media/russki_vintage/3462-0.jpg",
@@ -124,12 +117,10 @@
         "shop-media/russki_vintage/3462-2.jpg"
       ],
       "source": "https://t.me/russki_vintage/3462",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 3462,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "3457",
@@ -147,12 +138,10 @@
         "shop-media/russki_vintage/3457-2.jpg"
       ],
       "source": "https://t.me/russki_vintage/3457",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 3457,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "3468",
@@ -169,26 +158,42 @@
         "shop-media/russki_vintage/3468-1.jpg"
       ],
       "source": "https://t.me/russki_vintage/3468",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 3468,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
-      "id": "3486",
+      "id": "3486-fox",
       "name": "Шуба из чёрной и рыжей лисы",
       "line": "Лиса",
       "color": "Чёрный / Рыжий",
       "sku": "",
       "price": 235000,
       "old": 0,
-      "description": "Шуба из лимитированного дропа в чёрном и рыжем цвете с двумя вариантами воротника на выбор. В комплект доступна меховая повязка на голову за 29 500 ₽.",
+      "description": "Шуба из лимитированного дропа в чёрном и рыжем цвете с двумя вариантами воротника на выбор. Наличие размера уточняйте у менеджера.",
       "badge": "Лимитка",
       "photos": [
         "shop-media/russki_vintage/3486-0.jpg",
-        "shop-media/russki_vintage/3486-1.jpg",
+        "shop-media/russki_vintage/3486-1.jpg"
+      ],
+      "source": "https://t.me/russki_vintage/3486",
+      "sizes": [],
+      "since": 3486,
+      "hidden": false,
+      "preorder": true
+    },
+    {
+      "id": "3486-headband",
+      "name": "Меховая повязка на голову",
+      "line": "Аксессуары",
+      "color": "",
+      "sku": "",
+      "price": 29500,
+      "old": 0,
+      "description": "Меховая повязка на голову из лимитированного дропа. Наличие уточняйте у менеджера.",
+      "badge": "Лимитка",
+      "photos": [
         "shop-media/russki_vintage/3486-2.jpg"
       ],
       "source": "https://t.me/russki_vintage/3486",

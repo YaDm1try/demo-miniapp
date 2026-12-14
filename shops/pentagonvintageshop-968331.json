@@ -1,9 +1,9 @@
 {
   "slug": "pentagonvintageshop-968331",
-  "brand": "Pentagon Vintage",
+  "brand": "PENTAGON",
   "subtitle": "ВИНТАЖ И WORKWEAR",
-  "title": "Pentagon Vintage — витрина",
-  "demoBanner": "Демо-витрина для Pentagon Vintage · не официальный магазин",
+  "title": "PENTAGON — витрина",
+  "demoBanner": "Демо-витрина для PENTAGON · не официальный магазин",
   "lines": [
     "Верхняя одежда",
     "Брюки и джинсы",
@@ -23,18 +23,18 @@
     "city": ""
   },
   "info": {
-    "title": "Pentagon Vintage",
+    "title": "PENTAGON",
     "about": "Архивный винтаж, workwear и милитари-одежда. Отобранные вещи Carhartt, Alpha Industries, Rothco, Strellson и The North Face в единственном экземпляре.",
-    "delivery": "Покупка, самовывоз и доставка по России оформляются через @Pentagon_Direct.",
-    "showroom": "",
-    "address": "",
-    "terms": "Каждая позиция представлена в единственном экземпляре. По замерам и наличию пишите @Pentagon_Direct.",
+    "delivery": "Самовывоз по адресу Курская 28/32 лит. 3 и доставка — оформление через @Pentagon_Direct.",
+    "showroom": "Ежедневно 14:00–21:00 (в отдельные дни с 12:00)",
+    "address": "Курская 28/32 лит. 3",
+    "terms": "Каждая позиция представлена в единственном экземпляре. По покупке, доставке и вопросам пишите @Pentagon_Direct.",
     "trust": "Проверенный селективный винтаж с честным указанием состояния каждой вещи.",
     "telegram": "https://t.me/pentagonvintageshop",
     "channelLabel": "@pentagonvintageshop",
     "deliveryOptions": [
-      "Доставка по РФ",
-      "Самовывоз (по согласованию)"
+      "Самовывоз из магазина",
+      "Уточнить у менеджера"
     ]
   },
   "products": [

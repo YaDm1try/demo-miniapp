@@ -1,7 +1,7 @@
 {
   "slug": "morris_shop2011-f90d11",
   "brand": "Morris Shop",
-  "subtitle": "МУЖСКОЙ БУТИК · ЕКАТЕРИНБУРГ",
+  "subtitle": "МУЖСКОЙ БУТИК · ЕКБ",
   "title": "Morris Shop — витрина",
   "demoBanner": "Демо-витрина для Morris Shop · не официальный магазин",
   "lines": [
@@ -27,7 +27,7 @@
   "info": {
     "title": "Morris Shop",
     "about": "Мужской бутик в Екатеринбурге, работающий более 15 лет. Классическая и повседневная одежда, трикотаж и аксессуары в наличии.",
-    "delivery": "Примерка и покупка в бутике в Екатеринбурге, а также отправка по всей России Почтой РФ и СДЭК.",
+    "delivery": "Самовывоз из бутика в Екатеринбурге, а также отправка по всей России Почтой РФ и СДЭК.",
     "showroom": "ТК «Сити-Центр», 3 этаж, бутик 310 (эскалаторная зона).",
     "address": "Екатеринбург, ТК «Сити-Центр», 3 этаж, бутик 310 (эскалаторная зона)",
     "terms": "Весь ассортимент в наличии. Актуальные размеры и стоимость уточняйте у менеджера @Morris_shop.",
@@ -35,9 +35,9 @@
     "telegram": "https://t.me/morris_shop2011",
     "channelLabel": "@morris_shop2011",
     "deliveryOptions": [
-      "Бутик ТК «Сити-Центр»",
-      "СДЭК по РФ",
-      "Почта России"
+      "Самовывоз из бутика",
+      "СДЭК",
+      "Почта РФ"
     ]
   },
   "products": [
@@ -49,7 +49,7 @@
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Трикотажный кардиган из нового поступления. В наличии остался коричневый оттенок (серый графит и чёрный проданы).",
+      "description": "Трикотажный кардиган из нового поступления. В наличии остался коричневый оттенок (серый графит и чёрный проданы). Размеры уточняйте у менеджера.",
       "badge": "Новинка",
       "photos": [
         "shop-media/morris_shop2011/5955-0.jpg",
@@ -57,12 +57,10 @@
         "shop-media/morris_shop2011/5955-2.jpg"
       ],
       "source": "https://t.me/morris_shop2011/5955",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 5955,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "5949",
@@ -72,18 +70,16 @@
       "sku": "",
       "price": 2000,
       "old": 0,
-      "description": "Мужской джемпер Billionaire по специальной цене. В наличии в бутике в Екатеринбурге и под отправку по РФ.",
+      "description": "Мужской джемпер Billionaire по специальной цене. В наличии в бутике в Екатеринбурге и под отправку по РФ, размеры уточняйте у менеджера.",
       "badge": "Скидка",
       "photos": [
         "shop-media/morris_shop2011/5949-0.jpg"
       ],
       "source": "https://t.me/morris_shop2011/5949",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 5949,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "5977",
@@ -93,18 +89,16 @@
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Демисезонная мужская куртка Armani Exchange — модель снова поступила в наличие. Размеры уточняйте у менеджера.",
+      "description": "Мужская куртка Armani Exchange — модель снова поступила в наличие. Размеры уточняйте у менеджера.",
       "badge": "Новинка",
       "photos": [
         "shop-media/morris_shop2011/5977-0.jpg"
       ],
       "source": "https://t.me/morris_shop2011/5977",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 5977,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "5958",
@@ -114,18 +108,16 @@
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Популярные мужские брюки-«итальянки» в тёмно-синей расцветке с аккуратной посадкой по фигуре. В наличии в бутике.",
+      "description": "Популярные мужские брюки-«итальянки» в тёмно-синей расцветке. В наличии в бутике, размеры уточняйте у менеджера.",
       "badge": "Новинка",
       "photos": [
         "shop-media/morris_shop2011/5958-0.jpg"
       ],
       "source": "https://t.me/morris_shop2011/5958",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 5958,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "5970",
@@ -156,18 +148,16 @@
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Классическая мужская стрейч-рубашка Massimo Dutti из нового поступления. Комфортная посадка, в наличии.",
+      "description": "Классическая мужская стрейч-рубашка Massimo Dutti из нового поступления. Наличие размеров уточняйте у менеджера.",
       "badge": "Новинка",
       "photos": [
         "shop-media/morris_shop2011/5943-0.jpg"
       ],
       "source": "https://t.me/morris_shop2011/5943",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 5943,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "5962",
@@ -183,12 +173,10 @@
         "shop-media/morris_shop2011/5962-0.jpg"
       ],
       "source": "https://t.me/morris_shop2011/5962",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 5962,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "5978",
@@ -204,12 +192,10 @@
         "shop-media/morris_shop2011/5978-0.jpg"
       ],
       "source": "https://t.me/morris_shop2011/5978",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 5978,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     }
   ],
   "logo": "shop-media/morris_shop2011/logo.jpg",

@@ -33,7 +33,7 @@
     "telegram": "https://t.me/Waldganger_18",
     "channelLabel": "@Waldganger_18",
     "deliveryOptions": [
-      "Заказ через @Gunther_todes"
+      "Уточнить у менеджера"
     ]
   },
   "products": [
@@ -45,20 +45,18 @@
       "sku": "",
       "price": 5500,
       "old": 0,
-      "description": "Худи из архивной линейки с графикой, посвящённой городской хронике Москвы июня 2002 года.",
-      "badge": "Архив",
+      "description": "Худи с графикой, посвящённой городской хронике Москвы 9 июня 2002 года.",
+      "badge": "",
       "photos": [
         "shop-media/waldganger_18/2205-0.jpg",
         "shop-media/waldganger_18/2205-1.jpg",
         "shop-media/waldganger_18/2205-2.jpg"
       ],
       "source": "https://t.me/Waldganger_18/2205",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 2205,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "2151",
@@ -76,12 +74,10 @@
         "shop-media/waldganger_18/2151-2.jpg"
       ],
       "source": "https://t.me/Waldganger_18/2151",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 2151,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "2170",
@@ -99,12 +95,10 @@
         "shop-media/waldganger_18/2170-2.jpg"
       ],
       "source": "https://t.me/Waldganger_18/2170",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 2170,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "2155",
@@ -122,12 +116,10 @@
         "shop-media/waldganger_18/2155-2.jpg"
       ],
       "source": "https://t.me/Waldganger_18/2155",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 2155,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "2185",
@@ -145,12 +137,10 @@
         "shop-media/waldganger_18/2185-2.jpg"
       ],
       "source": "https://t.me/Waldganger_18/2185",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 2185,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "2182",
@@ -168,12 +158,10 @@
         "shop-media/waldganger_18/2182-2.jpg"
       ],
       "source": "https://t.me/Waldganger_18/2182",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 2182,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "2158",
@@ -191,12 +179,10 @@
         "shop-media/waldganger_18/2158-2.jpg"
       ],
       "source": "https://t.me/Waldganger_18/2158",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 2158,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "2194",
@@ -214,12 +200,10 @@
         "shop-media/waldganger_18/2194-2.jpg"
       ],
       "source": "https://t.me/Waldganger_18/2194",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 2194,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     }
   ],
   "logo": "shop-media/waldganger_18/logo.jpg",

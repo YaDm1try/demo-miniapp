@@ -1,13 +1,14 @@
 {
   "slug": "kissamarket_vintagestore-8908af",
   "brand": "Kissa Market",
-  "subtitle": "ВИНТАЖ И АТЕЛЬЕ · СПБ",
+  "subtitle": "ВИНТАЖ · СПБ",
   "title": "Kissa Market — витрина",
   "demoBanner": "Демо-витрина для Kissa Market · не официальный магазин",
   "lines": [
     "Пальто",
     "Платья",
     "Блузы",
+    "Брюки",
     "Аксессуары"
   ],
   "theme": "editorial-boutique",
@@ -34,7 +35,7 @@
     "telegram": "https://t.me/kissamarket_vintagestore",
     "channelLabel": "@kissamarket_vintagestore",
     "deliveryOptions": [
-      "Шоурум на Большой Конюшенной, 9",
+      "Самовывоз из шоурума",
       "Курьер по СПб — 400 ₽",
       "Доставка по РФ"
     ]
@@ -49,7 +50,7 @@
       "price": 33900,
       "old": 0,
       "description": "Зимнее пальто из шерсти (70%), кашемира (10%) и полиэстера (20%) с утеплителем шерстепон и подкладом с вискозой. Представлено в спаренных размерах XS–S (42–46) и M–L (48–54).",
-      "badge": "1 шт.",
+      "badge": "",
       "photos": [
         "shop-media/kissamarket_vintagestore/2415-0.jpg",
         "shop-media/kissamarket_vintagestore/2415-1.jpg",
@@ -143,7 +144,7 @@
       "preorder": false
     },
     {
-      "id": "2434",
+      "id": "2434-blouse",
       "name": "Хлопковая блузка Kissa Design с оборками",
       "line": "Блузы",
       "color": "",
@@ -153,7 +154,29 @@
       "description": "Блузка собственной линии Kissa Design из струящегося хлопка с воротником-стойкой и оборками. Доступна в размерах S, M и L.",
       "badge": "",
       "photos": [
-        "shop-media/kissamarket_vintagestore/2434-0.jpg",
+        "shop-media/kissamarket_vintagestore/2434-0.jpg"
+      ],
+      "source": "https://t.me/kissamarket_vintagestore/2434",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "since": 2434,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2434-sarafan",
+      "name": "Бежевый сарафан Kissa Design",
+      "line": "Платья",
+      "color": "Бежевый",
+      "sku": "",
+      "price": 10900,
+      "old": 0,
+      "description": "Бежевый сарафан собственной линии Kissa Design. Доступен в размерах S и M–L.",
+      "badge": "",
+      "photos": [
         "shop-media/kissamarket_vintagestore/2434-1.jpg"
       ],
       "source": "https://t.me/kissamarket_vintagestore/2434",
@@ -167,25 +190,47 @@
       "preorder": false
     },
     {
-      "id": "2390",
+      "id": "2390-blouse",
       "name": "Белая блуза с воланами-лепестками",
       "line": "Блузы",
       "color": "Белый",
       "sku": "",
       "price": 6900,
       "old": 0,
-      "description": "Белая хлопковая блуза с воланами-лепестками в размерах XS, S и M. В шоуруме также можно дополнить образ брюками с кружевом.",
+      "description": "Белая хлопковая блуза с воланами-лепестками. Доступна в размерах XS, S и M.",
       "badge": "",
       "photos": [
         "shop-media/kissamarket_vintagestore/2390-0.jpg",
-        "shop-media/kissamarket_vintagestore/2390-1.jpg",
-        "shop-media/kissamarket_vintagestore/2390-2.jpg"
+        "shop-media/kissamarket_vintagestore/2390-1.jpg"
       ],
       "source": "https://t.me/kissamarket_vintagestore/2390",
       "sizes": [
         "XS",
         "S",
         "M"
+      ],
+      "since": 2390,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2390-pants",
+      "name": "Брюки с кружевом",
+      "line": "Брюки",
+      "color": "",
+      "sku": "",
+      "price": 3000,
+      "old": 0,
+      "description": "Брюки с кружевом из шоурума Kissa Market, единый размер S–M–L.",
+      "badge": "",
+      "photos": [
+        "shop-media/kissamarket_vintagestore/2390-2.jpg"
+      ],
+      "source": "https://t.me/kissamarket_vintagestore/2390",
+      "sizes": [
+        "S",
+        "M",
+        "L"
       ],
       "since": 2390,
       "hidden": false,

@@ -1,7 +1,7 @@
 {
   "slug": "yougotshop-03b54f",
   "brand": "YOU GOT",
-  "subtitle": "ЖЕНСКИЙ ШОУРУМ · МОСКВА",
+  "subtitle": "ШОУРУМ · МОСКВА",
   "title": "YOU GOT — витрина",
   "demoBanner": "Демо-витрина для YOU GOT · не официальный магазин",
   "lines": [
@@ -14,7 +14,7 @@
   "sizeSystem": "clothing",
   "manager": "yougot2",
   "vk": "",
-  "promo": "Шоурум у м. Бауманская ежедневно с 12:00 до 22:00 · Доставка по Москве и РФ",
+  "promo": "Шоурум у м. Бауманская, 12:00–22:00 · Доставка по Москве и РФ",
   "layout": {
     "gridStyle": "featured",
     "headerStyle": "centered",
@@ -26,17 +26,18 @@
   "info": {
     "title": "YOU GOT",
     "about": "Московский шоурум женской одежды: шубы из эко-меха, шерстяные бомберы, твидовые жакеты, кружевные блузы, тёплые флисовые костюмы и зимняя обувь.",
-    "delivery": "Курьерская доставка по Москве, отправка СДЭК и Почтой России, а также примерка в шоуруме.",
-    "showroom": "Ежедневно с 12:00 до 22:00",
+    "delivery": "Курьерская доставка по Москве, отправка СДЭК и Почтой России, самовывоз из шоурума у м. Бауманская.",
+    "showroom": "12:00–22:00",
     "address": "Москва, м. Бауманская",
     "terms": "Уточнить наличие размеров и оформить заказ можно у менеджера @yougot2.",
     "trust": "Шоурум у м. Бауманская · Заказ через @yougot2",
     "telegram": "https://t.me/yougotshop",
     "channelLabel": "@yougotshop",
     "deliveryOptions": [
-      "Шоурум у м. Бауманская (12:00–22:00)",
-      "Курьерская доставка по Москве",
-      "СДЭК и Почта России"
+      "Самовывоз из шоурума (м. Бауманская)",
+      "Курьер по Москве",
+      "СДЭК",
+      "Почта РФ"
     ]
   },
   "products": [
@@ -48,7 +49,7 @@
       "sku": "",
       "price": 10990,
       "old": 0,
-      "description": "Шуба-бестселлер из мягкого искусственного меха с выразительной фактурой, теперь в наличии и в благородном бежевом оттенке.",
+      "description": "Шуба-бестселлер из мягкого искусственного меха с выразительной фактурой, теперь в наличии и в бежевом оттенке.",
       "badge": "Бестселлер",
       "photos": [
         "shop-media/yougotshop/5162-0.jpg",
@@ -56,12 +57,10 @@
         "shop-media/yougotshop/5162-2.jpg"
       ],
       "source": "https://t.me/yougotshop/5162",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 5162,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "5157",
@@ -71,7 +70,7 @@
       "sku": "",
       "price": 8490,
       "old": 0,
-      "description": "Тёплый шерстяной бомбер с акцентным объёмным воротником из эко-меха.",
+      "description": "Тёплый шерстяной бомбер с объёмным воротником из эко-меха.",
       "badge": "Новинка",
       "photos": [
         "shop-media/yougotshop/5157-0.jpg",
@@ -79,12 +78,10 @@
         "shop-media/yougotshop/5157-2.jpg"
       ],
       "source": "https://t.me/yougotshop/5157",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 5157,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "5119",
@@ -102,12 +99,10 @@
         "shop-media/yougotshop/5119-2.jpg"
       ],
       "source": "https://t.me/yougotshop/5119",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 5119,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "5168",
@@ -125,12 +120,10 @@
         "shop-media/yougotshop/5168-2.jpg"
       ],
       "source": "https://t.me/yougotshop/5168",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 5168,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "5113",
@@ -148,12 +141,10 @@
         "shop-media/yougotshop/5113-2.jpg"
       ],
       "source": "https://t.me/yougotshop/5113",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 5113,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "5147",
@@ -163,7 +154,7 @@
       "sku": "",
       "price": 5490,
       "old": 0,
-      "description": "Структурный твидовый жакет молочного оттенка с деликатной цветочной вышивкой.",
+      "description": "Твидовый жакет молочного оттенка с цветочной вышивкой.",
       "badge": "Новинка",
       "photos": [
         "shop-media/yougotshop/5147-0.jpg",
@@ -171,22 +162,20 @@
         "shop-media/yougotshop/5147-2.jpg"
       ],
       "source": "https://t.me/yougotshop/5147",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 5147,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "5142",
       "name": "Кружевная блуза L’Amour с мехом",
       "line": "Жакеты и блузы",
-      "color": "Чёрный",
+      "color": "",
       "sku": "",
       "price": 6990,
       "old": 0,
-      "description": "Вечерняя кружевная блуза с акцентной меховой отделкой для выразительных выходов.",
+      "description": "Кружевная блуза с меховой отделкой.",
       "badge": "Новинка",
       "photos": [
         "shop-media/yougotshop/5142-0.jpg",
@@ -194,12 +183,10 @@
         "shop-media/yougotshop/5142-2.jpg"
       ],
       "source": "https://t.me/yougotshop/5142",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 5142,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     },
     {
       "id": "5109",
@@ -209,19 +196,17 @@
       "sku": "",
       "price": 3990,
       "old": 0,
-      "description": "Тёплые угги из эко-замши с декоративной строчкой и мягким внутренним мехом, надёжно удерживающим тепло.",
+      "description": "Тёплые угги из эко-замши с декоративной строчкой и мягким внутренним мехом, который хорошо держит тепло.",
       "badge": "Новинка",
       "photos": [
         "shop-media/yougotshop/5109-0.jpg",
         "shop-media/yougotshop/5109-1.jpg"
       ],
       "source": "https://t.me/yougotshop/5109",
-      "sizes": [
-        "One Size"
-      ],
+      "sizes": [],
       "since": 5109,
       "hidden": false,
-      "preorder": false
+      "preorder": true
     }
   ],
   "logo": "shop-media/yougotshop/logo.jpg",

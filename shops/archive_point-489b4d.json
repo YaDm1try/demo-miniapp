@@ -1,7 +1,7 @@
 {
   "slug": "archive_point-489b4d",
   "brand": "ARCHIVE.POINT",
-  "subtitle": "АРХИВ И РЕСЕЙЛ · КАЗАНЬ",
+  "subtitle": "АРХИВ · КАЗАНЬ",
   "title": "ARCHIVE.POINT — витрина",
   "demoBanner": "Демо-витрина для ARCHIVE.POINT · не официальный магазин",
   "lines": [
@@ -29,12 +29,12 @@
     "showroom": "По предварительной записи",
     "address": "Казань, ул. Пушкина, 52, 2 этаж, офис 209/3",
     "terms": "Единственный официальный контакт для заказа и связи — @muted_chaos.",
-    "trust": "Работаем на OSKELLY и Авито. Все вещи проходят личный отбор.",
+    "trust": "Представлены на OSKELLY и Авито. Шоурум в Казани по предзаписи.",
     "telegram": "https://t.me/archive_point",
     "channelLabel": "@archive_point",
     "deliveryOptions": [
-      "Шоурум в Казани (по записи)",
-      "Доставка по России"
+      "Самовывоз из шоурума",
+      "Доставка по РФ"
     ]
   },
   "products": [

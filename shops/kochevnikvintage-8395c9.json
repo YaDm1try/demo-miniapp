@@ -1,9 +1,9 @@
 {
   "slug": "kochevnikvintage-8395c9",
-  "brand": "kochevnik.vintage",
-  "subtitle": "ЛАВКА ВИНТАЖНОЙ ОДЕЖДЫ",
-  "title": "kochevnik.vintage — витрина",
-  "demoBanner": "Демо-витрина для kochevnik.vintage · не официальный магазин",
+  "brand": "kochevnik",
+  "subtitle": "ЛАВКА ВИНТАЖА",
+  "title": "kochevnik — витрина",
+  "demoBanner": "Демо-витрина для kochevnik · не официальный магазин",
   "lines": [
     "Жакеты и жилеты",
     "Брюки и юбки",
@@ -23,9 +23,9 @@
     "city": ""
   },
   "info": {
-    "title": "kochevnik.vintage",
+    "title": "kochevnik",
     "about": "Лавка винтажной одежды, оригинальных брендов и изделий ручной работы. Для каждой вещи указаны точные замеры и состояние.",
-    "delivery": "Отправка по согласованию. Для бронирования и уточнения замеров напишите @asyakarpeeva.",
+    "delivery": "Условия доставки согласовываются индивидуально. Для бронирования и уточнения замеров напишите @asyakarpeeva.",
     "showroom": "",
     "address": "",
     "terms": "Все вещи представлены в единственном экземпляре. Для связи: @asyakarpeeva.",
@@ -33,7 +33,7 @@
     "telegram": "https://t.me/kochevnikvintage",
     "channelLabel": "@kochevnikvintage",
     "deliveryOptions": [
-      "Доставка по согласованию"
+      "Уточнить у менеджера"
     ]
   },
   "products": [
