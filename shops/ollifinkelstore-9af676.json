@@ -1,0 +1,298 @@
+{
+  "slug": "ollifinkelstore-9af676",
+  "brand": "OLLI FINKEL",
+  "subtitle": "РАСПИВ НИШИ И ЛЮКСА",
+  "title": "OLLI FINKEL — витрина",
+  "demoBanner": "Демо-витрина для OLLI FINKEL · не официальный магазин",
+  "lines": [
+    "Ниша",
+    "Люкс",
+    "Гурманика"
+  ],
+  "theme": "editorial-boutique",
+  "sizeSystem": "clothing",
+  "manager": "ollifinkel",
+  "vk": "",
+  "promo": "Распив оригинальной нишевой и люксовой парфюмерии от 2,5 мл",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "4:5",
+    "cover": "shop-media/ollifinkelstore/3257-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "OLLI FINKEL",
+    "about": "Канал Ольги с распивом оригинальной нишевой, редкой и люксовой парфюмерии в атомайзеры по 2,5, 5 и 10 мл.",
+    "delivery": "Отправка по России по чеку: Почта РФ, СДЭК, 5Post и Яндекс Доставка.",
+    "showroom": "",
+    "address": "",
+    "terms": "Для заказа и уточнения доступного остатка напишите Ольге: @ollifinkel.",
+    "trust": "Оригинальные флаконы на распив · более 930 подписчиков в Telegram",
+    "telegram": "https://t.me/ollifinkelstore",
+    "channelLabel": "@ollifinkelstore",
+    "deliveryOptions": [
+      "СДЭК",
+      "Почта РФ",
+      "5Post",
+      "Яндекс Доставка"
+    ]
+  },
+  "products": [
+    {
+      "id": "3257",
+      "name": "Parfums de Marly Athenais",
+      "line": "Ниша",
+      "color": "Свободно 25 мл",
+      "sku": "",
+      "price": 1200,
+      "old": 0,
+      "description": "Распив Parfums de Marly Athenais: 5 мл — 1 200 ₽, 10 мл — 2 300 ₽. Свободно 25 мл.",
+      "badge": "Распив",
+      "photos": [
+        "shop-media/ollifinkelstore/3257-0.jpg",
+        "shop-media/ollifinkelstore/3257-1.jpg"
+      ],
+      "source": "https://t.me/ollifinkelstore/3257",
+      "sizes": [
+        "5 мл",
+        "10 мл"
+      ],
+      "since": 3257,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "3261",
+      "name": "Memo Darling Point",
+      "line": "Ниша",
+      "color": "Свободно 25 мл",
+      "sku": "",
+      "price": 1200,
+      "old": 0,
+      "description": "Распив Memo Darling Point: 5 мл — 1 200 ₽, 10 мл — 2 300 ₽. Свободно 25 мл.",
+      "badge": "Распив",
+      "photos": [
+        "shop-media/ollifinkelstore/3261-0.jpg",
+        "shop-media/ollifinkelstore/3261-1.jpg"
+      ],
+      "source": "https://t.me/ollifinkelstore/3261",
+      "sizes": [
+        "5 мл",
+        "10 мл"
+      ],
+      "since": 3261,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "3247",
+      "name": "Argos Birth of Venus",
+      "line": "Ниша",
+      "color": "От 2,5 мл",
+      "sku": "",
+      "price": 1075,
+      "old": 0,
+      "description": "Распив Argos Birth of Venus: 2,5 мл — 1 075 ₽, 5 мл — 2 150 ₽, 10 мл — 4 200 ₽.",
+      "badge": "Хит",
+      "photos": [
+        "shop-media/ollifinkelstore/3247-0.jpg",
+        "shop-media/ollifinkelstore/3247-1.jpg"
+      ],
+      "source": "https://t.me/ollifinkelstore/3247",
+      "sizes": [
+        "2,5 мл",
+        "5 мл",
+        "10 мл"
+      ],
+      "since": 3247,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "3234",
+      "name": "Atelier Versace Santal Boise",
+      "line": "Люкс",
+      "color": "Сандал и шафран",
+      "sku": "",
+      "price": 588,
+      "old": 0,
+      "description": "Молочный сандал со сливочным шафраном. 2,5 мл — 588 ₽, 5 мл — 1 175 ₽, 10 мл — 2 300 ₽.",
+      "badge": "Распив",
+      "photos": [
+        "shop-media/ollifinkelstore/3234-0.jpg",
+        "shop-media/ollifinkelstore/3234-1.jpg"
+      ],
+      "source": "https://t.me/ollifinkelstore/3234",
+      "sizes": [
+        "2,5 мл",
+        "5 мл",
+        "10 мл"
+      ],
+      "since": 3234,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "3242",
+      "name": "Dolce&Gabbana The One EDP",
+      "line": "Люкс",
+      "color": "Делюсь 30 мл",
+      "sku": "",
+      "price": 450,
+      "old": 0,
+      "description": "Распив Dolce&Gabbana The One Eau de Parfum: 5 мл — 450 ₽, 10 мл — 850 ₽. Доступно 30 мл.",
+      "badge": "Классика",
+      "photos": [
+        "shop-media/ollifinkelstore/3242-0.jpg",
+        "shop-media/ollifinkelstore/3242-1.jpg"
+      ],
+      "source": "https://t.me/ollifinkelstore/3242",
+      "sizes": [
+        "5 мл",
+        "10 мл"
+      ],
+      "since": 3242,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "3237",
+      "name": "HFC Narcotic Desire",
+      "line": "Ниша",
+      "color": "Делюсь 25 мл",
+      "sku": "",
+      "price": 650,
+      "old": 0,
+      "description": "Haute Fragrance Company Narcotic Desire: 2,5 мл — 650 ₽, 5 мл — 1 300 ₽, 10 мл — 2 600 ₽. Доступно 25 мл.",
+      "badge": "Распив",
+      "photos": [
+        "shop-media/ollifinkelstore/3237-0.jpg",
+        "shop-media/ollifinkelstore/3237-1.jpg"
+      ],
+      "source": "https://t.me/ollifinkelstore/3237",
+      "sizes": [
+        "2,5 мл",
+        "5 мл",
+        "10 мл"
+      ],
+      "since": 3237,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "3228",
+      "name": "Fugazzi Pomeranoudh",
+      "line": "Ниша",
+      "color": "Гранат, кожа, уд",
+      "sku": "",
+      "price": 825,
+      "old": 0,
+      "description": "Гранат с малиной, кожей и удом. Распив: 5 мл — 825 ₽, 10 мл — 1 650 ₽.",
+      "badge": "Распив",
+      "photos": [
+        "shop-media/ollifinkelstore/3228-0.jpg",
+        "shop-media/ollifinkelstore/3228-1.jpg"
+      ],
+      "source": "https://t.me/ollifinkelstore/3228",
+      "sizes": [
+        "5 мл",
+        "10 мл"
+      ],
+      "since": 3228,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "3212",
+      "name": "Goldfield & Banks Sunset Hour Dark Peach",
+      "line": "Гурманика",
+      "color": "Персики и амбра",
+      "sku": "",
+      "price": 700,
+      "old": 0,
+      "description": "Новинка с тёплыми персиками и амброй. Распив: 5 мл — 700 ₽, 10 мл — 1 350 ₽.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/ollifinkelstore/3212-0.jpg",
+        "shop-media/ollifinkelstore/3212-1.jpg"
+      ],
+      "source": "https://t.me/ollifinkelstore/3212",
+      "sizes": [
+        "5 мл",
+        "10 мл"
+      ],
+      "since": 3212,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "3249",
+      "name": "Profumo di Firenze A Tutto Caramello!",
+      "line": "Гурманика",
+      "color": "Карамель",
+      "sku": "",
+      "price": 500,
+      "old": 0,
+      "description": "Распив Profumo di Firenze A Tutto Caramello!: 2,5 мл — 500 ₽, 5 мл — 950 ₽, 10 мл — 1 800 ₽.",
+      "badge": "Распив",
+      "photos": [
+        "shop-media/ollifinkelstore/3249-0.jpg",
+        "shop-media/ollifinkelstore/3249-1.jpg"
+      ],
+      "source": "https://t.me/ollifinkelstore/3249",
+      "sizes": [
+        "2,5 мл",
+        "5 мл",
+        "10 мл"
+      ],
+      "since": 3249,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "3210",
+      "name": "The House of Oud Pure Diamond",
+      "line": "Ниша",
+      "color": "Редкий · 25 мл",
+      "sku": "",
+      "price": 850,
+      "old": 0,
+      "description": "Редкий аромат в распив (доступно 25 мл): 2,5 мл — 850 ₽, 5 мл — 1 600 ₽, 10 мл — 3 200 ₽.",
+      "badge": "Редкий",
+      "photos": [
+        "shop-media/ollifinkelstore/3210-0.jpg",
+        "shop-media/ollifinkelstore/3210-1.jpg"
+      ],
+      "source": "https://t.me/ollifinkelstore/3210",
+      "sizes": [
+        "2,5 мл",
+        "5 мл",
+        "10 мл"
+      ],
+      "since": 3210,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    }
+  ],
+  "sizeOptions": [
+    "2,5 мл",
+    "5 мл",
+    "10 мл"
+  ],
+  "optionLabel": "Объём",
+  "logo": "shop-media/ollifinkelstore/logo.jpg",
+  "accent": "#8C4A32",
+  "radius": 12
+}

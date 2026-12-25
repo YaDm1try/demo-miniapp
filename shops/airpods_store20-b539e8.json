@@ -1,0 +1,225 @@
+{
+  "slug": "airpods_store20-b539e8",
+  "brand": "AIR STORE",
+  "subtitle": "ГАДЖЕТЫ APPLE И DYSON",
+  "title": "AIR STORE — витрина",
+  "demoBanner": "Демо-витрина для AIR STORE · не официальный магазин",
+  "lines": [
+    "Dyson",
+    "Комплекты",
+    "Наушники",
+    "Смарт-часы",
+    "Умные очки"
+  ],
+  "theme": "soft-showroom",
+  "sizeSystem": "unique",
+  "manager": "viktoriaorlova25",
+  "vk": "",
+  "promo": "Премиальное качество 1:1 · отправка день в день · чехол в подарок",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/airpods_store20/4387-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "AIR STORE",
+    "about": "AIR STORE — магазин гаджетов Apple, Dyson, умных часов и очков премиального качества 1:1. Работаем 6-й год, подбираем модели и дарим подарки к заказам.",
+    "delivery": "Отправка заказов транспортной компанией день в день или на следующий день. Оформление и консультация — @viktoriaorlova25.",
+    "showroom": "",
+    "address": "",
+    "terms": "Гаджеты в премиальном качестве, максимально приближенном к оригиналу. По вопросам наличия, акций и доставки пишите @viktoriaorlova25.",
+    "trust": "6 лет работы и регулярные отправки заказов · Instagram 28k (@air.store21)",
+    "telegram": "https://t.me/airpods_store20",
+    "channelLabel": "@airpods_store20",
+    "deliveryOptions": [
+      "Транспортная компания по РФ",
+      "Отправка день в день"
+    ]
+  },
+  "products": [
+    {
+      "id": "4387",
+      "name": "Выпрямитель Dyson Airstrait",
+      "line": "Dyson",
+      "color": "",
+      "sku": "",
+      "price": 15990,
+      "old": 51000,
+      "description": "Одновременно сушит и выпрямляет волосы потоком воздуха без горячих пластин. Режимы для сухих и влажных волос, комплектация и гравировки 1:1. При покупке — наушники в подарок.",
+      "badge": "+ наушники",
+      "photos": [
+        "shop-media/airpods_store20/4387-0.jpg",
+        "shop-media/airpods_store20/4387-1.jpg",
+        "shop-media/airpods_store20/4387-2.jpg"
+      ],
+      "source": "https://t.me/airpods_store20/4387",
+      "sizes": [
+        "Качество 1:1 · Подарок"
+      ],
+      "since": 4387,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4367",
+      "name": "Фен Dyson с 5 магнитными насадками",
+      "line": "Dyson",
+      "color": "Берлинская лазурь / Фуксия",
+      "sku": "",
+      "price": 7490,
+      "old": 0,
+      "description": "Фен Dyson в качестве 1:1: 5 магнитных насадок для всех типов волос, 3 скорости, 3 режима температуры и ионизация. В наличии цвета берлинская лазурь и фуксия.",
+      "badge": "5 насадок",
+      "photos": [
+        "shop-media/airpods_store20/4367-0.jpg",
+        "shop-media/airpods_store20/4367-1.jpg",
+        "shop-media/airpods_store20/4367-2.jpg"
+      ],
+      "source": "https://t.me/airpods_store20/4367",
+      "sizes": [
+        "5 насадок · В наличии"
+      ],
+      "since": 4367,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4365",
+      "name": "Комплект Pods Max 2 + Pods Pro 2",
+      "line": "Комплекты",
+      "color": "",
+      "sku": "",
+      "price": 12490,
+      "old": 0,
+      "description": "Выгодный комплект из двух пар наушников: полноразмерные Pods Max 2 и внутриканальные Pods Pro 2 в подарок по единой цене.",
+      "badge": "2 в 1",
+      "photos": [
+        "shop-media/airpods_store20/4365-0.jpg",
+        "shop-media/airpods_store20/4365-1.jpg"
+      ],
+      "source": "https://t.me/airpods_store20/4365",
+      "sizes": [
+        "2 пары наушников"
+      ],
+      "since": 4365,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4337",
+      "name": "Наушники AirPods Pro 2",
+      "line": "Наушники",
+      "color": "White",
+      "sku": "",
+      "price": 4790,
+      "old": 0,
+      "description": "Шумоподавление и прозрачность, сменные амбушюры, pop-up анимация, сенсорное управление, динамик на кейсе, плетёный кабель и беспроводная зарядка. Чехол в подарок.",
+      "badge": "+ чехол",
+      "photos": [
+        "shop-media/airpods_store20/4337-0.jpg",
+        "shop-media/airpods_store20/4337-1.jpg",
+        "shop-media/airpods_store20/4337-2.jpg"
+      ],
+      "source": "https://t.me/airpods_store20/4337",
+      "sizes": [
+        "ANC · Чехол в подарок"
+      ],
+      "since": 4337,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4383",
+      "name": "Наушники AirPods 5 с ANC",
+      "line": "Наушники",
+      "color": "White",
+      "sku": "",
+      "price": 2990,
+      "old": 5290,
+      "description": "Вкладыши без силиконовых амбушюр с активным шумоподавлением ANC, режимом прозрачности, сенсорным управлением и компактным кейсом. Чехол в подарок.",
+      "badge": "Скидка",
+      "photos": [
+        "shop-media/airpods_store20/4383-0.jpg"
+      ],
+      "source": "https://t.me/airpods_store20/4383",
+      "sizes": [
+        "ANC · Чехол в подарок"
+      ],
+      "since": 4383,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4375",
+      "name": "Наушники Pods 2 / 4 / 5 / Pro 2 / Max",
+      "line": "Наушники",
+      "color": "",
+      "sku": "",
+      "price": 2990,
+      "old": 0,
+      "description": "Подборка беспроводных наушников: Pods 2, Pods 4/5 и Pods Pro 2 по 2 990 ₽, а полноразмерные Pods Max с шумоподавлением — 12 490 ₽.",
+      "badge": "Хит",
+      "photos": [
+        "shop-media/airpods_store20/4375-0.jpg"
+      ],
+      "source": "https://t.me/airpods_store20/4375",
+      "sizes": [
+        "Pods 2–5 / Pro 2 / Max"
+      ],
+      "since": 4375,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "4379",
+      "name": "Смарт-часы Watch 12 с ИИ-помощником",
+      "line": "Смарт-часы",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новая модель смарт-часов Watch 12 со встроенным голосовым ИИ-помощником и поддержкой ответов в мессенджерах прямо с запястья.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/airpods_store20/4379-0.jpg",
+        "shop-media/airpods_store20/4379-1.jpg"
+      ],
+      "source": "https://t.me/airpods_store20/4379",
+      "sizes": [
+        "Watch 12 · В наличии"
+      ],
+      "since": 4379,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4346",
+      "name": "Умные очки Ray-Ban Meta Wayfarer Gen 2",
+      "line": "Умные очки",
+      "color": "Black",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Умные очки для фото- и видеосъёмки от первого лица в Full HD, прослушивания музыки и звонков через встроенные динамики и микрофоны. Работают с iPhone и Android.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/airpods_store20/4346-1.jpg"
+      ],
+      "source": "https://t.me/airpods_store20/4346",
+      "sizes": [
+        "Full HD · В наличии"
+      ],
+      "since": 4346,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Комплектация",
+  "logo": "shop-media/airpods_store20/logo.jpg",
+  "accent": "#7C3AED",
+  "radius": 18
+}

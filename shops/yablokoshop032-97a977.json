@@ -1,0 +1,266 @@
+{
+  "slug": "yablokoshop032-97a977",
+  "brand": "ЯБЛОКО.SHOP",
+  "subtitle": "ОРИГИНАЛЬНАЯ ТЕХНИКА · БРЯНСК",
+  "title": "ЯБЛОКО.SHOP — витрина",
+  "demoBanner": "Демо-витрина для ЯБЛОКО.SHOP · не официальный магазин",
+  "lines": [
+    "Новые iPhone",
+    "Samsung",
+    "Аудио",
+    "Б/У iPhone"
+  ],
+  "theme": "minimal-mono",
+  "sizeSystem": "unique",
+  "manager": "yabloko_seller",
+  "vk": "https://vk.com/yabloko.shop32",
+  "promo": "Бесплатная доставка по Брянску · 100% оригинал · рассрочка Халва / ОТП до 24 мес.",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "minimal",
+    "cardAspect": "4:5",
+    "cover": "shop-media/yablokoshop032/2876-0.jpg",
+    "city": "Брянск"
+  },
+  "info": {
+    "title": "ЯБЛОКО.SHOP",
+    "about": "Продажа и ремонт оригинальной техники Apple и Samsung в Брянске: новые устройства с гарантией 12 месяцев и проверенные б/у iPhone с родными АКБ.",
+    "delivery": "Бесплатная доставка по городу Брянск, самовывоз в ТЦ «Космос» (1 этаж), позиции под заказ — доставка за 1 день.",
+    "showroom": "ТЦ «Космос», 1 этаж · бесплатный перенос данных и установка приложений",
+    "address": "г. Брянск, ул. Пушкина, 79, ТЦ «Космос», 1 этаж",
+    "terms": "Цены на б/у указаны за наличный расчёт (оплата картой +6%). Рассрочка Халва и ОТП до 24 мес., выгодный Trade-in. Отдел продаж: @yabloko_seller, +7 (930) 733-31-33.",
+    "trust": "Более 5 000 довольных клиентов · гарантия 12 мес. на новые и 1–6 мес. на б/у · только оригинал.",
+    "telegram": "https://t.me/yablokoshop032",
+    "channelLabel": "@yablokoshop032",
+    "deliveryOptions": [
+      "Бесплатная доставка по Брянску",
+      "Самовывоз (ТЦ Космос, 1 эт.)",
+      "Привоз под заказ за 1 день"
+    ]
+  },
+  "products": [
+    {
+      "id": "2847",
+      "name": "iPhone 18 Pro 256 ГБ Glacier",
+      "line": "Новые iPhone",
+      "color": "Glacier",
+      "sku": "",
+      "price": 111990,
+      "old": 0,
+      "description": "Новый оригинальный iPhone 18 Pro 256 ГБ (eSIM+eSIM) в цвете Glacier. За наличный расчёт — 111 990 ₽, оплата картой — 118 990 ₽, рассрочка Халва/ОТП от 5 000 ₽/мес.",
+      "badge": "Новый",
+      "photos": [
+        "shop-media/yablokoshop032/2847-0.jpg"
+      ],
+      "source": "https://t.me/yablokoshop032/2847",
+      "sizes": [
+        "256 ГБ · Новый eSIM"
+      ],
+      "since": 2847,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2871",
+      "name": "iPhone 17 Pro 256 ГБ Silver",
+      "line": "Новые iPhone",
+      "color": "Silver",
+      "sku": "",
+      "price": 101990,
+      "old": 0,
+      "description": "Новый оригинальный iPhone 17 Pro 256 ГБ (eSIM+eSIM) с гарантией 12 месяцев. Доступна рассрочка от 3 980 ₽/мес, Trade-in, бесплатный перенос данных и установка приложений.",
+      "badge": "Товар дня",
+      "photos": [
+        "shop-media/yablokoshop032/2871-0.jpg"
+      ],
+      "source": "https://t.me/yablokoshop032/2871",
+      "sizes": [
+        "256 ГБ · Новый eSIM"
+      ],
+      "since": 2871,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2863",
+      "name": "iPhone 17 256 ГБ Sage",
+      "line": "Новые iPhone",
+      "color": "Sage",
+      "sku": "",
+      "price": 76500,
+      "old": 0,
+      "description": "Новый оригинальный iPhone 17 256 ГБ (SIM+eSIM) в цвете Sage. Гарантия 12 месяцев, рассрочка от 2 990 ₽/мес, Trade-in и бесплатная доставка по Брянску.",
+      "badge": "Товар дня",
+      "photos": [
+        "shop-media/yablokoshop032/2863-0.jpg"
+      ],
+      "source": "https://t.me/yablokoshop032/2863",
+      "sizes": [
+        "256 ГБ · Новый SIM+eSIM"
+      ],
+      "since": 2863,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2872",
+      "name": "Samsung Galaxy S25 Ultra",
+      "line": "Samsung",
+      "color": "На выбор",
+      "sku": "",
+      "price": 72500,
+      "old": 0,
+      "description": "Флагман Samsung Galaxy S25 Ultra от 72 500 ₽ или в рассрочку от 2 860 ₽/мес. Бесплатная доставка по Брянску.",
+      "badge": "Лидер продаж",
+      "photos": [
+        "shop-media/yablokoshop032/2872-0.jpg"
+      ],
+      "source": "https://t.me/yablokoshop032/2872",
+      "sizes": [
+        "Новый · Оригинал"
+      ],
+      "since": 2872,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "2867",
+      "name": "Apple AirPods 5",
+      "line": "Аудио",
+      "color": "Белый",
+      "sku": "",
+      "price": 12990,
+      "old": 0,
+      "description": "Новые оригинальные наушники AirPods 5 с гарантией 12 месяцев. Количество ограничено, бесплатная доставка по Брянску.",
+      "badge": "Ограничено",
+      "photos": [
+        "shop-media/yablokoshop032/2867-0.jpg"
+      ],
+      "source": "https://t.me/yablokoshop032/2867",
+      "sizes": [
+        "Новые · Гарантия 12 мес."
+      ],
+      "since": 2867,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2876",
+      "name": "iPhone 17 Pro Max 256 ГБ (б/у)",
+      "line": "Б/У iPhone",
+      "color": "Синий",
+      "sku": "",
+      "price": 89990,
+      "old": 0,
+      "description": "SIM+eSIM, идеальное состояние без следов эксплуатации, родная АКБ 100%. В комплекте оригинальные коробка и кабель. Гарантия 1 месяц.",
+      "badge": "АКБ 100%",
+      "photos": [
+        "shop-media/yablokoshop032/2876-0.jpg",
+        "shop-media/yablokoshop032/2876-1.jpg",
+        "shop-media/yablokoshop032/2876-2.jpg"
+      ],
+      "source": "https://t.me/yablokoshop032/2876",
+      "sizes": [
+        "256 ГБ · АКБ 100%"
+      ],
+      "since": 2876,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2848",
+      "name": "iPhone 17 Pro Max 512 ГБ (б/у)",
+      "line": "Б/У iPhone",
+      "color": "Silver",
+      "sku": "",
+      "price": 109990,
+      "old": 0,
+      "description": "SIM+eSIM, практически новый, без следов эксплуатации, родная АКБ 100% (52 цикла). Оригинальные коробка и кабель, гарантия 6 месяцев (цена нового — 144 500 ₽).",
+      "badge": "52 цикла",
+      "photos": [
+        "shop-media/yablokoshop032/2848-0.jpg",
+        "shop-media/yablokoshop032/2848-1.jpg",
+        "shop-media/yablokoshop032/2848-2.jpg"
+      ],
+      "source": "https://t.me/yablokoshop032/2848",
+      "sizes": [
+        "512 ГБ · АКБ 100%"
+      ],
+      "since": 2848,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2873",
+      "name": "iPhone 16 Pro Max 256 ГБ (б/у)",
+      "line": "Б/У iPhone",
+      "color": "Black",
+      "sku": "",
+      "price": 69990,
+      "old": 0,
+      "description": "SIM+eSIM, идеальное состояние без следов эксплуатации, родная АКБ 99%. Комплект: оригинальная коробка и кабель, гарантия 1 месяц.",
+      "badge": "АКБ 99%",
+      "photos": [
+        "shop-media/yablokoshop032/2873-0.jpg",
+        "shop-media/yablokoshop032/2873-1.jpg",
+        "shop-media/yablokoshop032/2873-2.jpg"
+      ],
+      "source": "https://t.me/yablokoshop032/2873",
+      "sizes": [
+        "256 ГБ · АКБ 99%"
+      ],
+      "since": 2873,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2853",
+      "name": "iPhone 16 Pro 256 ГБ (б/у)",
+      "line": "Б/У iPhone",
+      "color": "Desert",
+      "sku": "",
+      "price": 61990,
+      "old": 0,
+      "description": "SIM+eSIM, идеальное состояние без следов эксплуатации, родная АКБ 90%. В комплекте оригинальные коробка и кабель. Гарантия 3 месяца.",
+      "badge": "Гарантия 3 мес.",
+      "photos": [
+        "shop-media/yablokoshop032/2853-0.jpg"
+      ],
+      "source": "https://t.me/yablokoshop032/2853",
+      "sizes": [
+        "256 ГБ · АКБ 90%"
+      ],
+      "since": 2853,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2840",
+      "name": "iPhone 16 128 ГБ (б/у)",
+      "line": "Б/У iPhone",
+      "color": "Белый",
+      "sku": "",
+      "price": 41990,
+      "old": 0,
+      "description": "SIM+eSIM, дисплей и корпус без царапин (есть точки от чехла возле кнопки камеры), родная АКБ 93%. Коробка и кабель в комплекте, гарантия 3 месяца.",
+      "badge": "АКБ 93%",
+      "photos": [
+        "shop-media/yablokoshop032/2840-0.jpg",
+        "shop-media/yablokoshop032/2840-1.jpg"
+      ],
+      "source": "https://t.me/yablokoshop032/2840",
+      "sizes": [
+        "128 ГБ · АКБ 93%"
+      ],
+      "since": 2840,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Память и состояние",
+  "logo": "shop-media/yablokoshop032/logo.jpg",
+  "accent": "#1D4ED8",
+  "radius": 12
+}

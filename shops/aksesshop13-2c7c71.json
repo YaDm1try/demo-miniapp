@@ -1,0 +1,269 @@
+{
+  "slug": "aksesshop13-2c7c71",
+  "brand": "AksesShop13",
+  "subtitle": "ОПТОВАЯ ЭЛЕКТРОНИКА · МОСКВА",
+  "title": "AksesShop13 — витрина",
+  "demoBanner": "Демо-витрина для AksesShop13 · не официальный магазин",
+  "lines": [
+    "Стайлеры",
+    "Гаджеты",
+    "Питание",
+    "Автоэлектроника",
+    "Уход и бьюти",
+    "Роутеры"
+  ],
+  "theme": "minimal-mono",
+  "sizeSystem": "unique",
+  "manager": "aksesshopp",
+  "vk": "",
+  "promo": "Опт от 1 коробки · 120 000+ товаров на складе · Отгрузка день в день",
+  "layout": {
+    "gridStyle": "list",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "square",
+    "cover": "shop-media/aksesshop13/29065-0.jpg",
+    "city": "Москва"
+  },
+  "info": {
+    "title": "AksesShop13",
+    "about": "Оптовый поставщик электроники и гаджетов для маркетплейсов и розницы. Более 120 000 товаров в наличии на складе в Москве.",
+    "delivery": "Отгрузка день в день из Москвы. Минимальный заказ — от 1 коробки. Оформление через @AksesShopp.",
+    "showroom": "Рынок Южные Ворота, ряд 18, павильон 31-33 — можно приехать и посмотреть товар вживую.",
+    "address": "Москва, рынок Южные Ворота, ряд 18, павильон 31-33",
+    "terms": "Минимальный заказ от 1 коробки. Актуальные оптовые цены от объёма уточняйте у @AksesShopp.",
+    "trust": "120 000+ товаров на складе в Москве · 23 400 подписчиков в канале",
+    "telegram": "https://t.me/AksesShop13",
+    "channelLabel": "@AksesShop13",
+    "deliveryOptions": [
+      "Самовывоз · Южные Ворота",
+      "Отгрузка день в день",
+      "Отгрузка из Москвы от 1 коробки"
+    ]
+  },
+  "products": [
+    {
+      "id": "29065",
+      "name": "Фен-стайлер HS09 MAX Co-anda 2x",
+      "line": "Стайлеры",
+      "color": "В ассортименте",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Фен-стайлер для сушки, завивки, выпрямления и объёма с эффектом Co-anda 2x, RFID-чипами в насадках и Bluetooth (MyDyson). В комплекте 6 насадок.",
+      "badge": "Хит",
+      "photos": [
+        "shop-media/aksesshop13/29065-0.jpg",
+        "shop-media/aksesshop13/29065-1.jpg",
+        "shop-media/aksesshop13/29065-2.jpg"
+      ],
+      "source": "https://t.me/AksesShop13/29065",
+      "sizes": [
+        "От 1 кор. · 4 шт."
+      ],
+      "since": 29065,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "29056",
+      "name": "Мини-экшн камера H99 4K Thumb Camera",
+      "line": "Гаджеты",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 4500,
+      "old": 0,
+      "description": "Ультракомпактная магнитная экшн-камера 4K UHD (35 г) с зарядным кейсом Action Pod 2.0\" Touch Screen, Wi-Fi, слотом microSD до 128 ГБ и полным набором креплений.",
+      "badge": "Опт",
+      "photos": [
+        "shop-media/aksesshop13/29056-0.jpg",
+        "shop-media/aksesshop13/29056-1.jpg"
+      ],
+      "source": "https://t.me/AksesShop13/29056",
+      "sizes": [
+        "От 1 кор. · 30 шт."
+      ],
+      "since": 29056,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "29044",
+      "name": "Повербанк MODORWY MG3122 10000 mAh MagSafe",
+      "line": "Питание",
+      "color": "Белый",
+      "sku": "",
+      "price": 850,
+      "old": 0,
+      "description": "Магнитный повербанк 10000 мАч с MagSafe до 15 Вт, USB Type-C до 20 Вт и USB-A до 22.5 Вт. Светодиодная индикация заряда и компактный плоский корпус.",
+      "badge": "Опт",
+      "photos": [
+        "shop-media/aksesshop13/29044-0.jpg",
+        "shop-media/aksesshop13/29044-1.jpg",
+        "shop-media/aksesshop13/29044-2.jpg"
+      ],
+      "source": "https://t.me/AksesShop13/29044",
+      "sizes": [
+        "От 1 кор. · 50 шт."
+      ],
+      "since": 29044,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "29002",
+      "name": "Solar Power Bank 50000 mAh с кабелями",
+      "line": "Питание",
+      "color": "Чёрный / белый",
+      "sku": "",
+      "price": 600,
+      "old": 0,
+      "description": "Внешний аккумулятор с солнечной панелью, 4 встроенными кабелями (Lightning, Type-C, Micro-USB, USB-A), 3 портами, LED-дисплеем и фонариком.",
+      "badge": "Опт",
+      "photos": [
+        "shop-media/aksesshop13/29002-0.jpg",
+        "shop-media/aksesshop13/29002-1.jpg",
+        "shop-media/aksesshop13/29002-2.jpg"
+      ],
+      "source": "https://t.me/AksesShop13/29002",
+      "sizes": [
+        "От 1 кор. · 50 шт."
+      ],
+      "since": 29002,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "29012",
+      "name": "Пусковое устройство Jump Starter 99800 mAh",
+      "line": "Автоэлектроника",
+      "color": "Чёрный / красный",
+      "sku": "",
+      "price": 1350,
+      "old": 0,
+      "description": "Аварийный запуск двигателей 12V (ток 300A, пиковый 600A) и Power Bank с LED-фонарём и компасом. В комплекте провода с крокодилами, адаптеры и кейс.",
+      "badge": "Опт",
+      "photos": [
+        "shop-media/aksesshop13/29012-0.jpg"
+      ],
+      "source": "https://t.me/AksesShop13/29012",
+      "sizes": [
+        "От 1 кор. · 10 шт."
+      ],
+      "since": 29012,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "29000",
+      "name": "Электробритва Shaver S9000 Prestige 4в1",
+      "line": "Уход и бьюти",
+      "color": "Тёмно-серый",
+      "sku": "",
+      "price": 1450,
+      "old": 0,
+      "description": "Роторная бритва для влажного и сухого бритья с 3 плавающими головками, 2 скоростями (8000/9000 об/мин), LED-дисплеем и набором из 4 насадок.",
+      "badge": "Опт",
+      "photos": [
+        "shop-media/aksesshop13/29000-0.jpg"
+      ],
+      "source": "https://t.me/AksesShop13/29000",
+      "sizes": [
+        "От 1 кор. · 34 шт."
+      ],
+      "since": 29000,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "29032",
+      "name": "Кнопочный телефон Nokia 110 (2023)",
+      "line": "Гаджеты",
+      "color": "В ассортименте",
+      "sku": "",
+      "price": 830,
+      "old": 0,
+      "description": "Классический кнопочный телефон с экраном 1.8\", 2 SIM, FM-радио без наушников, фонариком, слотом microSD до 32 ГБ, русской клавиатурой и АКБ 1000 мАч.",
+      "badge": "Опт",
+      "photos": [
+        "shop-media/aksesshop13/29032-0.jpg",
+        "shop-media/aksesshop13/29032-1.jpg"
+      ],
+      "source": "https://t.me/AksesShop13/29032",
+      "sizes": [
+        "От 1 кор. · 100 шт."
+      ],
+      "since": 29032,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "28997",
+      "name": "Зарядное устройство 35W USB-C + кабель",
+      "line": "Питание",
+      "color": "Burgundy",
+      "sku": "",
+      "price": 235,
+      "old": 0,
+      "description": "Сетевой адаптер 35 Вт с разъёмом USB Type-C и плетёным кабелем USB-C — USB-C (1 м) в цвете Burgundy. Защита от перегрева и перегрузки.",
+      "badge": "Опт",
+      "photos": [
+        "shop-media/aksesshop13/28997-0.jpg",
+        "shop-media/aksesshop13/28997-1.jpg"
+      ],
+      "source": "https://t.me/AksesShop13/28997",
+      "sizes": [
+        "От 1 кор. · 250 шт."
+      ],
+      "since": 28997,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "29041",
+      "name": "Адаптер Samsung 25W EP-T2510 + кабель",
+      "line": "Питание",
+      "color": "Чёрный / белый",
+      "sku": "",
+      "price": 180,
+      "old": 0,
+      "description": "Сетевой блок питания 25 Вт с поддержкой Super Fast Charging, PD 3.0 и PPS. Евровилка EU и кабель Type-C — Type-C (3A, 1 м) в комплекте.",
+      "badge": "Опт",
+      "photos": [
+        "shop-media/aksesshop13/29041-0.jpg"
+      ],
+      "source": "https://t.me/AksesShop13/29041",
+      "sizes": [
+        "От 1 коробки · EU"
+      ],
+      "since": 29041,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "29070",
+      "name": "Портативный 4G LTE роутер Mobile WiFi",
+      "line": "Роутеры",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Карманный мобильный Wi-Fi роутер с поддержкой SIM-карт 4G LTE / 3G, индикацией сигнала и заряда, встроенным аккумулятором и USB-кабелем.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/aksesshop13/29070-0.jpg"
+      ],
+      "source": "https://t.me/AksesShop13/29070",
+      "sizes": [
+        "От 1 кор. · 200 шт."
+      ],
+      "since": 29070,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Комплектация",
+  "logo": "shop-media/aksesshop13/logo.jpg",
+  "accent": "#1D4ED8",
+  "radius": 12
+}

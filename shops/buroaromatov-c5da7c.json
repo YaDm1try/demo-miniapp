@@ -1,0 +1,228 @@
+{
+  "slug": "buroaromatov-c5da7c",
+  "brand": "BUROAROMATOV",
+  "subtitle": "БЮРО АРОМАТОВ ОЛЬГИ",
+  "title": "BUROAROMATOV — витрина",
+  "demoBanner": "Демо-витрина для BUROAROMATOV · не официальный магазин",
+  "lines": [
+    "Распив",
+    "Миниатюры",
+    "Аксессуары"
+  ],
+  "theme": "soft-showroom",
+  "sizeSystem": "unique",
+  "manager": "olga_buro",
+  "vk": "",
+  "promo": "Распив из коллекции, миниатюры и выкуп флаконов под заказ",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/buroaromatov/4665-0.jpg",
+    "city": "Москва / Брянск"
+  },
+  "info": {
+    "title": "BUROAROMATOV",
+    "about": "Ольга — аромастилист и байер. Распив из личной коллекции (люкс, ниша, ароматы российских парфюмеров), фирменные миниатюры и выкуп флаконов под заказ.",
+    "delivery": "Личные встречи и выдача заказов в Москве и на выездных парфюмерных встречах в Брянске; отправка по согласованию с @Olga_Buro.",
+    "showroom": "Регулярные выездные парфюмерные встречи в Брянске",
+    "address": "Брянск, пр-т Ленина, 39 (гостиница «Десна», по анонсам)",
+    "terms": "Для заказа распива, миниатюр и флаконов напишите @Olga_Buro или позвоните: 8 (909) 244-04-44.",
+    "trust": "Аромастилист и байер · каталог коллекции @perfumecolor",
+    "telegram": "https://t.me/buroaromatov",
+    "channelLabel": "@buroaromatov",
+    "deliveryOptions": [
+      "Москва (по согласованию)",
+      "Встречи в Брянске",
+      "Выкуп под заказ"
+    ]
+  },
+  "products": [
+    {
+      "id": "4665",
+      "name": "Headspace Tubereuse",
+      "line": "Распив",
+      "color": "Зелёная тубероза",
+      "sku": "",
+      "price": 120,
+      "old": 0,
+      "description": "Зелёная, чуть дымная тубероза с оттенком холодного табака, гальбанума, ванили и флёрдоранжа. Распив — 120 ₽/мл; флакон 100 мл — по запросу.",
+      "badge": "120 ₽/мл",
+      "photos": [
+        "shop-media/buroaromatov/4665-0.jpg",
+        "shop-media/buroaromatov/4665-1.jpg",
+        "shop-media/buroaromatov/4665-2.jpg"
+      ],
+      "source": "https://t.me/buroaromatov/4665",
+      "sizes": [
+        "Распив · 120 ₽/мл"
+      ],
+      "since": 4665,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "4642",
+      "name": "Byredo — миниатюры 8 мл (сплеш)",
+      "line": "Миниатюры",
+      "color": "3 аромата",
+      "sku": "",
+      "price": 2500,
+      "old": 0,
+      "description": "Мини-флаконы Byredo по 8 мл в индивидуальных коробочках — 2 500 ₽/шт: Bal d'Afrique, Blanche, De Los Santos. Доступны также флаконы 50 и 100 мл под заказ.",
+      "badge": "Редкость",
+      "photos": [
+        "shop-media/buroaromatov/4642-0.jpg",
+        "shop-media/buroaromatov/4642-1.jpg"
+      ],
+      "source": "https://t.me/buroaromatov/4642",
+      "sizes": [
+        "8 мл · Сплеш"
+      ],
+      "since": 4642,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4612",
+      "name": "Chopard Wish Pink Diamond",
+      "line": "Миниатюры",
+      "color": "Розовый бриллиант",
+      "sku": "",
+      "price": 800,
+      "old": 0,
+      "description": "Женский аромат 2005 года от Alexandra Jouet во флаконе в форме розового бриллианта. Миниатюра 5 мл — 800 ₽.",
+      "badge": "Миник 5 мл",
+      "photos": [
+        "shop-media/buroaromatov/4612-0.jpg",
+        "shop-media/buroaromatov/4612-1.jpg"
+      ],
+      "source": "https://t.me/buroaromatov/4612",
+      "sizes": [
+        "5 мл · Миник"
+      ],
+      "since": 4612,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4608",
+      "name": "Chopard Wish",
+      "line": "Миниатюры",
+      "color": "Ориентальный",
+      "sku": "",
+      "price": 800,
+      "old": 0,
+      "description": "Классический ориентальный аромат 1997 года парфюмера Nathalie Lorson с богатой пирамидой. Миниатюра 5 мл — 800 ₽.",
+      "badge": "Миник 5 мл",
+      "photos": [
+        "shop-media/buroaromatov/4608-0.jpg",
+        "shop-media/buroaromatov/4608-1.jpg"
+      ],
+      "source": "https://t.me/buroaromatov/4608",
+      "sizes": [
+        "5 мл · Миник"
+      ],
+      "since": 4608,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4610",
+      "name": "Chopard Brilliant Wish",
+      "line": "Миниатюры",
+      "color": "Женский",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Женский аромат 2010 года от Louis Turner и Michel Girard, вдохновлённый природным алмазом. Стоимость миниатюры уточняйте у @Olga_Buro.",
+      "badge": "Миник",
+      "photos": [
+        "shop-media/buroaromatov/4610-0.jpg",
+        "shop-media/buroaromatov/4610-1.jpg"
+      ],
+      "source": "https://t.me/buroaromatov/4610",
+      "sizes": [
+        "5 мл · Миник"
+      ],
+      "since": 4610,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4655",
+      "name": "Thierry Mugler Angel",
+      "line": "Распив",
+      "color": "Гурманика",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Культовый гурманский аромат FiFi Award Hall Of Fame 2007. Флакон 100 мл в наличии на распив и под заказ.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/buroaromatov/4655-0.jpg",
+        "shop-media/buroaromatov/4655-1.jpg",
+        "shop-media/buroaromatov/4655-2.jpg"
+      ],
+      "source": "https://t.me/buroaromatov/4655",
+      "sizes": [
+        "Распив / 100 мл"
+      ],
+      "since": 4655,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4670",
+      "name": "Moresque Muskberry",
+      "line": "Распив",
+      "color": "Ягоды и мускус",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Сияющий ягодно-мускусный аромат с ежевикой, клубникой, малиной, чёрной смородиной, маракуйей, розой, жасмином, ирисом и шиммером.",
+      "badge": "Остаток",
+      "photos": [
+        "shop-media/buroaromatov/4670-0.jpg",
+        "shop-media/buroaromatov/4670-1.jpg",
+        "shop-media/buroaromatov/4670-2.jpg"
+      ],
+      "source": "https://t.me/buroaromatov/4670",
+      "sizes": [
+        "Распив в атомайзер"
+      ],
+      "since": 4670,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4636",
+      "name": "Chanel — брошь «Снежинка» (Рождество)",
+      "line": "Аксессуары",
+      "color": "Диаметр 4 см",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Брошь-снежинка диаметром 4 см из Рождественской коллекции Chanel, а также брелоки в ограниченном количестве. Цена по запросу у @Olga_Buro.",
+      "badge": "Лимитка",
+      "photos": [
+        "shop-media/buroaromatov/4636-0.jpg",
+        "shop-media/buroaromatov/4636-1.jpg",
+        "shop-media/buroaromatov/4636-2.jpg"
+      ],
+      "source": "https://t.me/buroaromatov/4636",
+      "sizes": [
+        "Брошь · 4 см"
+      ],
+      "since": 4636,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Объём / формат",
+  "logo": "shop-media/buroaromatov/logo.jpg",
+  "accent": "#7D5A68",
+  "radius": 16
+}

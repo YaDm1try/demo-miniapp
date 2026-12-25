@@ -1,0 +1,272 @@
+{
+  "slug": "cosmetique_uz-bd88c0",
+  "brand": "Cosmetique",
+  "subtitle": "КОСМЕТИКА · ТОЛЬКО ОРИГИНАЛ",
+  "title": "Cosmetique — витрина",
+  "demoBanner": "Демо-витрина для Cosmetique · не официальный магазин",
+  "lines": [
+    "Наборы",
+    "Уход",
+    "Косметички",
+    "Макияж"
+  ],
+  "theme": "soft-showroom",
+  "sizeSystem": "unique",
+  "manager": "cosmetique_admin",
+  "vk": "",
+  "promo": "Только оригинал · 2% кэшбек и рассрочка (Bo'lib to'lash) · Доставка по всему Узбекистану",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/cosmetique_uz/8794-0.jpg",
+    "city": "Ташкент"
+  },
+  "info": {
+    "title": "Cosmetique",
+    "about": "Магазин оригинальной корейской и мировой косметики в Ташкенте: уход за волосами и губами, макияж и подарочные наборы. Только оригинальная продукция (Hammasi original).",
+    "delivery": "Доставка по всему Узбекистану и самовывоз из магазина в ТЦ Yunusabad Gallery (2 этаж). Действуют 2% кэшбек и рассрочка (Bo'lib to'lash).",
+    "showroom": "ТЦ Yunusabad Gallery, 2 этаж · тел. 970226797",
+    "address": "Ташкент, ТЦ Yunusabad Gallery, 2 этаж",
+    "terms": "Для заказа и консультации напишите @Cosmetique_admin или позвоните по номеру 970226797.",
+    "trust": "Только оригинал · 2% кэшбек · 4 940 подписчиков в Telegram",
+    "telegram": "https://t.me/cosmetique_uz",
+    "channelLabel": "@cosmetique_uz",
+    "deliveryOptions": [
+      "Доставка по Узбекистану",
+      "Самовывоз · Yunusabad Gallery",
+      "Рассрочка · Bo'lib to'lash"
+    ]
+  },
+  "products": [
+    {
+      "id": "8794",
+      "name": "Набор для волос Gisou Instant Hair Therapy Duo",
+      "line": "Наборы",
+      "color": "",
+      "sku": "",
+      "price": 550000,
+      "old": 0,
+      "description": "Дуэт для интенсивного увлажнения, укрепления и зеркального блеска без утяжеления волос. В наборе: маска для волос 75 мл и масло для волос 20 мл. Оригинал.",
+      "badge": "Набор",
+      "photos": [
+        "shop-media/cosmetique_uz/8794-0.jpg",
+        "shop-media/cosmetique_uz/8794-1.jpg"
+      ],
+      "source": "https://t.me/cosmetique_uz/8794",
+      "sizes": [
+        "Маска 75 мл + масло 20 мл"
+      ],
+      "since": 8794,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8796",
+      "name": "Блеск-масло для губ Gisou",
+      "line": "Уход",
+      "color": "",
+      "sku": "",
+      "price": 370000,
+      "old": 0,
+      "description": "На 97% состоит из натуральных компонентов: мгновенно увлажняет, разглаживает и восстанавливает сухие губы, придавая зеркальный блеск без липкости. Оригинал.",
+      "badge": "Хит",
+      "photos": [
+        "shop-media/cosmetique_uz/8796-0.jpg",
+        "shop-media/cosmetique_uz/8796-1.jpg",
+        "shop-media/cosmetique_uz/8796-2.jpg"
+      ],
+      "source": "https://t.me/cosmetique_uz/8796",
+      "sizes": [
+        "В наличии"
+      ],
+      "since": 8796,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8788",
+      "name": "Набор Gisou Shower to Shine Kit",
+      "line": "Наборы",
+      "color": "",
+      "sku": "",
+      "price": 960000,
+      "old": 0,
+      "description": "Полный сет для ухода за волосами и губами Gisou: шампунь, кондиционер, масло для волос и блеск для губ. Только оригинальная продукция.",
+      "badge": "4 средства",
+      "photos": [
+        "shop-media/cosmetique_uz/8788-0.jpg",
+        "shop-media/cosmetique_uz/8788-1.jpg"
+      ],
+      "source": "https://t.me/cosmetique_uz/8788",
+      "sizes": [
+        "4 средства в наборе"
+      ],
+      "since": 8788,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8780",
+      "name": "Набор для волос Gisou Hair Therapy Trio",
+      "line": "Уход",
+      "color": "",
+      "sku": "",
+      "price": 650000,
+      "old": 0,
+      "description": "Трёхступенчатый уход для волос Gisou: шампунь, кондиционер и маска для волос в одном наборе. Только оригинальная продукция.",
+      "badge": "Набор",
+      "photos": [
+        "shop-media/cosmetique_uz/8780-0.jpg",
+        "shop-media/cosmetique_uz/8780-1.jpg"
+      ],
+      "source": "https://t.me/cosmetique_uz/8780",
+      "sizes": [
+        "3 средства для волос"
+      ],
+      "since": 8780,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8763",
+      "name": "Бархатная косметичка Charlotte Tilbury",
+      "line": "Косметички",
+      "color": "Бархат",
+      "sku": "",
+      "price": 580000,
+      "old": 0,
+      "description": "Фирменная бархатная косметичка Charlotte Tilbury в двух форматах: средняя — 580 000 сум, большая — 690 000 сум. Только оригинальная продукция.",
+      "badge": "2 размера",
+      "photos": [
+        "shop-media/cosmetique_uz/8763-0.jpg",
+        "shop-media/cosmetique_uz/8763-1.jpg"
+      ],
+      "source": "https://t.me/cosmetique_uz/8763",
+      "sizes": [
+        "Средняя / Большая"
+      ],
+      "since": 8763,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "8758",
+      "name": "Палетка Charlotte Tilbury Filmstar Bronze & Glow",
+      "line": "Макияж",
+      "color": "",
+      "sku": "",
+      "price": 880000,
+      "old": 0,
+      "description": "Культовая палетка для лица Charlotte Tilbury из бронзера и хайлайтера для мягкого скульптурирования и сияния. Только оригинальная продукция.",
+      "badge": "Оригинал",
+      "photos": [
+        "shop-media/cosmetique_uz/8758-0.jpg",
+        "shop-media/cosmetique_uz/8758-1.jpg"
+      ],
+      "source": "https://t.me/cosmetique_uz/8758",
+      "sizes": [
+        "Бронзер + хайлайтер"
+      ],
+      "since": 8758,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8754",
+      "name": "Пудра Charlotte Tilbury Airbrush Flawless Finish",
+      "line": "Макияж",
+      "color": "",
+      "sku": "",
+      "price": 650000,
+      "old": 0,
+      "description": "Компактная пудра для лица Charlotte Tilbury Airbrush Flawless Finish Powder. Доступные оттенки уточняйте у @Cosmetique_admin.",
+      "badge": "Оригинал",
+      "photos": [
+        "shop-media/cosmetique_uz/8754-0.jpg",
+        "shop-media/cosmetique_uz/8754-1.jpg"
+      ],
+      "source": "https://t.me/cosmetique_uz/8754",
+      "sizes": [
+        "В наличии"
+      ],
+      "since": 8754,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8752",
+      "name": "Румяна Charlotte Tilbury Airbrush Flawless Blush",
+      "line": "Макияж",
+      "color": "",
+      "sku": "",
+      "price": 620000,
+      "old": 0,
+      "description": "Румяна для лица Charlotte Tilbury Airbrush Flawless Blush. Только оригинальная продукция, наличие оттенков уточняйте у менеджера.",
+      "badge": "Оригинал",
+      "photos": [
+        "shop-media/cosmetique_uz/8752-0.jpg",
+        "shop-media/cosmetique_uz/8752-1.jpg"
+      ],
+      "source": "https://t.me/cosmetique_uz/8752",
+      "sizes": [
+        "В наличии"
+      ],
+      "since": 8752,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8748",
+      "name": "Тональный крем Charlotte Tilbury Airbrush Flawless",
+      "line": "Макияж",
+      "color": "",
+      "sku": "",
+      "price": 680000,
+      "old": 0,
+      "description": "Тональный крем Charlotte Tilbury Airbrush Flawless Foundation. Только оригинальная продукция, оттенки уточняйте у @Cosmetique_admin.",
+      "badge": "Оригинал",
+      "photos": [
+        "shop-media/cosmetique_uz/8748-0.jpg",
+        "shop-media/cosmetique_uz/8748-1.jpg"
+      ],
+      "source": "https://t.me/cosmetique_uz/8748",
+      "sizes": [
+        "В наличии"
+      ],
+      "since": 8748,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8760",
+      "name": "Помада Charlotte Tilbury",
+      "line": "Макияж",
+      "color": "",
+      "sku": "",
+      "price": 470000,
+      "old": 0,
+      "description": "Оригинальные помады Charlotte Tilbury. Актуальные оттенки в наличии уточняйте у менеджера @Cosmetique_admin.",
+      "badge": "Оригинал",
+      "photos": [
+        "shop-media/cosmetique_uz/8760-0.jpg",
+        "shop-media/cosmetique_uz/8760-1.jpg",
+        "shop-media/cosmetique_uz/8760-2.jpg"
+      ],
+      "source": "https://t.me/cosmetique_uz/8760",
+      "sizes": [
+        "В наличии"
+      ],
+      "since": 8760,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Объём / формат",
+  "currency": "сум",
+  "logo": "shop-media/cosmetique_uz/logo.jpg",
+  "accent": "#C26D7A",
+  "radius": 16
+}

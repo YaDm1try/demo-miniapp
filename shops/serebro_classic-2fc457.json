@@ -1,0 +1,272 @@
+{
+  "slug": "serebro_classic-2fc457",
+  "brand": "Серебро Классик",
+  "subtitle": "СЕРЕБРО 925 ПРОБЫ",
+  "title": "Серебро Классик — витрина",
+  "demoBanner": "Демо-витрина для Серебро Классик · не официальный магазин",
+  "lines": [
+    "Колье",
+    "Кольца",
+    "Браслеты",
+    "Серьги",
+    "Кулоны",
+    "Подарочные наборы"
+  ],
+  "theme": "nordic-linen",
+  "sizeSystem": "unique",
+  "manager": "serebro_classic_adm",
+  "vk": "",
+  "promo": "Серебро 925 пробы · ежедневная отправка СДЭК и Почтой России",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "centered",
+    "heroStyle": "minimal",
+    "cardAspect": "square",
+    "cover": "shop-media/serebro_classic/1482-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "Серебро Классик",
+    "about": "Серебряные украшения 925 пробы в классическом стиле: колье, кулоны, кольца, теннисные браслеты и готовые подарочные наборы.",
+    "delivery": "Офлайн-точки нет, только отправка. Ежедневная доставка СДЭК и Почтой России.",
+    "showroom": "",
+    "address": "",
+    "terms": "Для заказа пишите администратору @serebro_classic_adm. Отвечаем с 10:00 до 23:00 по Москве.",
+    "trust": "Серебро 925 пробы, к муассанитам прилагается сертификат, доступна подарочная упаковка",
+    "telegram": "https://t.me/serebro_classic",
+    "channelLabel": "@serebro_classic",
+    "deliveryOptions": [
+      "СДЭК (ежедневно)",
+      "Почта России"
+    ]
+  },
+  "products": [
+    {
+      "id": "1482",
+      "name": "Колье «Сердцебиение» с муассанитами",
+      "line": "Колье",
+      "color": "Серебро 925",
+      "sku": "",
+      "price": 5500,
+      "old": 0,
+      "description": "Серебро 925 пробы со вставками из муассанитов. Центральный камень 0,5 карат, прилагается сертификат. Длина цепочки 40–45 см.",
+      "badge": "Сертификат",
+      "photos": [
+        "shop-media/serebro_classic/1482-0.jpg",
+        "shop-media/serebro_classic/1482-1.jpg",
+        "shop-media/serebro_classic/1482-2.jpg"
+      ],
+      "source": "https://t.me/serebro_classic/1482",
+      "sizes": [
+        "40–45 см (регул.)"
+      ],
+      "since": 1482,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1449",
+      "name": "Серебряное кольцо с фианитами премиум-класса",
+      "line": "Кольца",
+      "color": "Серебро 925",
+      "sku": "",
+      "price": 6500,
+      "old": 0,
+      "description": "Кольцо из серебра 925 пробы, полностью усыпанное кубическими циркониями премиум-класса. Средний вес 7 г, в наличии размеры 16, 17, 18.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/serebro_classic/1449-0.jpg",
+        "shop-media/serebro_classic/1449-1.jpg",
+        "shop-media/serebro_classic/1449-2.jpg"
+      ],
+      "source": "https://t.me/serebro_classic/1449",
+      "sizes": [
+        "Размеры 16 / 17 / 18"
+      ],
+      "since": 1449,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1479",
+      "name": "Двойное кольцо «Солнце и луна»",
+      "line": "Кольца",
+      "color": "Серебро 925",
+      "sku": "",
+      "price": 4500,
+      "old": 0,
+      "description": "Кольцо из двух частей из серебра 925 пробы со вставками кубических циркониев. Размер регулируется.",
+      "badge": "Лимит",
+      "photos": [
+        "shop-media/serebro_classic/1479-0.jpg",
+        "shop-media/serebro_classic/1479-1.jpg"
+      ],
+      "source": "https://t.me/serebro_classic/1479",
+      "sizes": [
+        "Регулируемый"
+      ],
+      "since": 1479,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1425",
+      "name": "Теннисный браслет-дорожка",
+      "line": "Браслеты",
+      "color": "Серебро 925",
+      "sku": "",
+      "price": 4000,
+      "old": 0,
+      "description": "Изящный теннисный браслет-дорожка из серебра 925 пробы с кубическими циркониями. Вес 3,8 г, длина регулируется от 16 до 19,5 см.",
+      "badge": "",
+      "photos": [
+        "shop-media/serebro_classic/1425-0.jpg",
+        "shop-media/serebro_classic/1425-1.jpg"
+      ],
+      "source": "https://t.me/serebro_classic/1425",
+      "sizes": [
+        "16–19,5 см (регул.)"
+      ],
+      "since": 1425,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1469",
+      "name": "Браслет «Два сердца»",
+      "line": "Браслеты",
+      "color": "Серебро 925",
+      "sku": "",
+      "price": 2800,
+      "old": 0,
+      "description": "Серебряный браслет 925 пробы с кубическими циркониями и регулируемой длиной. Доступны разные варианты подарочного оформления.",
+      "badge": "",
+      "photos": [
+        "shop-media/serebro_classic/1469-0.jpg",
+        "shop-media/serebro_classic/1469-1.jpg"
+      ],
+      "source": "https://t.me/serebro_classic/1469",
+      "sizes": [
+        "Регулируемый"
+      ],
+      "since": 1469,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1433",
+      "name": "Серьги-гвоздики «Сердечки»",
+      "line": "Серьги",
+      "color": "Серебро 925",
+      "sku": "",
+      "price": 2800,
+      "old": 0,
+      "description": "Нежные серьги-сердечки из серебра 925 пробы с кубическими циркониями, застёжка-гвоздик. Можно дополнить таким же кольцом.",
+      "badge": "",
+      "photos": [
+        "shop-media/serebro_classic/1433-0.jpg",
+        "shop-media/serebro_classic/1433-1.jpg"
+      ],
+      "source": "https://t.me/serebro_classic/1433",
+      "sizes": [
+        "Серебро 925 · гвоздик"
+      ],
+      "since": 1433,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1440",
+      "name": "Кулон с цепочкой «52 герца»",
+      "line": "Кулоны",
+      "color": "Серебро 925",
+      "sku": "",
+      "price": 4500,
+      "old": 0,
+      "description": "Кулон с цепочкой в честь самого одинокого кита «52 герца». Серебро 925 пробы, вес 4,5 г, длина цепочки регулируется от 40 до 45 см.",
+      "badge": "",
+      "photos": [
+        "shop-media/serebro_classic/1440-0.jpg"
+      ],
+      "source": "https://t.me/serebro_classic/1440",
+      "sizes": [
+        "40–45 см · 4,5 г"
+      ],
+      "since": 1440,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1442",
+      "name": "Цепочка с кулоном «Ключик»",
+      "line": "Кулоны",
+      "color": "Серебро 925",
+      "sku": "",
+      "price": 4500,
+      "old": 0,
+      "description": "Серебряная цепочка с кулоном «Ключик» в стиле Pandora. Серебро 925 пробы, кубические цирконии, вес 3,3 г, длина 40–45 см.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/serebro_classic/1442-0.jpg",
+        "shop-media/serebro_classic/1442-1.jpg"
+      ],
+      "source": "https://t.me/serebro_classic/1442",
+      "sizes": [
+        "40–45 см · 3,3 г"
+      ],
+      "since": 1442,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1427",
+      "name": "Цепочка с кулоном «Булочка»",
+      "line": "Кулоны",
+      "color": "Серебро 925",
+      "sku": "",
+      "price": 4000,
+      "old": 0,
+      "description": "Минималистичная цепочка с кулоном без камней. Серебро 925 пробы, вес 1,25 г, длина цепочки регулируется от 40 до 45 см.",
+      "badge": "",
+      "photos": [
+        "shop-media/serebro_classic/1427-0.jpg",
+        "shop-media/serebro_classic/1427-1.jpg",
+        "shop-media/serebro_classic/1427-2.jpg"
+      ],
+      "source": "https://t.me/serebro_classic/1427",
+      "sizes": [
+        "40–45 см · 1,25 г"
+      ],
+      "since": 1427,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1471",
+      "name": "Подарочный набор «Роза в розе»",
+      "line": "Подарочные наборы",
+      "color": "Серебро 925",
+      "sku": "",
+      "price": 7000,
+      "old": 0,
+      "description": "Цепочка с кулоном «Роза» (5 500 ₽, серебро 925, кубический цирконий, 40–45 см) + футляр в виде розы с коробкой (1 500 ₽). Открытка бесплатно.",
+      "badge": "Подарок",
+      "photos": [
+        "shop-media/serebro_classic/1471-0.jpg",
+        "shop-media/serebro_classic/1471-1.jpg",
+        "shop-media/serebro_classic/1471-2.jpg"
+      ],
+      "source": "https://t.me/serebro_classic/1471",
+      "sizes": [
+        "Цепочка 40–45 см"
+      ],
+      "since": 1471,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Размер / параметры",
+  "logo": "shop-media/serebro_classic/logo.jpg",
+  "accent": "#4A5D6E",
+  "radius": 14
+}

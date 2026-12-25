@@ -1,0 +1,208 @@
+{
+  "slug": "airpods_tomskk-60df32",
+  "brand": "Airpods Tomsk",
+  "subtitle": "DYSON · AIRPODS · ГАДЖЕТЫ",
+  "title": "Airpods Tomsk — витрина",
+  "demoBanner": "Демо-витрина для Airpods Tomsk · не официальный магазин",
+  "lines": [
+    "Пылесосы",
+    "Стайлеры и фены",
+    "Наушники",
+    "Часы",
+    "Гаджеты"
+  ],
+  "theme": "soft-showroom",
+  "sizeSystem": "unique",
+  "manager": "vov4ik_1",
+  "vk": "",
+  "promo": "Техника Apple и Dyson по доступным ценам · гарантия на весь товар",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "4:5",
+    "cover": "shop-media/airpods_tomskk/4352-0.jpg",
+    "city": "Томск"
+  },
+  "info": {
+    "title": "Airpods Tomsk",
+    "about": "Гаджеты Apple и техника Dyson для дома и ухода за волосами по доступным ценам в Томске: наушники, смарт-часы, стайлеры, выпрямители, пылесосы и умные очки.",
+    "delivery": "Самовывоз в Томске (доступна бронь модели и цвета от 1 000 ₽) и доставка по согласованию с менеджером @vov4ik_1.",
+    "showroom": "Подбор модели, цвета и фиксация брони через @vov4ik_1",
+    "address": "",
+    "terms": "Гарантия на весь товар. Для уточнения наличия цветов и оформления заказа напишите @vov4ik_1.",
+    "trust": "Гарантия на весь ассортимент · отзывы покупателей в канале · более 5 300 подписчиков.",
+    "telegram": "https://t.me/airpods_tomskk",
+    "channelLabel": "@airpods_tomskk",
+    "deliveryOptions": [
+      "Самовывоз в Томске",
+      "Бронь модели от 1 000 ₽",
+      "Доставка по согласованию"
+    ]
+  },
+  "products": [
+    {
+      "id": "4352",
+      "name": "Пылесос Dyson V16S Detect Absolute",
+      "line": "Пылесосы",
+      "color": "С насадками",
+      "sku": "",
+      "price": 25000,
+      "old": 0,
+      "description": "Беспроводной пылесос Dyson V16S Detect Absolute с расширенным комплектом насадок для пола, мебели и труднодоступных мест.",
+      "badge": "Хит",
+      "photos": [
+        "shop-media/airpods_tomskk/4352-0.jpg",
+        "shop-media/airpods_tomskk/4352-1.jpg",
+        "shop-media/airpods_tomskk/4352-2.jpg"
+      ],
+      "source": "https://t.me/Airpods_tomskk/4352",
+      "sizes": [
+        "Полный комплект насадок"
+      ],
+      "since": 4352,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4338",
+      "name": "Пылесос для сухой / влажной уборки",
+      "line": "Пылесосы",
+      "color": "На выбор",
+      "sku": "",
+      "price": 19000,
+      "old": 0,
+      "description": "Доступны две версии: для сухой уборки — 19 000 ₽ и 2 в 1 (сухая и влажная уборка) — 25 000 ₽. Возможна бронь нужной версии и цвета от 1 000 ₽.",
+      "badge": "2 версии",
+      "photos": [
+        "shop-media/airpods_tomskk/4338-0.jpg"
+      ],
+      "source": "https://t.me/Airpods_tomskk/4338",
+      "sizes": [
+        "Сухая / 2 в 1 (влажная)"
+      ],
+      "since": 4338,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "4366",
+      "name": "Выпрямитель Dyson",
+      "line": "Стайлеры и фены",
+      "color": "В наличии",
+      "sku": "",
+      "price": 12000,
+      "old": 0,
+      "description": "Выпрямитель для волос Dyson — быстрое и аккуратное выпрямление без лишних усилий. Специальная цена 12 000 ₽.",
+      "badge": "Спеццена",
+      "photos": [
+        "shop-media/airpods_tomskk/4366-0.jpg"
+      ],
+      "source": "https://t.me/Airpods_tomskk/4366",
+      "sizes": [
+        "В наличии"
+      ],
+      "since": 4366,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4398",
+      "name": "Стайлер Coanda 2X",
+      "line": "Стайлеры и фены",
+      "color": "В наличии",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Последняя версия стайлера Coanda 2X: в комплекте насадки для локонов, объёма и специальная насадка для выпрямления волос.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/airpods_tomskk/4398-0.jpg",
+        "shop-media/airpods_tomskk/4398-1.jpg",
+        "shop-media/airpods_tomskk/4398-2.jpg"
+      ],
+      "source": "https://t.me/Airpods_tomskk/4398",
+      "sizes": [
+        "С насадками для укладки"
+      ],
+      "since": 4398,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4375",
+      "name": "Наушники AirPods (все модели)",
+      "line": "Наушники",
+      "color": "Белый",
+      "sku": "",
+      "price": 2000,
+      "old": 0,
+      "description": "Большой выбор популярных моделей наушников AirPods в наличии. Подключение к разным устройствам, отличный вариант для себя и в подарок.",
+      "badge": "От 2 000 ₽",
+      "photos": [
+        "shop-media/airpods_tomskk/4375-0.jpg",
+        "shop-media/airpods_tomskk/4375-1.jpg",
+        "shop-media/airpods_tomskk/4375-2.jpg"
+      ],
+      "source": "https://t.me/Airpods_tomskk/4375",
+      "sizes": [
+        "Все популярные модели"
+      ],
+      "since": 4375,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "4389",
+      "name": "Смарт-часы Series 11",
+      "line": "Часы",
+      "color": "Новый цвет",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Смарт-часы 11-й серии в новом цвете в наличии. Уточняйте стоимость и наличие у @vov4ik_1.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/airpods_tomskk/4389-0.jpg",
+        "shop-media/airpods_tomskk/4389-1.jpg",
+        "shop-media/airpods_tomskk/4389-2.jpg"
+      ],
+      "source": "https://t.me/Airpods_tomskk/4389",
+      "sizes": [
+        "Series 11 · В наличии"
+      ],
+      "since": 4389,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "4349",
+      "name": "Умные очки Ray-Ban Meta Gen 2",
+      "line": "Гаджеты",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Умные очки Ray-Ban Meta второго поколения со встроенной камерой для фото и видеосъёмки.",
+      "badge": "Снова в наличии",
+      "photos": [
+        "shop-media/airpods_tomskk/4349-0.jpg",
+        "shop-media/airpods_tomskk/4349-1.jpg",
+        "shop-media/airpods_tomskk/4349-2.jpg"
+      ],
+      "source": "https://t.me/Airpods_tomskk/4349",
+      "sizes": [
+        "2-е поколение · С камерой"
+      ],
+      "since": 4349,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Комплектация",
+  "logo": "shop-media/airpods_tomskk/logo.jpg",
+  "accent": "#BE185D",
+  "radius": 18
+}

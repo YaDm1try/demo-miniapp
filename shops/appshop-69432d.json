@@ -1,0 +1,223 @@
+{
+  "slug": "appshop-69432d",
+  "brand": "AppShop",
+  "subtitle": "ГАДЖЕТЫ И БОКСЫ ОПТОМ",
+  "title": "AppShop — витрина",
+  "demoBanner": "Демо-витрина для AppShop · не официальный магазин",
+  "lines": [
+    "Аудио",
+    "Зарядка",
+    "Оптовые боксы",
+    "Смартфоны"
+  ],
+  "theme": "streetwear-light",
+  "sizeSystem": "unique",
+  "manager": "appshop_24",
+  "vk": "",
+  "promo": "Заказ от 3 000 ₽ · Отправка СДЭК в день заказа · Товар можно миксовать",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "4:5",
+    "cover": "shop-media/appshop/8374-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "AppShop",
+    "about": "Оптовый магазин наушников, зарядок, готовых стартовых боксов и актуальных лотов iPhone для товарного бизнеса.",
+    "delivery": "Отправка СДЭК в день заказа. Минимальный заказ — от 3 000 ₽, позиции в заказе можно миксовать.",
+    "showroom": "",
+    "address": "",
+    "terms": "Оформление через менеджера Евгения (@AppShop_24): уточняете список позиций, данные для СДЭК, подтверждаем наличие и отправляем в тот же день.",
+    "trust": "Отправка в день заказа · Заказ от 3 000 ₽ · Готовые боксы в наличии",
+    "telegram": "https://t.me/AppShop",
+    "channelLabel": "@AppShop",
+    "deliveryOptions": [
+      "СДЭК · Отправка в день заказа",
+      "Микс позиций от 3 000 ₽"
+    ]
+  },
+  "products": [
+    {
+      "id": "8374",
+      "name": "AirPods Pro 3",
+      "line": "Аудио",
+      "color": "Белый",
+      "sku": "",
+      "price": 1250,
+      "old": 0,
+      "description": "Новое поступление: беспроводные наушники AirPods Pro 3 с чистым звуком, качественным микрофоном и активным шумоподавлением.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/appshop/8374-0.jpg",
+        "shop-media/appshop/8374-1.jpg",
+        "shop-media/appshop/8374-2.jpg"
+      ],
+      "source": "https://t.me/AppShop/8374",
+      "sizes": [
+        "В наличии · Опт"
+      ],
+      "since": 8374,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8415",
+      "name": "AirPods 4 (ANC)",
+      "line": "Аудио",
+      "color": "Белый",
+      "sku": "",
+      "price": 900,
+      "old": 0,
+      "description": "AirPods 4 с активным шумоподавлением и режимом прозрачности, чистым звучанием и фирменной анимацией подключения.",
+      "badge": "Хит",
+      "photos": [
+        "shop-media/appshop/8415-0.jpg",
+        "shop-media/appshop/8415-1.jpg",
+        "shop-media/appshop/8415-2.jpg"
+      ],
+      "source": "https://t.me/AppShop/8415",
+      "sizes": [
+        "В наличии · ANC"
+      ],
+      "since": 8415,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8407",
+      "name": "AirPods Pro 2 Type-C (Jerry 7004)",
+      "line": "Аудио",
+      "color": "Белый",
+      "sku": "",
+      "price": 900,
+      "old": 0,
+      "description": "Версия на чипе Jerry 7004: динамик на кейсе, сенсорная регулировка громкости, автообнаружение уха, беспроводная зарядка и кабель Type-C.",
+      "badge": "Топ",
+      "photos": [
+        "shop-media/appshop/8407-0.jpg",
+        "shop-media/appshop/8407-1.jpg",
+        "shop-media/appshop/8407-2.jpg"
+      ],
+      "source": "https://t.me/AppShop/8407",
+      "sizes": [
+        "Чип Jerry 7004 · Type-C"
+      ],
+      "since": 8407,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8418",
+      "name": "MagSafe Battery Pack",
+      "line": "Зарядка",
+      "color": "Белый",
+      "sku": "",
+      "price": 600,
+      "old": 0,
+      "description": "Магнитный внешний аккумулятор с быстрой зарядкой и анимацией подключения. Магнитится к iPhone 12 и выше, заряжает модели от iPhone 8.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/appshop/8418-0.jpg"
+      ],
+      "source": "https://t.me/AppShop/8418",
+      "sizes": [
+        "Для iPhone 8 и выше"
+      ],
+      "since": 8418,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8412",
+      "name": "Оптовый набор «Новичок»",
+      "line": "Оптовые боксы",
+      "color": "Микс",
+      "sku": "",
+      "price": 3000,
+      "old": 3500,
+      "description": "Стартовый набор: 2× AirPods Pro 2 Type-C, 1× AirPods 3, 1× AirPods 2 и 1× блок питания 20W.",
+      "badge": "Набор",
+      "photos": [
+        "shop-media/appshop/8412-0.jpg"
+      ],
+      "source": "https://t.me/AppShop/8412",
+      "sizes": [
+        "5 позиций в наборе"
+      ],
+      "since": 8412,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8419",
+      "name": "Оптовый бокс «Стандартный»",
+      "line": "Оптовые боксы",
+      "color": "Микс",
+      "sku": "",
+      "price": 5000,
+      "old": 6800,
+      "description": "Готовый оптовый бокс: 3× AirPods Pro 2 Type-C, AirPods 3, AirPods 2, 3× адаптера Apple, MagSafe Charger и MagSafe Battery Pack.",
+      "badge": "Выгода",
+      "photos": [
+        "shop-media/appshop/8419-0.jpg"
+      ],
+      "source": "https://t.me/AppShop/8419",
+      "sizes": [
+        "10 позиций в боксе"
+      ],
+      "since": 8419,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8385",
+      "name": "Оптовый бокс «Лучший старт»",
+      "line": "Оптовые боксы",
+      "color": "Микс",
+      "sku": "",
+      "price": 7000,
+      "old": 0,
+      "description": "Расширенный бокс: 4× AirPods Pro 2 Type-C, 2× AirPods 3, 2× AirPods 2, 1× AirPods 4 и 1× адаптер Apple.",
+      "badge": "New",
+      "photos": [
+        "shop-media/appshop/8385-0.jpg"
+      ],
+      "source": "https://t.me/AppShop/8385",
+      "sizes": [
+        "10 позиций в боксе"
+      ],
+      "since": 8385,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8402",
+      "name": "iPhone 15 128 ГБ (Лот №3)",
+      "line": "Смартфоны",
+      "color": "Уточнить",
+      "sku": "",
+      "price": 30000,
+      "old": 0,
+      "description": "Актуальный лот: iPhone 15 128 ГБ в идеальном состоянии, не вскрывался, всегда в одних руках, состояние нового.",
+      "badge": "Актуально",
+      "photos": [
+        "shop-media/appshop/8402-0.jpg",
+        "shop-media/appshop/8402-1.jpg",
+        "shop-media/appshop/8402-2.jpg"
+      ],
+      "source": "https://t.me/AppShop/8402",
+      "sizes": [
+        "128 ГБ · Идеал"
+      ],
+      "since": 8402,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Комплектация",
+  "logo": "shop-media/appshop/logo.jpg",
+  "accent": "#0F766E",
+  "radius": 16
+}

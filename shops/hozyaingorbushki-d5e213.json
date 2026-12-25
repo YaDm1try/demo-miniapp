@@ -1,0 +1,279 @@
+{
+  "slug": "hozyaingorbushki-d5e213",
+  "brand": "Хозяин Горбушки",
+  "subtitle": "APPLE · DYSON · SAMSUNG",
+  "title": "Хозяин Горбушки — витрина",
+  "demoBanner": "Демо-витрина для Хозяин Горбушки · не официальный магазин",
+  "lines": [
+    "iPhone",
+    "iPad",
+    "Samsung",
+    "Dyson",
+    "Часы",
+    "Аудио",
+    "Mac",
+    "Подарки"
+  ],
+  "theme": "editorial-boutique",
+  "sizeSystem": "unique",
+  "manager": "prodovator",
+  "vk": "",
+  "promo": "Самовывоз Горбушка пав. 108 · бесплатная доставка по Москве · Trade-In",
+  "layout": {
+    "gridStyle": "list",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "square",
+    "cover": "shop-media/hozyaingorbushki/6553-0.jpg",
+    "city": "Москва"
+  },
+  "info": {
+    "title": "Хозяин Горбушки",
+    "about": "Хозяин Горбушки — магазин оригинальной техники Apple, Dyson, Samsung, Garmin и лимитированных подарков на Горбушке (108 павильон). Трейд-ин и обмен при заводском браке.",
+    "delivery": "Самовывоз с Горбушки (пав. 108), бесплатная доставка по Москве (на акционный товар доставка платная), отправка в регионы.",
+    "showroom": "Горбушка, 108 павильон · ежедневно 10:00–21:00",
+    "address": "Москва, Горбушка, 108 павильон",
+    "terms": "Обмен или возврат денег в случае заводского брака, программа Trade-In. Заявки: @Prodovator, тел. +7 (926) 816-42-82.",
+    "trust": "40 600+ подписчиков · офлайн-точка в 108 павильоне Горбушки",
+    "telegram": "https://t.me/hozyaingorbushki",
+    "channelLabel": "@hozyaingorbushki",
+    "deliveryOptions": [
+      "Самовывоз (Горбушка, пав. 108)",
+      "Бесплатная доставка по Москве",
+      "Отправка в регионы",
+      "Trade-In"
+    ]
+  },
+  "products": [
+    {
+      "id": "6553",
+      "name": "iPhone 18 Pro Max 256 ГБ Burgundy",
+      "line": "iPhone",
+      "color": "Burgundy",
+      "sku": "",
+      "price": 134990,
+      "old": 0,
+      "description": "Новый iPhone 18 Pro Max 256 ГБ в цвете Burgundy с физической SIM + eSIM. Ограниченный лот — всего 3 штуки в наличии.",
+      "badge": "Лот 3 шт.",
+      "photos": [
+        "shop-media/hozyaingorbushki/6553-0.jpg"
+      ],
+      "source": "https://t.me/hozyaingorbushki/6553",
+      "sizes": [
+        "256 ГБ · SIM+eSIM"
+      ],
+      "since": 6553,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6509",
+      "name": "iPhone 15 256 ГБ / iPhone 16 128 ГБ",
+      "line": "iPhone",
+      "color": "Чёрный / Розовый",
+      "sku": "",
+      "price": 62990,
+      "old": 0,
+      "description": "Ограниченная партия по 5 штук: iPhone 15 256 ГБ Чёрный — 62 990 ₽, iPhone 16 128 ГБ Розовый — 64 490 ₽.",
+      "badge": "По 5 шт.",
+      "photos": [
+        "shop-media/hozyaingorbushki/6509-0.jpg",
+        "shop-media/hozyaingorbushki/6509-1.jpg"
+      ],
+      "source": "https://t.me/hozyaingorbushki/6509",
+      "sizes": [
+        "128 / 256 ГБ · В наличии"
+      ],
+      "since": 6509,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "6524",
+      "name": "iPad 11 / Air 11 M4 / Pro 13 M5",
+      "line": "iPad",
+      "color": "Серебристый / Серый / Чёрный",
+      "sku": "",
+      "price": 40990,
+      "old": 0,
+      "description": "iPad 11 2025 Wi-Fi: 128 ГБ — 40 990 ₽, 256 ГБ — 51 590 ₽; iPad Air 11 M4 256 ГБ Wi-Fi — 75 990 ₽; iPad Pro 13 M5 2 ТБ LTE — 179 990 ₽. На акцию доставка платная.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/hozyaingorbushki/6524-0.jpg",
+        "shop-media/hozyaingorbushki/6524-1.jpg",
+        "shop-media/hozyaingorbushki/6524-2.jpg"
+      ],
+      "source": "https://t.me/hozyaingorbushki/6524",
+      "sizes": [
+        "128 ГБ – 2 ТБ · В наличии"
+      ],
+      "since": 6524,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "6506",
+      "name": "Samsung Galaxy S26 / S26 Ultra",
+      "line": "Samsung",
+      "color": "Чёрный / Небесно-синий",
+      "sku": "",
+      "price": 61990,
+      "old": 0,
+      "description": "По 3 штуки в наличии: Samsung S26 12/256 ГБ (Чёрный / Небесно-синий) — 61 990 ₽; Samsung S26 Ultra 12/512 ГБ Чёрный — 101 990 ₽. На акцию доставка платная.",
+      "badge": "Товар дня",
+      "photos": [
+        "shop-media/hozyaingorbushki/6506-0.jpg",
+        "shop-media/hozyaingorbushki/6506-1.jpg",
+        "shop-media/hozyaingorbushki/6506-2.jpg"
+      ],
+      "source": "https://t.me/hozyaingorbushki/6506",
+      "sizes": [
+        "256 / 512 ГБ · В наличии"
+      ],
+      "since": 6506,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "6501",
+      "name": "Dyson Airwrap HS09 / HD16 / V15s / V16",
+      "line": "Dyson",
+      "color": "",
+      "sku": "",
+      "price": 42490,
+      "old": 0,
+      "description": "Стайлер Airwrap HS09 Co-Anda 2x — 42 490 ₽, фен Supersonic Nural HD16 — 44 990 ₽, пылесосы V16 Piston Animal — 67 990 ₽ и V15s Detect Submarine SV47 — 72 990 ₽.",
+      "badge": "Оригинал",
+      "photos": [
+        "shop-media/hozyaingorbushki/6501-0.jpg",
+        "shop-media/hozyaingorbushki/6501-1.jpg",
+        "shop-media/hozyaingorbushki/6501-2.jpg"
+      ],
+      "source": "https://t.me/hozyaingorbushki/6501",
+      "sizes": [
+        "Оригинал · В наличии"
+      ],
+      "since": 6501,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "6516",
+      "name": "Apple Watch S12 и Garmin Forerunner 970",
+      "line": "Часы",
+      "color": "Серый / Чёрный / Титан",
+      "sku": "",
+      "price": 33990,
+      "old": 0,
+      "description": "По 3 штуки: Apple Watch S12 42 мм — 33 990 ₽, S12 46 мм — 36 990 ₽; спортивные часы Garmin Forerunner 970 Titanium (3 расцветки) — 54 490 ₽.",
+      "badge": "Товар дня",
+      "photos": [
+        "shop-media/hozyaingorbushki/6516-0.jpg",
+        "shop-media/hozyaingorbushki/6516-1.jpg",
+        "shop-media/hozyaingorbushki/6516-2.jpg"
+      ],
+      "source": "https://t.me/hozyaingorbushki/6516",
+      "sizes": [
+        "Watch S12 · Forerunner 970"
+      ],
+      "since": 6516,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "6531",
+      "name": "Колонка Apple HomePod Mini 2",
+      "line": "Аудио",
+      "color": "",
+      "sku": "",
+      "price": 19490,
+      "old": 0,
+      "description": "Умная колонка Apple HomePod Mini 2 по специальному предложению. Количество ограничено, на акционный товар доставка платная.",
+      "badge": "Акция",
+      "photos": [
+        "shop-media/hozyaingorbushki/6531-0.jpg"
+      ],
+      "source": "https://t.me/hozyaingorbushki/6531",
+      "sizes": [
+        "Оригинал · В наличии"
+      ],
+      "since": 6531,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6550",
+      "name": "Mac Studio M5 Ultra 512 ГБ / 8 ТБ",
+      "line": "Mac",
+      "color": "Silver",
+      "sku": "",
+      "price": 3990000,
+      "old": 0,
+      "description": "Рабочая станция Mac Studio на чипе M5 Ultra (36/80 ядер) в максимальной конфигурации: 512 ГБ объединённой памяти и SSD 8 ТБ. В наличии.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/hozyaingorbushki/6550-0.jpg",
+        "shop-media/hozyaingorbushki/6550-1.jpg",
+        "shop-media/hozyaingorbushki/6550-2.jpg"
+      ],
+      "source": "https://t.me/hozyaingorbushki/6550",
+      "sizes": [
+        "512 ГБ / 8 ТБ · В наличии"
+      ],
+      "since": 6550,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6554",
+      "name": "Адвент-календарь Charlotte Tilbury",
+      "line": "Подарки",
+      "color": "",
+      "sku": "",
+      "price": 42990,
+      "old": 0,
+      "description": "Hollywood Beauty Wonderland: 15 средств макияжа и ухода, включая 4 полноразмерных продукта (Pillow Talk Medium, румяна-стик, хайлайтер Beauty Light Wand) и 2 аксессуара.",
+      "badge": "Лимит",
+      "photos": [
+        "shop-media/hozyaingorbushki/6554-0.jpg"
+      ],
+      "source": "https://t.me/hozyaingorbushki/6554",
+      "sizes": [
+        "15 средств · В наличии"
+      ],
+      "since": 6554,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6511",
+      "name": "Адвент-календарь Chanel",
+      "line": "Подарки",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Лимитированный подарочный адвент-календарь Chanel уже в наличии в 108 павильоне на Горбушке. Цену уточняйте у менеджера.",
+      "badge": "Редкий",
+      "photos": [
+        "shop-media/hozyaingorbushki/6511-0.jpg"
+      ],
+      "source": "https://t.me/hozyaingorbushki/6511",
+      "sizes": [
+        "Лимитированный · В наличии"
+      ],
+      "since": 6511,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Комплектация",
+  "logo": "shop-media/hozyaingorbushki/logo.jpg",
+  "accent": "#D97706",
+  "radius": 6
+}

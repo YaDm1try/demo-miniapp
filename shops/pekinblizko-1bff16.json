@@ -1,0 +1,199 @@
+{
+  "slug": "pekinblizko-1bff16",
+  "brand": "Пекин Близко",
+  "subtitle": "ФЛАГМАНЫ И ГАДЖЕТЫ ИЗ КИТАЯ",
+  "title": "Пекин Близко — витрина",
+  "demoBanner": "Демо-витрина для Пекин Близко · не официальный магазин",
+  "lines": [
+    "Xiaomi",
+    "Флагманы",
+    "Huawei",
+    "Энергостанции"
+  ],
+  "theme": "editorial-boutique",
+  "sizeSystem": "unique",
+  "manager": "pekinblizko_zakaz",
+  "vk": "",
+  "promo": "Премиальные смартфоны в наличии в Москве и под заказ из Китая с прошивками Global / EU",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "4:5",
+    "cover": "shop-media/pekinblizko/601-0.jpg",
+    "city": "Москва"
+  },
+  "info": {
+    "title": "Пекин Близко",
+    "about": "Подбор, привоз и прошивка премиальных китайских флагманов (Xiaomi, Honor, Huawei, OnePlus, Moto) и зарядных станций Jackery. Часть моделей в наличии в Москве.",
+    "delivery": "Покупка из наличия в Москве или привоз из Китая под заказ. Оформление и расчёт стоимости — через @pekinblizko_zakaz.",
+    "showroom": "Наличие в Москве · установка Global / EU прошивок",
+    "address": "Москва (наличие и выдача по согласованию)",
+    "terms": "Актуальную цену и сроки привоза уточняйте у @pekinblizko_zakaz. Вторичный рынок участников: @BaraholkaPekinBlizko.",
+    "trust": "Более 41 000 подписчиков в Telegram · авторский YouTube-канал @Pekin_Blizko.",
+    "telegram": "https://t.me/pekinblizko",
+    "channelLabel": "@pekinblizko",
+    "deliveryOptions": [
+      "Наличие в Москве",
+      "Привоз из Китая под заказ",
+      "Доставка по согласованию"
+    ]
+  },
+  "products": [
+    {
+      "id": "601",
+      "name": "Xiaomi 18 Pro / 18 Pro Max",
+      "line": "Xiaomi",
+      "color": "На выбор",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Свежая линейка Xiaomi 18 Pro и 18 Pro Max с установленной прошивкой (доступны варианты с записью разговора и без, с автообновлением). Заказ через @pekinblizko_zakaz.",
+      "badge": "С прошивкой",
+      "photos": [
+        "shop-media/pekinblizko/601-0.jpg",
+        "shop-media/pekinblizko/601-1.jpg",
+        "shop-media/pekinblizko/601-2.jpg"
+      ],
+      "source": "https://t.me/pekinblizko/601",
+      "sizes": [
+        "Прошивка + автообновление"
+      ],
+      "since": 601,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "597",
+      "name": "Xiaomi 17 Pro",
+      "line": "Xiaomi",
+      "color": "На выбор",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Компактный флагман Xiaomi 17 Pro в наличии. Доступна установка стабильной EU-прошивки.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/pekinblizko/597-0.jpg"
+      ],
+      "source": "https://t.me/pekinblizko/597",
+      "sizes": [
+        "EU-прошивка · В наличии"
+      ],
+      "since": 597,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "585",
+      "name": "Honor Magic 9 Pro Max",
+      "line": "Флагманы",
+      "color": "На выбор",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новый флагманский смартфон Honor Magic 9 Pro Max уже в наличии в Москве. Заказ через @pekinblizko_zakaz.",
+      "badge": "В Москве",
+      "photos": [
+        "shop-media/pekinblizko/585-0.jpg"
+      ],
+      "source": "https://t.me/pekinblizko/585",
+      "sizes": [
+        "В наличии в Москве"
+      ],
+      "since": 585,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "556",
+      "name": "Moto Razr 70 Ultra (Global)",
+      "line": "Флагманы",
+      "color": "На выбор",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Складной флагман Moto Razr 70 Ultra с прошивкой Global, полной поддержкой русского языка и всех сервисов — полностью готов к использованию в России.",
+      "badge": "Global ROM",
+      "photos": [
+        "shop-media/pekinblizko/556-0.jpg",
+        "shop-media/pekinblizko/556-1.jpg",
+        "shop-media/pekinblizko/556-2.jpg"
+      ],
+      "source": "https://t.me/pekinblizko/556",
+      "sizes": [
+        "Global · Русский язык"
+      ],
+      "since": 556,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "586",
+      "name": "OnePlus 16",
+      "line": "Флагманы",
+      "color": "На выбор",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Актуальный флагман OnePlus 16 без блокировок сети. Доступен к заказу через @pekinblizko_zakaz.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/pekinblizko/586-0.jpg"
+      ],
+      "source": "https://t.me/pekinblizko/586",
+      "sizes": [
+        "Без блокировки сети"
+      ],
+      "since": 586,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "587",
+      "name": "Huawei Mate 90 Pro Max + Z10 Zoom",
+      "line": "Huawei",
+      "color": "На выбор",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Флагман Huawei Mate 90 Pro Max со съёмным зум-объективом Z10 Zoom. Доступен к заказу через @pekinblizko_zakaz.",
+      "badge": "Камерофон",
+      "photos": [
+        "shop-media/pekinblizko/587-0.jpg"
+      ],
+      "source": "https://t.me/pekinblizko/587",
+      "sizes": [
+        "Со съёмным объективом"
+      ],
+      "since": 587,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "563",
+      "name": "Энергостанция Jackery 3600 Plus",
+      "line": "Энергостанции",
+      "color": "Чёрный / Оранжевый",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Флагманская система бесперебойного питания Jackery 3600 Plus ёмкостью 3,58 кВт·ч для дома и путешествий. Зарядка от сети, авто и солнечных панелей, расширение доп. батареями.",
+      "badge": "3,58 кВт·ч",
+      "photos": [
+        "shop-media/pekinblizko/563-0.jpg"
+      ],
+      "source": "https://t.me/pekinblizko/563",
+      "sizes": [
+        "3,58 кВт·ч · Под заказ"
+      ],
+      "since": 563,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Версия / прошивка",
+  "logo": "shop-media/pekinblizko/logo.jpg",
+  "accent": "#B91C1C",
+  "radius": 6
+}

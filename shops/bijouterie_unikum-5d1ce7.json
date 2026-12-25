@@ -1,0 +1,251 @@
+{
+  "slug": "bijouterie_unikum-5d1ce7",
+  "brand": "Бижутерия Уникум",
+  "subtitle": "СЕРЕБРО ИЗ АЗИИ И БИЖУТЕРИЯ",
+  "title": "Бижутерия Уникум — витрина",
+  "demoBanner": "Демо-витрина для Бижутерия Уникум · не официальный магазин",
+  "lines": [
+    "Браслеты",
+    "Серьги",
+    "Колье",
+    "Кольца",
+    "Комплекты"
+  ],
+  "theme": "editorial-boutique",
+  "sizeSystem": "unique",
+  "manager": "krisstallunikum",
+  "vk": "",
+  "promo": "Индийское серебро с марказитами и ювелирная бижутерия · доставка по всему миру",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "portrait",
+    "cover": "shop-media/bijouterie_unikum/25694-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "Бижутерия Уникум",
+    "about": "Серебро из стран Азии (Индия) с марказитами, жемчугом и натуральными камнями, а также ювелирная бижутерия высокого качества.",
+    "delivery": "Доставка по всему миру. Для расчёта и оформления заказа напишите администратору @KrisstallUnikum.",
+    "showroom": "",
+    "address": "",
+    "terms": "Для заказа и корректировки размера кольца обращайтесь к администратору @KrisstallUnikum.",
+    "trust": "Часть проекта @serebro_unikum · реальные фото и точные замеры каждого украшения",
+    "telegram": "https://t.me/bijouterie_unikum",
+    "channelLabel": "@bijouterie_unikum",
+    "deliveryOptions": [
+      "Доставка по всему миру",
+      "Заказ через @KrisstallUnikum"
+    ]
+  },
+  "products": [
+    {
+      "id": "25694",
+      "name": "Жёсткий браслет с марказитами",
+      "line": "Браслеты",
+      "color": "Серебро / марказит",
+      "sku": "",
+      "price": 9680,
+      "old": 0,
+      "description": "Жёсткий серебряный браслет с природными марказитами (1,5 мм). Производство Индия, подходит на объём запястья до 18 см.",
+      "badge": "Серебро Индия",
+      "photos": [
+        "shop-media/bijouterie_unikum/25694-0.jpg",
+        "shop-media/bijouterie_unikum/25694-1.jpg",
+        "shop-media/bijouterie_unikum/25694-2.jpg"
+      ],
+      "source": "https://t.me/bijouterie_unikum/25694",
+      "sizes": [
+        "Запястье до 18 см"
+      ],
+      "since": 25694,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "25690",
+      "name": "Миниатюрные серьги с марказитами",
+      "line": "Серьги",
+      "color": "Серебро / марказит",
+      "sku": "",
+      "price": 3980,
+      "old": 0,
+      "description": "Изящные миниатюрные серьги из индийского серебра с марказитами 1,5 мм. Длина серьги 3 см, вес одной серьги 2 г.",
+      "badge": "",
+      "photos": [
+        "shop-media/bijouterie_unikum/25690-0.jpg",
+        "shop-media/bijouterie_unikum/25690-1.jpg",
+        "shop-media/bijouterie_unikum/25690-2.jpg"
+      ],
+      "source": "https://t.me/bijouterie_unikum/25690",
+      "sizes": [
+        "Длина 3 см · 2 г"
+      ],
+      "since": 25690,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "25686",
+      "name": "Овальные серьги-конго с марказитами и шпинелью",
+      "line": "Серьги",
+      "color": "Серебро / чёрный",
+      "sku": "",
+      "price": 5660,
+      "old": 0,
+      "description": "Овальные конго из индийского серебра с марказитами и выращенной шпинелью (камень 2 мм). Размер серьги 28×22 мм, вес одной серьги 3 г.",
+      "badge": "",
+      "photos": [
+        "shop-media/bijouterie_unikum/25686-0.jpg",
+        "shop-media/bijouterie_unikum/25686-1.jpg",
+        "shop-media/bijouterie_unikum/25686-2.jpg"
+      ],
+      "source": "https://t.me/bijouterie_unikum/25686",
+      "sizes": [
+        "28×22 мм · 3 г"
+      ],
+      "since": 25686,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "25653",
+      "name": "Колье с апатитом квадратной огранки",
+      "line": "Колье",
+      "color": "Бирюзово-синий",
+      "sku": "",
+      "price": 12600,
+      "old": 0,
+      "description": "Элегантное колье из ювелирного сплава с апатитом квадратной огранки (3 мм). Длина 44 см + 5 см удлинительная цепочка.",
+      "badge": "",
+      "photos": [
+        "shop-media/bijouterie_unikum/25653-0.jpg",
+        "shop-media/bijouterie_unikum/25653-1.jpg",
+        "shop-media/bijouterie_unikum/25653-2.jpg"
+      ],
+      "source": "https://t.me/bijouterie_unikum/25653",
+      "sizes": [
+        "44 + 5 см"
+      ],
+      "since": 25653,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "25670",
+      "name": "Кольцо с небесно-голубым топазом",
+      "line": "Кольца",
+      "color": "Голубой / чёрный",
+      "sku": "",
+      "price": 3680,
+      "old": 0,
+      "description": "Кольцо из индийского серебра с небесно-голубым топазом и чёрной шпинелью. Размер камней 2–9 мм, размер кольца 17,7.",
+      "badge": "",
+      "photos": [
+        "shop-media/bijouterie_unikum/25670-0.jpg",
+        "shop-media/bijouterie_unikum/25670-1.jpg"
+      ],
+      "source": "https://t.me/bijouterie_unikum/25670",
+      "sizes": [
+        "17.7 размер"
+      ],
+      "since": 25670,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "25683",
+      "name": "Комплект с марказитами и яркой вставкой",
+      "line": "Комплекты",
+      "color": "Серебро / марказит",
+      "sku": "",
+      "price": 6880,
+      "old": 0,
+      "description": "Индийское серебро: кольцо 18 размера (можно скорректировать), серьги длиной 28 мм (2,5 г) и кулон 10 мм + 8 мм петелька.",
+      "badge": "Набор",
+      "photos": [
+        "shop-media/bijouterie_unikum/25683-0.jpg",
+        "shop-media/bijouterie_unikum/25683-1.jpg"
+      ],
+      "source": "https://t.me/bijouterie_unikum/25683",
+      "sizes": [
+        "Кольцо 18 (корр.)"
+      ],
+      "since": 25683,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "25679",
+      "name": "Серебряный комплект с марказитами",
+      "line": "Комплекты",
+      "color": "Серебро / марказит",
+      "sku": "",
+      "price": 8890,
+      "old": 0,
+      "description": "Комплект из индийского серебра: кольцо 18,2 (поверхность 20×10 мм), серьги 4,5 см (3,5 г) и подвес 30×10 мм + 8 мм петелька.",
+      "badge": "Набор",
+      "photos": [
+        "shop-media/bijouterie_unikum/25679-0.jpg",
+        "shop-media/bijouterie_unikum/25679-1.jpg",
+        "shop-media/bijouterie_unikum/25679-2.jpg"
+      ],
+      "source": "https://t.me/bijouterie_unikum/25679",
+      "sizes": [
+        "Кольцо 18.2"
+      ],
+      "since": 25679,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "25676",
+      "name": "Комплект «Розочки» с жемчугом и марказитами",
+      "line": "Комплекты",
+      "color": "Жемчуг / серебро",
+      "sku": "",
+      "price": 8690,
+      "old": 0,
+      "description": "Индийское серебро: кольцо 18 (можно скорректировать), серьги 20 мм (4 г) и кулон 23×10 мм + 8 мм петелька.",
+      "badge": "Набор",
+      "photos": [
+        "shop-media/bijouterie_unikum/25676-0.jpg",
+        "shop-media/bijouterie_unikum/25676-1.jpg"
+      ],
+      "source": "https://t.me/bijouterie_unikum/25676",
+      "sizes": [
+        "Кольцо 18 (корр.)"
+      ],
+      "since": 25676,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "25673",
+      "name": "Комплект с жемчугом и марказитами",
+      "line": "Комплекты",
+      "color": "Жемчуг / серебро",
+      "sku": "",
+      "price": 8980,
+      "old": 0,
+      "description": "Элегантный набор из индийского серебра с жемчугом и марказитами (2–9 мм): кольцо 19 размера, серьги 28 мм (3,5 г) и подвес 28×11 мм.",
+      "badge": "Набор",
+      "photos": [
+        "shop-media/bijouterie_unikum/25673-0.jpg",
+        "shop-media/bijouterie_unikum/25673-1.jpg"
+      ],
+      "source": "https://t.me/bijouterie_unikum/25673",
+      "sizes": [
+        "Кольцо 19"
+      ],
+      "since": 25673,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Размер / параметры",
+  "logo": "shop-media/bijouterie_unikum/logo.jpg",
+  "accent": "#8B5E3C",
+  "radius": 10
+}

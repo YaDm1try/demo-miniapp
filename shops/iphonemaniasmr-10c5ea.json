@@ -1,0 +1,272 @@
+{
+  "slug": "iphonemaniasmr-10c5ea",
+  "brand": "iPhone Mania",
+  "subtitle": "IPHONE И КОНСОЛИ · ОПТ / РОЗНИЦА",
+  "title": "iPhone Mania — витрина",
+  "demoBanner": "Демо-витрина для iPhone Mania · не официальный магазин",
+  "lines": [
+    "iPhone",
+    "Консоли"
+  ],
+  "theme": "streetwear-dark",
+  "sizeSystem": "unique",
+  "manager": "artur_arturov",
+  "vk": "",
+  "promo": "Честное состояние и АКБ каждого iPhone · доставка по Уфе, Благовещенску, Бирску и РФ",
+  "layout": {
+    "gridStyle": "list",
+    "headerStyle": "left",
+    "heroStyle": "minimal",
+    "cardAspect": "square",
+    "cover": "shop-media/iphonemaniasmr/1000-0.jpg",
+    "city": "Уфа"
+  },
+  "info": {
+    "title": "iPhone Mania",
+    "about": "Продажа проверенных смартфонов Apple и игровых консолей PlayStation / Xbox по оптовым и розничным ценам с подробным описанием состояния и комплектации.",
+    "delivery": "Доставка по Уфе, Благовещенску и Бирску, а также отправка по всей России службами доставки и почтой.",
+    "showroom": "",
+    "address": "",
+    "terms": "Оптовые и розничные цены. Все нюансы и состояние АКБ указаны честно в карточке каждого лота. Для заказа пишите @artur_arturov.",
+    "trust": "Реальные фото каждого устройства · прозрачное описание состояния, АКБ и комплекта.",
+    "telegram": "https://t.me/iphonemaniasmr",
+    "channelLabel": "@iphonemaniasmr",
+    "deliveryOptions": [
+      "Доставка по Уфе",
+      "Благовещенск / Бирск",
+      "Отправка по всей РФ"
+    ]
+  },
+  "products": [
+    {
+      "id": "1000",
+      "name": "iPhone 17 Pro 256 ГБ (eSIM)",
+      "line": "iPhone",
+      "color": "По фото",
+      "sku": "",
+      "price": 83990,
+      "old": 0,
+      "description": "Идеальное состояние, в антигравийной защите, АКБ 100%, все функции работают. Комплект: телефон, чехол, коробка, чек.",
+      "badge": "АКБ 100%",
+      "photos": [
+        "shop-media/iphonemaniasmr/1000-0.jpg",
+        "shop-media/iphonemaniasmr/1000-1.jpg",
+        "shop-media/iphonemaniasmr/1000-2.jpg"
+      ],
+      "source": "https://t.me/Iphonemaniasmr/1000",
+      "sizes": [
+        "256 ГБ · АКБ 100%"
+      ],
+      "since": 1000,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "985",
+      "name": "iPhone 16 Pro Max 256 ГБ",
+      "line": "iPhone",
+      "color": "По фото",
+      "sku": "",
+      "price": 79990,
+      "old": 0,
+      "description": "Идеальное внешнее состояние, не вскрывался, АКБ 91%, на официальной гарантии до ноября. Комплект: телефон, коробка, чехол, чек.",
+      "badge": "На гарантии",
+      "photos": [
+        "shop-media/iphonemaniasmr/985-0.jpg",
+        "shop-media/iphonemaniasmr/985-1.jpg",
+        "shop-media/iphonemaniasmr/985-2.jpg"
+      ],
+      "source": "https://t.me/Iphonemaniasmr/985",
+      "sizes": [
+        "256 ГБ · АКБ 91%"
+      ],
+      "since": 985,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "935",
+      "name": "iPhone 15 Pro 128 ГБ",
+      "line": "iPhone",
+      "color": "По фото",
+      "sku": "",
+      "price": 52500,
+      "old": 0,
+      "description": "АКБ 88%, все функции работают. Качественно заменена задняя крышка, царапины на экране скрыты под защиткой. В комплекте телефон, чехол и коробка.",
+      "badge": "Полный комплект",
+      "photos": [
+        "shop-media/iphonemaniasmr/935-0.jpg",
+        "shop-media/iphonemaniasmr/935-1.jpg",
+        "shop-media/iphonemaniasmr/935-2.jpg"
+      ],
+      "source": "https://t.me/Iphonemaniasmr/935",
+      "sizes": [
+        "128 ГБ · АКБ 88%"
+      ],
+      "since": 935,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "990",
+      "name": "iPhone 15 Pro 128 ГБ (спеццена)",
+      "line": "iPhone",
+      "color": "По фото",
+      "sku": "",
+      "price": 41990,
+      "old": 0,
+      "description": "АКБ 83%, все функции работают, комплект — телефон. Менялась задняя крышка, на дисплее царапины без трещин, на камере 0,5x есть пятна.",
+      "badge": "Уценка",
+      "photos": [
+        "shop-media/iphonemaniasmr/990-0.jpg",
+        "shop-media/iphonemaniasmr/990-1.jpg",
+        "shop-media/iphonemaniasmr/990-2.jpg"
+      ],
+      "source": "https://t.me/Iphonemaniasmr/990",
+      "sizes": [
+        "128 ГБ · АКБ 83%"
+      ],
+      "since": 990,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "941",
+      "name": "iPhone 14 Pro 128 ГБ",
+      "line": "iPhone",
+      "color": "По фото",
+      "sku": "",
+      "price": 39990,
+      "old": 0,
+      "description": "АКБ 83%, не вскрывался, все функции работают, царапины на экране скрыты под защитным стеклом. Комплект: телефон, чехол, коробка.",
+      "badge": "Не вскрывался",
+      "photos": [
+        "shop-media/iphonemaniasmr/941-0.jpg",
+        "shop-media/iphonemaniasmr/941-1.jpg",
+        "shop-media/iphonemaniasmr/941-2.jpg"
+      ],
+      "source": "https://t.me/Iphonemaniasmr/941",
+      "sizes": [
+        "128 ГБ · АКБ 83%"
+      ],
+      "since": 941,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "960",
+      "name": "iPhone 13 128 ГБ",
+      "line": "iPhone",
+      "color": "По фото",
+      "sku": "",
+      "price": 25990,
+      "old": 0,
+      "description": "АКБ 87%, все функции работают исправно. Комплект: телефон и коробка.",
+      "badge": "Коробка",
+      "photos": [
+        "shop-media/iphonemaniasmr/960-0.jpg",
+        "shop-media/iphonemaniasmr/960-1.jpg",
+        "shop-media/iphonemaniasmr/960-2.jpg"
+      ],
+      "source": "https://t.me/Iphonemaniasmr/960",
+      "sizes": [
+        "128 ГБ · АКБ 87%"
+      ],
+      "since": 960,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "947",
+      "name": "iPhone 13 128 ГБ (MagSafe)",
+      "line": "iPhone",
+      "color": "По фото",
+      "sku": "",
+      "price": 17990,
+      "old": 0,
+      "description": "АКБ 88%, все функции работают, менялся экран. Комплект: телефон, чехол с MagSafe и коробка.",
+      "badge": "Выгодная цена",
+      "photos": [
+        "shop-media/iphonemaniasmr/947-0.jpg"
+      ],
+      "source": "https://t.me/Iphonemaniasmr/947",
+      "sizes": [
+        "128 ГБ · АКБ 88%"
+      ],
+      "since": 947,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "930",
+      "name": "iPhone 12 Mini 128 ГБ",
+      "line": "iPhone",
+      "color": "По фото",
+      "sku": "",
+      "price": 14500,
+      "old": 0,
+      "description": "АКБ 79%, все функции работают. Комплект: телефон и чехол.",
+      "badge": "Компакт",
+      "photos": [
+        "shop-media/iphonemaniasmr/930-0.jpg",
+        "shop-media/iphonemaniasmr/930-1.jpg",
+        "shop-media/iphonemaniasmr/930-2.jpg"
+      ],
+      "source": "https://t.me/Iphonemaniasmr/930",
+      "sizes": [
+        "128 ГБ · АКБ 79%"
+      ],
+      "since": 930,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "963",
+      "name": "Sony PlayStation 4 Fat 500 ГБ",
+      "line": "Консоли",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 14990,
+      "old": 0,
+      "description": "Полностью рабочая консоль Sony PlayStation 4 Fat на 500 ГБ с установленной FIFA 24. Комплект: консоль и джойстик.",
+      "badge": "FIFA 24",
+      "photos": [
+        "shop-media/iphonemaniasmr/963-0.jpg"
+      ],
+      "source": "https://t.me/Iphonemaniasmr/963",
+      "sizes": [
+        "500 ГБ · С джойстиком"
+      ],
+      "since": 963,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "977",
+      "name": "PlayStation 5 Slim / PS4 / Xbox One S",
+      "line": "Консоли",
+      "color": "На выбор",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Игровые консоли 1 ТБ: PS5 Slim, PS4 Fat и Xbox One S. Без дефектов и ремонтов, не греются, не шумят, геймпады без дрифта. Цены на фото и по запросу.",
+      "badge": "1 ТБ",
+      "photos": [
+        "shop-media/iphonemaniasmr/977-0.jpg",
+        "shop-media/iphonemaniasmr/977-1.jpg",
+        "shop-media/iphonemaniasmr/977-2.jpg"
+      ],
+      "source": "https://t.me/Iphonemaniasmr/977",
+      "sizes": [
+        "1 ТБ · Проверенные"
+      ],
+      "since": 977,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Память и АКБ",
+  "logo": "shop-media/iphonemaniasmr/logo.jpg",
+  "accent": "#10B981",
+  "radius": 8
+}

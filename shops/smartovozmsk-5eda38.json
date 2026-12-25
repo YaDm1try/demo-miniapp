@@ -1,0 +1,273 @@
+{
+  "slug": "smartovozmsk-5eda38",
+  "brand": "Смартовоз Москва",
+  "subtitle": "ТЕХНИКА APPLE И DYSON",
+  "title": "Смартовоз Москва — витрина",
+  "demoBanner": "Демо-витрина для Смартовоз Москва · не официальный магазин",
+  "lines": [
+    "MacBook",
+    "Dyson",
+    "iPad",
+    "Mac"
+  ],
+  "theme": "minimal-mono",
+  "sizeSystem": "unique",
+  "manager": "smartovoz_msk",
+  "vk": "",
+  "promo": "Оригинальная техника, Trade-In и доставка по Москве и МО",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "editorial",
+    "cardAspect": "4:5",
+    "cover": "shop-media/smartovozmsk/987-0.jpg",
+    "city": "Москва"
+  },
+  "info": {
+    "title": "Смартовоз Москва",
+    "about": "Смартовоз — оригинальная техника Apple, Dyson и новинки по выгодным ценам в Москве. Работают сервис и программа Trade-In.",
+    "delivery": "Доставка по Москве и Московской области. Бронирование и уточнение наличия — через менеджера @Smartovoz_msk.",
+    "showroom": "",
+    "address": "Москва и Московская область",
+    "terms": "Возможны бронь устройства и обмен по программе Trade-In. Полные условия и комплектацию уточняйте у @Smartovoz_msk.",
+    "trust": "Оригинальные устройства с проверкой циклов АКБ и комплектации · @smartovozmsk",
+    "telegram": "https://t.me/smartovozmsk",
+    "channelLabel": "@smartovozmsk",
+    "deliveryOptions": [
+      "Доставка по Москве",
+      "Доставка по МО",
+      "Trade-In и бронь"
+    ]
+  },
+  "products": [
+    {
+      "id": "987",
+      "name": "MacBook Pro 14″ M6 32/1 ТБ",
+      "line": "MacBook",
+      "color": "Space Black",
+      "sku": "",
+      "price": 239990,
+      "old": 0,
+      "description": "Новый MacBook Pro 14″ на чипе M6 (12 CPU / 12 GPU) в цвете Space Black: 32 ГБ объединённой памяти, SSD 1 ТБ, дисплей Liquid Retina XDR до 120 Гц и Wi-Fi 7.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/smartovozmsk/987-0.jpg",
+        "shop-media/smartovozmsk/987-1.jpg",
+        "shop-media/smartovozmsk/987-2.jpg"
+      ],
+      "source": "https://t.me/smartovozmsk/987",
+      "sizes": [
+        "32/1 ТБ · Новый"
+      ],
+      "since": 987,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1013",
+      "name": "Dyson Advent Calendar 2026",
+      "line": "Dyson",
+      "color": "",
+      "sku": "",
+      "price": 74990,
+      "old": 0,
+      "description": "Подарочный адвент-календарь Dyson Advent Calendar 2026. Оригинальный набор в наличии в Москве.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/smartovozmsk/1013-0.jpg",
+        "shop-media/smartovozmsk/1013-1.jpg"
+      ],
+      "source": "https://t.me/smartovozmsk/1013",
+      "sizes": [
+        "Оригинал · В наличии"
+      ],
+      "since": 1013,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1010",
+      "name": "iPad Pro M4 Nano-Glass Cellular",
+      "line": "iPad",
+      "color": "Space Black / Silver",
+      "sku": "",
+      "price": 124990,
+      "old": 0,
+      "description": "Планшеты iPad Pro на чипе M4 с OLED-экраном, антибликовым стеклом Nano-Glass и модулем Cellular. iPad Pro 11″ 1 ТБ — 124 990 ₽, 2 ТБ — 134 990 ₽; iPad Pro 13″ 2 ТБ — 144 990 ₽.",
+      "badge": "Nano-Glass",
+      "photos": [
+        "shop-media/smartovozmsk/1010-0.jpg"
+      ],
+      "source": "https://t.me/smartovozmsk/1010",
+      "sizes": [
+        "11″/13″ · 1–2 ТБ · Cellular"
+      ],
+      "since": 1010,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "968",
+      "name": "MacBook Air 15″ M5 24/1 ТБ",
+      "line": "MacBook",
+      "color": "Silver",
+      "sku": "",
+      "price": 162990,
+      "old": 194500,
+      "description": "Новый запечатанный MacBook Air 15″ на чипе M5 в серебристом цвете: 24 ГБ ОЗУ и 1 ТБ SSD. Скидка 31 500 ₽ из-за помятой при доставке коробки, ноутбук не вскрывался.",
+      "badge": "Выгода",
+      "photos": [
+        "shop-media/smartovozmsk/968-0.jpg",
+        "shop-media/smartovozmsk/968-1.jpg",
+        "shop-media/smartovozmsk/968-2.jpg"
+      ],
+      "source": "https://t.me/smartovozmsk/968",
+      "sizes": [
+        "24/1 ТБ · Запечатан"
+      ],
+      "since": 968,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "981",
+      "name": "MacBook Pro 14″ M4 Pro 24/512 ГБ",
+      "line": "MacBook",
+      "color": "Space Black",
+      "sku": "",
+      "price": 159990,
+      "old": 0,
+      "description": "MacBook Pro 14″ на чипе M4 Pro в цвете Space Black с 24 ГБ оперативной памяти и SSD 512 ГБ. Состояние почти нового: АКБ 100%, всего 6 циклов зарядки, полный комплект.",
+      "badge": "АКБ 100%",
+      "photos": [
+        "shop-media/smartovozmsk/981-0.jpg",
+        "shop-media/smartovozmsk/981-1.jpg",
+        "shop-media/smartovozmsk/981-2.jpg"
+      ],
+      "source": "https://t.me/smartovozmsk/981",
+      "sizes": [
+        "24/512 ГБ · АКБ 100%"
+      ],
+      "since": 981,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "976",
+      "name": "MacBook Pro 14″ M5 16/512 ГБ",
+      "line": "MacBook",
+      "color": "Space Black",
+      "sku": "",
+      "price": 139990,
+      "old": 0,
+      "description": "MacBook Pro 14″ на чипе M5 (16/512 ГБ) в цвете Space Black. Почти без следов использования: АКБ 100%, 46 циклов зарядки. Полный комплект с коробкой и зарядкой.",
+      "badge": "АКБ 100%",
+      "photos": [
+        "shop-media/smartovozmsk/976-0.jpg",
+        "shop-media/smartovozmsk/976-1.jpg",
+        "shop-media/smartovozmsk/976-2.jpg"
+      ],
+      "source": "https://t.me/smartovozmsk/976",
+      "sizes": [
+        "16/512 ГБ · АКБ 100%"
+      ],
+      "since": 976,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "985",
+      "name": "Mac mini M4 Pro 24/512 ГБ",
+      "line": "Mac",
+      "color": "Silver",
+      "sku": "",
+      "price": 114990,
+      "old": 0,
+      "description": "Компактный Mac mini на процессоре M4 Pro с 24 ГБ ОЗУ и накопителем 512 ГБ. Всего 3 дня в эксплуатации, отличное состояние и полный комплект.",
+      "badge": "Как новый",
+      "photos": [
+        "shop-media/smartovozmsk/985-0.jpg",
+        "shop-media/smartovozmsk/985-1.jpg"
+      ],
+      "source": "https://t.me/smartovozmsk/985",
+      "sizes": [
+        "24/512 ГБ · Полный компл."
+      ],
+      "since": 985,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1006",
+      "name": "MacBook Air 13″ M5 16/512 ГБ",
+      "line": "MacBook",
+      "color": "Silver",
+      "sku": "",
+      "price": 103990,
+      "old": 0,
+      "description": "Практически новый MacBook Air 13″ на чипе M5 (16/512 ГБ, Silver). Только распакован и активирован: АКБ 100%, 2 цикла зарядки, полный комплект.",
+      "badge": "2 цикла",
+      "photos": [
+        "shop-media/smartovozmsk/1006-0.jpg",
+        "shop-media/smartovozmsk/1006-1.jpg",
+        "shop-media/smartovozmsk/1006-2.jpg"
+      ],
+      "source": "https://t.me/smartovozmsk/1006",
+      "sizes": [
+        "16/512 ГБ · АКБ 100%"
+      ],
+      "since": 1006,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "991",
+      "name": "MacBook Air 13″ M2 512 ГБ",
+      "line": "MacBook",
+      "color": "Midnight",
+      "sku": "",
+      "price": 73990,
+      "old": 0,
+      "description": "Лёгкий MacBook Air 13″ на чипе M2 с накопителем 512 ГБ в цвете Midnight. АКБ 100%, всего 6 циклов зарядки. В комплекте зарядное устройство (без коробки).",
+      "badge": "6 циклов",
+      "photos": [
+        "shop-media/smartovozmsk/991-0.jpg",
+        "shop-media/smartovozmsk/991-1.jpg",
+        "shop-media/smartovozmsk/991-2.jpg"
+      ],
+      "source": "https://t.me/smartovozmsk/991",
+      "sizes": [
+        "512 ГБ · АКБ 100%"
+      ],
+      "since": 991,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "967",
+      "name": "Очиститель-увлажнитель Dyson PH05",
+      "line": "Dyson",
+      "color": "Бело-золотой",
+      "sku": "",
+      "price": 69990,
+      "old": 0,
+      "description": "Dyson PH05 — очиститель, увлажнитель и безлопастной вентилятор в одном корпусе. УФ-обеззараживание воды, нейтрализация формальдегида, управление с пульта и приложения.",
+      "badge": "3 в 1",
+      "photos": [
+        "shop-media/smartovozmsk/967-0.jpg"
+      ],
+      "source": "https://t.me/smartovozmsk/967",
+      "sizes": [
+        "Оригинал · В наличии"
+      ],
+      "since": 967,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Память / состояние",
+  "logo": "shop-media/smartovozmsk/logo.jpg",
+  "accent": "#111827",
+  "radius": 12
+}

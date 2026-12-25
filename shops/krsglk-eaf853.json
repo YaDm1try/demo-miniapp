@@ -1,0 +1,318 @@
+{
+  "slug": "krsglk-eaf853",
+  "brand": "КРОССОГОЛИК",
+  "subtitle": "МАГАЗИН КРОССОВОК · 10 ЛЕТ",
+  "title": "КРОССОГОЛИК — витрина",
+  "demoBanner": "Демо-витрина для КРОССОГОЛИК · не официальный магазин",
+  "lines": [
+    "Nike",
+    "Jordan",
+    "New Balance",
+    "Reebok",
+    "Adidas",
+    "UGG"
+  ],
+  "theme": "streetwear-dark",
+  "sizeSystem": "eu",
+  "manager": "allo_krossogolik",
+  "vk": "",
+  "promo": "Цена для подписчиков ниже обычной · ждём на ул. Малышева, 71 с 12:00 до 21:00",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "square",
+    "cover": "shop-media/krsglk/33390-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "КРОССОГОЛИК",
+    "about": "Магазин кроссовок и зимней обуви «КРОССОГОЛИК» — работаем уже 10 лет, привозим актуальные модели Nike, Jordan, New Balance, Adidas, Reebok и UGG.",
+    "delivery": "Примерка и покупка в офлайн-магазине на ул. Малышева, 71. Бронирование размеров и вопросы по доставке — у @allo_krossogolik.",
+    "showroom": "Ежедневно с 12:00 до 21:00",
+    "address": "ул. Малышева, 71",
+    "terms": "Указана цена для подписчиков канала (для «суперсвоих» действует дополнительная скидка 500 ₽). Бронь: @allo_krossogolik.",
+    "trust": "10 лет работы и офлайн-магазин на Малышева, 71",
+    "telegram": "https://t.me/krsglk",
+    "channelLabel": "@krsglk",
+    "deliveryOptions": [
+      "Магазин · ул. Малышева, 71",
+      "Бронь через @allo_krossogolik"
+    ]
+  },
+  "products": [
+    {
+      "id": "33390",
+      "name": "Nike Pegasus Trail 5",
+      "line": "Nike",
+      "color": "",
+      "sku": "",
+      "price": 5500,
+      "old": 6000,
+      "description": "Лёгкие трейловые кроссовки весом 300 г с пеной ReactX и цепкой подошвой ATC. Для подписчиков 5 500 ₽ (для суперсвоих 5 000 ₽).",
+      "badge": "Подписчикам",
+      "photos": [
+        "shop-media/krsglk/33390-0.jpg",
+        "shop-media/krsglk/33390-1.jpg",
+        "shop-media/krsglk/33390-2.jpg"
+      ],
+      "source": "https://t.me/krsglk/33390",
+      "sizes": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "since": 33390,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "33368",
+      "name": "Nike Air Jordan 1 Low «Court Purple»",
+      "line": "Jordan",
+      "color": "Чёрный / фиолетовый",
+      "sku": "",
+      "price": 5500,
+      "old": 6000,
+      "description": "Чёрная кожаная база с фиолетовыми акцентами Court Purple, белый Swoosh и вышитый логотип Wings. Для суперсвоих — 5 000 ₽.",
+      "badge": "Подписчикам",
+      "photos": [
+        "shop-media/krsglk/33368-0.jpg",
+        "shop-media/krsglk/33368-1.jpg",
+        "shop-media/krsglk/33368-2.jpg"
+      ],
+      "source": "https://t.me/krsglk/33368",
+      "sizes": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "since": 33368,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "33342",
+      "name": "New Balance 530 White Navy",
+      "line": "New Balance",
+      "color": "Белый / тёмно-синий",
+      "sku": "",
+      "price": 5500,
+      "old": 6000,
+      "description": "Ретро-беговая классика 2000-х: дышащая белая сетка с серебристыми и тёмно-синими вставками, амортизация ABZORB. Для суперсвоих — 5 000 ₽.",
+      "badge": "Хит",
+      "photos": [
+        "shop-media/krsglk/33342-0.jpg",
+        "shop-media/krsglk/33342-1.jpg",
+        "shop-media/krsglk/33342-2.jpg"
+      ],
+      "source": "https://t.me/krsglk/33342",
+      "sizes": [
+        36,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "since": 33342,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "33380",
+      "name": "New Balance 327 Midnight Green Outerspace",
+      "line": "New Balance",
+      "color": "Тёмно-зелёный",
+      "sku": "",
+      "price": 5500,
+      "old": 6000,
+      "description": "Глубокий зелёный верх из замши и дышащей сетки, трейловый протектор и лёгкая амортизация EVA. Для суперсвоих — 5 000 ₽.",
+      "badge": "Подписчикам",
+      "photos": [
+        "shop-media/krsglk/33380-0.jpg",
+        "shop-media/krsglk/33380-1.jpg",
+        "shop-media/krsglk/33380-2.jpg"
+      ],
+      "source": "https://t.me/krsglk/33380",
+      "sizes": [
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "since": 33380,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "33357",
+      "name": "Reebok Zig Kinetica 2.5 Edge Gore-Tex",
+      "line": "Reebok",
+      "color": "",
+      "sku": "",
+      "price": 6000,
+      "old": 6500,
+      "description": "Зимние кроссовки с защитой от влаги Gore-Tex на снег, дождь и слякоть. Для подписчиков 6 000 ₽ (для суперсвоих — 5 500 ₽).",
+      "badge": "Gore-Tex",
+      "photos": [
+        "shop-media/krsglk/33357-0.jpg",
+        "shop-media/krsglk/33357-1.jpg",
+        "shop-media/krsglk/33357-2.jpg"
+      ],
+      "source": "https://t.me/krsglk/33357",
+      "sizes": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "since": 33357,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "33349",
+      "name": "Adidas Malmo",
+      "line": "Adidas",
+      "color": "",
+      "sku": "",
+      "price": 5500,
+      "old": 6000,
+      "description": "Легендарные винтажные кроссовки Adidas Malmo. Для подписчиков 5 500 ₽ (для суперсвоих — 5 000 ₽).",
+      "badge": "Подписчикам",
+      "photos": [
+        "shop-media/krsglk/33349-0.jpg",
+        "shop-media/krsglk/33349-1.jpg",
+        "shop-media/krsglk/33349-2.jpg"
+      ],
+      "source": "https://t.me/krsglk/33349",
+      "sizes": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "since": 33349,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "33325",
+      "name": "Nike Air Max 90 «Triple Black»",
+      "line": "Nike",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 5500,
+      "old": 6000,
+      "description": "Полностью чёрная версия Air Max 90 на коже: амортизация Max Air и классический вафельный протектор. Для суперсвоих — 5 000 ₽.",
+      "badge": "Кожа",
+      "photos": [
+        "shop-media/krsglk/33325-0.jpg",
+        "shop-media/krsglk/33325-1.jpg",
+        "shop-media/krsglk/33325-2.jpg"
+      ],
+      "source": "https://t.me/krsglk/33325",
+      "sizes": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "since": 33325,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "33337",
+      "name": "Nike Dunk SB × Otomo Katsuhiro",
+      "line": "Nike",
+      "color": "",
+      "sku": "",
+      "price": 5490,
+      "old": 5990,
+      "description": "Коллаборация Nike Dunk SB с японским дизайнером Otomo Katsuhiro. Для подписчиков 5 490 ₽ (для суперсвоих — 4 990 ₽).",
+      "badge": "Коллаб",
+      "photos": [
+        "shop-media/krsglk/33337-0.jpg",
+        "shop-media/krsglk/33337-1.jpg",
+        "shop-media/krsglk/33337-2.jpg"
+      ],
+      "source": "https://t.me/krsglk/33337",
+      "sizes": [
+        36,
+        37,
+        38,
+        41
+      ],
+      "since": 33337,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "33364",
+      "name": "UGG Classic Short Black",
+      "line": "UGG",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 5500,
+      "old": 6000,
+      "description": "Классическая практичная чёрная версия UGG Classic Short. Для подписчиков 5 500 ₽ (для суперсвоих — 5 000 ₽).",
+      "badge": "Зима",
+      "photos": [
+        "shop-media/krsglk/33364-0.jpg",
+        "shop-media/krsglk/33364-1.jpg",
+        "shop-media/krsglk/33364-2.jpg"
+      ],
+      "source": "https://t.me/krsglk/33364",
+      "sizes": [
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "since": 33364,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "33363",
+      "name": "Зимние ботинки UGG на шнуровке",
+      "line": "UGG",
+      "color": "Коричневый",
+      "sku": "",
+      "price": 5500,
+      "old": 6000,
+      "description": "Замшевый верх, тёплый мех внутри, шнуровка спереди и нескользящая резиновая подошва с протектором. Для суперсвоих — 5 000 ₽.",
+      "badge": "Зима",
+      "photos": [
+        "shop-media/krsglk/33363-0.jpg"
+      ],
+      "source": "https://t.me/krsglk/33363",
+      "sizes": [
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "since": 33363,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/krsglk/logo.jpg",
+  "accent": "#E63946",
+  "radius": 12
+}

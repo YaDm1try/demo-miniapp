@@ -1,0 +1,187 @@
+{
+  "slug": "rebonshop-af1a5d",
+  "brand": "ReBon",
+  "subtitle": "ОРИГИНАЛЬНАЯ ТЕХНИКА APPLE",
+  "title": "ReBon — витрина",
+  "demoBanner": "Демо-витрина для ReBon · не официальный магазин",
+  "lines": [
+    "iPhone 16",
+    "iPhone 15",
+    "iPhone 14",
+    "iPhone 11–12"
+  ],
+  "theme": "noir-luxury",
+  "sizeSystem": "unique",
+  "manager": "managerrebon",
+  "vk": "",
+  "promo": "Проверенные iPhone с гарантией 30 дней, Trade-In и доставка по РФ",
+  "layout": {
+    "gridStyle": "list",
+    "headerStyle": "left",
+    "heroStyle": "minimal",
+    "cardAspect": "square",
+    "cover": "shop-media/rebonshop/6136-0.jpg",
+    "city": "Москва"
+  },
+  "info": {
+    "title": "ReBon",
+    "about": "ReBon — магазин оригинальной техники Apple и мировых брендов в Москве. Выкуп, Trade-In, бесплатный перенос данных и проверенные б/у iPhone с гарантией.",
+    "delivery": "Самовывоз в Москве на Зубовском бульваре, быстрая доставка по Москве и МО, отправка по РФ через СДЭК, Почту России и Boxberry.",
+    "showroom": "Москва, Зубовский бульвар, вл13с1 · Пн–Вс 11:00–20:00",
+    "address": "Москва, Зубовский бульвар, вл13с1",
+    "terms": "На б/у устройства действует гарантия 30 дней. Связь и бронь: @ManagerReBon, тел. +7 915 122-74-28.",
+    "trust": "Канал с реальными отзывами покупателей: @FeedbackReB0n",
+    "telegram": "https://t.me/ReBonShop",
+    "channelLabel": "@ReBonShop",
+    "deliveryOptions": [
+      "Самовывоз (Зубовский б-р)",
+      "СДЭК",
+      "Почта России",
+      "Boxberry"
+    ]
+  },
+  "products": [
+    {
+      "id": "6136",
+      "name": "iPhone 16 Pro Max 512 ГБ Natural",
+      "line": "iPhone 16",
+      "color": "Natural",
+      "sku": "",
+      "price": 61000,
+      "old": 0,
+      "description": "Состояние идеал, без ремонтов, Face ID работает. Версия SIM + eSIM, АКБ 92% (418 циклов). Комплект: телефон и коробка. Гарантия 30 дней.",
+      "badge": "Без ремонтов",
+      "photos": [
+        "shop-media/rebonshop/6136-0.jpg",
+        "shop-media/rebonshop/6136-1.jpg",
+        "shop-media/rebonshop/6136-2.jpg"
+      ],
+      "source": "https://t.me/ReBonShop/6136",
+      "sizes": [
+        "512 ГБ · АКБ 92%"
+      ],
+      "since": 6136,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6151",
+      "name": "iPhone 15 Pro Max 256 ГБ Blue",
+      "line": "iPhone 15",
+      "color": "Blue",
+      "sku": "",
+      "price": 44000,
+      "old": 0,
+      "description": "Версия SIM + eSIM, состояние идеал, Face ID работает, АКБ 82% (1249 циклов). Переклеивали дисплей. Комплект: телефон и коробка. Гарантия 30 дней.",
+      "badge": "Идеал",
+      "photos": [
+        "shop-media/rebonshop/6151-0.jpg",
+        "shop-media/rebonshop/6151-1.jpg",
+        "shop-media/rebonshop/6151-2.jpg"
+      ],
+      "source": "https://t.me/ReBonShop/6151",
+      "sizes": [
+        "256 ГБ · АКБ 82%"
+      ],
+      "since": 6151,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6090",
+      "name": "iPhone 15 Pro 128 ГБ Blue",
+      "line": "iPhone 15",
+      "color": "Blue",
+      "sku": "",
+      "price": 41500,
+      "old": 0,
+      "description": "Версия SIM + eSIM, хорошее состояние, без ремонтов, Face ID работает. АКБ 79% (1318 циклов). Комплект: телефон и коробка. Гарантия 30 дней.",
+      "badge": "Без ремонтов",
+      "photos": [
+        "shop-media/rebonshop/6090-0.jpg",
+        "shop-media/rebonshop/6090-1.jpg",
+        "shop-media/rebonshop/6090-2.jpg"
+      ],
+      "source": "https://t.me/ReBonShop/6090",
+      "sizes": [
+        "128 ГБ · АКБ 79%"
+      ],
+      "since": 6090,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6117",
+      "name": "iPhone 14 Pro Max 256 ГБ Black",
+      "line": "iPhone 14",
+      "color": "Black",
+      "sku": "",
+      "price": 32000,
+      "old": 0,
+      "description": "Версия SIM + eSIM, хорошее состояние, без ремонтов, Face ID работает. АКБ 75%. В комплекте телефон. Гарантия 30 дней.",
+      "badge": "Без ремонтов",
+      "photos": [
+        "shop-media/rebonshop/6117-0.jpg",
+        "shop-media/rebonshop/6117-1.jpg",
+        "shop-media/rebonshop/6117-2.jpg"
+      ],
+      "source": "https://t.me/ReBonShop/6117",
+      "sizes": [
+        "256 ГБ · АКБ 75%"
+      ],
+      "since": 6117,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6108",
+      "name": "iPhone 11 Pro Max 256 ГБ Black",
+      "line": "iPhone 11–12",
+      "color": "Black",
+      "sku": "",
+      "price": 12000,
+      "old": 0,
+      "description": "Версия SIM + eSIM, хорошее состояние, без ремонтов, Face ID работает. АКБ 75%. В комплекте телефон. Гарантия 30 дней.",
+      "badge": "Без ремонтов",
+      "photos": [
+        "shop-media/rebonshop/6108-0.jpg",
+        "shop-media/rebonshop/6108-1.jpg",
+        "shop-media/rebonshop/6108-2.jpg"
+      ],
+      "source": "https://t.me/ReBonShop/6108",
+      "sizes": [
+        "256 ГБ · АКБ 75%"
+      ],
+      "since": 6108,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6162",
+      "name": "iPhone 12 Mini 128 ГБ Blue",
+      "line": "iPhone 11–12",
+      "color": "Blue",
+      "sku": "",
+      "price": 10000,
+      "old": 0,
+      "description": "Компактный iPhone 12 Mini 128 ГБ в синем цвете. Хорошее состояние, без ремонтов, Face ID работает, АКБ 71%. Комплект: телефон и коробка. Гарантия 30 дней.",
+      "badge": "Без ремонтов",
+      "photos": [
+        "shop-media/rebonshop/6162-0.jpg",
+        "shop-media/rebonshop/6162-1.jpg",
+        "shop-media/rebonshop/6162-2.jpg"
+      ],
+      "source": "https://t.me/ReBonShop/6162",
+      "sizes": [
+        "128 ГБ · АКБ 71%"
+      ],
+      "since": 6162,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Память / состояние",
+  "logo": "shop-media/rebonshop/logo.jpg",
+  "accent": "#8B5CF6",
+  "radius": 10
+}

@@ -1,0 +1,253 @@
+{
+  "slug": "ohowatch-eddc57",
+  "brand": "Brand Watches",
+  "subtitle": "ЛЮКСОВЫЕ ЧАСЫ И УКРАШЕНИЯ",
+  "title": "Brand Watches — витрина",
+  "demoBanner": "Демо-витрина для Brand Watches · не официальный магазин",
+  "lines": [
+    "Audemars Piguet",
+    "Rolex",
+    "Vacheron Constantin",
+    "Omega",
+    "Ювелирные изделия"
+  ],
+  "theme": "noir-luxury",
+  "sizeSystem": "unique",
+  "manager": "watchesbrands0",
+  "vk": "",
+  "promo": "Более 8 лет на рынке · Гарантия до 2 лет · Скидка 15% подписчикам",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "4:5",
+    "cover": "shop-media/ohowatch/11425-0.jpg",
+    "city": "Москва"
+  },
+  "info": {
+    "title": "Brand Watches",
+    "about": "Механические часы и ювелирные украшения премиального исполнения 1:1 с оригиналом. Работаем на рынке более 8 лет.",
+    "delivery": "Доставка по Москве в день заказа и экспресс-отправка по всему миру. Оформление через @Watchesbrands0.",
+    "showroom": "",
+    "address": "",
+    "terms": "Гарантия 1–2 года на все механические модели. Актуальную стоимость, наличие и скидку до 15% уточняйте у @Watchesbrands0.",
+    "trust": "На рынке более 8 лет · Гарантия 1–2 года · Экспресс-доставка по миру",
+    "telegram": "https://t.me/ohowatch",
+    "channelLabel": "@ohowatch",
+    "deliveryOptions": [
+      "Москва · В день заказа",
+      "Экспресс по всему миру",
+      "Заказ у @Watchesbrands0"
+    ]
+  },
+  "products": [
+    {
+      "id": "11425",
+      "name": "Audemars Piguet Royal Oak Frosted Gold",
+      "line": "Audemars Piguet",
+      "color": "Frosted Gold",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Royal Oak Frosted Gold с мерцающей текстурой корпуса и браслета. Механизм с автоподзаводом, диаметр корпуса 40 мм, запас хода 50 часов.",
+      "badge": "Механика",
+      "photos": [
+        "shop-media/ohowatch/11425-0.jpg",
+        "shop-media/ohowatch/11425-1.jpg"
+      ],
+      "source": "https://t.me/ohowatch/11425",
+      "sizes": [
+        "40 мм · Автоподзавод"
+      ],
+      "since": 11425,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "11376",
+      "name": "Audemars Piguet Code 11.59",
+      "line": "Audemars Piguet",
+      "color": "Скелетон",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Модель Code 11.59 с прозрачным циферблатом, открывающим работу механизма. Автоподзавод, диаметр 41 мм, запас хода 54 часа.",
+      "badge": "Скелетон",
+      "photos": [
+        "shop-media/ohowatch/11376-0.jpg",
+        "shop-media/ohowatch/11376-1.jpg"
+      ],
+      "source": "https://t.me/ohowatch/11376",
+      "sizes": [
+        "41 мм · Автоподзавод"
+      ],
+      "since": 11376,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "11414",
+      "name": "Rolex Perpetual 1908",
+      "line": "Rolex",
+      "color": "Кожаный ремешок",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Сдержанная часовая классика Rolex Perpetual 1908 с чистым циферблатом, автоматическим механизмом и классическим кожаным ремешком.",
+      "badge": "Классика",
+      "photos": [
+        "shop-media/ohowatch/11414-0.jpg",
+        "shop-media/ohowatch/11414-1.jpg",
+        "shop-media/ohowatch/11414-2.jpg"
+      ],
+      "source": "https://t.me/ohowatch/11414",
+      "sizes": [
+        "Автоподзавод · Кожа"
+      ],
+      "since": 11414,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "11398",
+      "name": "Vacheron Constantin Complete Calendar",
+      "line": "Vacheron Constantin",
+      "color": "Розовое золото",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Элегантная модель со светлым циферблатом и корпусом из розового золота. Полный календарь: день недели, месяц, дата и индикация фаз Луны.",
+      "badge": "Календарь",
+      "photos": [
+        "shop-media/ohowatch/11398-0.jpg",
+        "shop-media/ohowatch/11398-1.jpg",
+        "shop-media/ohowatch/11398-2.jpg"
+      ],
+      "source": "https://t.me/ohowatch/11398",
+      "sizes": [
+        "Розовое золото · Механика"
+      ],
+      "since": 11398,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "11387",
+      "name": "Omega Speedmaster Moonwatch Apollo",
+      "line": "Omega",
+      "color": "Чёрный / сталь",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Легендарный хронограф с тахиметрической шкалой и сапфировым стеклом. Механизм с автоподзаводом, диаметр 42 мм, запас хода 48 часов.",
+      "badge": "Легенда",
+      "photos": [
+        "shop-media/ohowatch/11387-0.jpg",
+        "shop-media/ohowatch/11387-1.jpg"
+      ],
+      "source": "https://t.me/ohowatch/11387",
+      "sizes": [
+        "42 мм · Автоподзавод"
+      ],
+      "since": 11387,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "11365",
+      "name": "Omega Seamaster Planet Ocean Chronograph",
+      "line": "Omega",
+      "color": "Серебро / зелёный",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Спортивный хронограф с серебристым циферблатом, зелёными счётчиками, чёрным безелем, зелёным ремешком и высокой водонепроницаемостью.",
+      "badge": "Хронограф",
+      "photos": [
+        "shop-media/ohowatch/11365-0.jpg",
+        "shop-media/ohowatch/11365-1.jpg",
+        "shop-media/ohowatch/11365-2.jpg"
+      ],
+      "source": "https://t.me/ohowatch/11365",
+      "sizes": [
+        "Хронограф · Дайвер"
+      ],
+      "since": 11365,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "11419",
+      "name": "Кольцо Boucheron",
+      "line": "Ювелирные изделия",
+      "color": "По запросу",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Выразительное ювелирное кольцо Boucheron с узнаваемым дизайном. Доступно к заказу через менеджера @Watchesbrands0.",
+      "badge": "Подарок",
+      "photos": [
+        "shop-media/ohowatch/11419-0.jpg",
+        "shop-media/ohowatch/11419-1.jpg",
+        "shop-media/ohowatch/11419-2.jpg"
+      ],
+      "source": "https://t.me/ohowatch/11419",
+      "sizes": [
+        "Уточнить размер"
+      ],
+      "since": 11419,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "11408",
+      "name": "Украшение Cartier Juste un Clou",
+      "line": "Ювелирные изделия",
+      "color": "По запросу",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Культовое украшение Cartier Juste un Clou с узнаваемым силуэтом. Подбор размера и оформление заказа через @Watchesbrands0.",
+      "badge": "Хит",
+      "photos": [
+        "shop-media/ohowatch/11408-0.jpg",
+        "shop-media/ohowatch/11408-1.jpg",
+        "shop-media/ohowatch/11408-2.jpg"
+      ],
+      "source": "https://t.me/ohowatch/11408",
+      "sizes": [
+        "Уточнить размер"
+      ],
+      "since": 11408,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "11370",
+      "name": "Колье Bvlgari с кулоном",
+      "line": "Ювелирные изделия",
+      "color": "По запросу",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Изящное колье Bvlgari с круглым кулоном, инкрустированным сияющими камнями, на тонкой цепочке.",
+      "badge": "Ювелирка",
+      "photos": [
+        "shop-media/ohowatch/11370-0.jpg",
+        "shop-media/ohowatch/11370-1.jpg",
+        "shop-media/ohowatch/11370-2.jpg"
+      ],
+      "source": "https://t.me/ohowatch/11370",
+      "sizes": [
+        "Цепочка · Кулон"
+      ],
+      "since": 11370,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Диаметр / корпус",
+  "logo": "shop-media/ohowatch/logo.jpg",
+  "accent": "#C9A96E",
+  "radius": 4
+}

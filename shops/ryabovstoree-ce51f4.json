@@ -1,0 +1,225 @@
+{
+  "slug": "ryabovstoree-ce51f4",
+  "brand": "Ryabov Store",
+  "subtitle": "APPLE · SAMSUNG · PLAYSTATION",
+  "title": "Ryabov Store — витрина",
+  "demoBanner": "Демо-витрина для Ryabov Store · не официальный магазин",
+  "lines": [
+    "iPhone 18",
+    "iPhone 17",
+    "iPhone 14–16",
+    "Samsung",
+    "AirPods и Watch",
+    "Dyson"
+  ],
+  "theme": "classic-tailor",
+  "sizeSystem": "unique",
+  "manager": "ryabovstor",
+  "vk": "",
+  "promo": "Только оригинал с гарантией, быстрая доставка и Trade-In",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "left",
+    "heroStyle": "editorial",
+    "cardAspect": "4:5",
+    "cover": "shop-media/ryabovstoree/1295-0.jpg",
+    "city": "Ногинск / Электросталь"
+  },
+  "info": {
+    "title": "Ryabov Store",
+    "about": "Ryabov Store — магазин новой и б/у техники Apple, Samsung, Sony PlayStation и Dyson в Ногинске и Электростали. Ремонт, обмен по Trade-In и гарантия на весь ассортимент.",
+    "delivery": "Быстрая доставка и самовывоз в Ногинске и Электростали, оперативные отправки заказов. Связь с менеджером: @ryabovstor.",
+    "showroom": "Магазин в Ногинске и Электростали",
+    "address": "Ногинск / Электросталь",
+    "terms": "Только оригинальная техника с гарантией. Доступен обмен старого устройства на новое по программе Trade-In. Вопросы и бронь: @ryabovstor.",
+    "trust": "Только оригинал и гарантия на весь ассортимент · @ryabovstoree",
+    "telegram": "https://t.me/ryabovstoree",
+    "channelLabel": "@ryabovstoree",
+    "deliveryOptions": [
+      "Самовывоз (Ногинск / Электросталь)",
+      "Быстрая доставка",
+      "Trade-In"
+    ]
+  },
+  "products": [
+    {
+      "id": "1295",
+      "name": "iPhone 18 Pro (новые в наличии)",
+      "line": "iPhone 18",
+      "color": "Black / Silver / Glacier / Burgundy",
+      "sku": "",
+      "price": 116500,
+      "old": 0,
+      "description": "Новые iPhone 18 Pro в наличии: 256 ГБ eSIM от 116 500 ₽ (Burgundy 116 500 ₽, Glacier 117 600 ₽, Black 118 000 ₽, Silver 118 500 ₽), SIM + eSIM от 125 500 ₽, 512 ГБ от 135 000 ₽.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/ryabovstoree/1295-0.jpg"
+      ],
+      "source": "https://t.me/ryabovstoree/1295",
+      "sizes": [
+        "256 / 512 ГБ · Новые"
+      ],
+      "since": 1295,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "1265",
+      "name": "iPhone Duo 256 ГБ (eSIM)",
+      "line": "iPhone 18",
+      "color": "White / Night",
+      "sku": "",
+      "price": 194000,
+      "old": 0,
+      "description": "Новые запечатанные iPhone Duo 256 ГБ eSIM с гарантией: White — 194 000 ₽, Night — 195 000 ₽. Доступен обмен по программе Trade-In.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/ryabovstoree/1265-0.jpg"
+      ],
+      "source": "https://t.me/ryabovstoree/1265",
+      "sizes": [
+        "256 ГБ · eSIM · Новый"
+      ],
+      "since": 1265,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "1254",
+      "name": "iPhone 17 Air / 17 Pro / Pro Max",
+      "line": "iPhone 17",
+      "color": "Black / Silver / Blue / Orange",
+      "sku": "",
+      "price": 82500,
+      "old": 0,
+      "description": "Новые запечатанные iPhone 17 в наличии: 17 Air 256 ГБ — 82 500 ₽, 17 512 ГБ — 95 000 ₽, 17 Pro 256 ГБ от 99 500 ₽, 17 Pro Max 512 ГБ — 126 700 ₽ (до 2 ТБ).",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/ryabovstoree/1254-0.jpg"
+      ],
+      "source": "https://t.me/ryabovstoree/1254",
+      "sizes": [
+        "256 ГБ – 2 ТБ · Новые"
+      ],
+      "since": 1254,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "1276",
+      "name": "iPhone 14 / 15 / 16 / 16e (новые)",
+      "line": "iPhone 14–16",
+      "color": "Ассортимент цветов",
+      "sku": "",
+      "price": 48800,
+      "old": 0,
+      "description": "Новые запечатанные модели с гарантией: 16e 128 ГБ — 48 800 ₽, iPhone 15 128 ГБ от 59 300 ₽, iPhone 14 512 ГБ — 62 000 ₽, iPhone 16 128 ГБ от 68 000 ₽.",
+      "badge": "Гарантия",
+      "photos": [
+        "shop-media/ryabovstoree/1276-0.jpg"
+      ],
+      "source": "https://t.me/ryabovstoree/1276",
+      "sizes": [
+        "128 – 512 ГБ · Новые"
+      ],
+      "since": 1276,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "1289",
+      "name": "Samsung Galaxy S25 / S25 Ultra",
+      "line": "Samsung",
+      "color": "Black / Silver / Blue / Gray",
+      "sku": "",
+      "price": 57500,
+      "old": 0,
+      "description": "Новые запечатанные глобальные версии Samsung: S25 12/256 ГБ — 57 500 ₽, S25 Ultra 12/256 ГБ от 76 000 ₽, 12/512 ГБ — 81 000 ₽, 12/1 ТБ — 88 500 ₽.",
+      "badge": "Global",
+      "photos": [
+        "shop-media/ryabovstoree/1289-0.jpg"
+      ],
+      "source": "https://t.me/ryabovstoree/1289",
+      "sizes": [
+        "256 ГБ – 1 ТБ · Global"
+      ],
+      "since": 1289,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "1246",
+      "name": "Samsung Galaxy S26 / S26 Plus",
+      "line": "Samsung",
+      "color": "Violet / Blue / Sky Blue",
+      "sku": "",
+      "price": 60700,
+      "old": 0,
+      "description": "Глобальные версии флагманов Samsung с русским языком и гарантией: S26 12/128 ГБ — 60 700 ₽, S26 12/256 ГБ от 64 800 ₽, S26 Plus 12/512 ГБ — 83 100 ₽.",
+      "badge": "Global",
+      "photos": [
+        "shop-media/ryabovstoree/1246-0.jpg"
+      ],
+      "source": "https://t.me/ryabovstoree/1246",
+      "sizes": [
+        "128 – 512 ГБ · Global"
+      ],
+      "since": 1246,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "1255",
+      "name": "AirPods 4 / Pro 3 / Max 2 и Apple Watch",
+      "line": "AirPods и Watch",
+      "color": "",
+      "sku": "",
+      "price": 11400,
+      "old": 0,
+      "description": "Экосистема Apple в наличии: AirPods 4 — 11 400 ₽, AirPods 4 ANC — 12 400 ₽, AirPods Pro 3 — 19 900 ₽, AirPods Max 2 — 44 000 ₽, Apple Watch SE от 23 200 ₽.",
+      "badge": "Оригинал",
+      "photos": [
+        "shop-media/ryabovstoree/1255-0.jpg"
+      ],
+      "source": "https://t.me/ryabovstoree/1255",
+      "sizes": [
+        "Оригинал · В наличии"
+      ],
+      "since": 1255,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "1286",
+      "name": "Dyson Advent Calendar (12 предметов)",
+      "line": "Dyson",
+      "color": "Ceramic Pink / Roségold",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Набор Dyson из 12 выдвижных ящичков: компактный дорожный фен Dyson Supersonic Travel в цвете Ceramic Pink / Roségold, а также средства для укладки Chitosan и ухода Omega.",
+      "badge": "Подарок",
+      "photos": [
+        "shop-media/ryabovstoree/1286-0.jpg"
+      ],
+      "source": "https://t.me/ryabovstoree/1286",
+      "sizes": [
+        "12 предметов · Набор"
+      ],
+      "since": 1286,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Комплектация",
+  "logo": "shop-media/ryabovstoree/logo.jpg",
+  "accent": "#DC2626",
+  "radius": 8
+}

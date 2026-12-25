@@ -1,0 +1,266 @@
+{
+  "slug": "skidkiserebro-278e2f",
+  "brand": "Уникум Серебро · Скидки",
+  "subtitle": "СЕРЕБРО И НАТУРАЛЬНЫЕ КАМНИ",
+  "title": "Уникум Серебро · Скидки — витрина",
+  "demoBanner": "Демо-витрина для Уникум Серебро · Скидки · не официальный магазин",
+  "lines": [
+    "Кулоны",
+    "Кольца",
+    "Браслеты",
+    "Комплекты"
+  ],
+  "theme": "noir-luxury",
+  "sizeSystem": "unique",
+  "manager": "marihko556",
+  "vk": "",
+  "promo": "Акционные цены на украшения из серебра с натуральными камнями",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "4:5",
+    "cover": "shop-media/skidkiserebro/46437-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "Уникум Серебро · Скидки",
+    "about": "Канал скидок и акций проекта «Уникум Серебро Камни»: авторские кольца, кулоны, браслеты и комплекты из серебра с натуральными камнями.",
+    "delivery": "Отправка посылками. Способ и сроки доставки уточняйте при оформлении заказа у администратора @marihko556.",
+    "showroom": "",
+    "address": "",
+    "terms": "По заказу, бронированию и дополнительным вопросам пишите администратору @marihko556.",
+    "trust": "Основной канал @serebro_unikum и живые отзывы покупателей по тегу #Unikum_skidki_Отзывы",
+    "telegram": "https://t.me/skidkiserebro",
+    "channelLabel": "@skidkiserebro",
+    "deliveryOptions": [
+      "Отправка посылкой",
+      "Уточнить у @marihko556"
+    ]
+  },
+  "products": [
+    {
+      "id": "46437",
+      "name": "Кулон с лондон-топазом",
+      "line": "Кулоны",
+      "color": "Оттенок ночного моря",
+      "sku": "",
+      "price": 22000,
+      "old": 28900,
+      "description": "Серебряный кулон с крупным лондон-топазом оттенка ночного моря. Размер камня 22×15 мм.",
+      "badge": "Акция",
+      "photos": [
+        "shop-media/skidkiserebro/46437-0.jpg",
+        "shop-media/skidkiserebro/46437-1.jpg"
+      ],
+      "source": "https://t.me/skidkiserebro/46437",
+      "sizes": [
+        "Камень 22×15 мм"
+      ],
+      "since": 46437,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "46434",
+      "name": "Кольцо с цаворитом и бриллиантами",
+      "line": "Кольца",
+      "color": "Зелёный / серебро",
+      "sku": "",
+      "price": 38000,
+      "old": 59000,
+      "description": "Элегантное серебряное кольцо с натуральным цаворитом 1,70 карат и сияющими бриллиантами 0,55 карат.",
+      "badge": "Акция",
+      "photos": [
+        "shop-media/skidkiserebro/46434-0.jpg",
+        "shop-media/skidkiserebro/46434-1.jpg"
+      ],
+      "source": "https://t.me/skidkiserebro/46434",
+      "sizes": [
+        "Цаворит 1,70 ct"
+      ],
+      "since": 46434,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "46428",
+      "name": "Браслет с гранатом спессартином",
+      "line": "Браслеты",
+      "color": "Гранат / серебро",
+      "sku": "",
+      "price": 22800,
+      "old": 28900,
+      "description": "Элегантный серебряный браслет с натуральным гранатом спессартином. Размер камней 7 и 10 мм.",
+      "badge": "Акция",
+      "photos": [
+        "shop-media/skidkiserebro/46428-0.jpg",
+        "shop-media/skidkiserebro/46428-1.jpg",
+        "shop-media/skidkiserebro/46428-2.jpg"
+      ],
+      "source": "https://t.me/skidkiserebro/46428",
+      "sizes": [
+        "Камни 7 и 10 мм"
+      ],
+      "since": 46428,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "46394",
+      "name": "Кольцо с изумрудом и бриллиантами",
+      "line": "Кольца",
+      "color": "Изумруд / серебро",
+      "sku": "",
+      "price": 22000,
+      "old": 34000,
+      "description": "Утончённое серебряное кольцо с изумрудом 11×7 мм в обрамлении бриллиантов. Размер кольца 17,6.",
+      "badge": "Акция",
+      "photos": [
+        "shop-media/skidkiserebro/46394-0.jpg"
+      ],
+      "source": "https://t.me/skidkiserebro/46394",
+      "sizes": [
+        "17.6 размер"
+      ],
+      "since": 46394,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "46398",
+      "name": "Кольцо с лимонным кварцем и турмалинами",
+      "line": "Кольца",
+      "color": "Мультиколор / серебро",
+      "sku": "",
+      "price": 28800,
+      "old": 0,
+      "description": "Родированное серебро с лимонным кварцем 22×17 мм, зелёными турмалинами, хризолитами, цитринами и родолитами. Общая поверхность 32 мм.",
+      "badge": "Авторское",
+      "photos": [
+        "shop-media/skidkiserebro/46398-0.jpg",
+        "shop-media/skidkiserebro/46398-1.jpg",
+        "shop-media/skidkiserebro/46398-2.jpg"
+      ],
+      "source": "https://t.me/skidkiserebro/46398",
+      "sizes": [
+        "18 размер"
+      ],
+      "since": 46398,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "46419",
+      "name": "Авторское кольцо с турмалинами",
+      "line": "Кольца",
+      "color": "Турмалин / серебро",
+      "sku": "",
+      "price": 26800,
+      "old": 0,
+      "description": "Авторское кольцо из родированного серебра с натуральными турмалинами. Размер поверхности 25×19 мм.",
+      "badge": "Авторское",
+      "photos": [
+        "shop-media/skidkiserebro/46419-0.jpg"
+      ],
+      "source": "https://t.me/skidkiserebro/46419",
+      "sizes": [
+        "18 размер"
+      ],
+      "since": 46419,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "46425",
+      "name": "Комплект с розовым кварцем (Мадагаскар)",
+      "line": "Комплекты",
+      "color": "Розовый / серебро",
+      "sku": "",
+      "price": 9800,
+      "old": 12600,
+      "description": "Серебряный комплект (кольцо и серьги) с мадагаскарским розовым кварцем 19×13 мм. Вес одной серьги 6,5 г, размер кольца 18,8.",
+      "badge": "Акция",
+      "photos": [
+        "shop-media/skidkiserebro/46425-0.jpg",
+        "shop-media/skidkiserebro/46425-1.jpg"
+      ],
+      "source": "https://t.me/skidkiserebro/46425",
+      "sizes": [
+        "Кольцо 18.8"
+      ],
+      "since": 46425,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "46421",
+      "name": "Комплект с раухтопазом",
+      "line": "Комплекты",
+      "color": "Дымчатый / серебро",
+      "sku": "",
+      "price": 12000,
+      "old": 16800,
+      "description": "Серебряный комплект с раухтопазом: кольцо 18,6 размера и удлинённые серьги длиной 6,5 см (вес одной серьги 12,5 г).",
+      "badge": "Акция",
+      "photos": [
+        "shop-media/skidkiserebro/46421-0.jpg",
+        "shop-media/skidkiserebro/46421-1.jpg"
+      ],
+      "source": "https://t.me/skidkiserebro/46421",
+      "sizes": [
+        "Кольцо 18.6"
+      ],
+      "since": 46421,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "46431",
+      "name": "Крупный набор с узорчатым сапфирином",
+      "line": "Комплекты",
+      "color": "Голубой / серебро",
+      "sku": "",
+      "price": 7600,
+      "old": 9660,
+      "description": "Крупный серебряный комплект с узорчатым сапфирином. Размер кольца 17,5.",
+      "badge": "Акция",
+      "photos": [
+        "shop-media/skidkiserebro/46431-0.jpg"
+      ],
+      "source": "https://t.me/skidkiserebro/46431",
+      "sizes": [
+        "Кольцо 17.5"
+      ],
+      "since": 46431,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "46432",
+      "name": "Кольцо с жемчугом",
+      "line": "Кольца",
+      "color": "Жемчужный / серебро",
+      "sku": "",
+      "price": 2690,
+      "old": 3900,
+      "description": "Лаконичное серебряное кольцо с жемчугом. Размер кольца 19.",
+      "badge": "Акция",
+      "photos": [
+        "shop-media/skidkiserebro/46432-0.jpg",
+        "shop-media/skidkiserebro/46432-1.jpg"
+      ],
+      "source": "https://t.me/skidkiserebro/46432",
+      "sizes": [
+        "19 размер"
+      ],
+      "since": 46432,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Размер / параметры",
+  "logo": "shop-media/skidkiserebro/logo.jpg",
+  "accent": "#1E5F74",
+  "radius": 6
+}

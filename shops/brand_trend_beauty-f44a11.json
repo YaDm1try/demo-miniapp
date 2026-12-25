@@ -1,0 +1,276 @@
+{
+  "slug": "brand_trend_beauty-f44a11",
+  "brand": "Brand Trend Beauty",
+  "subtitle": "ЛЮКСОВАЯ КОСМЕТИКА И УХОД",
+  "title": "Brand Trend Beauty — витрина",
+  "demoBanner": "Демо-витрина для Brand Trend Beauty · не официальный магазин",
+  "lines": [
+    "Макияж",
+    "Уход",
+    "Косметички",
+    "Парфюмерия"
+  ],
+  "theme": "editorial-boutique",
+  "sizeSystem": "unique",
+  "manager": "kuznetsovaagaeva",
+  "vk": "",
+  "promo": "Люксовая косметика и лимитки Hermès, Hourglass и YSL Beauty в наличии и под заказ",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "4:5",
+    "cover": "shop-media/brand_trend_beauty/9987-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "Brand Trend Beauty",
+    "about": "Бьюти-пространство команды Brand Trend Concierge: новинки, лимитированные коллекции и бестселлеры класса люкс от Hermès Beauté, Hourglass и YSL Beauty в наличии и под заказ.",
+    "delivery": "Условия доставки и привоза под заказ согласовываются индивидуально с менеджером @kuznetsovaagaeva.",
+    "showroom": "",
+    "address": "",
+    "terms": "Для заказа и уточнения цены по позициям без указанной стоимости пишите @kuznetsovaagaeva. Основной канал: @brand_trend_concierge.",
+    "trust": "Бьюти-направление @brand_trend_concierge · люксовые бренды",
+    "telegram": "https://t.me/brand_trend_beauty",
+    "channelLabel": "@brand_trend_beauty",
+    "deliveryOptions": [
+      "Из наличия · по запросу",
+      "Привоз под заказ",
+      "Связь · @kuznetsovaagaeva"
+    ]
+  },
+  "products": [
+    {
+      "id": "9987",
+      "name": "Лимитированная пудра-сияние Les Grigris Hermès",
+      "line": "Макияж",
+      "color": "Перламутр",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Лимитированная пудра для лица и глаз Face and Eyes Illuminating Powder с тиснением символов Дома — подковы, сумки Kelly и звена Chaîne d'Ancre. В наличии.",
+      "badge": "Лимитка",
+      "photos": [
+        "shop-media/brand_trend_beauty/9987-0.jpg",
+        "shop-media/brand_trend_beauty/9987-1.jpg",
+        "shop-media/brand_trend_beauty/9987-2.jpg"
+      ],
+      "source": "https://t.me/brand_trend_beauty/9987",
+      "sizes": [
+        "Лимитка · В наличии"
+      ],
+      "since": 9987,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9981",
+      "name": "Hermès Eau de Rhubarbe Écarlate: гель и лосьон",
+      "line": "Уход",
+      "color": "",
+      "sku": "",
+      "price": 16000,
+      "old": 0,
+      "description": "Уход для тела из парфюмированной линейки Hermès Eau de Rhubarbe Écarlate: гель для душа — 16 000 ₽, увлажняющий лосьон для тела — 18 000 ₽.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/brand_trend_beauty/9981-0.jpg",
+        "shop-media/brand_trend_beauty/9981-1.jpg",
+        "shop-media/brand_trend_beauty/9981-2.jpg"
+      ],
+      "source": "https://t.me/brand_trend_beauty/9981",
+      "sizes": [
+        "Гель / Лосьон · В наличии"
+      ],
+      "since": 9981,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "9975",
+      "name": "Hermès Eau de Citron Noir: гель и лосьон",
+      "line": "Уход",
+      "color": "",
+      "sku": "",
+      "price": 16000,
+      "old": 0,
+      "description": "Парфюмированный уход для тела Hermès Eau de Citron Noir в наличии: гель для душа — 16 000 ₽, увлажняющий лосьон для тела — 18 000 ₽.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/brand_trend_beauty/9975-0.jpg",
+        "shop-media/brand_trend_beauty/9975-1.jpg",
+        "shop-media/brand_trend_beauty/9975-2.jpg"
+      ],
+      "source": "https://t.me/brand_trend_beauty/9975",
+      "sizes": [
+        "Гель / Лосьон · В наличии"
+      ],
+      "since": 9975,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "9944",
+      "name": "Помада YSL Loveshine Candy Glaze",
+      "line": "Макияж",
+      "color": "02 / 15 / 18 / 44",
+      "sku": "",
+      "price": 7500,
+      "old": 0,
+      "description": "Глянцевая помада с гиалуроновой кислотой для эффекта объёма. В наличии оттенки: 02 Healthy Glow Plumper, 15 Showcasting Nude, 18 Bubble Gum, 44 Nude Lavalliere.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/brand_trend_beauty/9944-0.jpg",
+        "shop-media/brand_trend_beauty/9944-1.jpg",
+        "shop-media/brand_trend_beauty/9944-2.jpg"
+      ],
+      "source": "https://t.me/brand_trend_beauty/9944",
+      "sizes": [
+        "4 оттенка · В наличии"
+      ],
+      "since": 9944,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9938",
+      "name": "Блеск-масло YSL Loveshine Plumping Lip Oil Gloss",
+      "line": "Макияж",
+      "color": "8 оттенков",
+      "sku": "",
+      "price": 6500,
+      "old": 0,
+      "description": "Нелипкий масляный блеск с маслом имбиря и гиалуроновой кислотой для глянцевого объёма. В наличии оттенки: 02, 03, 04, 09, 10, 11, 44 и 100.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/brand_trend_beauty/9938-0.jpg",
+        "shop-media/brand_trend_beauty/9938-1.jpg",
+        "shop-media/brand_trend_beauty/9938-2.jpg"
+      ],
+      "source": "https://t.me/brand_trend_beauty/9938",
+      "sizes": [
+        "8 оттенков · В наличии"
+      ],
+      "since": 9938,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9949",
+      "name": "Консилер YSL All Hours Precise Angles",
+      "line": "Макияж",
+      "color": "LN1",
+      "sku": "",
+      "price": 6500,
+      "old": 0,
+      "description": "Консилер YSL All Hours Precise Angles с удобным аппликатором с точными гранями для проработки сложных зон. В наличии 2 шт. в оттенке LN1.",
+      "badge": "2 шт.",
+      "photos": [
+        "shop-media/brand_trend_beauty/9949-0.jpg",
+        "shop-media/brand_trend_beauty/9949-1.jpg",
+        "shop-media/brand_trend_beauty/9949-2.jpg"
+      ],
+      "source": "https://t.me/brand_trend_beauty/9949",
+      "sizes": [
+        "Оттенок LN1 · В наличии"
+      ],
+      "since": 9949,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9992",
+      "name": "Косметичка Hermès Bride-a-Brac Large",
+      "line": "Косметички",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Фирменная косметичка Hermès Bride-a-Brac Case в размере Large (25 × 13 × 15 см). В наличии, стоимость уточняйте у @kuznetsovaagaeva.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/brand_trend_beauty/9992-0.jpg",
+        "shop-media/brand_trend_beauty/9992-1.jpg"
+      ],
+      "source": "https://t.me/brand_trend_beauty/9992",
+      "sizes": [
+        "Large · 25×13×15 см"
+      ],
+      "since": 9992,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9973",
+      "name": "Подарочный набор Hermès Eau d'Orange Verte",
+      "line": "Парфюмерия",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Подарочный набор с освежающим фужерно-цитрусовым унисекс-парфюмом Hermès Eau d'Orange Verte с нотами лимона, мандарина, апельсина, мяты, дубового мха и пачули.",
+      "badge": "Набор",
+      "photos": [
+        "shop-media/brand_trend_beauty/9973-0.jpg"
+      ],
+      "source": "https://t.me/brand_trend_beauty/9973",
+      "sizes": [
+        "Подарочный набор"
+      ],
+      "since": 9973,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9962",
+      "name": "Палетка Hourglass Ambient Edit Unlocked Lotus Flower",
+      "line": "Макияж",
+      "color": "Lotus Flower",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Лимитированная палетка для лица с иллюстрацией лондонской художницы Кэти Скотт: финишная пудра и оттенки румян, бронзера и хайлайтера с фотолюминесцентной технологией.",
+      "badge": "Лимитка",
+      "photos": [
+        "shop-media/brand_trend_beauty/9962-0.jpg",
+        "shop-media/brand_trend_beauty/9962-1.jpg",
+        "shop-media/brand_trend_beauty/9962-2.jpg"
+      ],
+      "source": "https://t.me/brand_trend_beauty/9962",
+      "sizes": [
+        "Lotus Flower · Лимитка"
+      ],
+      "since": 9962,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9954",
+      "name": "Компактная косметичка YSL Beauty",
+      "line": "Косметички",
+      "color": "",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Компактные косметички YSL Beauty в наличии. Расцветки и стоимость уточняйте в личных сообщениях у @kuznetsovaagaeva.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/brand_trend_beauty/9954-0.jpg",
+        "shop-media/brand_trend_beauty/9954-1.jpg"
+      ],
+      "source": "https://t.me/brand_trend_beauty/9954",
+      "sizes": [
+        "В наличии"
+      ],
+      "since": 9954,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Оттенок / вариант",
+  "logo": "shop-media/brand_trend_beauty/logo.jpg",
+  "accent": "#9E5A3B",
+  "radius": 6
+}

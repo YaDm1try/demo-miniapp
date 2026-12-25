@@ -1,0 +1,220 @@
+{
+  "slug": "applerussiaaa-6b932f",
+  "brand": "Apple Russia",
+  "subtitle": "APPLE · DYSON · PLAYSTATION",
+  "title": "Apple Russia — витрина",
+  "demoBanner": "Демо-витрина для Apple Russia · не официальный магазин",
+  "lines": [
+    "Dyson",
+    "iPhone",
+    "PlayStation"
+  ],
+  "theme": "noir-luxury",
+  "sizeSystem": "unique",
+  "manager": "manager_applerus",
+  "vk": "",
+  "promo": "Только оригинал · гарантия 1 год · Trade-in · доставка по Москве и РФ",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "square",
+    "cover": "shop-media/applerussiaaa/762-0.jpg",
+    "city": "Москва"
+  },
+  "info": {
+    "title": "Apple Russia",
+    "about": "Московский магазин оригинальной техники Apple, стайлеров Dyson и консолей/аксессуаров PlayStation у м. Цветной бульвар.",
+    "delivery": "Доставка по Москве и отправка по всей России. Самовывоз у м. Цветной бульвар.",
+    "showroom": "Москва, м. Цветной бульвар · Trade-in на месте",
+    "address": "Москва, м. Цветной бульвар",
+    "terms": "Только оригинальная продукция, гарантия 1 год на всю технику, Trade-in. Связь: @manager_applerus, 8 (495) 664-41-79.",
+    "trust": "Гарантия 1 год · только оригинал · более 4 200 подписчиков в Telegram.",
+    "telegram": "https://t.me/applerussiaaa",
+    "channelLabel": "@applerussiaaa",
+    "deliveryOptions": [
+      "Самовывоз (м. Цветной бульвар)",
+      "Доставка по Москве",
+      "Доставка по всей РФ"
+    ]
+  },
+  "products": [
+    {
+      "id": "762",
+      "name": "Стайлеры Dyson HS08 / HS09 Coanda 2x",
+      "line": "Dyson",
+      "color": "Pink / Plum / Topaz / Blue",
+      "sku": "",
+      "price": 35800,
+      "old": 0,
+      "description": "Dyson HS08 от 35 800 ₽ (с переходником) и от 38 400 ₽ (наша вилка); HS09 Coanda 2x от 40 000 ₽ (с переходником) и от 48 500 ₽ (наша вилка); HS09 Max от 43 000 ₽.",
+      "badge": "Оригинал",
+      "photos": [
+        "shop-media/applerussiaaa/762-0.jpg"
+      ],
+      "source": "https://t.me/applerussiaaa/762",
+      "sizes": [
+        "HS08 / HS09 · Оригинал"
+      ],
+      "since": 762,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "755",
+      "name": "iPhone 18 Pro (256 ГБ – 1 ТБ)",
+      "line": "iPhone",
+      "color": "Black / Silver / Glacier / Burgundy",
+      "sku": "",
+      "price": 112000,
+      "old": 0,
+      "description": "eSIM/eSIM: 256 ГБ Glacier 112 000 ₽, Black/Silver 114 000 ₽, Burgundy 115 000 ₽; 512 ГБ от 131 000 ₽; 1 ТБ Burgundy 169 300 ₽. Также версии 1SIM/eSIM.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/applerussiaaa/755-0.jpg"
+      ],
+      "source": "https://t.me/applerussiaaa/755",
+      "sizes": [
+        "256 ГБ – 1 ТБ · Новый"
+      ],
+      "since": 755,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "741",
+      "name": "iPhone 18 Pro Max (256 ГБ – 1 ТБ)",
+      "line": "iPhone",
+      "color": "Black / Silver / Glacier / Burgundy",
+      "sku": "",
+      "price": 118990,
+      "old": 0,
+      "description": "eSIM/eSIM: 256 ГБ от 118 990 ₽, 512 ГБ от 139 500 ₽, 1 ТБ от 175 000 ₽. Версии 1SIM/eSIM 256 ГБ от 127 500 ₽.",
+      "badge": "Снижение цены",
+      "photos": [
+        "shop-media/applerussiaaa/741-0.jpg"
+      ],
+      "source": "https://t.me/applerussiaaa/741",
+      "sizes": [
+        "256 ГБ – 1 ТБ · Новый"
+      ],
+      "since": 741,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "718",
+      "name": "iPhone 17 Pro Max (256 / 512 ГБ)",
+      "line": "iPhone",
+      "color": "Orange / Blue / Silver",
+      "sku": "",
+      "price": 100200,
+      "old": 0,
+      "description": "eSIM: 256 ГБ Orange 100 200 ₽, Blue 102 400 ₽, Silver 105 800 ₽; 512 ГБ от 115 800 ₽. Версии 1SIM: 256 ГБ от 106 900 ₽, 512 ГБ от 126 100 ₽.",
+      "badge": "Выгода",
+      "photos": [
+        "shop-media/applerussiaaa/718-0.jpg"
+      ],
+      "source": "https://t.me/applerussiaaa/718",
+      "sizes": [
+        "256 / 512 ГБ · Новый"
+      ],
+      "since": 718,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "707",
+      "name": "iPhone 18 Duo (Star White / Night Sky)",
+      "line": "iPhone",
+      "color": "Star White / Night Sky",
+      "sku": "",
+      "price": 275000,
+      "old": 0,
+      "description": "Новинка iPhone Duo в цветах Star White и Night Sky — 275 000 ₽. Оформление и бронирование через @manager_applerus.",
+      "badge": "Флагман",
+      "photos": [
+        "shop-media/applerussiaaa/707-0.jpg"
+      ],
+      "source": "https://t.me/applerussiaaa/707",
+      "sizes": [
+        "Star White / Night Sky"
+      ],
+      "since": 707,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "748",
+      "name": "Геймпад DualSense GTA 6 Edition",
+      "line": "PlayStation",
+      "color": "White / Black",
+      "sku": "",
+      "price": 15500,
+      "old": 0,
+      "description": "Лимитированный геймпад DualSense GTA 6 Edition (регион USA) в белом и чёрном цвете в наличии.",
+      "badge": "Лимитка",
+      "photos": [
+        "shop-media/applerussiaaa/748-0.jpg"
+      ],
+      "source": "https://t.me/applerussiaaa/748",
+      "sizes": [
+        "White / Black · USA"
+      ],
+      "since": 748,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "754",
+      "name": "GTA 6 для PS5 и DualSense Edition",
+      "line": "PlayStation",
+      "color": "PS5",
+      "sku": "",
+      "price": 7990,
+      "old": 0,
+      "description": "Физическое издание GTA 6 — 7 990 ₽, цифра (Индия): Standard — 7 990 ₽, Ultimate — 9 990 ₽. Также DualSense GTA 6 White/Black — 12 990 ₽.",
+      "badge": "Снижение цены",
+      "photos": [
+        "shop-media/applerussiaaa/754-0.jpg"
+      ],
+      "source": "https://t.me/applerussiaaa/754",
+      "sizes": [
+        "Диск / Цифра PS5"
+      ],
+      "since": 754,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "732",
+      "name": "GTA 6 Box Edition (код Европа)",
+      "line": "PlayStation",
+      "color": "Европа",
+      "sku": "",
+      "price": 8990,
+      "old": 0,
+      "description": "Физический бокс GTA 6 с кодом активации региона Европа (подходит для аккаунтов Турция, Украина, Европа). Количество ограничено.",
+      "badge": "Бокс + код",
+      "photos": [
+        "shop-media/applerussiaaa/732-0.jpg"
+      ],
+      "source": "https://t.me/applerussiaaa/732",
+      "sizes": [
+        "Код активации · Европа"
+      ],
+      "since": 732,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Версия / комплектация",
+  "logo": "shop-media/applerussiaaa/logo.jpg",
+  "accent": "#C8A96E",
+  "radius": 10
+}

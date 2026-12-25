@@ -1,0 +1,178 @@
+{
+  "slug": "gstore_ufa-80b2c5",
+  "brand": "Джистор",
+  "subtitle": "ТЕХНИКА APPLE И ГАДЖЕТЫ · УФА",
+  "title": "Джистор — витрина",
+  "demoBanner": "Демо-витрина для Джистор · не официальный магазин",
+  "lines": [
+    "iPhone",
+    "PlayStation",
+    "Умный дом",
+    "Samsung"
+  ],
+  "theme": "streetwear-light",
+  "sizeSystem": "unique",
+  "manager": "gstoreufa",
+  "vk": "",
+  "promo": "Рассрочка 0% до 36 месяцев, выгодный Trade-in и гарантия 2 года на обмен",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "square",
+    "cover": "shop-media/gstore_ufa/2059-0.jpg",
+    "city": "Уфа"
+  },
+  "info": {
+    "title": "Джистор",
+    "about": "Магазин техники Apple, Samsung, игровых консолей PlayStation и умных колонок в Уфе. Помощь с подбором, Trade-in и рассрочка 0% до 36 месяцев.",
+    "delivery": "Самовывоз из магазина в Уфе на ул. Коммунистическая, 53. Условия доставки уточняйте у менеджера @gstoreufa.",
+    "showroom": "Магазин в центре Уфы · оценка по Trade-in на месте",
+    "address": "г. Уфа, ул. Коммунистическая, 53",
+    "terms": "Рассрочка 0% без первоначального взноса до 36 мес., Trade-in, гарантия 2 года на обмен. Связь: @gstoreufa, +7 (937) 331-01-90.",
+    "trust": "Офлайн-магазин в Уфе · гарантия 2 года на обмен · более 8 900 подписчиков в Telegram.",
+    "telegram": "https://t.me/gstore_ufa",
+    "channelLabel": "@gstore_ufa",
+    "deliveryOptions": [
+      "Самовывоз (Коммунистическая, 53)",
+      "Оформление Trade-in в магазине",
+      "Уточнить доставку у менеджера"
+    ]
+  },
+  "products": [
+    {
+      "id": "2077",
+      "name": "iPhone 18 Pro / 18 Pro Max",
+      "line": "iPhone",
+      "color": "На выбор",
+      "sku": "",
+      "price": 115990,
+      "old": 0,
+      "description": "Флагманские iPhone 18 Pro (от 115 990 ₽, рассрочка от 3 999 ₽/мес) и iPhone 18 Pro Max (от 123 990 ₽, рассрочка от 4 299 ₽/мес). Доступен обмен по Trade-in.",
+      "badge": "Хит",
+      "photos": [
+        "shop-media/gstore_ufa/2077-0.jpg"
+      ],
+      "source": "https://t.me/gstore_ufa/2077",
+      "sizes": [
+        "Новый · Рассрочка 0%"
+      ],
+      "since": 2077,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "2047",
+      "name": "iPhone 17 / 17 Pro / 17 Pro Max",
+      "line": "iPhone",
+      "color": "На выбор",
+      "sku": "",
+      "price": 73999,
+      "old": 0,
+      "description": "Смартфоны 17-й серии: iPhone 17 от 73 999 ₽, iPhone 17 Pro от 91 999 ₽, iPhone 17 Pro Max от 96 999 ₽. Подарки при покупке и гарантия 2 года на обмен или возврат.",
+      "badge": "Выгода",
+      "photos": [
+        "shop-media/gstore_ufa/2047-0.jpg"
+      ],
+      "source": "https://t.me/gstore_ufa/2047",
+      "sizes": [
+        "Новый · Гарантия 2 года"
+      ],
+      "since": 2047,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "2059",
+      "name": "iPhone 16 / 17 Pro — спеццены",
+      "line": "iPhone",
+      "color": "Black / Desert / Orange",
+      "sku": "",
+      "price": 47999,
+      "old": 0,
+      "description": "iPhone 16 128 ГБ Black (SIM/eSIM) — 47 999 ₽, 16 Pro 256 ГБ Desert — 64 999 ₽, 17 Pro 256 ГБ Orange (eSIM) — 82 999 ₽, 17 Pro Max 256 ГБ Orange (SIM/eSIM) — 91 999 ₽.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/gstore_ufa/2059-0.jpg"
+      ],
+      "source": "https://t.me/gstore_ufa/2059",
+      "sizes": [
+        "128–256 ГБ · В наличии"
+      ],
+      "since": 2059,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "2046",
+      "name": "PlayStation 5 Slim Digital",
+      "line": "PlayStation",
+      "color": "Белый",
+      "sku": "",
+      "price": 69999,
+      "old": 0,
+      "description": "Игровая приставка Sony PlayStation 5 Slim Digital Edition в наличии в Джистор. Доступна рассрочка от 2 430 ₽/мес.",
+      "badge": "Консоль",
+      "photos": [
+        "shop-media/gstore_ufa/2046-0.jpg"
+      ],
+      "source": "https://t.me/gstore_ufa/2046",
+      "sizes": [
+        "Digital Edition · Новая"
+      ],
+      "since": 2046,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "2071",
+      "name": "Яндекс Станция 3 и Станция Макс",
+      "line": "Умный дом",
+      "color": "На выбор",
+      "sku": "",
+      "price": 23999,
+      "old": 0,
+      "description": "Умные колонки с Алисой по акционным ценам: Яндекс Станция 3 — 23 999 ₽, Яндекс Станция Макс — 31 999 ₽. Музыка, фильмы и управление умным домом.",
+      "badge": "Акция",
+      "photos": [
+        "shop-media/gstore_ufa/2071-0.jpg"
+      ],
+      "source": "https://t.me/gstore_ufa/2071",
+      "sizes": [
+        "Станция 3 / Станция Макс"
+      ],
+      "since": 2071,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "2084",
+      "name": "Samsung Galaxy S25 / S26 Ultra",
+      "line": "Samsung",
+      "color": "На выбор",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Флагманские смартфоны Samsung Galaxy S25, S25 Ultra, S26 и S26 Ultra. На все модели действует гарантия 2 года на обмен.",
+      "badge": "Флагман",
+      "photos": [
+        "shop-media/gstore_ufa/2084-0.jpg"
+      ],
+      "source": "https://t.me/gstore_ufa/2084",
+      "sizes": [
+        "S25 / S26 · Гарантия 2 г."
+      ],
+      "since": 2084,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Комплектация и условия",
+  "logo": "shop-media/gstore_ufa/logo.jpg",
+  "accent": "#EA580C",
+  "radius": 14
+}

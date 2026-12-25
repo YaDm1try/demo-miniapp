@@ -1,0 +1,278 @@
+{
+  "slug": "fjordcloth-a51b81",
+  "brand": "Fjordcloth",
+  "subtitle": "ВИНТАЖ И АРХИВ · СПБ",
+  "title": "Fjordcloth — витрина",
+  "demoBanner": "Демо-витрина для Fjordcloth · не официальный магазин",
+  "lines": [
+    "Куртки",
+    "Пиджаки",
+    "Трикотаж",
+    "Пуховики",
+    "Толстовки"
+  ],
+  "theme": "vintage-archive",
+  "sizeSystem": "unique",
+  "manager": "fjordcloth_direct",
+  "vk": "",
+  "promo": "Шоурум в Санкт-Петербурге на ул. Чехова, 8 · ежедневно 12:00–21:00",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "left",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/fjordcloth/51403-0.jpg",
+    "city": "Санкт-Петербург"
+  },
+  "info": {
+    "title": "Fjordcloth",
+    "about": "Винтажная и архивная одежда в единственном экземпляре: американский workwear, европейский трикотаж, твид и верхняя одежда 80–90-х.",
+    "delivery": "Примерка и самовывоз в Санкт-Петербурге или заказ с отправкой через @fjordcloth_direct.",
+    "showroom": "Ежедневно с 12:00 до 21:00",
+    "address": "г. Санкт-Петербург, ул. Чехова, д. 8",
+    "terms": "Все позиции в одном экземпляре. По замерам, брони и доставке пишите @fjordcloth_direct.",
+    "trust": "Офлайн-магазин на ул. Чехова, 8 и сообщество VK @fjordcloth",
+    "telegram": "https://t.me/fjordcloth",
+    "channelLabel": "@fjordcloth",
+    "deliveryOptions": [
+      "Самовывоз · ул. Чехова, 8",
+      "Заказ через @fjordcloth_direct"
+    ]
+  },
+  "products": [
+    {
+      "id": "51403",
+      "name": "Carhartt Ridge Coat Sherpa Lined Jacket",
+      "line": "Куртки",
+      "color": "",
+      "sku": "",
+      "price": 24000,
+      "old": 0,
+      "description": "Плотная рабочая куртка Carhartt Ridge Coat на утеплённой подкладке шерпа. Производство Мексика, мужской размер XL.",
+      "badge": "Made in Mexico",
+      "photos": [
+        "shop-media/fjordcloth/51403-0.jpg",
+        "shop-media/fjordcloth/51403-1.jpg",
+        "shop-media/fjordcloth/51403-2.jpg"
+      ],
+      "source": "https://t.me/fjordcloth/51403",
+      "sizes": [
+        "XL (муж.)"
+      ],
+      "since": 51403,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "51418",
+      "name": "Lord’s Of Sweden Blazer · Loro Piana",
+      "line": "Пиджаки",
+      "color": "",
+      "sku": "",
+      "price": 16000,
+      "old": 0,
+      "description": "Классический мужской пиджак Lord’s Of Sweden из ткани Loro Piana Textile. Размер L мужской.",
+      "badge": "Loro Piana",
+      "photos": [
+        "shop-media/fjordcloth/51418-0.jpg",
+        "shop-media/fjordcloth/51418-1.jpg",
+        "shop-media/fjordcloth/51418-2.jpg"
+      ],
+      "source": "https://t.me/fjordcloth/51418",
+      "sizes": [
+        "L (муж.)"
+      ],
+      "since": 51418,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "51367",
+      "name": "Gianfranco Ferre Vintage Cardigan 90’s",
+      "line": "Трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 14000,
+      "old": 0,
+      "description": "Архивный жаккардовый кардиган Gianfranco Ferre 90-х годов с выразительным орнаментом и лаконичным кроем. Сделан в Италии.",
+      "badge": "Made in Italy",
+      "photos": [
+        "shop-media/fjordcloth/51367-0.jpg",
+        "shop-media/fjordcloth/51367-1.jpg",
+        "shop-media/fjordcloth/51367-2.jpg"
+      ],
+      "source": "https://t.me/fjordcloth/51367",
+      "sizes": [
+        "L (муж.)"
+      ],
+      "since": 51367,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "51391",
+      "name": "Bonner Vintage Aran Wool Sweater 90’s",
+      "line": "Трикотаж",
+      "color": "",
+      "sku": "",
+      "price": 14000,
+      "old": 0,
+      "description": "Винтажный ирландский шерстяной свитер ручной вязки 90-х годов. Новый, с оригинальной биркой, Made in Ireland.",
+      "badge": "С биркой",
+      "photos": [
+        "shop-media/fjordcloth/51391-0.jpg",
+        "shop-media/fjordcloth/51391-1.jpg",
+        "shop-media/fjordcloth/51391-2.jpg"
+      ],
+      "source": "https://t.me/fjordcloth/51391",
+      "sizes": [
+        "L (муж.)"
+      ],
+      "since": 51391,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "51427",
+      "name": "Jack Murphy Tweed Jacket",
+      "line": "Куртки",
+      "color": "",
+      "sku": "",
+      "price": 14000,
+      "old": 0,
+      "description": "Твидовая куртка Jack Murphy. Женский размер M.",
+      "badge": "Твид",
+      "photos": [
+        "shop-media/fjordcloth/51427-0.jpg",
+        "shop-media/fjordcloth/51427-1.jpg",
+        "shop-media/fjordcloth/51427-2.jpg"
+      ],
+      "source": "https://t.me/fjordcloth/51427",
+      "sizes": [
+        "M (жен.)"
+      ],
+      "since": 51427,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "51395",
+      "name": "Diesel Faded Down Jacket",
+      "line": "Пуховики",
+      "color": "",
+      "sku": "",
+      "price": 14000,
+      "old": 0,
+      "description": "Пуховик Diesel Faded Down Jacket с эффектом выцветшей ткани. Мужской размер M–L.",
+      "badge": "",
+      "photos": [
+        "shop-media/fjordcloth/51395-0.jpg",
+        "shop-media/fjordcloth/51395-1.jpg",
+        "shop-media/fjordcloth/51395-2.jpg"
+      ],
+      "source": "https://t.me/fjordcloth/51395",
+      "sizes": [
+        "M–L (муж.)"
+      ],
+      "since": 51395,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "51377",
+      "name": "Carter Industries CWU-36/P USAF Bomber 1993",
+      "line": "Куртки",
+      "color": "",
+      "sku": "",
+      "price": 12000,
+      "old": 0,
+      "description": "Лётный бомбер Carter Industries CWU-36/P ВВС США, выпуск 1993 года, Made in USA. Мужской размер M–L.",
+      "badge": "USA · 1993",
+      "photos": [
+        "shop-media/fjordcloth/51377-0.jpg",
+        "shop-media/fjordcloth/51377-1.jpg",
+        "shop-media/fjordcloth/51377-2.jpg"
+      ],
+      "source": "https://t.me/fjordcloth/51377",
+      "sizes": [
+        "M–L (муж.)"
+      ],
+      "since": 51377,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "51383",
+      "name": "JC Penney Hunting Jacket",
+      "line": "Куртки",
+      "color": "",
+      "sku": "",
+      "price": 14000,
+      "old": 0,
+      "description": "Винтажная охотничья куртка JC Penney. Мужской размер M–L.",
+      "badge": "",
+      "photos": [
+        "shop-media/fjordcloth/51383-0.jpg",
+        "shop-media/fjordcloth/51383-1.jpg",
+        "shop-media/fjordcloth/51383-2.jpg"
+      ],
+      "source": "https://t.me/fjordcloth/51383",
+      "sizes": [
+        "M–L (муж.)"
+      ],
+      "since": 51383,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "51371",
+      "name": "Berghaus Vintage Jacket 80’s",
+      "line": "Куртки",
+      "color": "",
+      "sku": "",
+      "price": 12000,
+      "old": 0,
+      "description": "Винтажная аутдор-куртка Berghaus 80-х годов, производство Англия. Мужской размер L.",
+      "badge": "England · 80’s",
+      "photos": [
+        "shop-media/fjordcloth/51371-0.jpg",
+        "shop-media/fjordcloth/51371-1.jpg",
+        "shop-media/fjordcloth/51371-2.jpg"
+      ],
+      "source": "https://t.me/fjordcloth/51371",
+      "sizes": [
+        "L (муж.)"
+      ],
+      "since": 51371,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "51423",
+      "name": "Alpha Industries Sweatshirt",
+      "line": "Толстовки",
+      "color": "",
+      "sku": "",
+      "price": 4000,
+      "old": 0,
+      "description": "Свитшот Alpha Industries. Мужской размер M.",
+      "badge": "",
+      "photos": [
+        "shop-media/fjordcloth/51423-0.jpg",
+        "shop-media/fjordcloth/51423-1.jpg",
+        "shop-media/fjordcloth/51423-2.jpg"
+      ],
+      "source": "https://t.me/fjordcloth/51423",
+      "sizes": [
+        "M (муж.)"
+      ],
+      "since": 51423,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Размер",
+  "logo": "shop-media/fjordcloth/logo.jpg",
+  "accent": "#2F4F3E",
+  "radius": 4
+}

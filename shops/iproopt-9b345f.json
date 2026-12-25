@@ -1,0 +1,268 @@
+{
+  "slug": "iproopt-9b345f",
+  "brand": "IPRO opt",
+  "subtitle": "APPLE · PS5 · ОПТ",
+  "title": "IPRO opt — витрина",
+  "demoBanner": "Демо-витрина для IPRO opt · не официальный магазин",
+  "lines": [
+    "iPhone",
+    "Mac",
+    "PlayStation",
+    "Смартфоны",
+    "Dyson"
+  ],
+  "theme": "classic-tailor",
+  "sizeSystem": "unique",
+  "manager": "manager_iproopt",
+  "vk": "",
+  "promo": "Оптовые цены в Москве (Горбушка) · Новые, CPO/RFB и Trade-in",
+  "layout": {
+    "gridStyle": "list",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "square",
+    "cover": "shop-media/iproopt/8611-0.jpg",
+    "city": "Москва"
+  },
+  "info": {
+    "title": "IPRO opt",
+    "about": "Русская Телефонная Компания (IPRO opt) — оптовая продажа оригинальной техники Apple, Google Pixel, Sony PlayStation, Mac и Dyson в Москве.",
+    "delivery": "Наличие в Москве (Горбушка). График работы с 10:30 до 18:30, приём заказов строго до 18:00.",
+    "showroom": "Ежедневно 10:30–18:30 · приём заказов до 18:00",
+    "address": "Москва, Горбушка",
+    "terms": "Новые, Asis, CPO/RFB и проверенные Trade-in устройства. Консультация и оформление: @manager_iproopt и @ipro_brandnew.",
+    "trust": "Более 8 400 подписчиков · прямые оптовые цены · актуальное наличие в Москве.",
+    "telegram": "https://t.me/iproopt",
+    "channelLabel": "@iproopt",
+    "deliveryOptions": [
+      "Самовывоз (Горбушка, Москва)",
+      "Оптовые отгрузки",
+      "Доставка по согласованию"
+    ]
+  },
+  "products": [
+    {
+      "id": "8652",
+      "name": "iPhone Duo / 18 Pro Max (Новые, CA)",
+      "line": "iPhone",
+      "color": "Night Sky / Black",
+      "sku": "",
+      "price": 178300,
+      "old": 0,
+      "description": "Новые актив запак (Канада): iPhone Duo 256 ГБ Night Sky — 178 300 ₽, iPhone Duo 1 ТБ Night Sky — 233 000 ₽, iPhone 18 Pro Max 2 ТБ Black 2eSIM — 192 400 ₽.",
+      "badge": "Новый запак",
+      "photos": [
+        "shop-media/iproopt/8652-0.jpg"
+      ],
+      "source": "https://t.me/iproopt/8652",
+      "sizes": [
+        "256 ГБ – 2 ТБ · Новый"
+      ],
+      "since": 8652,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "8611",
+      "name": "iPhone Duo 256 ГБ Night Sky (Trade-in)",
+      "line": "iPhone",
+      "color": "Night Sky",
+      "sku": "",
+      "price": 177000,
+      "old": 0,
+      "description": "Смартфон iPhone Duo 256 ГБ в цвете Night Sky по программе Trade-in. В наличии в Москве.",
+      "badge": "Trade-in",
+      "photos": [
+        "shop-media/iproopt/8611-0.jpg",
+        "shop-media/iproopt/8611-1.jpg",
+        "shop-media/iproopt/8611-2.jpg"
+      ],
+      "source": "https://t.me/iproopt/8611",
+      "sizes": [
+        "256 ГБ · Trade-in"
+      ],
+      "since": 8611,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8665",
+      "name": "iPhone 14–17 Pro Max (Trade-in)",
+      "line": "iPhone",
+      "color": "На выбор",
+      "sku": "",
+      "price": 33000,
+      "old": 0,
+      "description": "iPhone 14 Pro Max 128 ГБ (АКБ 83%) — 33 000 ₽; 16 Pro 256 ГБ 2eSIM (АКБ 91%) — 58 000 ₽; 17 Pro Max 512 ГБ 2eSIM (АКБ 94%, ориг. коробка) — 85 000 ₽.",
+      "badge": "Отл. состояние",
+      "photos": [
+        "shop-media/iproopt/8665-0.jpg"
+      ],
+      "source": "https://t.me/iproopt/8665",
+      "sizes": [
+        "128–512 ГБ · Trade-in"
+      ],
+      "since": 8665,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "8569",
+      "name": "MacBook Air 13 M2 (8/256 и 8/512 ГБ)",
+      "line": "Mac",
+      "color": "Starlight / Midnight / Silver",
+      "sku": "",
+      "price": 67100,
+      "old": 0,
+      "description": "Полный комплект, запак (Китай): 8/256 ГБ Asis — 67 100 ₽; 8/512 ГБ Asis — 75 200 ₽; 8/512 ГБ CPO — 75 900 ₽. Гравировка клавиатуры — 1 000 ₽.",
+      "badge": "Asis / CPO",
+      "photos": [
+        "shop-media/iproopt/8569-0.jpg",
+        "shop-media/iproopt/8569-1.jpg"
+      ],
+      "source": "https://t.me/iproopt/8569",
+      "sizes": [
+        "M2 · 8/256–512 ГБ"
+      ],
+      "since": 8569,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "8585",
+      "name": "iMac 24\" M4 16/256 ГБ (CPO)",
+      "line": "Mac",
+      "color": "Silver / Blue",
+      "sku": "",
+      "price": 135600,
+      "old": 0,
+      "description": "Моноблок Apple iMac 24\" на чипе M4 (8C CPU / 8C GPU, 16 ГБ ОЗУ, 256 ГБ SSD), регион Гонконг, статус CPO, цвета Silver и Blue.",
+      "badge": "CPO",
+      "photos": [
+        "shop-media/iproopt/8585-0.jpg",
+        "shop-media/iproopt/8585-1.jpg"
+      ],
+      "source": "https://t.me/iproopt/8585",
+      "sizes": [
+        "M4 · 16/256 ГБ CPO"
+      ],
+      "since": 8585,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8678",
+      "name": "Sony PlayStation 5 Pro 2 ТБ CFI-7021",
+      "line": "PlayStation",
+      "color": "Белый",
+      "sku": "",
+      "price": 130000,
+      "old": 0,
+      "description": "Игровая консоль Sony PS5 Pro 2 ТБ (ревизия CFI-7021), новые RFB неактив в заводской упаковке.",
+      "badge": "RFB Запак",
+      "photos": [
+        "shop-media/iproopt/8678-0.jpg",
+        "shop-media/iproopt/8678-1.jpg"
+      ],
+      "source": "https://t.me/iproopt/8678",
+      "sizes": [
+        "2 ТБ · RFB неактив"
+      ],
+      "since": 8678,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8539",
+      "name": "PlayStation VR2 + игра Horizon",
+      "line": "PlayStation",
+      "color": "Белый",
+      "sku": "",
+      "price": 33600,
+      "old": 0,
+      "description": "Новые очки виртуальной реальности Sony PlayStation VR2 (регион Япония) в бандле с игрой Horizon.",
+      "badge": "Новый",
+      "photos": [
+        "shop-media/iproopt/8539-0.jpg"
+      ],
+      "source": "https://t.me/iproopt/8539",
+      "sizes": [
+        "Новый · Бандл Horizon"
+      ],
+      "since": 8539,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8684",
+      "name": "Геймпад Sony PlayStation 5 DualSense",
+      "line": "PlayStation",
+      "color": "Black / White",
+      "sku": "",
+      "price": 5500,
+      "old": 0,
+      "description": "Оригинальные беспроводные контроллеры Sony DualSense (Black / White) в наличии в количестве. Цена — 5 500 ₽, от 10 шт. — 5 300 ₽.",
+      "badge": "Опт от 10 шт.",
+      "photos": [
+        "shop-media/iproopt/8684-0.jpg"
+      ],
+      "source": "https://t.me/iproopt/8684",
+      "sizes": [
+        "Black / White · В наличии"
+      ],
+      "since": 8684,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8675",
+      "name": "Google Pixel 8 8/128 ГБ (CPO)",
+      "line": "Смартфоны",
+      "color": "Obsidian / Hazel / Rose",
+      "sku": "",
+      "price": 24400,
+      "old": 0,
+      "description": "Смартфоны Google Pixel 8 8/128 ГБ (регион Австралия), CPO запак с полным комплектом, внешне как новые. Цвета Obsidian, Hazel и Rose.",
+      "badge": "CPO Запак",
+      "photos": [
+        "shop-media/iproopt/8675-0.jpg"
+      ],
+      "source": "https://t.me/iproopt/8675",
+      "sizes": [
+        "8/128 ГБ · CPO Запак"
+      ],
+      "since": 8675,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8550",
+      "name": "Адвент-коллекция Dyson Supersonic Travel",
+      "line": "Dyson",
+      "color": "Синий",
+      "sku": "",
+      "price": 85000,
+      "old": 0,
+      "description": "Подарочная коллекция Dyson из 12 окошек: фен Supersonic Travel, средства Chitosan и Omega, массажная расчёска, аксессуары для укладки и дорожный чехол.",
+      "badge": "12 окошек",
+      "photos": [
+        "shop-media/iproopt/8550-0.jpg",
+        "shop-media/iproopt/8550-1.jpg"
+      ],
+      "source": "https://t.me/iproopt/8550",
+      "sizes": [
+        "Полный подарочный набор"
+      ],
+      "since": 8550,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Конфигурация / статус",
+  "logo": "shop-media/iproopt/logo.jpg",
+  "accent": "#2563EB",
+  "radius": 4
+}

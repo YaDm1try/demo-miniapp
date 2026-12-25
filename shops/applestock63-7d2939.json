@@ -1,0 +1,259 @@
+{
+  "slug": "applestock63-7d2939",
+  "brand": "Apple Stock",
+  "subtitle": "ТЕХНИКА APPLE В ТОЛЬЯТТИ",
+  "title": "Apple Stock — витрина",
+  "demoBanner": "Демо-витрина для Apple Stock · не официальный магазин",
+  "lines": [
+    "iPhone 17",
+    "iPhone 15",
+    "iPhone 14",
+    "iPhone 11–13",
+    "PlayStation"
+  ],
+  "theme": "streetwear-light",
+  "sizeSystem": "unique",
+  "manager": "applestock63_manager",
+  "vk": "",
+  "promo": "Гарантия 6 месяцев на б/у iPhone, Trade-In и рассрочка до 36 мес.",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "centered",
+    "heroStyle": "banner",
+    "cardAspect": "4:5",
+    "cover": "shop-media/applestock63/1164-0.jpg",
+    "city": "Тольятти"
+  },
+  "info": {
+    "title": "Apple Stock",
+    "about": "Apple Stock (ЭплСток) — магазин новой и проверенной б/у техники Apple и консолей в Тольятти. Рассрочка до 36 месяцев, Trade-In и гарантия 6 месяцев.",
+    "delivery": "Самовывоз из магазина в ТЦ «Ёлка» (1 этаж). Бронь и расчёт рассрочки — через менеджера @applestock63_manager.",
+    "showroom": "ТЦ «Ёлка», 1 этаж · ежедневно 10:00–21:00",
+    "address": "г. Тольятти, ТЦ «Ёлка», ул. 40 лет Победы, 33",
+    "terms": "Гарантия 6 месяцев на представленные б/у устройства, Trade-In и рассрочка до 36 месяцев. Телефон: +7 (987) 163-63-80.",
+    "trust": "Офлайн-магазин в ТЦ «Ёлка» и 6 месяцев гарантии на каждое устройство",
+    "telegram": "https://t.me/applestock63",
+    "channelLabel": "@applestock63",
+    "deliveryOptions": [
+      "Самовывоз (ТЦ «Ёлка»)",
+      "Рассрочка до 36 мес.",
+      "Trade-In"
+    ]
+  },
+  "products": [
+    {
+      "id": "1164",
+      "name": "iPhone 17 Pro Max 512 ГБ Silver",
+      "line": "iPhone 17",
+      "color": "Silver",
+      "sku": "",
+      "price": 119990,
+      "old": 0,
+      "description": "Отличное состояние, версия SIM + eSIM, состояние аккумулятора 98%. Комплект: телефон, провод, коробка. Гарантия 6 месяцев.",
+      "badge": "АКБ 98%",
+      "photos": [
+        "shop-media/applestock63/1164-0.jpg"
+      ],
+      "source": "https://t.me/applestock63/1164",
+      "sizes": [
+        "512 ГБ · АКБ 98%"
+      ],
+      "since": 1164,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1147",
+      "name": "iPhone 17 Pro Max 256 ГБ Blue",
+      "line": "iPhone 17",
+      "color": "Blue",
+      "sku": "",
+      "price": 93990,
+      "old": 0,
+      "description": "Отличное состояние, версия eSIM, аккумулятор 93%. Комплект: телефон, провод, коробка. Гарантия магазина 6 месяцев.",
+      "badge": "Гарантия 6 мес.",
+      "photos": [
+        "shop-media/applestock63/1147-0.jpg"
+      ],
+      "source": "https://t.me/applestock63/1147",
+      "sizes": [
+        "256 ГБ · АКБ 93% · eSIM"
+      ],
+      "since": 1147,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1116",
+      "name": "iPhone 17 Pro Max 256 ГБ Orange",
+      "line": "iPhone 17",
+      "color": "Orange",
+      "sku": "",
+      "price": 90990,
+      "old": 0,
+      "description": "Отличное состояние, версия eSIM, аккумулятор 96%. Полный комплект: телефон, провод и коробка. Гарантия 6 месяцев.",
+      "badge": "АКБ 96%",
+      "photos": [
+        "shop-media/applestock63/1116-0.jpg"
+      ],
+      "source": "https://t.me/applestock63/1116",
+      "sizes": [
+        "256 ГБ · АКБ 96% · eSIM"
+      ],
+      "since": 1116,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1124",
+      "name": "iPhone 17 256 ГБ Black",
+      "line": "iPhone 17",
+      "color": "Black",
+      "sku": "",
+      "price": 69990,
+      "old": 0,
+      "description": "Отличное состояние, версия eSIM, аккумулятор 100%. Комплект: телефон и провод. Гарантия магазина 6 месяцев.",
+      "badge": "АКБ 100%",
+      "photos": [
+        "shop-media/applestock63/1124-0.jpg"
+      ],
+      "source": "https://t.me/applestock63/1124",
+      "sizes": [
+        "256 ГБ · АКБ 100% · eSIM"
+      ],
+      "since": 1124,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1157",
+      "name": "iPhone 15 Pro Max 256 ГБ Black",
+      "line": "iPhone 15",
+      "color": "Black",
+      "sku": "",
+      "price": 60990,
+      "old": 0,
+      "description": "Отличное состояние, версия SIM + eSIM, аккумулятор 100%. Комплект: телефон, провод, коробка. Гарантия 6 месяцев.",
+      "badge": "АКБ 100%",
+      "photos": [
+        "shop-media/applestock63/1157-0.jpg"
+      ],
+      "source": "https://t.me/applestock63/1157",
+      "sizes": [
+        "256 ГБ · АКБ 100%"
+      ],
+      "since": 1157,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1156",
+      "name": "iPhone 15 Pro 128 ГБ Natural",
+      "line": "iPhone 15",
+      "color": "Natural",
+      "sku": "",
+      "price": 53990,
+      "old": 0,
+      "description": "Отличное состояние, версия SIM + eSIM, аккумулятор 100%. Комплект: телефон, провод, коробка. Гарантия 6 месяцев.",
+      "badge": "АКБ 100%",
+      "photos": [
+        "shop-media/applestock63/1156-0.jpg"
+      ],
+      "source": "https://t.me/applestock63/1156",
+      "sizes": [
+        "128 ГБ · АКБ 100%"
+      ],
+      "since": 1156,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1163",
+      "name": "iPhone 15 256 ГБ Black",
+      "line": "iPhone 15",
+      "color": "Black",
+      "sku": "",
+      "price": 44990,
+      "old": 0,
+      "description": "Отличное состояние, версия SIM + eSIM, аккумулятор 86%. Комплект: телефон, провод, коробка. Гарантия 6 месяцев.",
+      "badge": "Гарантия 6 мес.",
+      "photos": [
+        "shop-media/applestock63/1163-0.jpg"
+      ],
+      "source": "https://t.me/applestock63/1163",
+      "sizes": [
+        "256 ГБ · АКБ 86%"
+      ],
+      "since": 1163,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1154",
+      "name": "iPhone 14 Pro Max 128 ГБ Purple",
+      "line": "iPhone 14",
+      "color": "Purple",
+      "sku": "",
+      "price": 46990,
+      "old": 0,
+      "description": "Отличное состояние, версия SIM + eSIM, аккумулятор 100%. Комплект: телефон, провод, коробка. Гарантия 6 месяцев.",
+      "badge": "АКБ 100%",
+      "photos": [
+        "shop-media/applestock63/1154-0.jpg"
+      ],
+      "source": "https://t.me/applestock63/1154",
+      "sizes": [
+        "128 ГБ · АКБ 100%"
+      ],
+      "since": 1154,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1146",
+      "name": "iPhone 13 Pro Max 256 ГБ Gold",
+      "line": "iPhone 11–13",
+      "color": "Gold",
+      "sku": "",
+      "price": 39990,
+      "old": 0,
+      "description": "Отличное состояние, версия SIM + eSIM, аккумулятор 83%. Комплект: телефон, провод, коробка. Гарантия 6 месяцев.",
+      "badge": "Гарантия 6 мес.",
+      "photos": [
+        "shop-media/applestock63/1146-0.jpg"
+      ],
+      "source": "https://t.me/applestock63/1146",
+      "sizes": [
+        "256 ГБ · АКБ 83%"
+      ],
+      "since": 1146,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "1114",
+      "name": "Игра GTA 6 для PlayStation 5",
+      "line": "PlayStation",
+      "color": "",
+      "sku": "",
+      "price": 9990,
+      "old": 0,
+      "description": "Диск GTA 6 для PlayStation 5 в наличии в ЭплСток. Также можно подобрать геймпад, зарядную станцию, дисковод или консоль PS5.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/applestock63/1114-0.jpg"
+      ],
+      "source": "https://t.me/applestock63/1114",
+      "sizes": [
+        "Диск PS5 · В наличии"
+      ],
+      "since": 1114,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Память / состояние",
+  "logo": "shop-media/applestock63/logo.jpg",
+  "accent": "#0EA5E9",
+  "radius": 16
+}

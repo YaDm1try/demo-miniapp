@@ -1,0 +1,183 @@
+{
+  "slug": "street_one1-e33a4e",
+  "brand": "STREET ONE",
+  "subtitle": "КРОССОВКИ · С 2021 ГОДА",
+  "title": "STREET ONE — витрина",
+  "demoBanner": "Демо-витрина для STREET ONE · не официальный магазин",
+  "lines": [
+    "Adidas",
+    "Reebok",
+    "Native",
+    "Jordan",
+    "Moncler"
+  ],
+  "theme": "streetwear-light",
+  "sizeSystem": "eu",
+  "manager": "streetone_manager",
+  "vk": "",
+  "promo": "Бесплатная доставка по РФ · работаем с 2021 года",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "minimal",
+    "cardAspect": "4:5",
+    "cover": "shop-media/street_one1/24065-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "STREET ONE",
+    "about": "Street One — магазин качественной реплики кроссовок и зимней обуви по доступным ценам. Работаем с 2021 года.",
+    "delivery": "Бесплатная доставка по всей РФ на все модели в наличии.",
+    "showroom": "",
+    "address": "",
+    "terms": "Для подбора размера и оформления заказа пишите менеджеру @StreetOne_Manager.",
+    "trust": "Работаем с 2021 года · канал с отзывами @feedback_streetone",
+    "telegram": "https://t.me/street_one1",
+    "channelLabel": "@street_one1",
+    "deliveryOptions": [
+      "Бесплатная доставка по РФ",
+      "Заказ через @StreetOne_Manager"
+    ]
+  },
+  "products": [
+    {
+      "id": "24065",
+      "name": "Adidas Badbo 1.0",
+      "line": "Adidas",
+      "color": "",
+      "sku": "",
+      "price": 6690,
+      "old": 0,
+      "description": "Демисезонная модель Adidas Badbo 1.0 в наличии. Бесплатная доставка по РФ.",
+      "badge": "Осень / Весна",
+      "photos": [
+        "shop-media/street_one1/24065-0.jpg",
+        "shop-media/street_one1/24065-1.jpg",
+        "shop-media/street_one1/24065-2.jpg"
+      ],
+      "source": "https://t.me/street_one1/24065",
+      "sizes": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "since": 24065,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "24050",
+      "name": "Reebok Zig Kinetica Gore-Tex",
+      "line": "Reebok",
+      "color": "",
+      "sku": "",
+      "price": 6690,
+      "old": 0,
+      "description": "Зимние кроссовки Reebok Zig Kinetica с защитой Gore-Tex. В наличии, бесплатная доставка по РФ.",
+      "badge": "Gore-Tex",
+      "photos": [
+        "shop-media/street_one1/24050-0.jpg",
+        "shop-media/street_one1/24050-1.jpg",
+        "shop-media/street_one1/24050-2.jpg"
+      ],
+      "source": "https://t.me/street_one1/24050",
+      "sizes": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "since": 24050,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "24044",
+      "name": "Native Fitzsimmons",
+      "line": "Native",
+      "color": "",
+      "sku": "",
+      "price": 6590,
+      "old": 0,
+      "description": "Зимние ботинки Native Fitzsimmons в наличии. Бесплатная доставка по РФ.",
+      "badge": "Зимние",
+      "photos": [
+        "shop-media/street_one1/24044-0.jpg",
+        "shop-media/street_one1/24044-1.jpg",
+        "shop-media/street_one1/24044-2.jpg"
+      ],
+      "source": "https://t.me/street_one1/24044",
+      "sizes": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "since": 24044,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "24025",
+      "name": "Nike Air Jordan 5",
+      "line": "Jordan",
+      "color": "",
+      "sku": "",
+      "price": 6490,
+      "old": 0,
+      "description": "Кроссовки Nike Air Jordan 5 в наличии в размерах EU 41–46. Бесплатная доставка по РФ.",
+      "badge": "",
+      "photos": [
+        "shop-media/street_one1/24025-0.jpg",
+        "shop-media/street_one1/24025-1.jpg",
+        "shop-media/street_one1/24025-2.jpg"
+      ],
+      "source": "https://t.me/street_one1/24025",
+      "sizes": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "since": 24025,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "24009",
+      "name": "Moncler Gore-Tex (до -21°C)",
+      "line": "Moncler",
+      "color": "",
+      "sku": "",
+      "price": 7690,
+      "old": 0,
+      "description": "Зимние кроссовки Moncler с мембраной GORE-TEX на морозы до -21°C. Бесплатная доставка по РФ.",
+      "badge": "До -21°C",
+      "photos": [
+        "shop-media/street_one1/24009-0.jpg",
+        "shop-media/street_one1/24009-1.jpg",
+        "shop-media/street_one1/24009-2.jpg"
+      ],
+      "source": "https://t.me/street_one1/24009",
+      "sizes": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "since": 24009,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "logo": "shop-media/street_one1/logo.jpg",
+  "accent": "#1D4ED8",
+  "radius": 18
+}

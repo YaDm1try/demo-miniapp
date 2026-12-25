@@ -1,0 +1,266 @@
+{
+  "slug": "neylonov_electronics-dfa248",
+  "brand": "NEYLONOV ELECTRONICS",
+  "subtitle": "ОРИГИНАЛЬНАЯ ТЕХНИКА · С 2018",
+  "title": "NEYLONOV ELECTRONICS — витрина",
+  "demoBanner": "Демо-витрина для NEYLONOV ELECTRONICS · не официальный магазин",
+  "lines": [
+    "Смартфоны",
+    "Аудио",
+    "Смарт-часы",
+    "Ноутбуки и планшеты",
+    "Техника Dyson",
+    "Аксессуары"
+  ],
+  "theme": "streetwear-dark",
+  "sizeSystem": "unique",
+  "manager": "neylonov",
+  "vk": "",
+  "promo": "Оригинальная техника с гарантией · Работаем с 2018 года · @neylonov",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "minimal",
+    "cardAspect": "square",
+    "cover": "shop-media/neylonov_electronics/8727-0.jpg",
+    "city": "Москва"
+  },
+  "info": {
+    "title": "NEYLONOV ELECTRONICS",
+    "about": "NEYLONOV ELECTRONICS — оригинальная техника Apple, Samsung, Dyson и премиальные гаджеты с гарантией. На рынке с 2018 года.",
+    "delivery": "Доставка из Москвы и оперативная отправка по России. Подбор модели и оформление заказа через @neylonov.",
+    "showroom": "",
+    "address": "",
+    "terms": "Цены на модели с несколькими конфигурациями указаны «от». Наличие конкретных цветов и объёмов памяти уточняйте у @neylonov.",
+    "trust": "На рынке с 2018 года · Оригинальная техника с гарантией · 10 900 подписчиков",
+    "telegram": "https://t.me/neylonov_electronics",
+    "channelLabel": "@neylonov_electronics",
+    "deliveryOptions": [
+      "Доставка по Москве",
+      "Экспресс-доставка по РФ",
+      "Подбор у @neylonov"
+    ]
+  },
+  "products": [
+    {
+      "id": "8727",
+      "name": "iPhone 18 Pro 256 ГБ Black",
+      "line": "Смартфоны",
+      "color": "Black",
+      "sku": "",
+      "price": 124300,
+      "old": 0,
+      "description": "Оригинальный iPhone 18 Pro 256 ГБ в чёрном цвете (версия eSIM) с профессиональными камерами и премиальным корпусом.",
+      "badge": "Хит",
+      "photos": [
+        "shop-media/neylonov_electronics/8727-0.jpg"
+      ],
+      "source": "https://t.me/neylonov_electronics/8727",
+      "sizes": [
+        "256 ГБ · eSIM"
+      ],
+      "since": 8727,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8728",
+      "name": "Samsung Galaxy S26 Ultra",
+      "line": "Смартфоны",
+      "color": "Black / Blue / Violet / White",
+      "sku": "",
+      "price": 91650,
+      "old": 0,
+      "description": "Флагман Samsung S26 Ultra (S948B): версии 12/256 ГБ от 91 650 ₽ и 12/512 ГБ от 107 250 ₽ в цветах Black, Blue, Violet и White.",
+      "badge": "Флагман",
+      "photos": [
+        "shop-media/neylonov_electronics/8728-0.jpg"
+      ],
+      "source": "https://t.me/neylonov_electronics/8728",
+      "sizes": [
+        "12/256 и 12/512 ГБ"
+      ],
+      "since": 8728,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "8716",
+      "name": "iPhone 17 Pro Max 256 ГБ Silver",
+      "line": "Смартфоны",
+      "color": "Silver",
+      "sku": "",
+      "price": 112800,
+      "old": 0,
+      "description": "iPhone 17 Pro Max 256 ГБ в сдержанном оттенке Silver (eSIM) — запас памяти под съёмку ProRAW и 4K-видео.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/neylonov_electronics/8716-0.jpg"
+      ],
+      "source": "https://t.me/neylonov_electronics/8716",
+      "sizes": [
+        "256 ГБ · eSIM"
+      ],
+      "since": 8716,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8732",
+      "name": "Apple AirPods Pro 3",
+      "line": "Аудио",
+      "color": "Белый",
+      "sku": "",
+      "price": 18500,
+      "old": 0,
+      "description": "Оригинальные AirPods Pro 3 с усиленным в 2 раза шумоподавлением по сравнению с Pro 2 и защитой от пыли и воды по стандарту IP57.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/neylonov_electronics/8732-0.jpg"
+      ],
+      "source": "https://t.me/neylonov_electronics/8732",
+      "sizes": [
+        "Оригинал · IP57"
+      ],
+      "since": 8732,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8702",
+      "name": "Яндекс Станция Мини 3 Про",
+      "line": "Аудио",
+      "color": "Чёрная / серая / синяя / зелёная",
+      "sku": "",
+      "price": 11500,
+      "old": 0,
+      "description": "Умная колонка Яндекс Станция Мини 3 Про: синяя — 11 500 ₽, чёрная, серая и зелёная — 12 000 ₽.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/neylonov_electronics/8702-0.jpg"
+      ],
+      "source": "https://t.me/neylonov_electronics/8702",
+      "sizes": [
+        "4 цвета в наличии"
+      ],
+      "since": 8702,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "8688",
+      "name": "Apple Watch Series 12",
+      "line": "Смарт-часы",
+      "color": "Black / Bronze / Gold / Gray",
+      "sku": "",
+      "price": 36990,
+      "old": 0,
+      "description": "Apple Watch 12: 42 мм (Bronze — 36 990 ₽, Black — 37 990 ₽) и 46 мм (Space Gray — 39 990 ₽, Gold — 41 990 ₽), ремешки S/M и M/L.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/neylonov_electronics/8688-0.jpg"
+      ],
+      "source": "https://t.me/neylonov_electronics/8688",
+      "sizes": [
+        "42 мм и 46 мм"
+      ],
+      "since": 8688,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "8687",
+      "name": "MacBook Air 15 (M4)",
+      "line": "Ноутбуки и планшеты",
+      "color": "Starlight / Midnight / Sky Blue",
+      "sku": "",
+      "price": 138990,
+      "old": 0,
+      "description": "Оригинальный 15-дюймовый MacBook Air на чипе M4 в цветах Starlight, Midnight и Sky Blue по единой цене 138 990 ₽.",
+      "badge": "M4",
+      "photos": [
+        "shop-media/neylonov_electronics/8687-0.jpg"
+      ],
+      "source": "https://t.me/neylonov_electronics/8687",
+      "sizes": [
+        "15\" · Чип M4"
+      ],
+      "since": 8687,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8693",
+      "name": "iPad 11 A16 (2025) 128 ГБ Wi-Fi",
+      "line": "Ноутбуки и планшеты",
+      "color": "Blue / Silver / Pink",
+      "sku": "",
+      "price": 41890,
+      "old": 0,
+      "description": "Планшет iPad 11 на чипе A16 (2025), 128 ГБ Wi-Fi: Blue и Silver — 41 890 ₽, Pink — 42 090 ₽.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/neylonov_electronics/8693-0.jpg"
+      ],
+      "source": "https://t.me/neylonov_electronics/8693",
+      "sizes": [
+        "128 ГБ · Wi-Fi"
+      ],
+      "since": 8693,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "8692",
+      "name": "Dyson Gen5 SV23 Detect Absolute",
+      "line": "Техника Dyson",
+      "color": "Purple",
+      "sku": "",
+      "price": 66890,
+      "old": 0,
+      "description": "Оригинальный беспроводной пылесос Dyson Gen5 SV23 Detect Absolute в фирменном цвете Purple.",
+      "badge": "Оригинал",
+      "photos": [
+        "shop-media/neylonov_electronics/8692-0.jpg"
+      ],
+      "source": "https://t.me/neylonov_electronics/8692",
+      "sizes": [
+        "Purple · Оригинал"
+      ],
+      "since": 8692,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "8703",
+      "name": "Чехол Pitaka Ultra Slim Case",
+      "line": "Аксессуары",
+      "color": "Карбон / арамид",
+      "sku": "",
+      "price": 7500,
+      "old": 0,
+      "description": "Ультратонкий чехол Pitaka из арамидного волокна для iPhone 17 / 18 Pro Max — толщина 0,85 мм и вес 17,85 г.",
+      "badge": "0,85 мм",
+      "photos": [
+        "shop-media/neylonov_electronics/8703-0.jpg",
+        "shop-media/neylonov_electronics/8703-1.jpg",
+        "shop-media/neylonov_electronics/8703-2.jpg"
+      ],
+      "source": "https://t.me/neylonov_electronics/8703",
+      "sizes": [
+        "iPhone 17 / 18 Pro Max"
+      ],
+      "since": 8703,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Комплектация",
+  "logo": "shop-media/neylonov_electronics/logo.jpg",
+  "accent": "#3B82F6",
+  "radius": 10
+}

@@ -1,0 +1,273 @@
+{
+  "slug": "make_up_haul-9a0210",
+  "brand": "Make Up Haul",
+  "subtitle": "ЛЮКСОВАЯ КОСМЕТИКА · ОРИГИНАЛ",
+  "title": "Make Up Haul — витрина",
+  "demoBanner": "Демо-витрина для Make Up Haul · не официальный магазин",
+  "lines": [
+    "Макияж",
+    "Наборы",
+    "Уход",
+    "Косметички"
+  ],
+  "theme": "nordic-linen",
+  "sizeSystem": "unique",
+  "manager": "makeuphaol",
+  "vk": "",
+  "promo": "100% оригинал Dior, Rhode, Gisou, Charlotte Tilbury и Glossier — в наличии и под заказ",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "centered",
+    "heroStyle": "minimal",
+    "cardAspect": "square",
+    "cover": "shop-media/make_up_haul/20651-0.jpg",
+    "city": ""
+  },
+  "info": {
+    "title": "Make Up Haul",
+    "about": "Магазин оригинальной люксовой косметики брендов, недоступных в России: Dior, Rhode, Gisou, Charlotte Tilbury, Glossier, Rare Beauty, Fenty Beauty и Victoria's Secret.",
+    "delivery": "Позиции из витрины в наличии, также доступен выкуп зарубежных брендов под заказ. Способ доставки уточняйте у @makeuphaol.",
+    "showroom": "",
+    "address": "",
+    "terms": "Заказы принимаются исключительно через аккаунт @makeuphaol — других менеджеров у магазина нет.",
+    "trust": "Строго 100% оригинал · 5 270 подписчиков в Telegram",
+    "telegram": "https://t.me/make_up_haul",
+    "channelLabel": "@make_up_haul",
+    "deliveryOptions": [
+      "Отправка из наличия",
+      "Выкуп под заказ",
+      "Заказ · @makeuphaol"
+    ]
+  },
+  "products": [
+    {
+      "id": "20651",
+      "name": "Палетка хайлайтеров Dior Backstage 007 Iced Honey Glow",
+      "line": "Макияж",
+      "color": "007 Iced Honey Glow",
+      "sku": "",
+      "price": 6290,
+      "old": 0,
+      "description": "Знаменитая палетка хайлайтеров Dior Backstage в новом оттенке 007 Iced Honey Glow. Строго оригинал, в наличии.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/make_up_haul/20651-0.jpg",
+        "shop-media/make_up_haul/20651-1.jpg",
+        "shop-media/make_up_haul/20651-2.jpg"
+      ],
+      "source": "https://t.me/make_up_haul/20651",
+      "sizes": [
+        "Оттенок 007 · В наличии"
+      ],
+      "since": 20651,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20646",
+      "name": "Палетка хайлайтеров Dior Backstage 006 Icy Rosy Glow",
+      "line": "Макияж",
+      "color": "006 Icy Rosy Glow",
+      "sku": "",
+      "price": 6290,
+      "old": 0,
+      "description": "Обновлённая палетка хайлайтеров Dior Backstage в новом холодном розовом оттенке 006 Icy Rosy Glow. Строго оригинал, в наличии.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/make_up_haul/20646-0.jpg",
+        "shop-media/make_up_haul/20646-1.jpg",
+        "shop-media/make_up_haul/20646-2.jpg"
+      ],
+      "source": "https://t.me/make_up_haul/20646",
+      "sizes": [
+        "Оттенок 006 · В наличии"
+      ],
+      "since": 20646,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20601",
+      "name": "Медальон-бальзам Dior Limited Edition Lip Balm",
+      "line": "Макияж",
+      "color": "",
+      "sku": "",
+      "price": 14990,
+      "old": 0,
+      "description": "Коллекционный лимитированный бальзам для губ Dior в футляре-медальоне. Оригинал, в наличии.",
+      "badge": "Лимитка",
+      "photos": [
+        "shop-media/make_up_haul/20601-0.jpg",
+        "shop-media/make_up_haul/20601-1.jpg",
+        "shop-media/make_up_haul/20601-2.jpg"
+      ],
+      "source": "https://t.me/make_up_haul/20601",
+      "sizes": [
+        "Лимитка · В наличии"
+      ],
+      "since": 20601,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20627",
+      "name": "Лимитированный набор Dior Addict с косметичкой",
+      "line": "Наборы",
+      "color": "001 Pink",
+      "sku": "",
+      "price": 10500,
+      "old": 0,
+      "description": "В наборе: бальзам Dior Addict Lip Glow 001 Pink (3,2 г), блеск Dior Addict Lip Maximizer 001 Pink и лимитированная косметичка Dior.",
+      "badge": "Лимитка",
+      "photos": [
+        "shop-media/make_up_haul/20627-0.jpg",
+        "shop-media/make_up_haul/20627-1.jpg"
+      ],
+      "source": "https://t.me/make_up_haul/20627",
+      "sizes": [
+        "3 позиции · 001 Pink"
+      ],
+      "since": 20627,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20633",
+      "name": "Набор Gisou Glaze Duo Set для губ",
+      "line": "Наборы",
+      "color": "",
+      "sku": "",
+      "price": 6990,
+      "old": 0,
+      "description": "Набор из бестселлеров Gisou в наличии: питательная маска для губ и масло для губ.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/make_up_haul/20633-0.jpg",
+        "shop-media/make_up_haul/20633-1.jpg"
+      ],
+      "source": "https://t.me/make_up_haul/20633",
+      "sizes": [
+        "Маска + масло для губ"
+      ],
+      "since": 20633,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20662",
+      "name": "Лимитированный набор бальзамов Glossier в чехле",
+      "line": "Наборы",
+      "color": "Ginger Snap + Peppermint",
+      "sku": "",
+      "price": 2990,
+      "old": 3690,
+      "description": "Набор из 2 бальзамов в чехле: Ginger Snap (корица, имбирь, мускатный орех) и Peppermint Bark (белый шоколад, перечная мята, леденец-трость).",
+      "badge": "Последний",
+      "photos": [
+        "shop-media/make_up_haul/20662-0.jpg",
+        "shop-media/make_up_haul/20662-1.jpg"
+      ],
+      "source": "https://t.me/make_up_haul/20662",
+      "sizes": [
+        "2 бальзама · В наличии"
+      ],
+      "since": 20662,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20623",
+      "name": "Набор Rhode: патчи Peptide Eye Prep + маска Lip Boost",
+      "line": "Уход",
+      "color": "",
+      "sku": "",
+      "price": 6200,
+      "old": 0,
+      "description": "Готовый дуэт ухода Rhode в наличии: гидрогелевые патчи Peptide Eye Prep и мятная маска для губ Lip Boost.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/make_up_haul/20623-0.jpg",
+        "shop-media/make_up_haul/20623-1.jpg"
+      ],
+      "source": "https://t.me/make_up_haul/20623",
+      "sizes": [
+        "Патчи + маска для губ"
+      ],
+      "since": 20623,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20609",
+      "name": "Лосьон для тела La Sultane de Saba Turkish Delight",
+      "line": "Уход",
+      "color": "Loukoum Turkish Delight",
+      "sku": "",
+      "price": 3590,
+      "old": 5500,
+      "description": "Аюрведический лосьон 200 мл с маслами ши, сладкого миндаля и кокосовым молоком. Сатиновая текстура и стойкий аромат медового сиропа.",
+      "badge": "Последний",
+      "photos": [
+        "shop-media/make_up_haul/20609-0.jpg",
+        "shop-media/make_up_haul/20609-1.jpg"
+      ],
+      "source": "https://t.me/make_up_haul/20609",
+      "sizes": [
+        "200 мл · Последний"
+      ],
+      "since": 20609,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20613",
+      "name": "Мист Victoria's Secret Golden Saffron Amber",
+      "line": "Уход",
+      "color": "Golden Saffron Amber",
+      "sku": "",
+      "price": 2290,
+      "old": 2990,
+      "description": "Тёплый цветочный мист для тела и волос: итальянский мандарин, шафран, иланг-иланг, тубероза, жидкий янтарь, красное дерево и бобы тонка.",
+      "badge": "Скидка",
+      "photos": [
+        "shop-media/make_up_haul/20613-0.jpg",
+        "shop-media/make_up_haul/20613-1.jpg"
+      ],
+      "source": "https://t.me/make_up_haul/20613",
+      "sizes": [
+        "В наличии"
+      ],
+      "since": 20613,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20629",
+      "name": "Косметичка Charlotte Tilbury Makeup Bag of Dreams",
+      "line": "Косметички",
+      "color": "",
+      "sku": "",
+      "price": 4990,
+      "old": 0,
+      "description": "Знаменитая косметичка Charlotte Tilbury в наличии во всех трёх размерах: Mini — 4 990 ₽, Medium — 5 390 ₽, Large — 6 490 ₽.",
+      "badge": "3 размера",
+      "photos": [
+        "shop-media/make_up_haul/20629-0.jpg",
+        "shop-media/make_up_haul/20629-1.jpg",
+        "shop-media/make_up_haul/20629-2.jpg"
+      ],
+      "source": "https://t.me/make_up_haul/20629",
+      "sizes": [
+        "Mini / Medium / Large"
+      ],
+      "since": 20629,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    }
+  ],
+  "optionLabel": "Оттенок / формат",
+  "logo": "shop-media/make_up_haul/logo.jpg",
+  "accent": "#B85D6F",
+  "radius": 14
+}

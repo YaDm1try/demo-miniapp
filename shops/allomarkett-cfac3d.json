@@ -1,0 +1,280 @@
+{
+  "slug": "allomarkett-cfac3d",
+  "brand": "АЛЛО маркет",
+  "subtitle": "APPLE И ГЕЙМИНГ В КУРГАНЕ",
+  "title": "АЛЛО маркет — витрина",
+  "demoBanner": "Демо-витрина для АЛЛО маркет · не официальный магазин",
+  "lines": [
+    "iPhone",
+    "iPhone б/у",
+    "Samsung",
+    "MacBook",
+    "Игровые консоли",
+    "Гейминг"
+  ],
+  "theme": "streetwear-dark",
+  "sizeSystem": "unique",
+  "manager": "allomrkt",
+  "vk": "",
+  "promo": "Оригинальная техника Apple, Trade-In, ремонт и гарантия 3 месяца",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "banner",
+    "cardAspect": "square",
+    "cover": "shop-media/allomarkett/9658-0.jpg",
+    "city": "Курган"
+  },
+  "info": {
+    "title": "АЛЛО маркет",
+    "about": "АЛЛО маркет — оригинальная техника Apple, игровые консоли и гаджеты в Кургане. Продажа новой и проверенной б/у техники, выкуп, Trade-In, ремонт и кредит.",
+    "delivery": "Самовывоз из магазина в Кургане на К. Маркса, 117. Уточнение наличия и бронь — @allomrkt или 8-961-570-7770.",
+    "showroom": "Магазин на К. Маркса, 117 · ежедневно 11:00–21:00",
+    "address": "г. Курган, ул. К. Маркса, 117",
+    "terms": "Цены указаны за наличный расчёт (доступны другие способы оплаты и кредит). На проверенную технику действует гарантия 3 месяца.",
+    "trust": "Офлайн-магазин в Кургане, проверка устройств и гарантия 3 месяца",
+    "telegram": "https://t.me/allomarkett",
+    "channelLabel": "@allomarkett",
+    "deliveryOptions": [
+      "Самовывоз (К. Маркса, 117)",
+      "Trade-In и выкуп",
+      "Кредит / наличный расчёт"
+    ]
+  },
+  "products": [
+    {
+      "id": "9658",
+      "name": "iPhone 17 Pro 256 ГБ Silver",
+      "line": "iPhone",
+      "color": "Silver",
+      "sku": "",
+      "price": 104990,
+      "old": 0,
+      "description": "Состояние нового телефона: АКБ 100% (0 циклов), версия SIM + eSIM, полный комплект и гарантия 3 месяца. Цена указана за наличные (другой способ оплаты — 115 990 ₽).",
+      "badge": "0 циклов",
+      "photos": [
+        "shop-media/allomarkett/9658-0.jpg",
+        "shop-media/allomarkett/9658-1.jpg",
+        "shop-media/allomarkett/9658-2.jpg"
+      ],
+      "source": "https://t.me/allomarkett/9658",
+      "sizes": [
+        "256 ГБ · АКБ 100% · 0 ц."
+      ],
+      "since": 9658,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9680",
+      "name": "iPhone 17 256 ГБ Blue",
+      "line": "iPhone б/у",
+      "color": "Blue",
+      "sku": "",
+      "price": 61990,
+      "old": 0,
+      "description": "Отличное состояние (есть потёртости около кнопки Camera Control), версия eSIM, АКБ 94%, полный комплект и гарантия 3 месяца. Цена за наличные (другой способ — 68 990 ₽).",
+      "badge": "Гарантия 3 мес.",
+      "photos": [
+        "shop-media/allomarkett/9680-0.jpg",
+        "shop-media/allomarkett/9680-1.jpg",
+        "shop-media/allomarkett/9680-2.jpg"
+      ],
+      "source": "https://t.me/allomarkett/9680",
+      "sizes": [
+        "256 ГБ · АКБ 94% · eSIM"
+      ],
+      "since": 9680,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9611",
+      "name": "Samsung Z Fold 8 Ultra 256 ГБ",
+      "line": "Samsung",
+      "color": "Cream",
+      "sku": "",
+      "price": 129990,
+      "old": 0,
+      "description": "Новый, не активирован. Версия SIM + eSIM в цвете Cream, полный оригинальный комплект и гарантия 3 месяца. Цена за наличные (другой способ оплаты — 142 990 ₽).",
+      "badge": "Новый",
+      "photos": [
+        "shop-media/allomarkett/9611-0.jpg",
+        "shop-media/allomarkett/9611-1.jpg",
+        "shop-media/allomarkett/9611-2.jpg"
+      ],
+      "source": "https://t.me/allomarkett/9611",
+      "sizes": [
+        "256 ГБ · Не активирован"
+      ],
+      "since": 9611,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9639",
+      "name": "MacBook Air 13″ M1 8/256 ГБ",
+      "line": "MacBook",
+      "color": "Space Gray",
+      "sku": "",
+      "price": 45990,
+      "old": 0,
+      "description": "Отличное состояние (потёртость на углу), без ремонтов и вскрытий. АКБ 100% (25 циклов заряда), полный оригинальный комплект, гарантия 3 месяца. Цена за наличные.",
+      "badge": "АКБ 100%",
+      "photos": [
+        "shop-media/allomarkett/9639-0.jpg",
+        "shop-media/allomarkett/9639-1.jpg",
+        "shop-media/allomarkett/9639-2.jpg"
+      ],
+      "source": "https://t.me/allomarkett/9639",
+      "sizes": [
+        "8/256 ГБ · АКБ 100%"
+      ],
+      "since": 9639,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9674",
+      "name": "PlayStation 5 Blu-Ray 825 ГБ",
+      "line": "Игровые консоли",
+      "color": "White",
+      "sku": "",
+      "price": 69990,
+      "old": 0,
+      "description": "Дисковая версия PS5 825 ГБ в отличном состоянии (есть следы эксплуатации). В комплекте 2 джойстика, кабель питания, HDMI и гарантия 3 месяца. Цена за наличные.",
+      "badge": "2 геймпада",
+      "photos": [
+        "shop-media/allomarkett/9674-0.jpg",
+        "shop-media/allomarkett/9674-1.jpg",
+        "shop-media/allomarkett/9674-2.jpg"
+      ],
+      "source": "https://t.me/allomarkett/9674",
+      "sizes": [
+        "825 ГБ · 2 геймпада"
+      ],
+      "since": 9674,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9644",
+      "name": "Xbox Series X 1 ТБ",
+      "line": "Игровые консоли",
+      "color": "Black",
+      "sku": "",
+      "price": 64990,
+      "old": 0,
+      "description": "Xbox Series X 1 ТБ в идеальном состоянии. Полный оригинальный комплект плюс портативный аккумулятор, гарантия 3 месяца. Цена за наличные (другой способ — 71 990 ₽).",
+      "badge": "Идеал",
+      "photos": [
+        "shop-media/allomarkett/9644-0.jpg",
+        "shop-media/allomarkett/9644-1.jpg",
+        "shop-media/allomarkett/9644-2.jpg"
+      ],
+      "source": "https://t.me/allomarkett/9644",
+      "sizes": [
+        "1 ТБ · Полный комплект"
+      ],
+      "since": 9644,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9649",
+      "name": "Xbox Series S 512 ГБ",
+      "line": "Игровые консоли",
+      "color": "White",
+      "sku": "",
+      "price": 44990,
+      "old": 0,
+      "description": "Xbox Series S 512 ГБ в отличном состоянии, приставка не вскрывалась. Полный оригинальный комплект и гарантия 3 месяца. Цена за наличные (другой способ — 49 990 ₽).",
+      "badge": "Гарантия 3 мес.",
+      "photos": [
+        "shop-media/allomarkett/9649-0.jpg",
+        "shop-media/allomarkett/9649-1.jpg",
+        "shop-media/allomarkett/9649-2.jpg"
+      ],
+      "source": "https://t.me/allomarkett/9649",
+      "sizes": [
+        "512 ГБ · Полный компл."
+      ],
+      "since": 9649,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9624",
+      "name": "Nintendo Switch 2 256 ГБ",
+      "line": "Игровые консоли",
+      "color": "",
+      "sku": "",
+      "price": 39990,
+      "old": 0,
+      "description": "Идеальное состояние, наклеено защитное стекло. 256 ГБ встроенной памяти + карта памяти на 256 ГБ. Полный оригинальный комплект (без коробки), гарантия 3 месяца.",
+      "badge": "+256 ГБ карта",
+      "photos": [
+        "shop-media/allomarkett/9624-0.jpg",
+        "shop-media/allomarkett/9624-1.jpg",
+        "shop-media/allomarkett/9624-2.jpg"
+      ],
+      "source": "https://t.me/allomarkett/9624",
+      "sizes": [
+        "256+256 ГБ · Идеал"
+      ],
+      "since": 9624,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9629",
+      "name": "Мышь Razer Naga V3 Pro",
+      "line": "Гейминг",
+      "color": "Black",
+      "sku": "",
+      "price": 14990,
+      "old": 0,
+      "description": "Игровая мышь Razer Naga V3 Pro в идеальном состоянии: магнитные боковые панели, донгл с переходником, кабель, коробка и гарантия 3 месяца. Цена за наличные.",
+      "badge": "Идеал",
+      "photos": [
+        "shop-media/allomarkett/9629-0.jpg",
+        "shop-media/allomarkett/9629-1.jpg",
+        "shop-media/allomarkett/9629-2.jpg"
+      ],
+      "source": "https://t.me/allomarkett/9629",
+      "sizes": [
+        "Полный комплект · Б/у"
+      ],
+      "since": 9629,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9606",
+      "name": "iPhone 13 128 ГБ Green",
+      "line": "iPhone б/у",
+      "color": "Green",
+      "sku": "",
+      "price": 23990,
+      "old": 0,
+      "description": "Идеальное состояние (несколько микроточек на торцах), SIM + eSIM, АКБ 80%, полный оригинальный комплект и гарантия 3 месяца. Цена за наличные (другой способ — 26 990 ₽).",
+      "badge": "Гарантия 3 мес.",
+      "photos": [
+        "shop-media/allomarkett/9606-0.jpg",
+        "shop-media/allomarkett/9606-1.jpg",
+        "shop-media/allomarkett/9606-2.jpg"
+      ],
+      "source": "https://t.me/allomarkett/9606",
+      "sizes": [
+        "128 ГБ · АКБ 80%"
+      ],
+      "since": 9606,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Память / состояние",
+  "logo": "shop-media/allomarkett/logo.jpg",
+  "accent": "#3B82F6",
+  "radius": 14
+}

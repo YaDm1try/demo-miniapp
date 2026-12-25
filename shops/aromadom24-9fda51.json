@@ -1,0 +1,265 @@
+{
+  "slug": "aromadom24-9fda51",
+  "brand": "Aromadom24",
+  "subtitle": "ПАРФЮМЕРНЫЙ СТИЛИСТ",
+  "title": "Aromadom24 — витрина",
+  "demoBanner": "Демо-витрина для Aromadom24 · не официальный магазин",
+  "lines": [
+    "Ароматы ОАЭ",
+    "Ниша и люкс",
+    "Гурманика",
+    "Наборы"
+  ],
+  "theme": "noir-luxury",
+  "sizeSystem": "unique",
+  "manager": "zhanna_044",
+  "vk": "",
+  "promo": "Индивидуальный подбор ароматов · флаконы, наборы и распив",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "portrait",
+    "cover": "shop-media/aromadom24/6640-0.jpg",
+    "city": "Крым"
+  },
+  "info": {
+    "title": "Aromadom24",
+    "about": "Парфюмерный стилист Жанна: индивидуальный подбор ароматов, оригинальные парфюмы ОАЭ, нишевые и люксовые позиции, подарочные наборы и распив.",
+    "delivery": "Доставка по Крыму и всей России. Для заказа и подбора: @zhanna_044 или +7 (978) 127-03-02.",
+    "showroom": "",
+    "address": "Крым · отправка по всей РФ",
+    "terms": "Заказ ароматов в наличии и под заказ через @zhanna_044.",
+    "trust": "Персональный подбор от парфюмерного стилиста · более 2 800 подписчиков",
+    "telegram": "https://t.me/aromadom24",
+    "channelLabel": "@aromadom24",
+    "deliveryOptions": [
+      "Доставка по Крыму",
+      "Доставка по России",
+      "Индивидуальный подбор"
+    ]
+  },
+  "products": [
+    {
+      "id": "6640",
+      "name": "Risala Elite Buonasera (House of Armaf)",
+      "line": "Ароматы ОАЭ",
+      "color": "Оригинал ОАЭ",
+      "sku": "",
+      "price": 4000,
+      "old": 0,
+      "description": "Зелёное яблоко, бергамот, имбирь, белая орхидея, магнолия, пион, сливочная ваниль, сандал и мускус. Флакон 75 мл в подарочной упаковке — 4 000 ₽.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/aromadom24/6640-0.jpg"
+      ],
+      "source": "https://t.me/aromadom24/6640",
+      "sizes": [
+        "75 мл"
+      ],
+      "since": 6640,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6633",
+      "name": "Tom Ford Tobacco Chocolat",
+      "line": "Ниша и люкс",
+      "color": "Унисекс",
+      "sku": "",
+      "price": 500,
+      "old": 0,
+      "description": "Горький тёмный шоколад, тёплый табак, какао и пряные древесные оттенки. Распив: 5 мл — 500 ₽, 10 мл — 800 ₽; флакон 100 мл — 4 000 ₽.",
+      "badge": "Хит",
+      "photos": [
+        "shop-media/aromadom24/6633-0.jpg"
+      ],
+      "source": "https://t.me/aromadom24/6633",
+      "sizes": [
+        "5 / 10 / 100 мл"
+      ],
+      "since": 6633,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "6639",
+      "name": "Rue Broca Théorème Femme",
+      "line": "Ароматы ОАЭ",
+      "color": "Оригинал",
+      "sku": "",
+      "price": 400,
+      "old": 0,
+      "description": "Бергамот, чувственное сердце туберозы и тёплый ванильно-мускусный шлейф. Распив: 5 мл — 400 ₽, 10 мл — 700 ₽; флакон 90 мл — 3 500 ₽.",
+      "badge": "Распив / флакон",
+      "photos": [
+        "shop-media/aromadom24/6639-0.jpg"
+      ],
+      "source": "https://t.me/aromadom24/6639",
+      "sizes": [
+        "5 / 10 / 90 мл"
+      ],
+      "since": 6639,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "6582",
+      "name": "Lattafa Give Me Gourmand Berry On Top",
+      "line": "Гурманика",
+      "color": "Оригинал ОАЭ",
+      "sku": "",
+      "price": 3500,
+      "old": 0,
+      "description": "Клубника, взбитые сливки и кремовый ванильный шлейф во флаконе в форме десерта. Оригинал ОАЭ, 100 мл — 3 500 ₽.",
+      "badge": "Вирусный хит",
+      "photos": [
+        "shop-media/aromadom24/6582-0.jpg"
+      ],
+      "source": "https://t.me/aromadom24/6582",
+      "sizes": [
+        "100 мл"
+      ],
+      "since": 6582,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6626",
+      "name": "Набор 3 аромата по 30 мл (Marshmallow, Go Mango, Ba Ha Mas)",
+      "line": "Наборы",
+      "color": "Оригинал",
+      "sku": "",
+      "price": 4000,
+      "old": 0,
+      "description": "Три оригинальных аромата по 30 мл: нежная гурманика Marshmallow, спелое манго Go Mango и тропическая свежесть Ba Ha Mas. Цена набора — 4 000 ₽.",
+      "badge": "Подарочный",
+      "photos": [
+        "shop-media/aromadom24/6626-0.jpg",
+        "shop-media/aromadom24/6626-1.jpg",
+        "shop-media/aromadom24/6626-2.jpg"
+      ],
+      "source": "https://t.me/aromadom24/6626",
+      "sizes": [
+        "Набор 3 × 30 мл"
+      ],
+      "since": 6626,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6623",
+      "name": "Armaf Odyssey — Сладкое трио 3 × 30 мл",
+      "line": "Наборы",
+      "color": "Оригинал",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Подарочный набор из трёх оригинальных ароматов по 30 мл: Odyssey Candee, Odyssey Marshmallow и Odyssey Dubai Chocolat.",
+      "badge": "Набор",
+      "photos": [
+        "shop-media/aromadom24/6623-0.jpg",
+        "shop-media/aromadom24/6623-1.jpg",
+        "shop-media/aromadom24/6623-2.jpg"
+      ],
+      "source": "https://t.me/aromadom24/6623",
+      "sizes": [
+        "Набор 3 × 30 мл"
+      ],
+      "since": 6623,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6629",
+      "name": "Uomo Rosso — мужской набор 4 в 1",
+      "line": "Наборы",
+      "color": "Оригинал ОАЭ",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Свеже-сладкий пряно-ванильный аромат (лаванда, кардамон, чёрный перец, ваниль, бобы тонка, ладан). В наборе: парфюм 100 мл, гель для душа, дезодорант и шампунь.",
+      "badge": "Мужской",
+      "photos": [
+        "shop-media/aromadom24/6629-0.jpg",
+        "shop-media/aromadom24/6629-1.jpg"
+      ],
+      "source": "https://t.me/aromadom24/6629",
+      "sizes": [
+        "Набор 4 в 1 · 100 мл"
+      ],
+      "since": 6629,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6637",
+      "name": "Modern Discovery Set 10 × 12 мл",
+      "line": "Наборы",
+      "color": "Мужской набор",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Подарочный сет из 10 мужских ароматов по 12 мл (общий объём 120 мл), включая Clive Christian Blonde Amber и Bvlgari Tygar.",
+      "badge": "10 ароматов",
+      "photos": [
+        "shop-media/aromadom24/6637-0.jpg"
+      ],
+      "source": "https://t.me/aromadom24/6637",
+      "sizes": [
+        "Набор 120 мл"
+      ],
+      "since": 6637,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6634",
+      "name": "YSL Babycat Raw Bourbon",
+      "line": "Ниша и люкс",
+      "color": "Унисекс",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Тёмная пряная ваниль с лёгкой дымностью, бархатистой замшей, перцем, шафраном и ладаном. Унисекс.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/aromadom24/6634-0.jpg"
+      ],
+      "source": "https://t.me/aromadom24/6634",
+      "sizes": [
+        "Флакон · Новинка"
+      ],
+      "since": 6634,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "6581",
+      "name": "Lattafa Cookie Crave",
+      "line": "Гурманика",
+      "color": "Шоколадное печенье",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Гурманский аромат с нотами сливочного масла, какао, свежеиспечённого печенья, тёплого молока и сахара.",
+      "badge": "Гурманика",
+      "photos": [
+        "shop-media/aromadom24/6581-0.jpg"
+      ],
+      "source": "https://t.me/aromadom24/6581",
+      "sizes": [
+        "Флакон"
+      ],
+      "since": 6581,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Объём / формат",
+  "logo": "shop-media/aromadom24/logo.jpg",
+  "accent": "#C8A165",
+  "radius": 6
+}

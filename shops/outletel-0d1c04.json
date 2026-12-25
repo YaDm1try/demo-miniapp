@@ -1,0 +1,286 @@
+{
+  "slug": "outletel-0d1c04",
+  "brand": "AROMATIKA CLUB",
+  "subtitle": "КОСМЕТИКА ОРИГИНАЛ",
+  "title": "AROMATIKA CLUB — витрина",
+  "demoBanner": "Демо-витрина для AROMATIKA CLUB · не официальный магазин",
+  "lines": [
+    "Наборы",
+    "Макияж",
+    "Губы",
+    "Мисты и уход"
+  ],
+  "theme": "nordic-linen",
+  "sizeSystem": "unique",
+  "manager": "valentina759",
+  "vk": "",
+  "promo": "Оригинальная люксовая косметика · опт и розница, отправки каждый день",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "4:5",
+    "cover": "shop-media/outletel/56967-0.jpg",
+    "city": "Москва"
+  },
+  "info": {
+    "title": "AROMATIKA CLUB",
+    "about": "Крупный поставщик оригинальной косметики с зарубежных складов и официальных сайтов: Dior, Charlotte Tilbury, Rhode, NARS, Natasha Denona, Valentino, Sol de Janeiro. Опт и розница.",
+    "delivery": "Самовывоз в Москве и ежедневные отправки по России (есть экспресс-доставка в другие города).",
+    "showroom": "Ежедневный самовывоз и отправки (включая субботу и воскресенье)",
+    "address": "Москва",
+    "terms": "Для заказа: @Valentina759 или WhatsApp +7 (993) 999-39-69. Отдельный канал парфюма: @aromaparfume777.",
+    "trust": "Более 36 000 подписчиков · канал с отзывами @otziviel",
+    "telegram": "https://t.me/outletel",
+    "channelLabel": "@outletel",
+    "deliveryOptions": [
+      "Самовывоз в Москве",
+      "Ежедневная отправка по РФ",
+      "Экспресс в другие города"
+    ]
+  },
+  "products": [
+    {
+      "id": "56967",
+      "name": "Dior — набор из 3 кистей в тубусе",
+      "line": "Наборы",
+      "color": "С подарочным пакетом",
+      "sku": "",
+      "price": 4900,
+      "old": 0,
+      "description": "Опт — 4 900 ₽, розница — 5 500 ₽. Набор из трёх кистей Dior в фирменном тубусе и подарочном пакете.",
+      "badge": "Подарок",
+      "photos": [
+        "shop-media/outletel/56967-0.jpg",
+        "shop-media/outletel/56967-1.jpg",
+        "shop-media/outletel/56967-2.jpg"
+      ],
+      "source": "https://t.me/outletel/56967",
+      "sizes": [
+        "Набор · 3 кисти"
+      ],
+      "since": 56967,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "56961",
+      "name": "Patrick Ta — палетка теней для век",
+      "line": "Макияж",
+      "color": "Light / Medium",
+      "sku": "",
+      "price": 4100,
+      "old": 0,
+      "description": "Опт — 4 100 ₽, розница — 4 600 ₽. Универсальные оттенки на все случаи жизни, в наличии палитры Light и Medium.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/outletel/56961-0.jpg",
+        "shop-media/outletel/56961-1.jpg",
+        "shop-media/outletel/56961-2.jpg"
+      ],
+      "source": "https://t.me/outletel/56961",
+      "sizes": [
+        "Light / Medium"
+      ],
+      "since": 56961,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "56959",
+      "name": "Rhode — пептидный блеск-бальзам для губ",
+      "line": "Губы",
+      "color": "Клубника / Ваниль",
+      "sku": "",
+      "price": 2700,
+      "old": 0,
+      "description": "Опт — 2 700 ₽, розница — 3 200 ₽. Пептидный блеск-бальзам для губ Rhode, в наличии ароматы клубники и ванили.",
+      "badge": "Хит",
+      "photos": [
+        "shop-media/outletel/56959-0.jpg",
+        "shop-media/outletel/56959-1.jpg"
+      ],
+      "source": "https://t.me/outletel/56959",
+      "sizes": [
+        "Клубника / Ваниль"
+      ],
+      "since": 56959,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "56944",
+      "name": "NARS — лимитированная палетка для лица",
+      "line": "Макияж",
+      "color": "Лимитка",
+      "sku": "",
+      "price": 5500,
+      "old": 0,
+      "description": "Опт — 5 500 ₽, розница — 6 000 ₽. Лимитированная палетка NARS для макияжа лица.",
+      "badge": "Лимитка",
+      "photos": [
+        "shop-media/outletel/56944-0.jpg",
+        "shop-media/outletel/56944-1.jpg",
+        "shop-media/outletel/56944-2.jpg"
+      ],
+      "source": "https://t.me/outletel/56944",
+      "sizes": [
+        "Палетка · В наличии"
+      ],
+      "since": 56944,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "56940",
+      "name": "Valentino — парфюмированные мисты",
+      "line": "Мисты и уход",
+      "color": "Волосы и тело",
+      "sku": "",
+      "price": 4000,
+      "old": 0,
+      "description": "Опт — 4 000 ₽, розница — 4 500 ₽. Парфюмированные мисты Valentino для волос и тела.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/outletel/56940-0.jpg",
+        "shop-media/outletel/56940-1.jpg",
+        "shop-media/outletel/56940-2.jpg"
+      ],
+      "source": "https://t.me/outletel/56940",
+      "sizes": [
+        "Мист · Волосы и тело"
+      ],
+      "since": 56940,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "56937",
+      "name": "Natasha Denona — палетка теней для век",
+      "line": "Макияж",
+      "color": "Оригинал",
+      "sku": "",
+      "price": 6000,
+      "old": 0,
+      "description": "Опт — 6 000 ₽, розница — 6 500 ₽. Оригинальная палетка теней для век Natasha Denona.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/outletel/56937-0.jpg",
+        "shop-media/outletel/56937-1.jpg",
+        "shop-media/outletel/56937-2.jpg"
+      ],
+      "source": "https://t.me/outletel/56937",
+      "sizes": [
+        "Палетка · В наличии"
+      ],
+      "since": 56937,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "56921",
+      "name": "Charlotte Tilbury — румяна + пудра Rosewood",
+      "line": "Макияж",
+      "color": "Rosewood",
+      "sku": "",
+      "price": 5500,
+      "old": 0,
+      "description": "Опт — 5 500 ₽, розница — 6 000 ₽. Лимитированный выпуск Charlotte Tilbury: румяна и пудра в футляре в виде сердца, оттенок Rosewood.",
+      "badge": "Лимитка",
+      "photos": [
+        "shop-media/outletel/56921-0.jpg",
+        "shop-media/outletel/56921-1.jpg",
+        "shop-media/outletel/56921-2.jpg"
+      ],
+      "source": "https://t.me/outletel/56921",
+      "sizes": [
+        "Rosewood · Лимитка"
+      ],
+      "since": 56921,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "56930",
+      "name": "Charlotte Tilbury — блеск с коллагеном",
+      "line": "Губы",
+      "color": "2 оттенка",
+      "sku": "",
+      "price": 3600,
+      "old": 0,
+      "description": "Опт — 3 600 ₽, розница — 4 100 ₽. Блеск для губ с коллагеном Charlotte Tilbury, в наличии два оттенка.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/outletel/56930-0.jpg",
+        "shop-media/outletel/56930-1.jpg",
+        "shop-media/outletel/56930-2.jpg"
+      ],
+      "source": "https://t.me/outletel/56930",
+      "sizes": [
+        "2 оттенка · В наличии"
+      ],
+      "since": 56930,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "56915",
+      "name": "Sol de Janeiro — набор мистов 5 в 1",
+      "line": "Наборы",
+      "color": "40, 62, 91, 59, 48",
+      "sku": "",
+      "price": 4100,
+      "old": 0,
+      "description": "Опт — 4 100 ₽, розница — 4 600 ₽. Набор из 5 мистов Sol de Janeiro: №40, №62 (ваниль, карамель, фисташка), №91 (роза), №59 (ванильно-древесный), №48 (личи).",
+      "badge": "5 в 1",
+      "photos": [
+        "shop-media/outletel/56915-0.jpg",
+        "shop-media/outletel/56915-1.jpg"
+      ],
+      "source": "https://t.me/outletel/56915",
+      "sizes": [
+        "Набор 5 в 1"
+      ],
+      "since": 56915,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "56904",
+      "name": "Huda Beauty — рассыпчатая пудра для лица",
+      "line": "Макияж",
+      "color": "Для бейкинга",
+      "sku": "",
+      "price": 4000,
+      "old": 0,
+      "description": "Опт — 4 000 ₽, розница — 4 500 ₽. Рассыпчатая пудра Huda Beauty для фиксации макияжа и бейкинга.",
+      "badge": "Хит",
+      "photos": [
+        "shop-media/outletel/56904-0.jpg",
+        "shop-media/outletel/56904-1.jpg",
+        "shop-media/outletel/56904-2.jpg"
+      ],
+      "source": "https://t.me/outletel/56904",
+      "sizes": [
+        "Пудра · В наличии"
+      ],
+      "since": 56904,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    }
+  ],
+  "optionLabel": "Формат / оттенок",
+  "logo": "shop-media/outletel/logo.jpg",
+  "accent": "#A85852",
+  "radius": 18
+}
