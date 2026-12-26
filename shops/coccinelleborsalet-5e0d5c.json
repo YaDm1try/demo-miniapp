@@ -1,0 +1,274 @@
+{
+  "slug": "coccinelleborsalet-5e0d5c",
+  "brand": "Coccinelle Борсалет",
+  "subtitle": "COCCINELLE В НАЛИЧИИ · МОСКВА",
+  "title": "Coccinelle Борсалет — витрина",
+  "demoBanner": "Демо-витрина для Coccinelle Борсалет · не официальный магазин",
+  "lines": [
+    "Сумки",
+    "Косметички",
+    "Кошельки",
+    "Аксессуары"
+  ],
+  "theme": "nordic-linen",
+  "sizeSystem": "unique",
+  "manager": "borsalet_service",
+  "vk": "",
+  "promo": "Оригиналы Coccinelle в наличии в Москве · гарантия 2 года в РФ · выкуп 15 брендов из США и Италии",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "portrait",
+    "cover": "shop-media/coccinelleborsalet/44327-0.jpg",
+    "city": "Москва"
+  },
+  "info": {
+    "title": "Coccinelle Борсалет",
+    "about": "Байер-сервис помощи в покупке со скидкой и доставкой в РФ из США и Италии (15 брендов к заказу), а также актуальное наличие сумок, косметичек, кошельков и аксессуаров Coccinelle в Москве.",
+    "delivery": "Позиции в наличии находятся в Москве. Доставка по РФ через СДЭК за 3–9 дней (оплачивается дополнительно).",
+    "showroom": "",
+    "address": "",
+    "terms": "Гарантия 2 года в РФ, фирменная комплектация (пыльник или коробка и пакет — указано в карточке). Связь: @borsalet_service, тел. 8 (977) 883-64-82.",
+    "trust": "В наличии в Москве · гарантия 2 года в РФ · более 4 300 подписчиков в Telegram.",
+    "telegram": "https://t.me/coccinelleborsalet",
+    "channelLabel": "@coccinelleborsalet",
+    "deliveryOptions": [
+      "СДЭК по РФ (3–9 дней, за доп. плату)",
+      "Уточнить получение в Москве (@borsalet_service)"
+    ]
+  },
+  "products": [
+    {
+      "id": "44327",
+      "name": "Сумка Coccinelle Double Beat 2-в-1",
+      "line": "Сумки",
+      "color": "Уточняйте по фото",
+      "sku": "",
+      "price": 29400,
+      "old": 51000,
+      "description": "Сумка Coccinelle Double Beat формата 2-в-1 в наличии в Москве со скидкой (29 400 ₽ вместо 51 000 ₽). Гарантия 2 года в РФ, в комплекте пыльник и пакет.",
+      "badge": "-42%",
+      "photos": [
+        "shop-media/coccinelleborsalet/44327-0.jpg",
+        "shop-media/coccinelleborsalet/44327-1.jpg"
+      ],
+      "source": "https://t.me/coccinelleborsalet/44327",
+      "sizes": [
+        "В Москве · пыльник и пакет"
+      ],
+      "since": 44327,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "44311",
+      "name": "Большая косметичка из зернистой кожи",
+      "line": "Косметички",
+      "color": "Фурнитура золото шампань",
+      "sku": "",
+      "price": 7900,
+      "old": 0,
+      "description": "Большая косметичка Coccinelle из натуральной зернистой кожи с фурнитурой золото шампань. В наличии в Москве, гарантия 2 года в РФ, пыльник и пакет.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/coccinelleborsalet/44311-0.jpg",
+        "shop-media/coccinelleborsalet/44311-1.jpg",
+        "shop-media/coccinelleborsalet/44311-2.jpg"
+      ],
+      "source": "https://t.me/coccinelleborsalet/44311",
+      "sizes": [
+        "В Москве · пыльник и пакет"
+      ],
+      "since": 44311,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "44305",
+      "name": "Дорожная косметичка-несессер из кожи",
+      "line": "Косметички",
+      "color": "Фурнитура серебро",
+      "sku": "",
+      "price": 7500,
+      "old": 0,
+      "description": "Самая большая дорожная косметичка из натуральной кожи с серебристой фурнитурой — подходит также как мужской несессер. В наличии в Москве, гарантия 2 года, пыльник и пакет.",
+      "badge": "Унисекс",
+      "photos": [
+        "shop-media/coccinelleborsalet/44305-0.jpg",
+        "shop-media/coccinelleborsalet/44305-1.jpg",
+        "shop-media/coccinelleborsalet/44305-2.jpg"
+      ],
+      "source": "https://t.me/coccinelleborsalet/44305",
+      "sizes": [
+        "В Москве · пыльник и пакет"
+      ],
+      "since": 44305,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "44317",
+      "name": "Средняя косметичка из зернистой кожи",
+      "line": "Косметички",
+      "color": "Фурнитура золото шампань",
+      "sku": "",
+      "price": 6700,
+      "old": 0,
+      "description": "Средняя косметичка Coccinelle из натуральной зернистой кожи с фурнитурой золото шампань. В наличии в Москве, гарантия 2 года в РФ, пыльник и пакет.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/coccinelleborsalet/44317-0.jpg",
+        "shop-media/coccinelleborsalet/44317-1.jpg",
+        "shop-media/coccinelleborsalet/44317-2.jpg"
+      ],
+      "source": "https://t.me/coccinelleborsalet/44317",
+      "sizes": [
+        "В Москве · пыльник и пакет"
+      ],
+      "since": 44317,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "44288",
+      "name": "Кошелёк из бутиковой коллекции",
+      "line": "Кошельки",
+      "color": "1 цвет",
+      "sku": "",
+      "price": 9700,
+      "old": 0,
+      "description": "Кошелёк Coccinelle из бутиковой коллекции, представлен в одном цвете. Уточнение наличия и оформление заказа — @borsalet_service.",
+      "badge": "Бутик",
+      "photos": [
+        "shop-media/coccinelleborsalet/44288-0.jpg",
+        "shop-media/coccinelleborsalet/44288-1.jpg",
+        "shop-media/coccinelleborsalet/44288-2.jpg"
+      ],
+      "source": "https://t.me/coccinelleborsalet/44288",
+      "sizes": [
+        "Уточнить наличие"
+      ],
+      "since": 44288,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "44293",
+      "name": "Картхолдер / мини-кошелёк Coccinelle",
+      "line": "Кошельки",
+      "color": "Уточняйте по фото",
+      "sku": "",
+      "price": 8900,
+      "old": 0,
+      "description": "Компактный картхолдер / мини-кошелёк Coccinelle без отделения для купюр. Заказ и уточнение наличия — в чате @borsalet_service.",
+      "badge": "Компакт",
+      "photos": [
+        "shop-media/coccinelleborsalet/44293-0.jpg",
+        "shop-media/coccinelleborsalet/44293-1.jpg",
+        "shop-media/coccinelleborsalet/44293-2.jpg"
+      ],
+      "source": "https://t.me/coccinelleborsalet/44293",
+      "sizes": [
+        "Уточнить наличие"
+      ],
+      "since": 44293,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "44263",
+      "name": "Кошелёк Coccinelle в коробке",
+      "line": "Кошельки",
+      "color": "Уточняйте по фото",
+      "sku": "",
+      "price": 8800,
+      "old": 0,
+      "description": "Классический кошелёк Coccinelle в наличии в Москве. Гарантия 2 года в РФ, в комплекте фирменная коробка и пакет.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/coccinelleborsalet/44263-0.jpg",
+        "shop-media/coccinelleborsalet/44263-1.jpg",
+        "shop-media/coccinelleborsalet/44263-2.jpg"
+      ],
+      "source": "https://t.me/coccinelleborsalet/44263",
+      "sizes": [
+        "В Москве · коробка и пакет"
+      ],
+      "since": 44263,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "44282",
+      "name": "Большой картхолдер Coccinelle",
+      "line": "Кошельки",
+      "color": "Уточняйте по фото",
+      "sku": "",
+      "price": 7900,
+      "old": 0,
+      "description": "Самый большой картхолдер Coccinelle в наличии в Москве. Гарантия 2 года в РФ, фирменная коробка и пакет в комплекте.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/coccinelleborsalet/44282-0.jpg",
+        "shop-media/coccinelleborsalet/44282-1.jpg",
+        "shop-media/coccinelleborsalet/44282-2.jpg"
+      ],
+      "source": "https://t.me/coccinelleborsalet/44282",
+      "sizes": [
+        "В Москве · коробка и пакет"
+      ],
+      "since": 44282,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "44299",
+      "name": "Шкатулка для украшений Coccinelle",
+      "line": "Аксессуары",
+      "color": "Уточняйте по фото",
+      "sku": "",
+      "price": 7800,
+      "old": 0,
+      "description": "Шкатулка для хранения украшений Coccinelle. Оформление заказа и расчёт доставки СДЭК — @borsalet_service.",
+      "badge": "Подарок",
+      "photos": [
+        "shop-media/coccinelleborsalet/44299-0.jpg",
+        "shop-media/coccinelleborsalet/44299-1.jpg"
+      ],
+      "source": "https://t.me/coccinelleborsalet/44299",
+      "sizes": [
+        "Уточнить наличие"
+      ],
+      "since": 44299,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "44274",
+      "name": "Ключница Coccinelle в коробке",
+      "line": "Аксессуары",
+      "color": "Уточняйте по фото",
+      "sku": "",
+      "price": 6000,
+      "old": 0,
+      "description": "Ключница Coccinelle в наличии в Москве. Гарантия 2 года в РФ, в комплекте коробка и фирменный пакет.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/coccinelleborsalet/44274-0.jpg",
+        "shop-media/coccinelleborsalet/44274-1.jpg"
+      ],
+      "source": "https://t.me/coccinelleborsalet/44274",
+      "sizes": [
+        "В Москве · коробка и пакет"
+      ],
+      "since": 44274,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Наличие и комплектация",
+  "logo": "shop-media/coccinelleborsalet/logo.jpg",
+  "accent": "#7C3A21",
+  "radius": 12
+}

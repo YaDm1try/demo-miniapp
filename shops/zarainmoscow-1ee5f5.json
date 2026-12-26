@@ -1,0 +1,250 @@
+{
+  "slug": "zarainmoscow-1ee5f5",
+  "brand": "Алина Байер",
+  "subtitle": "ТУРЦИЯ · ИТАЛИЯ · США · ОАЭ",
+  "title": "Алина Байер — витрина",
+  "demoBanner": "Демо-витрина для Алина Байер · не официальный магазин",
+  "lines": [
+    "Бьюти и подарки",
+    "Украшения",
+    "Кожгалантерея",
+    "Одежда и аксессуары"
+  ],
+  "theme": "minimal-mono",
+  "sizeSystem": "unique",
+  "manager": "alisha_lo",
+  "vk": "",
+  "promo": "Любимые бренды в наличии и под заказ из 7 стран с быстрой доставкой от 3 дней",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "minimal",
+    "cardAspect": "square",
+    "cover": "shop-media/zarainmoscow/98491-0.jpg",
+    "city": "Турция · Италия · США · ОАЭ"
+  },
+  "info": {
+    "title": "Алина Байер",
+    "about": "Байер Алина: выкуп оригинальных брендов из Турции, Италии, США, Испании, Англии, Казахстана и ОАЭ, а также подборка люксовых подарков, бьюти-наборов, украшений и аксессуаров в наличии.",
+    "delivery": "Быстрая доставка от 3 дней. Позиции из каталога отмечены в наличии — сроки и способ отправки согласуются при оформлении заказа.",
+    "showroom": "Связь в Telegram @alisha_lo и WhatsApp +7 (916) 923-59-55",
+    "address": "",
+    "terms": "Выкуп с официальных сайтов и распродаж (Zara, Massimo Dutti и люксовые бренды) плюс наличие. Для оформления заказа: @alisha_lo или WhatsApp +7 (916) 923-59-55.",
+    "trust": "Более 4 800 подписчиков в Telegram · отдельный канал с отзывами · быстрая доставка от 3 дней.",
+    "telegram": "https://t.me/zarainmoscow",
+    "channelLabel": "@zarainmoscow",
+    "deliveryOptions": [
+      "Быстрая доставка от 3 дней",
+      "Отправка позиций из наличия",
+      "Выкуп из 7 стран (Турция, Италия, США, ОАЭ и др.)"
+    ]
+  },
+  "products": [
+    {
+      "id": "98491",
+      "name": "Лимитированный набор Chanel Chance",
+      "line": "Бьюти и подарки",
+      "color": "Как на фото",
+      "sku": "",
+      "price": 23000,
+      "old": 0,
+      "description": "Лимитированный набор Chanel в фирменной косметичке: парфюмированная дымка для волос Chanel Chance (35 мл) и увлажняющий бальзам для губ с полупрозрачным оттенком. В наличии.",
+      "badge": "Лимит",
+      "photos": [
+        "shop-media/zarainmoscow/98491-0.jpg",
+        "shop-media/zarainmoscow/98491-1.jpg",
+        "shop-media/zarainmoscow/98491-2.jpg"
+      ],
+      "source": "https://t.me/zarainmoscow/98491",
+      "sizes": [
+        "В наличии"
+      ],
+      "since": 98491,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "98486",
+      "name": "Лимитированный набор Chanel с косметичкой",
+      "line": "Бьюти и подарки",
+      "color": "Как на фото",
+      "sku": "",
+      "price": 25500,
+      "old": 0,
+      "description": "Лимитированный набор Chanel в косметичке: лак для ногтей, увлажняющий бальзам для губ с деликатным шиммером и ухаживающий крем для рук. В наличии.",
+      "badge": "Лимит",
+      "photos": [
+        "shop-media/zarainmoscow/98486-0.jpg",
+        "shop-media/zarainmoscow/98486-1.jpg",
+        "shop-media/zarainmoscow/98486-2.jpg"
+      ],
+      "source": "https://t.me/zarainmoscow/98486",
+      "sizes": [
+        "В наличии"
+      ],
+      "since": 98486,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "98464",
+      "name": "Подарочный набор мыл Hermès Les Jardins",
+      "line": "Бьюти и подарки",
+      "color": "Как на фото",
+      "sku": "",
+      "price": 19900,
+      "old": 0,
+      "description": "Подарочный набор из трёх мыл Hermès Les Jardins. В наличии.",
+      "badge": "Подарок",
+      "photos": [
+        "shop-media/zarainmoscow/98464-0.jpg"
+      ],
+      "source": "https://t.me/zarainmoscow/98464",
+      "sizes": [
+        "Набор из 3 мыл · В наличии"
+      ],
+      "since": 98464,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "98466",
+      "name": "Кольцо Hermès Farandole",
+      "line": "Украшения",
+      "color": "Серебро",
+      "sku": "",
+      "price": 69000,
+      "old": 0,
+      "description": "Оригинальное кольцо Hermès Farandole в размере 55 (фирменная коробка в комплекте). В наличии.",
+      "badge": "Люкс",
+      "photos": [
+        "shop-media/zarainmoscow/98466-0.jpg"
+      ],
+      "source": "https://t.me/zarainmoscow/98466",
+      "sizes": [
+        "Размер 55 · В наличии"
+      ],
+      "since": 98466,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "98494",
+      "name": "Подвеска Tiffany",
+      "line": "Украшения",
+      "color": "Как на фото",
+      "sku": "",
+      "price": 46000,
+      "old": 0,
+      "description": "Оригинальная подвеска Tiffany в наличии. По вопросам заказа: @alisha_lo.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/zarainmoscow/98494-0.jpg",
+        "shop-media/zarainmoscow/98494-1.jpg"
+      ],
+      "source": "https://t.me/zarainmoscow/98494",
+      "sizes": [
+        "В наличии"
+      ],
+      "since": 98494,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "98500",
+      "name": "Обложка на паспорт Louis Vuitton Sport",
+      "line": "Кожгалантерея",
+      "color": "Оранжевый / Тёмный / Коричневый",
+      "sku": "",
+      "price": 49900,
+      "old": 0,
+      "description": "Обложка на паспорт Louis Vuitton из коллекции Sport в наличии. Коричневая — 49 900 ₽, тёмная — 57 900 ₽, оранжевая — 59 900 ₽.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/zarainmoscow/98500-0.jpg",
+        "shop-media/zarainmoscow/98500-1.jpg",
+        "shop-media/zarainmoscow/98500-2.jpg"
+      ],
+      "source": "https://t.me/zarainmoscow/98500",
+      "sizes": [
+        "3 цвета · от 49 900 ₽"
+      ],
+      "since": 98500,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "98473",
+      "name": "Мужская сумка Coach для документов",
+      "line": "Кожгалантерея",
+      "color": "Как на фото",
+      "sku": "",
+      "price": 34000,
+      "old": 0,
+      "description": "Мужская сумка Coach для документов в наличии. Оформление через @alisha_lo.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/zarainmoscow/98473-0.jpg",
+        "shop-media/zarainmoscow/98473-1.jpg",
+        "shop-media/zarainmoscow/98473-2.jpg"
+      ],
+      "source": "https://t.me/zarainmoscow/98473",
+      "sizes": [
+        "В наличии"
+      ],
+      "since": 98473,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "98482",
+      "name": "Мужской кошелёк Tommy Hilfiger",
+      "line": "Кожгалантерея",
+      "color": "Тёмно-коричневый",
+      "sku": "",
+      "price": 10900,
+      "old": 0,
+      "description": "Кошелёк из мужской коллекции Tommy Hilfiger из натуральной кожи тёмно-коричневого цвета.",
+      "badge": "Кожа",
+      "photos": [
+        "shop-media/zarainmoscow/98482-0.jpg",
+        "shop-media/zarainmoscow/98482-1.jpg",
+        "shop-media/zarainmoscow/98482-2.jpg"
+      ],
+      "source": "https://t.me/zarainmoscow/98482",
+      "sizes": [
+        "В наличии"
+      ],
+      "since": 98482,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "98504",
+      "name": "Шёлковый галстук Gucci",
+      "line": "Одежда и аксессуары",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 25000,
+      "old": 0,
+      "description": "Галстук Gucci из шёлка чёрного цвета — подарочный вариант в наличии.",
+      "badge": "Шёлк",
+      "photos": [
+        "shop-media/zarainmoscow/98504-0.jpg",
+        "shop-media/zarainmoscow/98504-1.jpg"
+      ],
+      "source": "https://t.me/zarainmoscow/98504",
+      "sizes": [
+        "В наличии"
+      ],
+      "since": 98504,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Наличие / вариант",
+  "logo": "shop-media/zarainmoscow/logo.jpg",
+  "accent": "#18181B",
+  "radius": 6
+}

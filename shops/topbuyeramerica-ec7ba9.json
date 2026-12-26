@@ -1,0 +1,254 @@
+{
+  "slug": "topbuyeramerica-ec7ba9",
+  "brand": "Твой байер",
+  "subtitle": "АМЕРИКА И ЕВРОПА · НАЛИЧИЕ В РФ",
+  "title": "Твой байер — витрина",
+  "demoBanner": "Демо-витрина для Твой байер · не официальный магазин",
+  "lines": [
+    "Часы Burker",
+    "Косметика и наборы",
+    "Зимние комплекты"
+  ],
+  "theme": "editorial-boutique",
+  "sizeSystem": "unique",
+  "manager": "katee_murr",
+  "vk": "",
+  "promo": "Выкуп любых брендов из вашего виш-листа из США и Европы · хиты в наличии в РФ с отправкой СДЭК",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "portrait",
+    "cover": "shop-media/topbuyeramerica/27353-0.jpg",
+    "city": "Россия · США и Европа"
+  },
+  "info": {
+    "title": "Твой байер",
+    "about": "Выкуп любых брендов из вашего виш-листа с доставкой из Америки и Европы, а также подборка оригинальных часов, косметики и подарочных наборов уже в наличии в России.",
+    "delivery": "Позиции из наличия уже в России — без ожидания, отправка в любой город РФ по тарифам СДЭК и Яндекс Доставки.",
+    "showroom": "Консультация и оформление заказа через @katee_murr",
+    "address": "",
+    "terms": "Цены действительны на момент публикации и указаны без учёта доставки по России (СДЭК / Яндекс Доставка). Связь: @katee_murr.",
+    "trust": "Более 2 900 подписчиков в Telegram · наличие в России без ожидания и выкуп из США и Европы.",
+    "telegram": "https://t.me/topbuyeramerica",
+    "channelLabel": "@topbuyeramerica",
+    "deliveryOptions": [
+      "Доставка СДЭК по всей России",
+      "Яндекс Доставка по тарифам сервиса",
+      "Выкуп по виш-листу из США и Европы"
+    ]
+  },
+  "products": [
+    {
+      "id": "27353",
+      "name": "Часы Burker Diana",
+      "line": "Часы Burker",
+      "color": "Gold White",
+      "sku": "",
+      "price": 11900,
+      "old": 0,
+      "description": "Наручные часы Burker Diana Gold White — уже в наличии в России, без ожидания. Отправка в любой город РФ по тарифам СДЭК или Яндекс Доставки.",
+      "badge": "Хит",
+      "photos": [
+        "shop-media/topbuyeramerica/27353-0.jpg",
+        "shop-media/topbuyeramerica/27353-1.jpg",
+        "shop-media/topbuyeramerica/27353-2.jpg"
+      ],
+      "source": "https://t.me/topbuyeramerica/27353",
+      "sizes": [
+        "В наличии в РФ"
+      ],
+      "since": 27353,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "27349",
+      "name": "Часы Burker Isabell",
+      "line": "Часы Burker",
+      "color": "Gold Brown",
+      "sku": "",
+      "price": 10500,
+      "old": 0,
+      "description": "Часы Burker Isabell Gold Brown в коричневом оттенке. Часы — 10 500 ₽, металлический браслет отдельно — 2 900 ₽. Уже в наличии в России.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/topbuyeramerica/27349-0.jpg",
+        "shop-media/topbuyeramerica/27349-1.jpg",
+        "shop-media/topbuyeramerica/27349-2.jpg"
+      ],
+      "source": "https://t.me/topbuyeramerica/27349",
+      "sizes": [
+        "Часы / + браслет · В РФ"
+      ],
+      "since": 27349,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "27345",
+      "name": "Часы Burker Macy Petite",
+      "line": "Часы Burker",
+      "color": "Gold White",
+      "sku": "",
+      "price": 11900,
+      "old": 0,
+      "description": "Мини-модель часов Burker Macy Petite Gold White в наличии в России. Часы — 11 900 ₽, металлический браслет — 2 900 ₽. Доставка СДЭК или Яндекс.",
+      "badge": "Мини",
+      "photos": [
+        "shop-media/topbuyeramerica/27345-0.jpg",
+        "shop-media/topbuyeramerica/27345-1.jpg",
+        "shop-media/topbuyeramerica/27345-2.jpg"
+      ],
+      "source": "https://t.me/topbuyeramerica/27345",
+      "sizes": [
+        "Часы / + браслет · В РФ"
+      ],
+      "since": 27345,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "27322",
+      "name": "Лимитированная палетка Hourglass Love",
+      "line": "Косметика и наборы",
+      "color": "6 оттенков",
+      "sku": "",
+      "price": 14500,
+      "old": 0,
+      "description": "Лимитированная палетка для лица Hourglass Love — осталось 2 штуки в наличии в России, не нужно ждать. Отправка СДЭК по всей РФ.",
+      "badge": "Лимит",
+      "photos": [
+        "shop-media/topbuyeramerica/27322-0.jpg",
+        "shop-media/topbuyeramerica/27322-1.jpg",
+        "shop-media/topbuyeramerica/27322-2.jpg"
+      ],
+      "source": "https://t.me/topbuyeramerica/27322",
+      "sizes": [
+        "Осталось 2 шт. · В наличии в РФ"
+      ],
+      "since": 27322,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "27331",
+      "name": "Палетка для лица Hourglass Luck",
+      "line": "Косметика и наборы",
+      "color": "6 оттенков",
+      "sku": "",
+      "price": 13900,
+      "old": 0,
+      "description": "Палетка Hourglass Luck — осталась 1 штука в наличии в России, без ожидания. Доставка по России по тарифам СДЭК.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/topbuyeramerica/27331-0.jpg",
+        "shop-media/topbuyeramerica/27331-1.jpg",
+        "shop-media/topbuyeramerica/27331-2.jpg"
+      ],
+      "source": "https://t.me/topbuyeramerica/27331",
+      "sizes": [
+        "Последняя · В наличии в РФ"
+      ],
+      "since": 27331,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "27312",
+      "name": "Набор Charlotte Tilbury Pillow Talk",
+      "line": "Косметика и наборы",
+      "color": "Fair / Medium",
+      "sku": "",
+      "price": 7500,
+      "old": 0,
+      "description": "В наборе: стик-румяна Unreal Blush (2,8 г), карандаш для губ Lip Cheat (0,6 г), помада Big Lip Plumgasm (1,8 г, Fair/Medium) и косметичка Pillow Talk. Остался 1 набор в РФ.",
+      "badge": "1 набор",
+      "photos": [
+        "shop-media/topbuyeramerica/27312-0.jpg",
+        "shop-media/topbuyeramerica/27312-1.jpg"
+      ],
+      "source": "https://t.me/topbuyeramerica/27312",
+      "sizes": [
+        "Остался 1 набор · В наличии в РФ"
+      ],
+      "since": 27312,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "27296",
+      "name": "Медальон-бальзам для губ Dior",
+      "line": "Косметика и наборы",
+      "color": "С шиммером",
+      "sku": "",
+      "price": 14900,
+      "old": 0,
+      "description": "Лимитированный медальон-бальзам для губ Dior с лёгким оттенком и шиммером (крепится на магните к задней части телефона). Осталось 2 штуки в наличии в России.",
+      "badge": "Лимит",
+      "photos": [
+        "shop-media/topbuyeramerica/27296-0.jpg",
+        "shop-media/topbuyeramerica/27296-1.jpg",
+        "shop-media/topbuyeramerica/27296-2.jpg"
+      ],
+      "source": "https://t.me/topbuyeramerica/27296",
+      "sizes": [
+        "Осталось 2 шт. · В наличии в РФ"
+      ],
+      "since": 27296,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "27293",
+      "name": "Румяна Dior Backstage Rosy Glow",
+      "line": "Косметика и наборы",
+      "color": "001 Pink",
+      "sku": "",
+      "price": 4500,
+      "old": 0,
+      "description": "Универсальные румяна Dior Backstage Rosy Glow Blush в оттенке 001 Pink для естественного румянца с эффектом сияния изнутри. Уже в наличии в России.",
+      "badge": "Бестселлер",
+      "photos": [
+        "shop-media/topbuyeramerica/27293-0.jpg",
+        "shop-media/topbuyeramerica/27293-1.jpg"
+      ],
+      "source": "https://t.me/topbuyeramerica/27293",
+      "sizes": [
+        "В наличии в РФ"
+      ],
+      "since": 27293,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "27341",
+      "name": "Мужской набор Calvin Klein (шапка и шарф)",
+      "line": "Зимние комплекты",
+      "color": "Как на фото",
+      "sku": "",
+      "price": 6500,
+      "old": 0,
+      "description": "Подарочный мужской набор Calvin Klein (шапка и шарф) в наличии в России — осталось 2 набора. Отправка в любой город РФ по тарифам СДЭК.",
+      "badge": "Подарок",
+      "photos": [
+        "shop-media/topbuyeramerica/27341-0.jpg",
+        "shop-media/topbuyeramerica/27341-1.jpg",
+        "shop-media/topbuyeramerica/27341-2.jpg"
+      ],
+      "source": "https://t.me/topbuyeramerica/27341",
+      "sizes": [
+        "Осталось 2 набора · В РФ"
+      ],
+      "since": 27341,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Наличие / комплектация",
+  "logo": "shop-media/topbuyeramerica/logo.jpg",
+  "accent": "#1E3A5F",
+  "radius": 8
+}

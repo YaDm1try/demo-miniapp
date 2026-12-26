@@ -1,54 +1,137 @@
 {
   "slug": "globerry_usa-7f4055",
-  "brand": "GLOBERRY USA",
-  "subtitle": "БАЙЕР-СЕРВИС ИЗ США",
-  "title": "GLOBERRY USA — витрина",
-  "demoBanner": "Демо-витрина для GLOBERRY USA · не официальный магазин",
+  "brand": "GLOBERRY",
+  "subtitle": "ТОВАРЫ ИЗ США · 100% ОРИГИНАЛ",
+  "title": "GLOBERRY — витрина",
+  "demoBanner": "Демо-витрина для GLOBERRY · не официальный магазин",
   "lines": [
-    "Сумки",
-    "Рюкзаки",
-    "Тоуты"
+    "Пижамы Victoria's Secret",
+    "Сумки Michael Kors",
+    "Рюкзаки Michael Kors"
   ],
-  "theme": "minimal-mono",
+  "theme": "soft-showroom",
   "sizeSystem": "unique",
   "manager": "globerry_manager",
   "vk": "",
-  "promo": "100% оригинал напрямую из США · Доставка 2 500 ₽/кг по всей России (~1 неделя до Москвы)",
+  "promo": "Оригинальные бренды напрямую из США · доставка 2 500 ₽/кг по всей России (~неделя до Москвы)",
   "layout": {
     "gridStyle": "featured",
     "headerStyle": "left",
-    "heroStyle": "editorial",
-    "cardAspect": "4:5",
-    "cover": "shop-media/globerry_usa/14252-0.jpg",
-    "city": ""
+    "heroStyle": "banner",
+    "cardAspect": "portrait",
+    "cover": "shop-media/globerry_usa/14171-0.jpg",
+    "city": "США → Россия"
   },
   "info": {
-    "title": "GLOBERRY USA",
-    "about": "Байер-сервис оригинальных брендов напрямую из США от блогера @katya_elenik: сумки, рюкзаки, аксессуары, косметика, обувь и детская одежда по реальным скидкам.",
-    "delivery": "Доставка 2 500 ₽ за кг по всей России, срок доставки до Москвы с момента отправки — около 1 недели. Цены указаны без учёта доставки.",
-    "showroom": "",
+    "title": "GLOBERRY",
+    "about": "Байер-сервис от блогера @katya_elenik: выкуп 100% оригинальных брендов напрямую из США по реальным скидкам — сумки, одежда, пижамы, детская одежда, косметика, обувь и аксессуары.",
+    "delivery": "Доставка по всей России — 2 500 ₽ за кг. Срок доставки до Москвы с момента отправки составляет около недели. Цены указаны без учёта доставки.",
+    "showroom": "Онлайн-выкуп напрямую из магазинов США · оформление через @globerry_manager",
     "address": "",
-    "terms": "Для оформления заказа и выбора расцветки напишите напрямую менеджеру @globerry_manager.",
-    "trust": "100% оригинал из США · 7 340 подписчиков в Telegram",
+    "terms": "Цены на товары указаны без учёта доставки (тариф 2 500 ₽/кг по всей РФ). Для заказа и уточнения расцветок пишите @globerry_manager.",
+    "trust": "Более 7 300 подписчиков в Telegram · проект @katya_elenik · только 100% оригиналы из США.",
     "telegram": "https://t.me/globerry_usa",
     "channelLabel": "@globerry_usa",
     "deliveryOptions": [
-      "Доставка из США · 2 500 ₽/кг",
-      "Доставка по всей России",
-      "До Москвы ~1 неделя"
+      "Доставка из США до Москвы (~1 неделя)",
+      "Отправка по всей России (2 500 ₽/кг)"
     ]
   },
   "products": [
     {
+      "id": "14171",
+      "name": "Длинная атласная пижама Victoria's Secret Luxe",
+      "line": "Пижамы Victoria's Secret",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 8399,
+      "old": 0,
+      "description": "Длинная атласная пижама Victoria's Secret Luxe (рубашка и брюки) в чёрном цвете. Выкуп из США со скидкой 35%. Цена указана без учёта доставки (2 500 ₽/кг).",
+      "badge": "Скидка 35%",
+      "photos": [
+        "shop-media/globerry_usa/14171-0.jpg"
+      ],
+      "source": "https://t.me/globerry_usa/14171",
+      "sizes": [
+        "Под заказ из США"
+      ],
+      "since": 14171,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "14163",
+      "name": "Длинная пижама Victoria's Secret SoSoft из модала",
+      "line": "Пижамы Victoria's Secret",
+      "color": "Белый с бантиками",
+      "sku": "",
+      "price": 7099,
+      "old": 0,
+      "description": "Длинная пижама из модала SoSoft: рубашка и брюки в расцветке «белый с бантиками». Выкуп из США со скидкой 31%. Цена без учёта доставки (2 500 ₽/кг).",
+      "badge": "Скидка 31%",
+      "photos": [
+        "shop-media/globerry_usa/14163-0.jpg"
+      ],
+      "source": "https://t.me/globerry_usa/14163",
+      "sizes": [
+        "Под заказ из США"
+      ],
+      "since": 14163,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "14158",
+      "name": "Короткая атласная пижама Victoria's Secret",
+      "line": "Пижамы Victoria's Secret",
+      "color": "Чёрный с цепочками",
+      "sku": "",
+      "price": 5199,
+      "old": 0,
+      "description": "Короткая атласная пижама (рубашка и шорты) в расцветке «чёрный с цепочками». Выкуп из США со скидкой 50%. Цена без учёта доставки.",
+      "badge": "Скидка 50%",
+      "photos": [
+        "shop-media/globerry_usa/14158-0.jpg"
+      ],
+      "source": "https://t.me/globerry_usa/14158",
+      "sizes": [
+        "Под заказ из США"
+      ],
+      "since": 14158,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "14173",
+      "name": "Атласная пижама Victoria's Secret с кружевом",
+      "line": "Пижамы Victoria's Secret",
+      "color": "Устричный",
+      "sku": "",
+      "price": 5799,
+      "old": 0,
+      "description": "Атласная пижама: топ на бретелях с кружевом и шорты в устричном оттенке. Выкуп из США со скидкой 44%. Цена без учёта доставки (2 500 ₽/кг).",
+      "badge": "Скидка 44%",
+      "photos": [
+        "shop-media/globerry_usa/14173-0.jpg"
+      ],
+      "source": "https://t.me/globerry_usa/14173",
+      "sizes": [
+        "Под заказ из США"
+      ],
+      "since": 14173,
+      "hidden": false,
+      "preorder": false
+    },
+    {
       "id": "14252",
-      "name": "Michael Kors — Сумка кроссбоди на цепочке",
-      "line": "Сумки",
+      "name": "Сумка кроссбоди Michael Kors на цепочке",
+      "line": "Сумки Michael Kors",
       "color": "6 расцветок",
       "sku": "",
       "price": 11099,
       "old": 0,
-      "description": "Лёгкая сумка через плечо с ремнём на цепочке и фирменным медальоном MK. Расцветки: коричневая и ванильная с монограммой, бежевая, нежно-розовая, рыжая, чёрная.",
-      "badge": "Оригинал США",
+      "description": "Лёгкая сумка через плечо с ремнём на цепочке и фирменным медальоном MK. Расцветки: коричневая и ванильная с монограммой, бежевая, нежно-розовая, рыжая, чёрная. Цена без доставки.",
+      "badge": "Хит",
       "photos": [
         "shop-media/globerry_usa/14252-0.jpg",
         "shop-media/globerry_usa/14252-1.jpg",
@@ -56,45 +139,22 @@
       ],
       "source": "https://t.me/globerry_usa/14252",
       "sizes": [
-        "6 расцветок · Под заказ"
+        "Под заказ из США"
       ],
       "since": 14252,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "14247",
-      "name": "Michael Kors — Рюкзак с карманами на молнии",
-      "line": "Рюкзаки",
-      "color": "4 расцветки",
-      "sku": "",
-      "price": 14799,
-      "old": 0,
-      "description": "Вместительный рюкзак с клапаном и карманами на молниях спереди и по бокам. Расцветки: ванильная, коричневая и бежевая с монограммой, чёрная.",
-      "badge": "Оригинал США",
-      "photos": [
-        "shop-media/globerry_usa/14247-0.jpg",
-        "shop-media/globerry_usa/14247-1.jpg",
-        "shop-media/globerry_usa/14247-2.jpg"
-      ],
-      "source": "https://t.me/globerry_usa/14247",
-      "sizes": [
-        "4 расцветки · Под заказ"
-      ],
-      "since": 14247,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "14242",
-      "name": "Michael Kors — Сумка-сэтчел с ручками",
-      "line": "Сумки",
+      "name": "Сумка-сэтчел Michael Kors с ручками",
+      "line": "Сумки Michael Kors",
       "color": "4 расцветки",
       "sku": "",
       "price": 11099,
       "old": 0,
-      "description": "Аккуратная структурированная сумка с круглыми ручками и брелоком MK. Варианты: молочная стёганая, розовая стёганая, серая гладкая, коричневая с монограммой.",
-      "badge": "Оригинал США",
+      "description": "Аккуратная сумка с круглыми ручками и брелоком MK, отлично держит форму. Варианты: молочная и розовая стёганая, серая гладкая, коричневая с монограммой. Цена без доставки.",
+      "badge": "",
       "photos": [
         "shop-media/globerry_usa/14242-0.jpg",
         "shop-media/globerry_usa/14242-1.jpg",
@@ -102,137 +162,22 @@
       ],
       "source": "https://t.me/globerry_usa/14242",
       "sizes": [
-        "4 расцветки · Под заказ"
+        "Под заказ из США"
       ],
       "since": 14242,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "14235",
-      "name": "Michael Kors — Тоут с завязками по бокам",
-      "line": "Тоуты",
-      "color": "6 расцветок",
-      "sku": "",
-      "price": 11099,
-      "old": 0,
-      "description": "Структурный тоут на каждый день с ручками и декоративными завязками по бокам. Расцветки: ванильная, бежевая, чёрно-белая и коричневая с монограммой, розовая, чёрная.",
-      "badge": "Оригинал США",
-      "photos": [
-        "shop-media/globerry_usa/14235-0.jpg",
-        "shop-media/globerry_usa/14235-1.jpg",
-        "shop-media/globerry_usa/14235-2.jpg"
-      ],
-      "source": "https://t.me/globerry_usa/14235",
-      "sizes": [
-        "6 расцветок · Под заказ"
-      ],
-      "since": 14235,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "14223",
-      "name": "Michael Kors — Большая сумка-хобо на плечо",
-      "line": "Сумки",
-      "color": "6 расцветок",
-      "sku": "",
-      "price": 14799,
-      "old": 0,
-      "description": "Вместительная сумка-хобо на плечо с верхней молнией и брелоком MK сбоку. Расцветки: молочная, красная замша, рыжая, бежевая, ванильная с монограммой, нежно-розовая.",
-      "badge": "Оригинал США",
-      "photos": [
-        "shop-media/globerry_usa/14223-0.jpg",
-        "shop-media/globerry_usa/14223-1.jpg",
-        "shop-media/globerry_usa/14223-2.jpg"
-      ],
-      "source": "https://t.me/globerry_usa/14223",
-      "sizes": [
-        "6 расцветок · Под заказ"
-      ],
-      "since": 14223,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "14216",
-      "name": "Michael Kors — Сумка-хобо на молнии",
-      "line": "Сумки",
-      "color": "6 расцветок",
-      "sku": "",
-      "price": 12399,
-      "old": 0,
-      "description": "Небольшая сумка с изогнутым верхом на молнии, съёмной короткой ручкой и брелоком MK. 6 расцветок: молочная, нежно-розовая, ванильная, бежевая, рыжая и бордовая.",
-      "badge": "Оригинал США",
-      "photos": [
-        "shop-media/globerry_usa/14216-0.jpg",
-        "shop-media/globerry_usa/14216-1.jpg",
-        "shop-media/globerry_usa/14216-2.jpg"
-      ],
-      "source": "https://t.me/globerry_usa/14216",
-      "sizes": [
-        "6 расцветок · Под заказ"
-      ],
-      "since": 14216,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "14209",
-      "name": "Michael Kors — Мини-сумка кроссбоди с клапаном",
-      "line": "Сумки",
-      "color": "6 расцветок",
-      "sku": "",
-      "price": 9899,
-      "old": 0,
-      "description": "Компактная кроссбоди с фирменной застёжкой MK для телефона и карт. Расцветки: коричневая и ванильная с монограммой, красная, чёрная, рыжая, светло-серая.",
-      "badge": "Оригинал США",
-      "photos": [
-        "shop-media/globerry_usa/14209-0.jpg",
-        "shop-media/globerry_usa/14209-1.jpg",
-        "shop-media/globerry_usa/14209-2.jpg"
-      ],
-      "source": "https://t.me/globerry_usa/14209",
-      "sizes": [
-        "6 расцветок · Под заказ"
-      ],
-      "since": 14209,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "14202",
-      "name": "Michael Kors — Рюкзак с клапаном",
-      "line": "Рюкзаки",
-      "color": "6 расцветок",
-      "sku": "",
-      "price": 12399,
-      "old": 0,
-      "description": "Компактный рюкзак на каждый день с клапаном на кнопке и короткой ручкой сверху. Расцветки: шоколадная, малиновая, розовая, а также чёрная, коричневая и ванильная монограмма.",
-      "badge": "Оригинал США",
-      "photos": [
-        "shop-media/globerry_usa/14202-0.jpg",
-        "shop-media/globerry_usa/14202-1.jpg",
-        "shop-media/globerry_usa/14202-2.jpg"
-      ],
-      "source": "https://t.me/globerry_usa/14202",
-      "sizes": [
-        "6 расцветок · Под заказ"
-      ],
-      "since": 14202,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "14194",
-      "name": "Michael Kors — Большая сумка на плечо",
-      "line": "Сумки",
+      "name": "Большая сумка Michael Kors на плечо",
+      "line": "Сумки Michael Kors",
       "color": "6 расцветок",
       "sku": "",
       "price": 18599,
       "old": 0,
-      "description": "Вместительная сумка с регулируемым ремнём и внутренним карманом на молнии. Расцветки: молочная, чёрная, коричневая с монограммой, рыжая, серая и красная замша.",
-      "badge": "Оригинал США",
+      "description": "Вместительная сумка с регулируемым ремнём и внутренним карманом на молнии. Расцветки: молочная, чёрная, коричневая с монограммой, рыжая, серая и красная замша. Цена без доставки.",
+      "badge": "",
       "photos": [
         "shop-media/globerry_usa/14194-0.jpg",
         "shop-media/globerry_usa/14194-1.jpg",
@@ -240,7 +185,7 @@
       ],
       "source": "https://t.me/globerry_usa/14194",
       "sizes": [
-        "6 расцветок · Под заказ"
+        "Под заказ из США"
       ],
       "since": 14194,
       "hidden": false,
@@ -248,14 +193,14 @@
     },
     {
       "id": "14187",
-      "name": "Michael Kors — Сумка-багет на молнии",
-      "line": "Сумки",
+      "name": "Сумка-багет Michael Kors на молнии",
+      "line": "Сумки Michael Kors",
       "color": "6 расцветок",
       "sku": "",
       "price": 9899,
       "old": 0,
-      "description": "Компактная сумка-багет на плечо с длинным ремнём. Расцветки: шоколадная и оливковая замша с заклёпками, рыжая, коричневая с монограммой, серо-бежевая, чёрная.",
-      "badge": "Оригинал США",
+      "description": "Компактная сумка на плечо с длинным ремнём на каждый день и на выход. Варианты: шоколадная и оливковая замша с заклёпками, рыжая, коричневая с монограммой, серо-бежевая, чёрная.",
+      "badge": "Выгода",
       "photos": [
         "shop-media/globerry_usa/14187-0.jpg",
         "shop-media/globerry_usa/14187-1.jpg",
@@ -263,15 +208,38 @@
       ],
       "source": "https://t.me/globerry_usa/14187",
       "sizes": [
-        "6 расцветок · Под заказ"
+        "Под заказ из США"
       ],
       "since": 14187,
       "hidden": false,
       "preorder": false
+    },
+    {
+      "id": "14247",
+      "name": "Рюкзак Michael Kors с карманами на молнии",
+      "line": "Рюкзаки Michael Kors",
+      "color": "4 расцветки",
+      "sku": "",
+      "price": 14799,
+      "old": 0,
+      "description": "Вместительный рюкзак с клапаном и карманами на молниях спереди и по бокам. Расцветки: ванильная, коричневая и бежевая с монограммой, а также чёрная. Цена без доставки.",
+      "badge": "",
+      "photos": [
+        "shop-media/globerry_usa/14247-0.jpg",
+        "shop-media/globerry_usa/14247-1.jpg",
+        "shop-media/globerry_usa/14247-2.jpg"
+      ],
+      "source": "https://t.me/globerry_usa/14247",
+      "sizes": [
+        "Под заказ из США"
+      ],
+      "since": 14247,
+      "hidden": false,
+      "preorder": false
     }
   ],
-  "optionLabel": "Расцветка / заказ",
+  "optionLabel": "Формат заказа",
   "logo": "shop-media/globerry_usa/logo.jpg",
-  "accent": "#1F2937",
-  "radius": 4
+  "accent": "#9F1239",
+  "radius": 16
 }

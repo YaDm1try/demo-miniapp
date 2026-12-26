@@ -1,0 +1,278 @@
+{
+  "slug": "sho_bayer-044e29",
+  "brand": "SHO · Личный байер",
+  "subtitle": "БАЙЕР · БУТИКИ ЕВРОПЫ И ДУБАЯ",
+  "title": "SHO · Личный байер — витрина",
+  "demoBanner": "Демо-витрина для SHO · Личный байер · не официальный магазин",
+  "lines": [
+    "Одежда",
+    "Сумки",
+    "Обувь",
+    "Аксессуары"
+  ],
+  "theme": "noir-luxury",
+  "sizeSystem": "unique",
+  "manager": "sho_manager_lux",
+  "vk": "",
+  "promo": "Выкуп оригиналов в официальных бутиках Парижа и Дубая по европейским ценам",
+  "layout": {
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "editorial",
+    "cardAspect": "4:5",
+    "cover": "shop-media/sho_bayer/12180-0.jpg",
+    "city": "Москва"
+  },
+  "info": {
+    "title": "SHO · Личный байер",
+    "about": "Персональный байер-сервис, который лично летает в официальные бутики Европы и Дубая. Поиск редких моделей Chanel, Hermès, Dior, Cartier, Louis Vuitton, Saint Laurent, Alaïa и Chloé.",
+    "delivery": "Выкуп в бутиках Парижа и Дубая с доставкой в Москву. Сроки ближайших рейсов и отправку по РФ уточняйте у менеджера @sho_manager_lux.",
+    "showroom": "",
+    "address": "",
+    "terms": "Только оригиналы из официальных бутиков по ценам Европы. Для расчёта стоимости, проверки наличия и заказа пишите @sho_manager_lux (или @sho_manager). Каталог: @sho_luxgroup.",
+    "trust": "Личные выкупы из бутиков Парижа и Дубая · 1 470 подписчиков в Telegram.",
+    "telegram": "https://t.me/SHO_bayer",
+    "channelLabel": "@SHO_bayer",
+    "deliveryOptions": [
+      "Выкуп в бутиках Парижа",
+      "Выкуп в бутиках Дубая",
+      "Доставка в Москву (уточнить у @sho_manager_lux)"
+    ]
+  },
+  "products": [
+    {
+      "id": "12180",
+      "name": "Жакеты, сумки и обувь из бутика Chanel",
+      "line": "Одежда",
+      "color": "На выбор",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Примерка в бутике Chanel: твидовые жакеты, яркий кардиган с бахромой, сумки, лоферы, мятные сапоги, а также часы и чехол для часов, очков и украшений. Стоимость и заказ — @sho_manager_lux.",
+      "badge": "Бутик",
+      "photos": [
+        "shop-media/sho_bayer/12180-0.jpg",
+        "shop-media/sho_bayer/12180-1.jpg",
+        "shop-media/sho_bayer/12180-2.jpg"
+      ],
+      "source": "https://t.me/SHO_bayer/12180",
+      "sizes": [
+        "Под заказ · бутики Европы"
+      ],
+      "since": 12180,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12268",
+      "name": "Сумки Saint Laurent в коже рептилии",
+      "line": "Сумки",
+      "color": "Красный / винный",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Подборка сумок Saint Laurent из каталога @sho_luxgroup с фактурой кожи рептилии в красных и винных оттенках. Выкуп в официальных бутиках, заказ — @sho_manager_lux.",
+      "badge": "Каталог",
+      "photos": [
+        "shop-media/sho_bayer/12268-0.jpg",
+        "shop-media/sho_bayer/12268-1.jpg",
+        "shop-media/sho_bayer/12268-2.jpg"
+      ],
+      "source": "https://t.me/SHO_bayer/12268",
+      "sizes": [
+        "Под заказ"
+      ],
+      "since": 12268,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12139",
+      "name": "Сумки Louis Vuitton и серьги YSL",
+      "line": "Сумки",
+      "color": "На выбор",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новые сумочки Louis Vuitton (включая вытянутую Capucines Edito в глубоком бордовом оттенке) и серьги Saint Laurent, в том числе асимметричные клипсы-голуби. Стоимость и заказ — @sho_manager_lux.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/sho_bayer/12139-0.jpg",
+        "shop-media/sho_bayer/12139-1.jpg",
+        "shop-media/sho_bayer/12139-2.jpg"
+      ],
+      "source": "https://t.me/SHO_bayer/12139",
+      "sizes": [
+        "Под заказ"
+      ],
+      "since": 12139,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12232",
+      "name": "Сумки Lanvin Pencil Cat и Loro Piana",
+      "line": "Сумки",
+      "color": "На выбор",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Вечерние сумочки Lanvin Pencil Cat с фигурной ручкой в виде кошки, красное бархатное платье с показа Lanvin, а также сумочки Extra Pocket и замшевые лоферы Loro Piana.",
+      "badge": "Каталог",
+      "photos": [
+        "shop-media/sho_bayer/12232-0.jpg",
+        "shop-media/sho_bayer/12232-1.jpg",
+        "shop-media/sho_bayer/12232-2.jpg"
+      ],
+      "source": "https://t.me/SHO_bayer/12232",
+      "sizes": [
+        "Под заказ"
+      ],
+      "since": 12232,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12159",
+      "name": "Туфли, балетки и мюли Alaïa",
+      "line": "Обувь",
+      "color": "Бордовый / чёрный",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Новинки Alaïa из бутика: бордовые туфли, модели из сетки с сердечками для праздничного образа, балетки и мюли с меховой отделкой, а также сумки бренда.",
+      "badge": "Бутик",
+      "photos": [
+        "shop-media/sho_bayer/12159-0.jpg",
+        "shop-media/sho_bayer/12159-1.jpg",
+        "shop-media/sho_bayer/12159-2.jpg"
+      ],
+      "source": "https://t.me/SHO_bayer/12159",
+      "sizes": [
+        "Под заказ · подбор размера"
+      ],
+      "since": 12159,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12130",
+      "name": "Сумка и серьги Chanel из бутика",
+      "line": "Аксессуары",
+      "color": "Чёрный / золото",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Подборка из бутика Chanel (вышитая сумка и серьги) и Saint Laurent, а также примерка туфель Valentino Rockstud. Вся подборка с фото и видео в каталоге, стоимость и заказ — @sho_manager_lux.",
+      "badge": "Бутик",
+      "photos": [
+        "shop-media/sho_bayer/12130-0.jpg",
+        "shop-media/sho_bayer/12130-1.jpg",
+        "shop-media/sho_bayer/12130-2.jpg"
+      ],
+      "source": "https://t.me/SHO_bayer/12130",
+      "sizes": [
+        "Под заказ · бутики Европы"
+      ],
+      "since": 12130,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12189",
+      "name": "Куртки, сапоги и шарфы Acne Studios",
+      "line": "Одежда",
+      "color": "Коричневый / мятный",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Примерка в бутике Acne Studios: объёмные куртки, джинсы с принтами, замшевые сапоги, шарфы, пушистые шапки, капоры и сумки. В каталоге также собраны идеи подарков от бренда.",
+      "badge": "Бутик",
+      "photos": [
+        "shop-media/sho_bayer/12189-0.jpg",
+        "shop-media/sho_bayer/12189-1.jpg",
+        "shop-media/sho_bayer/12189-2.jpg"
+      ],
+      "source": "https://t.me/SHO_bayer/12189",
+      "sizes": [
+        "Под заказ"
+      ],
+      "since": 12189,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12198",
+      "name": "Джинсы Acne Studios к 30-летию бренда",
+      "line": "Одежда",
+      "color": "Необработанный деним",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Юбилейное переиздание культовых джинсов Acne Studios из необработанного денима с контрастной красной строчкой. Поможем подобрать пару и размер — @sho_manager_lux.",
+      "badge": "Лимитка",
+      "photos": [
+        "shop-media/sho_bayer/12198-0.jpg",
+        "shop-media/sho_bayer/12198-1.jpg",
+        "shop-media/sho_bayer/12198-2.jpg"
+      ],
+      "source": "https://t.me/SHO_bayer/12198",
+      "sizes": [
+        "Под заказ · подбор размера"
+      ],
+      "since": 12198,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12208",
+      "name": "Украшения, балетки и Paddington Chloé",
+      "line": "Аксессуары",
+      "color": "Серебристый / золото",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Подборка из бутика Chloé: колье в форме павлина, подвески с цветочной росписью, серьги в двух металлах, балетки с объёмными бантами, замшевые ботильоны и серебристая сумка Paddington.",
+      "badge": "Бутик",
+      "photos": [
+        "shop-media/sho_bayer/12208-0.jpg",
+        "shop-media/sho_bayer/12208-1.jpg",
+        "shop-media/sho_bayer/12208-2.jpg"
+      ],
+      "source": "https://t.me/SHO_bayer/12208",
+      "sizes": [
+        "Под заказ"
+      ],
+      "since": 12208,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "12145",
+      "name": "Подарки ~100 000 ₽: Bottega, YSL, LV",
+      "line": "Аксессуары",
+      "color": "На выбор",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Подборка подарков в бюджете около 100 000 ₽: сумки, украшения, аксессуары и ароматы — включая заметные серьги Bottega Veneta, клатч Saint Laurent и шарф Louis Vuitton.",
+      "badge": "Подарки",
+      "photos": [
+        "shop-media/sho_bayer/12145-0.jpg",
+        "shop-media/sho_bayer/12145-1.jpg",
+        "shop-media/sho_bayer/12145-2.jpg"
+      ],
+      "source": "https://t.me/SHO_bayer/12145",
+      "sizes": [
+        "Под заказ · бюджет ~100 000 ₽"
+      ],
+      "since": 12145,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Формат заказа",
+  "logo": "shop-media/sho_bayer/logo.jpg",
+  "accent": "#C9A96E",
+  "radius": 6
+}

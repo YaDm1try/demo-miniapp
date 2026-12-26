@@ -1,164 +1,213 @@
 {
   "slug": "yushas_showroom-4e347e",
   "brand": "YUSHAS",
-  "subtitle": "ЖЕНСКАЯ ОДЕЖДА",
+  "subtitle": "СЕТЬ МАГАЗИНОВ ЖЕНСКОЙ ОДЕЖДЫ",
   "title": "YUSHAS — витрина",
   "demoBanner": "Демо-витрина для YUSHAS · не официальный магазин",
   "lines": [
-    "Эко-шубы",
-    "Жакеты и блузы",
-    "Боди и топы"
+    "Шубы и бомберы",
+    "Вечерние образы",
+    "Аксессуары"
   ],
-  "theme": "minimal-mono",
-  "sizeSystem": "numeric",
+  "theme": "noir-luxury",
+  "sizeSystem": "unique",
   "manager": "kostrovaulia",
   "vk": "",
-  "promo": "6 магазинов в ТРЦ · Оформление заказа через @kostrovaulia",
+  "promo": "6 офлайн-магазинов в ТЦ и ТРК · сезонные скидки на выделенные позиции",
   "layout": {
-    "gridStyle": "2col",
-    "headerStyle": "left",
-    "heroStyle": "minimal",
-    "cardAspect": "4:5",
-    "cover": "shop-media/yushas_showroom/32103-0.jpg",
+    "gridStyle": "featured",
+    "headerStyle": "centered",
+    "heroStyle": "banner",
+    "cardAspect": "portrait",
+    "cover": "shop-media/yushas_showroom/32220-0.jpg",
     "city": ""
   },
   "info": {
     "title": "YUSHAS",
-    "about": "Сеть магазинов женской одежды: шубы из эко-меха, кружевные пиджаки, блузы из гипюра и сияющие боди.",
-    "delivery": "Покупка в шести магазинах в ТРЦ; оформление заказа и условия доставки уточняйте через менеджера @kostrovaulia.",
-    "showroom": "",
-    "address": "ТРК «Фантастика», ТЦ «Муравей» на Ленина, ТРК «Рио», ТЦ «Автозавод.универмаг», ТРК «Небо», ТЦ «Седьмое Небо»",
-    "terms": "Актуальные цены и наличие моделей по артикулам в конкретном ТЦ уточняйте у менеджера @kostrovaulia.",
-    "trust": "6 магазинов в ТРЦ · Заказ через @kostrovaulia",
+    "about": "Сеть магазинов женской одежды YUSHAS: шубки из эко-меха, двухсторонние бомберы, вечерние платья со стразами и пайетками, трикотаж и зимние аксессуары.",
+    "delivery": "Покупка и примерка в 6 офлайн-точках в торговых центрах. Онлайн-оформление и уточнение цен — только через менеджера @kostrovaulia.",
+    "showroom": "6 магазинов: Фантастика, Муравей, Рио, Автозавод.универмаг, Небо, Седьмое Небо",
+    "address": "ТРК «Фантастика» · ТЦ «Муравей» на Ленина · ТРК «Рио» · ТЦ «Автозавод.универмаг» · ТРК «Небо» · ТЦ «Седьмое Небо»",
+    "terms": "Цены и наличие конкретного артикула в нужном ТЦ уточняйте у менеджера @kostrovaulia. Оформление заказа осуществляется только через @kostrovaulia.",
+    "trust": "Сеть из 6 офлайн-магазинов · более 10 700 подписчиков в Telegram · чёткая маркировка каждой модели по артикулу.",
     "telegram": "https://t.me/yushas_showroom",
     "channelLabel": "@yushas_showroom",
     "deliveryOptions": [
-      "Самовывоз из магазинов в ТРЦ",
-      "Уточнить у менеджера"
+      "Примерка в 6 магазинах сети",
+      "Уточнить наличие по артикулу",
+      "Онлайн-заказ через @kostrovaulia"
     ]
   },
   "products": [
     {
-      "id": "32079",
-      "name": "Шуба из эко-меха под соболя",
-      "line": "Эко-шубы",
-      "color": "",
+      "id": "32220",
+      "name": "Двухсторонний бомбер с мехом",
+      "line": "Шубы и бомберы",
+      "color": "Чёрный / коричневый",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Густонабивная шуба из эко-меха под соболя (арт. 6016). Доступна в размерах 42, 44 и 46.",
-      "badge": "",
+      "description": "Двухсторонняя модель, объединяющая кожаный бомбер и мягкую шубу, с акцентным воротником на ремне для защиты от ветра. Арт Т6203, размеры S, M, L. Цену уточняйте у менеджера.",
+      "badge": "2 в 1",
       "photos": [
-        "shop-media/yushas_showroom/32079-0.jpg",
-        "shop-media/yushas_showroom/32079-1.jpg",
-        "shop-media/yushas_showroom/32079-2.jpg"
+        "shop-media/yushas_showroom/32220-0.jpg",
+        "shop-media/yushas_showroom/32220-1.jpg",
+        "shop-media/yushas_showroom/32220-2.jpg"
       ],
-      "source": "https://t.me/yushas_showroom/32079",
+      "source": "https://t.me/yushas_showroom/32220",
       "sizes": [
-        42,
-        44,
-        46
+        "S, M, L · Арт Т6203"
       ],
-      "since": 32079,
+      "since": 32220,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "32099",
-      "name": "Шуба из густого эко-меха",
-      "line": "Эко-шубы",
-      "color": "Серый",
+      "id": "32147",
+      "name": "Бомбер из винтажной эко-кожи",
+      "line": "Шубы и бомберы",
+      "color": "Чёрный / коричневый",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Шуба из густого эко-меха в сером окрасе (арт. 5506). В наличии в размерах 42 и 46.",
-      "badge": "",
+      "description": "Тёплый бомбер из винтажной эко-кожи с эффектом помятости и съёмным густым мехом. Арт F26013, размеры S, M, L. Цену уточняйте у менеджера.",
+      "badge": "Бестселлер",
       "photos": [
-        "shop-media/yushas_showroom/32099-0.jpg",
-        "shop-media/yushas_showroom/32099-1.jpg",
-        "shop-media/yushas_showroom/32099-2.jpg"
+        "shop-media/yushas_showroom/32147-0.jpg",
+        "shop-media/yushas_showroom/32147-1.jpg",
+        "shop-media/yushas_showroom/32147-2.jpg"
       ],
-      "source": "https://t.me/yushas_showroom/32099",
+      "source": "https://t.me/yushas_showroom/32147",
       "sizes": [
-        42,
-        46
+        "S, M, L · Арт F26013"
       ],
-      "since": 32099,
+      "since": 32147,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "32084",
-      "name": "Шуба из эко-меха под норку",
-      "line": "Эко-шубы",
-      "color": "Чёрный / Шоколадный",
+      "id": "32230",
+      "name": "Шуба под норку с капюшоном",
+      "line": "Шубы и бомберы",
+      "color": "Шоколадный",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Аккуратная необъёмная шуба из гладкого эко-меха с мягким блеском под норку. Единый размер; чёрный и шоколадный цвета.",
-      "badge": "",
+      "description": "Шуба под норку в благородном шоколадном оттенке с объёмным капюшоном. Размеры 42–48, артикул 6589. Наличие и цену уточняйте у менеджера.",
+      "badge": "Арт 6589",
       "photos": [
-        "shop-media/yushas_showroom/32084-0.jpg",
-        "shop-media/yushas_showroom/32084-1.jpg",
-        "shop-media/yushas_showroom/32084-2.jpg"
+        "shop-media/yushas_showroom/32230-0.jpg",
+        "shop-media/yushas_showroom/32230-1.jpg",
+        "shop-media/yushas_showroom/32230-2.jpg"
       ],
-      "source": "https://t.me/yushas_showroom/32084",
-      "sizes": [],
-      "since": 32084,
+      "source": "https://t.me/yushas_showroom/32230",
+      "sizes": [
+        "42–48 · Арт 6589"
+      ],
+      "since": 32230,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
-      "id": "32073",
-      "name": "Шуба из эко-меха под кролика",
-      "line": "Эко-шубы",
-      "color": "",
+      "id": "32182",
+      "name": "Пушистая шубка",
+      "line": "Шубы и бомберы",
+      "color": "Ванильный раф",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Мягкая шуба из эко-меха под кролика (арт. 6549). Модель представлена в едином размере.",
-      "badge": "",
+      "description": "Воздушная пушистая шубка в мягком оттенке «ванильный раф». Размеры 42–46, артикул 5508. Цену уточняйте у менеджера.",
+      "badge": "Арт 5508",
       "photos": [
-        "shop-media/yushas_showroom/32073-0.jpg",
-        "shop-media/yushas_showroom/32073-1.jpg",
-        "shop-media/yushas_showroom/32073-2.jpg"
+        "shop-media/yushas_showroom/32182-0.jpg",
+        "shop-media/yushas_showroom/32182-1.jpg",
+        "shop-media/yushas_showroom/32182-2.jpg"
       ],
-      "source": "https://t.me/yushas_showroom/32073",
-      "sizes": [],
-      "since": 32073,
+      "source": "https://t.me/yushas_showroom/32182",
+      "sizes": [
+        "42–46 · Арт 5508"
+      ],
+      "since": 32182,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
-      "id": "32064",
-      "name": "Утеплённая шуба «Хамелеон»",
-      "line": "Эко-шубы",
-      "color": "2 расцветки",
+      "id": "32151",
+      "name": "Базовая шубка на синтепоне",
+      "line": "Шубы и бомберы",
+      "color": "Чёрный",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Утеплённая на синтепоне шуба с переливающимся оттенком меха, меняющимся при разном освещении (арт. 1586). Единый размер, две расцветки.",
-      "badge": "",
+      "description": "Универсальная чёрная шубка на утеплителе синтепон — подходит к повседневным и нарядным образам. Размеры 42, 44, 46, 48, артикул 6007.",
+      "badge": "Must have",
       "photos": [
-        "shop-media/yushas_showroom/32064-0.jpg",
-        "shop-media/yushas_showroom/32064-1.jpg",
-        "shop-media/yushas_showroom/32064-2.jpg"
+        "shop-media/yushas_showroom/32151-0.jpg",
+        "shop-media/yushas_showroom/32151-1.jpg"
       ],
-      "source": "https://t.me/yushas_showroom/32064",
-      "sizes": [],
-      "since": 32064,
+      "source": "https://t.me/yushas_showroom/32151",
+      "sizes": [
+        "42–48 · Арт 6007"
+      ],
+      "since": 32151,
       "hidden": false,
-      "preorder": true
+      "preorder": false
+    },
+    {
+      "id": "32256",
+      "name": "Пушистое платье в пайетку",
+      "line": "Вечерние образы",
+      "color": "Чёрный, карамель, бургунди, лайм, ваниль",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Свободное не приталенное пушистое платье с открытыми плечами в прозрачную пайетку. Пять расцветок, артикул 48136, действует скидка 10%.",
+      "badge": "-10%",
+      "photos": [
+        "shop-media/yushas_showroom/32256-0.jpg",
+        "shop-media/yushas_showroom/32256-1.jpg",
+        "shop-media/yushas_showroom/32256-2.jpg"
+      ],
+      "source": "https://t.me/yushas_showroom/32256",
+      "sizes": [
+        "Уточнить · Арт 48136"
+      ],
+      "since": 32256,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "32164",
+      "name": "Бархатное платье со стразами",
+      "line": "Вечерние образы",
+      "color": "На фото",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Вечернее бархатное платье со стразами и акцентными рукавами. Артикул 6263, цену и доступные размеры уточняйте у менеджера.",
+      "badge": "Вечер",
+      "photos": [
+        "shop-media/yushas_showroom/32164-0.jpg",
+        "shop-media/yushas_showroom/32164-1.jpg",
+        "shop-media/yushas_showroom/32164-2.jpg"
+      ],
+      "source": "https://t.me/yushas_showroom/32164",
+      "sizes": [
+        "Уточнить · Арт 6263"
+      ],
+      "since": 32164,
+      "hidden": false,
+      "preorder": false
     },
     {
       "id": "32103",
       "name": "Кружевной пиджак с меховой отделкой",
-      "line": "Жакеты и блузы",
-      "color": "Чёрный / Коричневый",
+      "line": "Вечерние образы",
+      "color": "Чёрный / коричневый",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Кружевной пиджак с меховой отделкой (арт. 559). Представлен в чёрном и коричневом оттенках.",
+      "description": "Эффектный кружевной пиджак с меховой отделкой в чёрном и коричневом цветах. Артикул 559, цену и размеры уточняйте у менеджера.",
       "badge": "Новинка",
       "photos": [
         "shop-media/yushas_showroom/32103-0.jpg",
@@ -166,54 +215,39 @@
         "shop-media/yushas_showroom/32103-2.jpg"
       ],
       "source": "https://t.me/yushas_showroom/32103",
-      "sizes": [],
+      "sizes": [
+        "Уточнить · Арт 559"
+      ],
       "since": 32103,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     },
     {
-      "id": "32114",
-      "name": "Блуза из гипюра",
-      "line": "Жакеты и блузы",
-      "color": "Бордовый / Шоколадный / Чёрный",
+      "id": "32201",
+      "name": "Меховая шапка в стиле 90-х",
+      "line": "Аксессуары",
+      "color": "На выбор",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Блуза из гипюра. Представлена в бордовом, шоколадном и чёрном цветах.",
-      "badge": "",
+      "description": "Тёплая меховая шапка в эстетике 90-х с внутренней утяжкой по размеру головы. Артикул 25G-045(2), цену уточняйте у менеджера.",
+      "badge": "Зима",
       "photos": [
-        "shop-media/yushas_showroom/32114-0.jpg",
-        "shop-media/yushas_showroom/32114-1.jpg",
-        "shop-media/yushas_showroom/32114-2.jpg"
+        "shop-media/yushas_showroom/32201-0.jpg",
+        "shop-media/yushas_showroom/32201-1.jpg",
+        "shop-media/yushas_showroom/32201-2.jpg"
       ],
-      "source": "https://t.me/yushas_showroom/32114",
-      "sizes": [],
-      "since": 32114,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "32090",
-      "name": "Сияющее боди с люрексом",
-      "line": "Боди и топы",
-      "color": "Чёрный / Серебристый",
-      "sku": "",
-      "price": 0,
-      "old": 0,
-      "description": "Эластичное боди из сияющей ткани с люрексом, комфортно тянется и не сковывает движения (арт. 553). Чёрный и серебристый цвета.",
-      "badge": "",
-      "photos": [
-        "shop-media/yushas_showroom/32090-0.jpg",
-        "shop-media/yushas_showroom/32090-1.jpg",
-        "shop-media/yushas_showroom/32090-2.jpg"
+      "source": "https://t.me/yushas_showroom/32201",
+      "sizes": [
+        "С утяжкой · Арт 25G-045"
       ],
-      "source": "https://t.me/yushas_showroom/32090",
-      "sizes": [],
-      "since": 32090,
+      "since": 32201,
       "hidden": false,
-      "preorder": true
+      "preorder": false
     }
   ],
+  "optionLabel": "Размер и артикул",
   "logo": "shop-media/yushas_showroom/logo.jpg",
-  "radius": 4
+  "accent": "#C8A96E",
+  "radius": 10
 }

@@ -1,0 +1,254 @@
+{
+  "slug": "ermachkausa-6d93d2",
+  "brand": "ErmachkaUSA",
+  "subtitle": "АУТЛЕТ БАЙЕР США · НАЛИЧИЕ В РФ",
+  "title": "ErmachkaUSA — витрина",
+  "demoBanner": "Демо-витрина для ErmachkaUSA · не официальный магазин",
+  "lines": [
+    "Обувь",
+    "Сумки и аксессуары",
+    "Одежда",
+    "Для дома"
+  ],
+  "theme": "streetwear-light",
+  "sizeSystem": "unique",
+  "manager": "daria_gut",
+  "vk": "",
+  "promo": "Распродажа наличия в РФ и покупки из аутлетов США · собственная логистика",
+  "layout": {
+    "gridStyle": "list",
+    "headerStyle": "left",
+    "heroStyle": "minimal",
+    "cardAspect": "4:5",
+    "cover": "shop-media/ermachkausa/34896-0.jpg",
+    "city": "США · Наличие в РФ"
+  },
+  "info": {
+    "title": "ErmachkaUSA",
+    "about": "Аутлет-байер из США: оригинальные бренды в наличии в России и под заказ из американских аутлетов (Outlet USA). Собственная логистика и регулярные распродажи наличия.",
+    "delivery": "Позиции из наличия находятся в РФ (плюс доставка по РФ) или готовы к отправке со склада в США собственной логистикой.",
+    "showroom": "Оформление заказов через менеджера Дашу @daria_gut · Instagram: ermachka.buyer",
+    "address": "",
+    "terms": "Цены указаны без учёта доставки. Актуальное наличие и расчёт доставки уточняйте у менеджера Даши @daria_gut.",
+    "trust": "Собственная логистика из США · более 2 800 подписчиков в Telegram · реальные фото товаров в наличии.",
+    "telegram": "https://t.me/ermachkausa",
+    "channelLabel": "@ermachkausa",
+    "deliveryOptions": [
+      "Отправка по РФ из наличия",
+      "Доставка из США собственной логистикой"
+    ]
+  },
+  "products": [
+    {
+      "id": "34896",
+      "name": "Сапоги Moon Boot",
+      "line": "Обувь",
+      "color": "Серый",
+      "sku": "",
+      "price": 14900,
+      "old": 0,
+      "description": "Оригинальные сапоги Moon Boot в наличии в США, готовы к отправке. Размеры 35–38. Цена без учёта доставки.",
+      "badge": "Наличие США",
+      "photos": [
+        "shop-media/ermachkausa/34896-0.jpg",
+        "shop-media/ermachkausa/34896-1.jpg",
+        "shop-media/ermachkausa/34896-2.jpg"
+      ],
+      "source": "https://t.me/ermachkausa/34896",
+      "sizes": [
+        "35–38 · Наличие США"
+      ],
+      "since": 34896,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "34800",
+      "name": "Кроссовки Adidas Samba",
+      "line": "Обувь",
+      "color": "Белый / Чёрный",
+      "sku": "",
+      "price": 9700,
+      "old": 0,
+      "description": "Оригинальные кроссовки Adidas Samba из распродажи наличия в РФ. Размер 8 US / 41.5 EU. Цена указана без учёта доставки по РФ.",
+      "badge": "Распродажа",
+      "photos": [
+        "shop-media/ermachkausa/34800-0.jpg",
+        "shop-media/ermachkausa/34800-1.jpg",
+        "shop-media/ermachkausa/34800-2.jpg"
+      ],
+      "source": "https://t.me/ermachkausa/34800",
+      "sizes": [
+        "8 US / 41.5 EU · Наличие РФ"
+      ],
+      "since": 34800,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "34794",
+      "name": "Ботинки Timberland",
+      "line": "Обувь",
+      "color": "Пшеничный",
+      "sku": "",
+      "price": 15900,
+      "old": 0,
+      "description": "Оригинальные ботинки Timberland из распродажи наличия в РФ. Размер 9.5 US / 41 EU. Плюс доставка по РФ.",
+      "badge": "Распродажа",
+      "photos": [
+        "shop-media/ermachkausa/34794-0.jpg",
+        "shop-media/ermachkausa/34794-1.jpg",
+        "shop-media/ermachkausa/34794-2.jpg"
+      ],
+      "source": "https://t.me/ermachkausa/34794",
+      "sizes": [
+        "9.5 US / 41 EU · Наличие РФ"
+      ],
+      "since": 34794,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "34819",
+      "name": "Сумка Pinko на цепочке",
+      "line": "Сумки и аксессуары",
+      "color": "Оранжевый",
+      "sku": "",
+      "price": 28400,
+      "old": 0,
+      "description": "Стёганая сумка Pinko на цепочке с фирменным пыльником. Распродажа наличия в РФ, цена указана без учёта доставки по РФ.",
+      "badge": "Распродажа",
+      "photos": [
+        "shop-media/ermachkausa/34819-0.jpg",
+        "shop-media/ermachkausa/34819-1.jpg",
+        "shop-media/ermachkausa/34819-2.jpg"
+      ],
+      "source": "https://t.me/ermachkausa/34819",
+      "sizes": [
+        "Наличие РФ"
+      ],
+      "since": 34819,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "34867",
+      "name": "Кошелёк Michael Kors",
+      "line": "Сумки и аксессуары",
+      "color": "Бежевый",
+      "sku": "",
+      "price": 3700,
+      "old": 0,
+      "description": "Складной кошелёк Michael Kors из американского аутлета. В наличии в РФ, плюс доставка.",
+      "badge": "Распродажа",
+      "photos": [
+        "shop-media/ermachkausa/34867-0.jpg",
+        "shop-media/ermachkausa/34867-1.jpg",
+        "shop-media/ermachkausa/34867-2.jpg"
+      ],
+      "source": "https://t.me/ermachkausa/34867",
+      "sizes": [
+        "Наличие РФ"
+      ],
+      "since": 34867,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "34864",
+      "name": "Обложка на паспорт Victoria's Secret",
+      "line": "Сумки и аксессуары",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 1900,
+      "old": 0,
+      "description": "Стёганая обложка на паспорт Victoria's Secret с фирменным логотипом VS. Распродажа наличия в РФ, плюс доставка.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/ermachkausa/34864-0.jpg",
+        "shop-media/ermachkausa/34864-1.jpg",
+        "shop-media/ermachkausa/34864-2.jpg"
+      ],
+      "source": "https://t.me/ermachkausa/34864",
+      "sizes": [
+        "Наличие РФ"
+      ],
+      "since": 34864,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "34881",
+      "name": "Свитшот Polo Bear by Ralph Lauren",
+      "line": "Одежда",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 9900,
+      "old": 0,
+      "description": "Оригинальный свитшот Ralph Lauren с принтом Polo Bear. Размер XS, в наличии в РФ (плюс доставка).",
+      "badge": "Распродажа",
+      "photos": [
+        "shop-media/ermachkausa/34881-0.jpg",
+        "shop-media/ermachkausa/34881-1.jpg",
+        "shop-media/ermachkausa/34881-2.jpg"
+      ],
+      "source": "https://t.me/ermachkausa/34881",
+      "sizes": [
+        "Размер XS · Наличие РФ"
+      ],
+      "since": 34881,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "34807",
+      "name": "Костюм Marc Jacobs Snoopy",
+      "line": "Одежда",
+      "color": "Розовый",
+      "sku": "",
+      "price": 19600,
+      "old": 0,
+      "description": "Комплект Marc Jacobs (свитшот и брюки) с принтом Snoopy & Woodstock. Размер S, в наличии в РФ (плюс доставка по РФ).",
+      "badge": "Лимит",
+      "photos": [
+        "shop-media/ermachkausa/34807-0.jpg",
+        "shop-media/ermachkausa/34807-1.jpg",
+        "shop-media/ermachkausa/34807-2.jpg"
+      ],
+      "source": "https://t.me/ermachkausa/34807",
+      "sizes": [
+        "Размер S · Наличие РФ"
+      ],
+      "since": 34807,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "34916",
+      "name": "Салфетница Michael Aram «Бабочка гинкго»",
+      "line": "Для дома",
+      "color": "Белый / Золото",
+      "sku": "",
+      "price": 6900,
+      "old": 0,
+      "description": "Салфетница Michael Aram «Бабочка гинкго» размером 18×17×8 см. Осталась 1 штука в наличии в РФ, плюс доставка.",
+      "badge": "1 шт.",
+      "photos": [
+        "shop-media/ermachkausa/34916-0.jpg",
+        "shop-media/ermachkausa/34916-1.jpg",
+        "shop-media/ermachkausa/34916-2.jpg"
+      ],
+      "source": "https://t.me/ermachkausa/34916",
+      "sizes": [
+        "18×17×8 см · Осталась 1 шт."
+      ],
+      "since": 34916,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Наличие / размер",
+  "logo": "shop-media/ermachkausa/logo.jpg",
+  "accent": "#C2410C",
+  "radius": 14
+}

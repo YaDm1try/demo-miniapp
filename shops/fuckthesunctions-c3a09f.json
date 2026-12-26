@@ -1,0 +1,277 @@
+{
+  "slug": "fuckthesunctions-c3a09f",
+  "brand": "F*CK THE САНКЦИИ",
+  "subtitle": "БАЙЕР США, ЕВРОПЫ И АЗИИ · ОРИГИНАЛЫ",
+  "title": "F*CK THE САНКЦИИ — витрина",
+  "demoBanner": "Демо-витрина для F*CK THE САНКЦИИ · не официальный магазин",
+  "lines": [
+    "Техника",
+    "Украшения",
+    "Сумки",
+    "Одежда и обувь"
+  ],
+  "theme": "editorial-boutique",
+  "sizeSystem": "unique",
+  "manager": "varitoni",
+  "vk": "",
+  "promo": "Выкуп оригиналов из США, Европы, Азии и Дубая · часть позиций в наличии в Москве и Краснодаре",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "left",
+    "heroStyle": "editorial",
+    "cardAspect": "4:5",
+    "cover": "shop-media/fuckthesunctions/46182-0.jpg",
+    "city": "Москва"
+  },
+  "info": {
+    "title": "F*CK THE САНКЦИИ",
+    "about": "Выкуп и доставка оригинальных брендов из Америки, Европы, Азии и Дубая — от SHEIN и Zara до Dior, Tiffany & Co., Cartier, Bulgari, Zadig & Voltaire, Dyson и Canon.",
+    "delivery": "Часть позиций в наличии в Москве и Краснодаре. Под заказ — экспресс-выкуп в Дубае и доставка из Европы (~4,5 недели). СДЭК по Москве и России (1–5 дней) оплачивается отдельно.",
+    "showroom": "",
+    "address": "",
+    "terms": "Оформление заказа и расчёт — @varitoni, по экспресс-выкупу Tiffany в Дубае — @manager_fuckthesunctions. Канал с отзывами: @fuckthesunctions_otziv.",
+    "trust": "Только оригиналы · открытый канал отзывов @fuckthesunctions_otziv · более 2 770 подписчиков в Telegram.",
+    "telegram": "https://t.me/fuckthesunctions",
+    "channelLabel": "@fuckthesunctions",
+    "deliveryOptions": [
+      "СДЭК по Москве и РФ (1–5 дней, оплата отдельно)",
+      "Отправка наличия из Москвы / Краснодара",
+      "Выкуп под заказ (Дубай / Европа / США)"
+    ]
+  },
+  "products": [
+    {
+      "id": "46233",
+      "name": "Стайлер Dyson HS09 Airwrap Co-Anda 2X",
+      "line": "Техника",
+      "color": "2 расцветки",
+      "sku": "",
+      "price": 47900,
+      "old": 0,
+      "description": "Новейший Dyson HS09 Airwrap Co-Anda 2X (2026) в наличии в Москве в двух расцветках по специальной цене. Заказ — @varitoni.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/fuckthesunctions/46233-0.jpg",
+        "shop-media/fuckthesunctions/46233-1.jpg"
+      ],
+      "source": "https://t.me/fuckthesunctions/46233",
+      "sizes": [
+        "В наличии · Москва"
+      ],
+      "since": 46233,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "46228",
+      "name": "Камера Canon SX 740 HS",
+      "line": "Техника",
+      "color": "Серебро / чёрный",
+      "sku": "",
+      "price": 60900,
+      "old": 0,
+      "description": "Компактная камера Canon SX 740 HS в наличии в Москве без ожидания доставки из-за границы: серебряная — 60 900 ₽, чёрная — 63 900 ₽.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/fuckthesunctions/46228-0.jpg",
+        "shop-media/fuckthesunctions/46228-1.jpg"
+      ],
+      "source": "https://t.me/fuckthesunctions/46228",
+      "sizes": [
+        "В наличии · Москва (2 цвета)"
+      ],
+      "since": 46228,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "46216",
+      "name": "Серьги Tiffany & Co.",
+      "line": "Украшения",
+      "color": "Оригинал",
+      "sku": "",
+      "price": 43600,
+      "old": 0,
+      "description": "Серьги Tiffany & Co. с экспресс-выкупом в Дубае. Цена 43 600 ₽ указана с учётом доставки в РФ; СДЭК по России оплачивается отдельно. Заказ — @manager_fuckthesunctions.",
+      "badge": "Дубай",
+      "photos": [
+        "shop-media/fuckthesunctions/46216-0.jpg",
+        "shop-media/fuckthesunctions/46216-1.jpg",
+        "shop-media/fuckthesunctions/46216-2.jpg"
+      ],
+      "source": "https://t.me/fuckthesunctions/46216",
+      "sizes": [
+        "Под заказ · Дубай"
+      ],
+      "since": 46216,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "46205",
+      "name": "Браслет Tiffany & Co.",
+      "line": "Украшения",
+      "color": "Оригинал",
+      "sku": "",
+      "price": 101800,
+      "old": 0,
+      "description": "Браслет Tiffany & Co. с экспресс-выкупом в Дубае. Стоимость 101 800 ₽ включает доставку в РФ; СДЭК по России оплачивается отдельно. Заказ — @manager_fuckthesunctions.",
+      "badge": "Дубай",
+      "photos": [
+        "shop-media/fuckthesunctions/46205-0.jpg",
+        "shop-media/fuckthesunctions/46205-1.jpg",
+        "shop-media/fuckthesunctions/46205-2.jpg"
+      ],
+      "source": "https://t.me/fuckthesunctions/46205",
+      "sizes": [
+        "Под заказ · Дубай"
+      ],
+      "since": 46205,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "46226",
+      "name": "Украшение на шею Swarovski",
+      "line": "Украшения",
+      "color": "Оригинал",
+      "sku": "",
+      "price": 14600,
+      "old": 0,
+      "description": "Украшение на шею Swarovski в наличии. Отправка из Краснодара, доставка по России оплачивается отдельно. Заказ — @varitoni.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/fuckthesunctions/46226-0.jpg",
+        "shop-media/fuckthesunctions/46226-1.jpg"
+      ],
+      "source": "https://t.me/fuckthesunctions/46226",
+      "sizes": [
+        "В наличии · Краснодар"
+      ],
+      "since": 46226,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "46182",
+      "name": "Сумка Zadig & Voltaire Jack Mini",
+      "line": "Сумки",
+      "color": "Уточняйте по фото",
+      "sku": "",
+      "price": 61600,
+      "old": 77000,
+      "description": "Сумка Zadig & Voltaire Jack Mini со скидкой: 61 600 ₽ вместо 77 000 ₽. Срок доставки около 4,5 недель, СДЭК по России оплачивается отдельно.",
+      "badge": "-20%",
+      "photos": [
+        "shop-media/fuckthesunctions/46182-0.jpg",
+        "shop-media/fuckthesunctions/46182-1.jpg",
+        "shop-media/fuckthesunctions/46182-2.jpg"
+      ],
+      "source": "https://t.me/fuckthesunctions/46182",
+      "sizes": [
+        "Под заказ · ~4,5 нед."
+      ],
+      "since": 46182,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "46177",
+      "name": "Сумка Zadig & Voltaire",
+      "line": "Сумки",
+      "color": "Чёрный / молочный",
+      "sku": "",
+      "price": 36900,
+      "old": 57200,
+      "description": "Сумки Zadig & Voltaire под заказ: чёрная со скидкой 55% — 36 900 ₽ (вместо 57 200 ₽), молочная со скидкой 20% — 41 600 ₽ (вместо 50 000 ₽). Срок доставки ~4,5 недели.",
+      "badge": "-55%",
+      "photos": [
+        "shop-media/fuckthesunctions/46177-0.jpg",
+        "shop-media/fuckthesunctions/46177-1.jpg",
+        "shop-media/fuckthesunctions/46177-2.jpg"
+      ],
+      "source": "https://t.me/fuckthesunctions/46177",
+      "sizes": [
+        "Под заказ · ~4,5 нед. (2 цвета)"
+      ],
+      "since": 46177,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "46221",
+      "name": "Сапоги Moon Boot",
+      "line": "Одежда и обувь",
+      "color": "Уточняйте по фото",
+      "sku": "",
+      "price": 23500,
+      "old": 0,
+      "description": "Сапоги Moon Boot в наличии в размере 39–41. Отправка из Краснодара, доставка по России оплачивается отдельно. Заказ — @varitoni.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/fuckthesunctions/46221-0.jpg",
+        "shop-media/fuckthesunctions/46221-1.jpg",
+        "shop-media/fuckthesunctions/46221-2.jpg"
+      ],
+      "source": "https://t.me/fuckthesunctions/46221",
+      "sizes": [
+        "39–41 EU · в наличии"
+      ],
+      "since": 46221,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "46187",
+      "name": "Свитера с кашемиром Zadig & Voltaire",
+      "line": "Одежда и обувь",
+      "color": "На выбор",
+      "sku": "",
+      "price": 25800,
+      "old": 0,
+      "description": "Свитера с кашемиром Zadig & Voltaire под заказ: модели за 25 800 ₽, 30 300 ₽ и 36 300 ₽. Срок доставки около 4,5 недель, СДЭК по РФ оплачивается отдельно.",
+      "badge": "Кашемир",
+      "photos": [
+        "shop-media/fuckthesunctions/46187-0.jpg",
+        "shop-media/fuckthesunctions/46187-1.jpg",
+        "shop-media/fuckthesunctions/46187-2.jpg"
+      ],
+      "source": "https://t.me/fuckthesunctions/46187",
+      "sizes": [
+        "Под заказ · ~4,5 нед."
+      ],
+      "since": 46187,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "46192",
+      "name": "Хлопковое худи с крыльями из страз",
+      "line": "Одежда и обувь",
+      "color": "Уточняйте по фото",
+      "sku": "",
+      "price": 31800,
+      "old": 41300,
+      "description": "Хлопковое худи с крылышками и узорами из страз со скидкой: 31 800 ₽ вместо 41 300 ₽. Оформление заказа — @varitoni.",
+      "badge": "-23%",
+      "photos": [
+        "shop-media/fuckthesunctions/46192-0.jpg",
+        "shop-media/fuckthesunctions/46192-1.jpg"
+      ],
+      "source": "https://t.me/fuckthesunctions/46192",
+      "sizes": [
+        "Под заказ"
+      ],
+      "since": 46192,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Наличие / формат",
+  "logo": "shop-media/fuckthesunctions/logo.jpg",
+  "accent": "#0F766E",
+  "radius": 10
+}

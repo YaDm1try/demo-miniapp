@@ -1,0 +1,232 @@
+{
+  "slug": "brand_top_yana-99ecc1",
+  "brand": "BRAND SHOP",
+  "subtitle": "БРЕНДЫ США И ИТАЛИИ · НАЛИЧИЕ СОЧИ",
+  "title": "BRAND SHOP — витрина",
+  "demoBanner": "Демо-витрина для BRAND SHOP · не официальный магазин",
+  "lines": [
+    "Футболки и поло",
+    "Лонгсливы",
+    "Рубашки и дом"
+  ],
+  "theme": "heritage-denim",
+  "sizeSystem": "clothing",
+  "manager": "brandtop_eu_zakaz",
+  "vk": "",
+  "promo": "Всё в наличии в Сочи без ожидания · отправка СДЭК и Почтой России в день оплаты",
+  "layout": {
+    "gridStyle": "list",
+    "headerStyle": "left",
+    "heroStyle": "minimal",
+    "cardAspect": "square",
+    "cover": "shop-media/brand_top_yana/7197-0.jpg",
+    "city": "Сочи"
+  },
+  "info": {
+    "title": "BRAND SHOP",
+    "about": "Наличие BRAND SHOP — оригинальная одежда американских и итальянских брендов (Tommy Hilfiger, Calvin Klein, Timberland PRO, U.S. Polo Assn., Adidas, Old Navy) уже в России без ожидания доставки из-за рубежа.",
+    "delivery": "Все товары в наличии в Сочи: самовывоз и доставка по центру Сочи (район ул. Гагарина), отправка в любой город России Почтой России или СДЭК в день оплаты.",
+    "showroom": "Сочи · самовывоз и оперативная передача по центру",
+    "address": "г. Сочи (передача по центру / ул. Гагарина по договорённости)",
+    "terms": "Все позиции из каталога в наличии, ждать доставку из-за рубежа не нужно. По вопросам покупки и самовывоза в Сочи: @BrandTop_EU_zakaz.",
+    "trust": "Оригинальные бренды в наличии в Сочи · отправка СДЭК или Почтой России в день оплаты.",
+    "telegram": "https://t.me/brand_top_yana",
+    "channelLabel": "@brand_top_yana",
+    "deliveryOptions": [
+      "Самовывоз / доставка по центру Сочи",
+      "СДЭК (отправка в день оплаты)",
+      "Почта России (отправка в день оплаты)"
+    ]
+  },
+  "products": [
+    {
+      "id": "7239",
+      "name": "Набор футболок Tommy Hilfiger (3 шт.)",
+      "line": "Футболки и поло",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 3500,
+      "old": 0,
+      "description": "Набор из трёх мужских футболок Tommy Hilfiger с круглым вырезом из 100% хлопка. В наличии в Сочи в размерах S и M.",
+      "badge": "3 шт.",
+      "photos": [
+        "shop-media/brand_top_yana/7239-0.jpg",
+        "shop-media/brand_top_yana/7239-1.jpg",
+        "shop-media/brand_top_yana/7239-2.jpg"
+      ],
+      "source": "https://t.me/brand_top_yana/7239",
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "since": 7239,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7197",
+      "name": "Мужское поло Calvin Klein",
+      "line": "Футболки и поло",
+      "color": "На фото",
+      "sku": "",
+      "price": 3500,
+      "old": 0,
+      "description": "Тонкое мужское поло Calvin Klein из 100% хлопка с фирменной вышивкой на груди. В наличии в размере M.",
+      "badge": "100% хлопок",
+      "photos": [
+        "shop-media/brand_top_yana/7197-0.jpg",
+        "shop-media/brand_top_yana/7197-1.jpg",
+        "shop-media/brand_top_yana/7197-2.jpg"
+      ],
+      "source": "https://t.me/brand_top_yana/7197",
+      "sizes": [
+        "M"
+      ],
+      "since": 7197,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7184",
+      "name": "Мужское поло U.S. Polo Assn.",
+      "line": "Футболки и поло",
+      "color": "На фото",
+      "sku": "",
+      "price": 2600,
+      "old": 0,
+      "description": "Хлопковое мужское поло U.S. Polo Assn. в наличии в Сочи. Размер XXL (подходит на 56).",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/brand_top_yana/7184-0.jpg",
+        "shop-media/brand_top_yana/7184-1.jpg",
+        "shop-media/brand_top_yana/7184-2.jpg"
+      ],
+      "source": "https://t.me/brand_top_yana/7184",
+      "sizes": [
+        "XXL"
+      ],
+      "since": 7184,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7206",
+      "name": "Мужская футболка U.S. Polo Assn.",
+      "line": "Футболки и поло",
+      "color": "На фото",
+      "sku": "",
+      "price": 2000,
+      "old": 0,
+      "description": "Мужская хлопковая футболка U.S. Polo Assn. в наличии без ожидания. Размер XXL (подходит на 56).",
+      "badge": "Хлопок",
+      "photos": [
+        "shop-media/brand_top_yana/7206-0.jpg",
+        "shop-media/brand_top_yana/7206-1.jpg",
+        "shop-media/brand_top_yana/7206-2.jpg"
+      ],
+      "source": "https://t.me/brand_top_yana/7206",
+      "sizes": [
+        "XXL"
+      ],
+      "since": 7206,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7231",
+      "name": "Функциональный лонгслив Timberland PRO",
+      "line": "Лонгсливы",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 2500,
+      "old": 0,
+      "description": "Мужской лонгслив из линейки Timberland PRO с технологиями отвода влаги WickWork™ и контроля запахов Odor Control, рукавами реглан и логотипами на груди и манжете. Размер L.",
+      "badge": "WickWork™",
+      "photos": [
+        "shop-media/brand_top_yana/7231-0.jpg",
+        "shop-media/brand_top_yana/7231-1.jpg",
+        "shop-media/brand_top_yana/7231-2.jpg"
+      ],
+      "source": "https://t.me/brand_top_yana/7231",
+      "sizes": [
+        "L"
+      ],
+      "since": 7231,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7209",
+      "name": "Мужской лонгслив Adidas",
+      "line": "Лонгсливы",
+      "color": "На фото",
+      "sku": "",
+      "price": 2500,
+      "old": 0,
+      "description": "Мужской лонгслив Adidas из 100% хлопка в наличии в Сочи. Размер L (большемерит).",
+      "badge": "100% хлопок",
+      "photos": [
+        "shop-media/brand_top_yana/7209-0.jpg",
+        "shop-media/brand_top_yana/7209-1.jpg",
+        "shop-media/brand_top_yana/7209-2.jpg"
+      ],
+      "source": "https://t.me/brand_top_yana/7209",
+      "sizes": [
+        "L"
+      ],
+      "since": 7209,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7192",
+      "name": "Мужская рубашка U.S. Polo Assn.",
+      "line": "Рубашки и дом",
+      "color": "На фото",
+      "sku": "",
+      "price": 2800,
+      "old": 0,
+      "description": "Мужская хлопковая рубашка U.S. Polo Assn. с фирменной вышивкой логотипа на груди. Размер XL, в наличии в Сочи.",
+      "badge": "100% хлопок",
+      "photos": [
+        "shop-media/brand_top_yana/7192-0.jpg",
+        "shop-media/brand_top_yana/7192-1.jpg",
+        "shop-media/brand_top_yana/7192-2.jpg"
+      ],
+      "source": "https://t.me/brand_top_yana/7192",
+      "sizes": [
+        "XL"
+      ],
+      "since": 7192,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "7226",
+      "name": "Фланелевая пижама Old Navy",
+      "line": "Рубашки и дом",
+      "color": "На фото",
+      "sku": "",
+      "price": 3000,
+      "old": 0,
+      "description": "Очень мягкая мужская фланелевая пижама Old Navy в наличии в Сочи. Размер S.",
+      "badge": "Фланель",
+      "photos": [
+        "shop-media/brand_top_yana/7226-0.jpg",
+        "shop-media/brand_top_yana/7226-1.jpg",
+        "shop-media/brand_top_yana/7226-2.jpg"
+      ],
+      "source": "https://t.me/brand_top_yana/7226",
+      "sizes": [
+        "S"
+      ],
+      "since": 7226,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Размер",
+  "logo": "shop-media/brand_top_yana/logo.jpg",
+  "accent": "#1E3A8A",
+  "radius": 10
+}

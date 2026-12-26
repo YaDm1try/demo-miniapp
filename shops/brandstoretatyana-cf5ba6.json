@@ -1,102 +1,53 @@
 {
   "slug": "brandstoretatyana-cf5ba6",
-  "brand": "Brands Store",
-  "subtitle": "БАЙЕР США И ИТАЛИЯ · МОСКВА",
-  "title": "Brands Store — витрина",
-  "demoBanner": "Демо-витрина для Brands Store · не официальный магазин",
+  "brand": "BRANDS STORE",
+  "subtitle": "БАЙЕР США И ИТАЛИИ · МОСКВА",
+  "title": "BRANDS STORE — витрина",
+  "demoBanner": "Демо-витрина для BRANDS STORE · не официальный магазин",
   "lines": [
-    "Наборы",
-    "Косметика",
-    "Сумки",
-    "Часы",
-    "Одежда",
-    "Аксессуары"
+    "Сумки и аксессуары",
+    "Бьюти",
+    "Трикотаж"
   ],
-  "theme": "classic-tailor",
+  "theme": "nordic-linen",
   "sizeSystem": "unique",
   "manager": "tanya_ilyuhina",
   "vk": "",
-  "promo": "Оригиналы в наличии в Москве и под заказ с распродаж США и Италии · Доставка по РФ и СНГ",
+  "promo": "Оригиналы из США и Италии в наличии в Москве · быстрая доставка по России и СНГ",
   "layout": {
     "gridStyle": "2col",
     "headerStyle": "centered",
-    "heroStyle": "banner",
-    "cardAspect": "portrait",
-    "cover": "shop-media/brandstoretatyana/18297-0.jpg",
+    "heroStyle": "editorial",
+    "cardAspect": "4:5",
+    "cover": "shop-media/brandstoretatyana/18243-0.jpg",
     "city": "Москва"
   },
   "info": {
-    "title": "Brands Store",
-    "about": "Байер-магазин оригинальных брендов из США и Италии: косметика Dior, сумки и палантины Guess, часы Casio и одежда Tommy Jeans по доступным ценам в наличии в Москве и под заказ.",
-    "delivery": "Вещи из каталога в наличии в Москве (возможна быстрая доставка). Доставка по всей России и СНГ.",
-    "showroom": "Наличие в Москве · актуальность уточняйте перед заказом",
-    "address": "Москва",
-    "terms": "Для оформления заказа и по всем вопросам пишите Татьяне: @tanya_ilyuhina.",
-    "trust": "Только оригинал из США и Италии · 5 420 подписчиков в Telegram",
+    "title": "BRANDS STORE",
+    "about": "Оригинальные бренды по доступным ценам в наличии в Москве и под заказ с распродаж Америки и Италии: сумки, трикотаж, аксессуары и бьюти-наборы.",
+    "delivery": "Позиции в наличии находятся в Москве, доступна быстрая доставка. Отправка по России и СНГ.",
+    "showroom": "Наличие в Москве · актуальность и оформление заказа через @tanya_ilyuhina",
+    "address": "",
+    "terms": "Только оригиналы. Наличие в Москве и выкуп под заказ с распродаж США и Италии. По всем вопросам и для оформления заказа: @tanya_ilyuhina.",
+    "trust": "Более 5 400 подписчиков в Telegram · оригинальные товары в наличии в Москве и под заказ.",
     "telegram": "https://t.me/brandstoreTatyana",
     "channelLabel": "@brandstoreTatyana",
     "deliveryOptions": [
-      "В наличии в Москве",
-      "Быстрая доставка по Москве",
-      "Доставка по России и СНГ"
+      "Быстрая доставка из наличия (Москва)",
+      "Доставка по России и СНГ",
+      "Выкуп под заказ из США и Италии"
     ]
   },
   "products": [
     {
-      "id": "18297",
-      "name": "Подарочный набор Dior (Miss Dior + Lip Glow + Rosy Glow)",
-      "line": "Наборы",
-      "color": "001 Pink",
-      "sku": "",
-      "price": 18500,
-      "old": 0,
-      "description": "Упакован в коробку и фирменный пакет. В составе: парфюм Miss Dior 30 мл, бальзам Dior Addict Lip Glow 001 Pink и румяна Rosy Glow 001 Pink. Оригинал, в наличии в Москве.",
-      "badge": "В наличии",
-      "photos": [
-        "shop-media/brandstoretatyana/18297-0.jpg",
-        "shop-media/brandstoretatyana/18297-1.jpg",
-        "shop-media/brandstoretatyana/18297-2.jpg"
-      ],
-      "source": "https://t.me/brandstoreTatyana/18297",
-      "sizes": [
-        "30 мл · Набор в Москве"
-      ],
-      "since": 18297,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "18293",
-      "name": "Блеск для губ Dior Lip Glow Butter",
-      "line": "Косметика",
-      "color": "Toffee",
-      "sku": "",
-      "price": 5990,
-      "old": 0,
-      "description": "Блеск для губ Dior с брелочком, который превращается в подвеску. Хорошо увлажняет и даёт лёгкий оттенок Toffee. Оригинал, в наличии в Москве.",
-      "badge": "Хит",
-      "photos": [
-        "shop-media/brandstoretatyana/18293-0.jpg",
-        "shop-media/brandstoretatyana/18293-1.jpg",
-        "shop-media/brandstoretatyana/18293-2.jpg"
-      ],
-      "source": "https://t.me/brandstoreTatyana/18293",
-      "sizes": [
-        "Оттенок Toffee"
-      ],
-      "since": 18293,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "18243",
       "name": "Сумка Guess Brook",
-      "line": "Сумки",
-      "color": "",
+      "line": "Сумки и аксессуары",
+      "color": "Как на фото",
       "sku": "",
       "price": 6850,
       "old": 0,
-      "description": "Оригинальная сумка Guess Brook размером 26 × 17 × 6,5 см. В комплекте два ремня — короткий и длинный регулируемый. В наличии в Москве.",
+      "description": "Оригинальная сумка Guess Brook размером 26×17×6,5 см. В комплекте два ремня — короткий и длинный регулируемый. В наличии в Москве.",
       "badge": "В наличии",
       "photos": [
         "shop-media/brandstoretatyana/18243-0.jpg",
@@ -105,22 +56,45 @@
       ],
       "source": "https://t.me/brandstoreTatyana/18243",
       "sizes": [
-        "26×17×6,5 см"
+        "26×17×6,5 см · В Москве"
       ],
       "since": 18243,
       "hidden": false,
       "preorder": false
     },
     {
+      "id": "18227",
+      "name": "Сумка-сэтчел Enisa",
+      "line": "Сумки и аксессуары",
+      "color": "Шоколадный / Чёрный",
+      "sku": "",
+      "price": 6990,
+      "old": 0,
+      "description": "Новое поступление: оригинальная сумка-сэтчел Enisa размером 33×25×12 см с длинным ремешком в комплекте. Доступна в шоколадном и чёрном цветах, в наличии в Москве.",
+      "badge": "Новинка",
+      "photos": [
+        "shop-media/brandstoretatyana/18227-0.jpg",
+        "shop-media/brandstoretatyana/18227-1.jpg",
+        "shop-media/brandstoretatyana/18227-2.jpg"
+      ],
+      "source": "https://t.me/brandstoreTatyana/18227",
+      "sizes": [
+        "33×25×12 см · В наличии в Москве"
+      ],
+      "since": 18227,
+      "hidden": false,
+      "preorder": false
+    },
+    {
       "id": "18236",
       "name": "Женские часы Casio",
-      "line": "Часы",
-      "color": "Коричневый / золото",
+      "line": "Сумки и аксессуары",
+      "color": "Коричневый / Золото",
       "sku": "",
       "price": 5700,
       "old": 0,
-      "description": "Корпус 32 × 21 мм из нержавеющей стали, минеральное стекло, водозащита WR30 и японский кварцевый механизм. Коричневый циферблат с золотыми стрелками. Оригинал.",
-      "badge": "В наличии",
+      "description": "Оригинальные женские часы Casio: корпус 32×21 мм из нержавеющей стали, минеральное стекло, японский кварцевый механизм, водозащита WR30. Коричневый циферблат с золотыми стрелками и цифрами.",
+      "badge": "Оригинал",
       "photos": [
         "shop-media/brandstoretatyana/18236-0.jpg",
         "shop-media/brandstoretatyana/18236-1.jpg",
@@ -128,44 +102,21 @@
       ],
       "source": "https://t.me/brandstoreTatyana/18236",
       "sizes": [
-        "32×21 мм · В наличии"
+        "32×21 мм · В наличии в Москве"
       ],
       "since": 18236,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "18248",
-      "name": "Платье-свитер Tommy Jeans с V-образным вырезом",
-      "line": "Одежда",
-      "color": "",
-      "sku": "",
-      "price": 5700,
-      "old": 0,
-      "description": "Оригинальное платье-свитер Tommy Jeans с V-образным вырезом. В наличии в Москве в размере S.",
-      "badge": "Размер S",
-      "photos": [
-        "shop-media/brandstoretatyana/18248-0.jpg",
-        "shop-media/brandstoretatyana/18248-1.jpg",
-        "shop-media/brandstoretatyana/18248-2.jpg"
-      ],
-      "source": "https://t.me/brandstoreTatyana/18248",
-      "sizes": [
-        "Размер S · В наличии"
-      ],
-      "since": 18248,
-      "hidden": false,
-      "preorder": false
-    },
-    {
       "id": "18261",
-      "name": "Двусторонний тёплый палантин-шаль Guess",
-      "line": "Аксессуары",
-      "color": "3 расцветки",
+      "name": "Двусторонний тёплый палантин Guess",
+      "line": "Сумки и аксессуары",
+      "color": "Пудровый / Голубой / Чёрный",
       "sku": "",
       "price": 3990,
       "old": 0,
-      "description": "Размер позволяет носить как шаль. В наличии в Москве: пудровый/молочный и голубой/молочный — 3 990 ₽, чёрный/молочный — 4 190 ₽. Оригинал.",
+      "description": "Двусторонний тёплый палантин Guess, который можно носить как шаль. Пудровый/молочный и голубой/молочный — 3 990 ₽, чёрный/молочный — 4 190 ₽. В наличии в Москве.",
       "badge": "В наличии",
       "photos": [
         "shop-media/brandstoretatyana/18261-0.jpg",
@@ -174,7 +125,7 @@
       ],
       "source": "https://t.me/brandstoreTatyana/18261",
       "sizes": [
-        "3 цвета · В наличии"
+        "3 расцветки · от 3 990 ₽"
       ],
       "since": 18261,
       "hidden": false,
@@ -182,74 +133,123 @@
       "priceFrom": true
     },
     {
-      "id": "18274",
-      "name": "Двусторонний палантин Guess с текстурным лого",
-      "line": "Аксессуары",
-      "color": "Карамельный / шоколадный",
+      "id": "18297",
+      "name": "Подарочный набор Dior",
+      "line": "Бьюти",
+      "color": "001 Pink",
       "sku": "",
-      "price": 3990,
+      "price": 18500,
       "old": 0,
-      "description": "Тёплый двусторонний палантин Guess с текстурным логотипом в карамельном и шоколадном цветах. Оригинал, в наличии в Москве.",
-      "badge": "В наличии",
+      "description": "Оригинальный набор в коробке и фирменном пакете: парфюм Miss Dior (30 мл), бальзам для губ Dior Addict Lip Glow (001 Pink) и румяна Rosy Glow (001 Pink). В наличии в Москве.",
+      "badge": "Подарок",
       "photos": [
-        "shop-media/brandstoretatyana/18274-0.jpg",
-        "shop-media/brandstoretatyana/18274-1.jpg",
-        "shop-media/brandstoretatyana/18274-2.jpg"
+        "shop-media/brandstoretatyana/18297-0.jpg",
+        "shop-media/brandstoretatyana/18297-1.jpg",
+        "shop-media/brandstoretatyana/18297-2.jpg"
       ],
-      "source": "https://t.me/brandstoreTatyana/18274",
+      "source": "https://t.me/brandstoreTatyana/18297",
       "sizes": [
-        "В наличии в Москве"
+        "Набор 3 в 1 · В наличии в Москве"
       ],
-      "since": 18274,
+      "since": 18297,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "18271",
-      "name": "Двусторонний палантин Guess (серый / чёрный)",
-      "line": "Аксессуары",
-      "color": "Серый / чёрный",
+      "id": "18293",
+      "name": "Блеск для губ Dior Lip Glow Butter",
+      "line": "Бьюти",
+      "color": "Toffee",
       "sku": "",
-      "price": 3990,
+      "price": 5990,
       "old": 0,
-      "description": "Тёплый двусторонний палантин Guess с текстурным логотипом: с одной стороны серый, с другой чёрный. Оригинал, в наличии в Москве.",
-      "badge": "В наличии",
+      "description": "Оригинальный увлажняющий блеск для губ Dior Lip Glow Butter в оттенке Toffee с брелочком, который можно носить как подвеску. Уже в наличии в Москве.",
+      "badge": "Хит",
       "photos": [
-        "shop-media/brandstoretatyana/18271-0.jpg",
-        "shop-media/brandstoretatyana/18271-1.jpg"
+        "shop-media/brandstoretatyana/18293-0.jpg",
+        "shop-media/brandstoretatyana/18293-1.jpg",
+        "shop-media/brandstoretatyana/18293-2.jpg"
       ],
-      "source": "https://t.me/brandstoreTatyana/18271",
+      "source": "https://t.me/brandstoreTatyana/18293",
       "sizes": [
         "В наличии в Москве"
       ],
-      "since": 18271,
+      "since": 18293,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "18284",
-      "name": "Двусторонний палантин Guess",
-      "line": "Аксессуары",
-      "color": "",
+      "id": "18332",
+      "name": "Свитер Calvin Klein Jeans букле",
+      "line": "Трикотаж",
+      "color": "Как на фото",
       "sku": "",
-      "price": 3790,
+      "price": 6290,
       "old": 0,
-      "description": "Оригинальный двусторонний палантин Guess в наличии в Москве. Актуальность уточняйте у @tanya_ilyuhina.",
-      "badge": "В наличии",
+      "description": "Оригинальный свитер Calvin Klein Jeans с фактурной текстурой букле. В наличии в Москве.",
+      "badge": "",
       "photos": [
-        "shop-media/brandstoretatyana/18284-0.jpg"
+        "shop-media/brandstoretatyana/18332-0.jpg",
+        "shop-media/brandstoretatyana/18332-1.jpg",
+        "shop-media/brandstoretatyana/18332-2.jpg"
       ],
-      "source": "https://t.me/brandstoreTatyana/18284",
+      "source": "https://t.me/brandstoreTatyana/18332",
       "sizes": [
-        "В наличии в Москве"
+        "Размер S · В наличии в Москве"
       ],
-      "since": 18284,
+      "since": 18332,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "18323",
+      "name": "Свитер Calvin Klein Jeans унисекс",
+      "line": "Трикотаж",
+      "color": "Серый / Белый",
+      "sku": "",
+      "price": 6890,
+      "old": 0,
+      "description": "Оригинальный свитер свободного кроя Calvin Klein Jeans (унисекс): серый — S (на S/M), белый — M (на M/L). Состав: 68% хлопок, 24% полиамид, 8% шерсть. В наличии в Москве.",
+      "badge": "Унисекс",
+      "photos": [
+        "shop-media/brandstoretatyana/18323-0.jpg",
+        "shop-media/brandstoretatyana/18323-1.jpg",
+        "shop-media/brandstoretatyana/18323-2.jpg"
+      ],
+      "source": "https://t.me/brandstoreTatyana/18323",
+      "sizes": [
+        "Серый S / Белый M · В Москве"
+      ],
+      "since": 18323,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "18205",
+      "name": "Свитер Tommy Jeans с шерстью альпаки",
+      "line": "Трикотаж",
+      "color": "Как на фото",
+      "sku": "",
+      "price": 6990,
+      "old": 0,
+      "description": "Оригинальный свитер свободного кроя Tommy Jeans. Состав: 55% полиэстер, 19% акрил, 15% альпака, 8% шерсть, 3% эластан. В наличии в Москве.",
+      "badge": "",
+      "photos": [
+        "shop-media/brandstoretatyana/18205-0.jpg",
+        "shop-media/brandstoretatyana/18205-1.jpg",
+        "shop-media/brandstoretatyana/18205-2.jpg"
+      ],
+      "source": "https://t.me/brandstoreTatyana/18205",
+      "sizes": [
+        "S (подойдёт на XS–M)"
+      ],
+      "since": 18205,
       "hidden": false,
       "preorder": false
     }
   ],
-  "optionLabel": "Размер / наличие",
+  "optionLabel": "Наличие / размер",
   "logo": "shop-media/brandstoretatyana/logo.jpg",
-  "accent": "#6B4E3D",
-  "radius": 8
+  "accent": "#6B4226",
+  "radius": 10
 }

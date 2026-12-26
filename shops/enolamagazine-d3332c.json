@@ -1,160 +1,254 @@
 {
   "slug": "enolamagazine-d3332c",
-  "brand": "Enola Magazine",
-  "subtitle": "ВИНТАЖ · ПЕТЕРБУРГ",
-  "title": "Enola Magazine — витрина",
-  "demoBanner": "Демо-витрина для Enola Magazine · не официальный магазин",
+  "brand": "ENOLAMAGAZINE",
+  "subtitle": "VINTAGE & SECOND-HAND · ПЕТЕРБУРГ",
+  "title": "ENOLAMAGAZINE — витрина",
+  "demoBanner": "Демо-витрина для ENOLAMAGAZINE · не официальный магазин",
   "lines": [
-    "Кардиганы и джемперы",
-    "Лонгсливы",
-    "Блузки"
+    "Верхняя одежда",
+    "Одежда",
+    "Аксессуары"
   ],
   "theme": "vintage-archive",
   "sizeSystem": "unique",
   "manager": "groningenjenya",
   "vk": "",
-  "promo": "Ежедневные обновления винтажа · С 2018 года",
+  "promo": "Ежедневные обновления с 2018 года · самовывоз у м. Петроградская и доставка по миру",
   "layout": {
-    "gridStyle": "2col",
+    "gridStyle": "featured",
     "headerStyle": "left",
     "heroStyle": "editorial",
-    "cardAspect": "4:5",
-    "cover": "shop-media/enolamagazine/20278-0.jpg",
+    "cardAspect": "portrait",
+    "cover": "shop-media/enolamagazine/20402-0.jpg",
     "city": "Санкт-Петербург"
   },
   "info": {
-    "title": "Enola Magazine",
-    "about": "Селективный винтаж и секонд-хенд с ежедневными обновлениями. Работаем с 2018 года, все вещи представлены в единственном экземпляре.",
-    "delivery": "Доставка по всему миру и самовывоз в Санкт-Петербурге у метро Петроградская. Примерка возможна по договорённости в личных сообщениях.",
-    "showroom": "Примерка и самовывоз по договорённости",
-    "address": "Санкт-Петербург, м. Петроградская",
-    "terms": "Все вещи в единственном экземпляре. Брони и возврата нет.",
-    "trust": "Работаем с 2018 года, точные замеры указаны для каждой вещи, основатель — @groningenjenya.",
+    "title": "ENOLAMAGAZINE",
+    "about": "Винтаж и селективный second-hand ENOLAMAGAZINE в Санкт-Петербурге. Работает с 2018 года: архивная верхняя одежда, костюмные брюки, трикотаж и редкие аксессуары в единственном экземпляре.",
+    "delivery": "Самовывоз в Санкт-Петербурге (м. Петроградская), примерка по договорённости в личных сообщениях, доставка по всему миру и заказ через Авито.",
+    "showroom": "Санкт-Петербург, м. Петроградская · примерка по записи",
+    "address": "Санкт-Петербург, м. Петроградская (самовывоз и примерка по договорённости)",
+    "terms": "Брони и возврата нет — все позиции в единственном экземпляре. Оформление и запись на примерку: @groningenjenya.",
+    "trust": "На рынке с 2018 года · ежедневные обновления · честное описание состояния и точные замеры каждого лота.",
     "telegram": "https://t.me/enolamagazine",
     "channelLabel": "@enolamagazine",
     "deliveryOptions": [
-      "Самовывоз · СПб (м. Петроградская)",
-      "Доставка по всему миру"
+      "Самовывоз (СПб, м. Петроградская)",
+      "Примерка по договорённости",
+      "Доставка по всему миру / Авито"
     ]
   },
   "products": [
     {
-      "id": "20278",
-      "name": "Ажурный винтажный кардиган Cellar Fashion",
-      "line": "Кардиганы и джемперы",
-      "color": "Шоколадный / хаки",
-      "sku": "",
-      "price": 3000,
-      "old": 0,
-      "description": "Крупная ажурная вязка-сетка с глубоким V-вырезом и завязками на груди (50% хлопок, 50% акрил). Замеры: ОГ ~116 см, длина 55 см, рукав 53 см.",
-      "badge": "Винтаж",
-      "photos": [
-        "shop-media/enolamagazine/20278-0.jpg",
-        "shop-media/enolamagazine/20278-1.jpg",
-        "shop-media/enolamagazine/20278-2.jpg"
-      ],
-      "source": "https://t.me/enolamagazine/20278",
-      "sizes": [
-        "L–XL"
-      ],
-      "since": 20278,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "20270",
-      "name": "Джемпер на молнии True Rock",
-      "line": "Кардиганы и джемперы",
-      "color": "Горький шоколад",
-      "sku": "",
-      "price": 2900,
-      "old": 0,
-      "description": "Унисекс-джемпер из плотного меланжевого трикотажа с высоким воротником-стойкой в рубчик на молнии и удлинёнными рукавами с широкими манжетами (мужской ~S / женский ~M, ОГ ~101 см).",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/enolamagazine/20270-0.jpg",
-        "shop-media/enolamagazine/20270-1.jpg",
-        "shop-media/enolamagazine/20270-2.jpg"
-      ],
-      "source": "https://t.me/enolamagazine/20270",
-      "sizes": [
-        "S / M"
-      ],
-      "since": 20270,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "20229",
-      "name": "Вязаный джемпер H.D. Lee 1889",
-      "line": "Кардиганы и джемперы",
-      "color": "",
-      "sku": "",
-      "price": 3000,
-      "old": 0,
-      "description": "Женский свободный джемпер мягкой дышащей вязки со спущенной линией плеча и удлинёнными рукавами (62% акрил, 38% полиамид). Замеры: ОГ ~112 см, длина 61 см, рукав от воротника 73 см.",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/enolamagazine/20229-0.jpg",
-        "shop-media/enolamagazine/20229-1.jpg",
-        "shop-media/enolamagazine/20229-2.jpg"
-      ],
-      "source": "https://t.me/enolamagazine/20229",
-      "sizes": [
-        "M"
-      ],
-      "since": 20229,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "20262",
-      "name": "Двухцветный лонгслив Decrum",
-      "line": "Лонгсливы",
-      "color": "Графит / винный",
-      "sku": "",
-      "price": 2500,
-      "old": 0,
-      "description": "Унисекс-лонгслив в эстетике 90-х с удлинёнными рукавами (60% хлопок, 40% полиэстер; мужской M / женский ~L). Замеры: ОГ ~106 см, длина 66,5 см, рукав 76,5 см.",
-      "badge": "1 шт.",
-      "photos": [
-        "shop-media/enolamagazine/20262-0.jpg",
-        "shop-media/enolamagazine/20262-1.jpg",
-        "shop-media/enolamagazine/20262-2.jpg"
-      ],
-      "source": "https://t.me/enolamagazine/20262",
-      "sizes": [
-        "M / L"
-      ],
-      "since": 20262,
-      "hidden": false,
-      "preorder": false
-    },
-    {
-      "id": "20294",
-      "name": "Блузка с рюшами Mango",
-      "line": "Блузки",
-      "color": "Красный",
+      "id": "20402",
+      "name": "Пальто макси Disegni",
+      "line": "Верхняя одежда",
+      "color": "Чёрный",
       "sku": "",
       "price": 0,
       "old": 0,
-      "description": "Приталенная женская блузка с вытачками, короткими рукавами-фонариками на манжетах и пуговицами на плечах. Замеры: ОГ ~92 см, длина 58,5 см.",
-      "badge": "1 шт.",
+      "description": "Длинное винтажное пальто макси от архивного бренда Disegni из итальянской шерсти с кашемиром. Приталенный крой, чёткая линия плеч, длина 120 см, ОГ ~90 см. Цену уточняйте у основателя.",
+      "badge": "Архив",
       "photos": [
-        "shop-media/enolamagazine/20294-0.jpg",
-        "shop-media/enolamagazine/20294-1.jpg",
-        "shop-media/enolamagazine/20294-2.jpg"
+        "shop-media/enolamagazine/20402-0.jpg",
+        "shop-media/enolamagazine/20402-1.jpg",
+        "shop-media/enolamagazine/20402-2.jpg"
       ],
-      "source": "https://t.me/enolamagazine/20294",
+      "source": "https://t.me/enolamagazine/20402",
       "sizes": [
-        "S–M"
+        "Жен. XS–S · 1 экз."
       ],
-      "since": 20294,
+      "since": 20402,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20412",
+      "name": "Шерстяное пальто Carl Axel Pettersson",
+      "line": "Верхняя одежда",
+      "color": "Узор «ёлочка»",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Объёмное винтажное пальто шведского модного дома Carl Axel Pettersson из плотной шотландской шерсти Ballantyne of Peebles с узором «ёлочка». Свободный оверсайз-крой.",
+      "badge": "100% шерсть",
+      "photos": [
+        "shop-media/enolamagazine/20412-0.jpg",
+        "shop-media/enolamagazine/20412-1.jpg",
+        "shop-media/enolamagazine/20412-2.jpg"
+      ],
+      "source": "https://t.me/enolamagazine/20412",
+      "sizes": [
+        "Оверсайз · 1 экз."
+      ],
+      "since": 20412,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20442",
+      "name": "Винтажный кожаный бомбер",
+      "line": "Верхняя одежда",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 0,
+      "old": 0,
+      "description": "Объёмный бомбер 80–90-х годов из мягкой плотной натуральной кожи со спущенной линией плеча, вертикальными защипами на груди и поясом по низу. Естественные следы времени.",
+      "badge": "80–90-е",
+      "photos": [
+        "shop-media/enolamagazine/20442-0.jpg",
+        "shop-media/enolamagazine/20442-1.jpg",
+        "shop-media/enolamagazine/20442-2.jpg"
+      ],
+      "source": "https://t.me/enolamagazine/20442",
+      "sizes": [
+        "Унисекс · 1 экз."
+      ],
+      "since": 20442,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20352",
+      "name": "Брюки Королевских ВВС Великобритании",
+      "line": "Одежда",
+      "color": "Уточнить",
+      "sku": "",
+      "price": 4000,
+      "old": 0,
+      "description": "Оригинальная парадно-выходная форма № 2 (Dress No2) британских ВВС конца 80-х — начала 90-х. 60% шерсть, 40% полиэстер; высокая посадка, защипы и пряжки-утяжки. Талия ~66, бёдра ~96, длина 107 см.",
+      "badge": "Винтаж",
+      "photos": [
+        "shop-media/enolamagazine/20352-0.jpg",
+        "shop-media/enolamagazine/20352-1.jpg",
+        "shop-media/enolamagazine/20352-2.jpg"
+      ],
+      "source": "https://t.me/enolamagazine/20352",
+      "sizes": [
+        "Жен. S / Муж. XS"
+      ],
+      "since": 20352,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20378",
+      "name": "Объёмный свитер на молнии",
+      "line": "Одежда",
+      "color": "Меланж",
+      "sku": "",
+      "price": 3600,
+      "old": 0,
+      "description": "Свободный свитер с воротником на молнии, спущенным плечом и глубоким меланжевым окрасом (100% полиакрил). Обхват груди ~146 см, длина 63 см, рукав 56 см.",
+      "badge": "Унисекс",
+      "photos": [
+        "shop-media/enolamagazine/20378-0.jpg",
+        "shop-media/enolamagazine/20378-1.jpg",
+        "shop-media/enolamagazine/20378-2.jpg"
+      ],
+      "source": "https://t.me/enolamagazine/20378",
+      "sizes": [
+        "Жен. OS / Муж. XL–XXL"
+      ],
+      "since": 20378,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20394",
+      "name": "Костюмные шорты с защипами",
+      "line": "Одежда",
+      "color": "Тёмная клетка",
+      "sku": "",
+      "price": 2600,
+      "old": 0,
+      "description": "Костюмные шорты средней плотности с защипами, отворотами, двойными шлёвками и карманами. Замеры: талия ~70 см, бёдра ~98 см, длина 38 см.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/enolamagazine/20394-0.jpg",
+        "shop-media/enolamagazine/20394-1.jpg",
+        "shop-media/enolamagazine/20394-2.jpg"
+      ],
+      "source": "https://t.me/enolamagazine/20394",
+      "sizes": [
+        "Жен. S · 1 экз."
+      ],
+      "since": 20394,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20513",
+      "name": "Подвеска Poison Drop «Сердце»",
+      "line": "Аксессуары",
+      "color": "Чёрный",
+      "sku": "",
+      "price": 4500,
+      "old": 0,
+      "description": "Кулон-подвеска Poison Drop в форме чёрного сердца. Продаётся без цепочки.",
+      "badge": "Украшение",
+      "photos": [
+        "shop-media/enolamagazine/20513-0.jpg",
+        "shop-media/enolamagazine/20513-1.jpg",
+        "shop-media/enolamagazine/20513-2.jpg"
+      ],
+      "source": "https://t.me/enolamagazine/20513",
+      "sizes": [
+        "Без цепочки · 1 экз."
+      ],
+      "since": 20513,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20490",
+      "name": "Подборка ремней (5 шт.)",
+      "line": "Аксессуары",
+      "color": "Микс",
+      "sku": "",
+      "price": 2500,
+      "old": 0,
+      "description": "Коллекция из 5 ремней из натуральной и искусственной кожи — на пояс и на талию. Продаются подборкой в одни руки.",
+      "badge": "Сет 5 шт.",
+      "photos": [
+        "shop-media/enolamagazine/20490-0.jpg",
+        "shop-media/enolamagazine/20490-1.jpg",
+        "shop-media/enolamagazine/20490-2.jpg"
+      ],
+      "source": "https://t.me/enolamagazine/20490",
+      "sizes": [
+        "5 шт. в одни руки"
+      ],
+      "since": 20490,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "20469",
+      "name": "Бейсболка Nike",
+      "line": "Аксессуары",
+      "color": "На фото",
+      "sku": "",
+      "price": 1500,
+      "old": 0,
+      "description": "Оригинальная кепка-бейсболка Nike в размере S. Единственный экземпляр в наличии.",
+      "badge": "Оригинал",
+      "photos": [
+        "shop-media/enolamagazine/20469-0.jpg",
+        "shop-media/enolamagazine/20469-1.jpg",
+        "shop-media/enolamagazine/20469-2.jpg"
+      ],
+      "source": "https://t.me/enolamagazine/20469",
+      "sizes": [
+        "Размер S · Оригинал"
+      ],
+      "since": 20469,
       "hidden": false,
       "preorder": false
     }
   ],
+  "optionLabel": "Наличие / размер",
   "logo": "shop-media/enolamagazine/logo.jpg",
-  "accent": "#6B2D38",
-  "radius": 4
+  "accent": "#7C2D12",
+  "radius": 6
 }

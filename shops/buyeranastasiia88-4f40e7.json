@@ -1,0 +1,253 @@
+{
+  "slug": "buyeranastasiia88-4f40e7",
+  "brand": "Байер Италия · Америка",
+  "subtitle": "ЛЮКС И ЧАСЫ · БУТИКИ И АУТЛЕТЫ",
+  "title": "Байер Италия · Америка — витрина",
+  "demoBanner": "Демо-витрина для Байер Италия · Америка · не официальный магазин",
+  "lines": [
+    "Часы",
+    "Украшения и бьюти",
+    "Сумки"
+  ],
+  "theme": "noir-luxury",
+  "sizeSystem": "unique",
+  "manager": "anastasiiabuyer88",
+  "vk": "",
+  "promo": "100% оригиналы в наличии без ожидания и под заказ из бутиков Италии, США и Турции · страхование товара",
+  "layout": {
+    "gridStyle": "2col",
+    "headerStyle": "centered",
+    "heroStyle": "banner",
+    "cardAspect": "square",
+    "cover": "shop-media/buyeranastasiia88/9450-0.jpg",
+    "city": "Италия · США · Турция"
+  },
+  "info": {
+    "title": "Байер Италия · Америка",
+    "about": "Массмаркет, премиум и люкс — 100% оригиналы. Онлайн и оффлайн выкуп из бутиков и аутлетов Италии, Америки и Турции, а также коллекция часов, сумок и украшений в наличии без ожидания.",
+    "delivery": "Позиции из наличия отправляются без ожидания доставки из-за границы. По отдельным акциям под заказ действует бесплатная доставка. Каждый товар страхуется.",
+    "showroom": "Личный байер @Anastasiiabuyer88 · выкуп в бутиках и аутлетах",
+    "address": "",
+    "terms": "Все заказы страхуются. Наличие и оформление выкупа под заказ уточняйте у байера @Anastasiiabuyer88.",
+    "trust": "100% оригиналы из официальных бутиков и сайтов США и Европы · страхование каждой посылки · более 1 400 подписчиков.",
+    "telegram": "https://t.me/buyeranastasiia88",
+    "channelLabel": "@buyeranastasiia88",
+    "deliveryOptions": [
+      "Из наличия без ожидания доставки из-за границы",
+      "Выкуп под заказ из бутиков Италии, США и Турции",
+      "Страхование товара при пересылке"
+    ]
+  },
+  "products": [
+    {
+      "id": "9450",
+      "name": "Часы Burker Macy с браслетом",
+      "line": "Часы",
+      "color": "Как на фото",
+      "sku": "",
+      "price": 18000,
+      "old": 0,
+      "description": "Наручные часы Burker Macy в комплекте с браслетом. В наличии, без ожидания доставки из-за границы.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/buyeranastasiia88/9450-0.jpg",
+        "shop-media/buyeranastasiia88/9450-1.jpg",
+        "shop-media/buyeranastasiia88/9450-2.jpg"
+      ],
+      "source": "https://t.me/buyeranastasiia88/9450",
+      "sizes": [
+        "Комплект с браслетом · В наличии"
+      ],
+      "since": 9450,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9445",
+      "name": "Часы Burker Olivia",
+      "line": "Часы",
+      "color": "Как на фото",
+      "sku": "",
+      "price": 16000,
+      "old": 0,
+      "description": "Часы Burker Olivia в наличии без ожидания доставки из-за границы. Стоимость часов — 16 000 ₽, комплект часы + браслет — 18 000 ₽.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/buyeranastasiia88/9445-0.jpg",
+        "shop-media/buyeranastasiia88/9445-1.jpg"
+      ],
+      "source": "https://t.me/buyeranastasiia88/9445",
+      "sizes": [
+        "Часы / + браслет · В наличии"
+      ],
+      "since": 9445,
+      "hidden": false,
+      "preorder": false,
+      "priceFrom": true
+    },
+    {
+      "id": "9426",
+      "name": "Часы Gevril с бриллиантами",
+      "line": "Часы",
+      "color": "Как на фото",
+      "sku": "",
+      "price": 48000,
+      "old": 0,
+      "description": "Оригинальные часы Gevril с бриллиантами, приобретённые на официальном сайте в Америке. Уже в наличии.",
+      "badge": "Бриллианты",
+      "photos": [
+        "shop-media/buyeranastasiia88/9426-0.jpg",
+        "shop-media/buyeranastasiia88/9426-1.jpg",
+        "shop-media/buyeranastasiia88/9426-2.jpg"
+      ],
+      "source": "https://t.me/buyeranastasiia88/9426",
+      "sizes": [
+        "В наличии (с оф. сайта США)"
+      ],
+      "since": 9426,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9392",
+      "name": "Часы Tissot Classic Dream Lady",
+      "line": "Часы",
+      "color": "Как на фото",
+      "sku": "",
+      "price": 49800,
+      "old": 0,
+      "description": "Женские наручные часы Tissot Classic Dream Lady. Оригинал, в наличии без ожидания.",
+      "badge": "Оригинал",
+      "photos": [
+        "shop-media/buyeranastasiia88/9392-0.jpg",
+        "shop-media/buyeranastasiia88/9392-1.jpg"
+      ],
+      "source": "https://t.me/buyeranastasiia88/9392",
+      "sizes": [
+        "В наличии"
+      ],
+      "since": 9392,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9388",
+      "name": "Наручные часы Gucci",
+      "line": "Часы",
+      "color": "Как на фото",
+      "sku": "",
+      "price": 77000,
+      "old": 0,
+      "description": "Оригинальные наручные часы Gucci. В наличии, оформление заказа через @Anastasiiabuyer88.",
+      "badge": "Люкс",
+      "photos": [
+        "shop-media/buyeranastasiia88/9388-0.jpg",
+        "shop-media/buyeranastasiia88/9388-1.jpg",
+        "shop-media/buyeranastasiia88/9388-2.jpg"
+      ],
+      "source": "https://t.me/buyeranastasiia88/9388",
+      "sizes": [
+        "В наличии"
+      ],
+      "since": 9388,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9442",
+      "name": "Серьги Tiffany",
+      "line": "Украшения и бьюти",
+      "color": "Как на фото",
+      "sku": "",
+      "price": 56000,
+      "old": 0,
+      "description": "Оригинальные серьги Tiffany в наличии. Безопасная покупка со страховкой товара.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/buyeranastasiia88/9442-0.jpg",
+        "shop-media/buyeranastasiia88/9442-1.jpg",
+        "shop-media/buyeranastasiia88/9442-2.jpg"
+      ],
+      "source": "https://t.me/buyeranastasiia88/9442",
+      "sizes": [
+        "В наличии"
+      ],
+      "since": 9442,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9421",
+      "name": "Подарочный набор Dior с косметичкой",
+      "line": "Украшения и бьюти",
+      "color": "Как на фото",
+      "sku": "",
+      "price": 16900,
+      "old": 0,
+      "description": "Набор Dior в наличии: бальзам для губ, масло для губ, миниатюра блеска и косметичка.",
+      "badge": "Набор",
+      "photos": [
+        "shop-media/buyeranastasiia88/9421-0.jpg",
+        "shop-media/buyeranastasiia88/9421-1.jpg",
+        "shop-media/buyeranastasiia88/9421-2.jpg"
+      ],
+      "source": "https://t.me/buyeranastasiia88/9421",
+      "sizes": [
+        "Набор 4 в 1 · В наличии"
+      ],
+      "since": 9421,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9383",
+      "name": "Сумка Pinko",
+      "line": "Сумки",
+      "color": "Как на фото",
+      "sku": "",
+      "price": 32900,
+      "old": 0,
+      "description": "Оригинальная сумка Pinko в наличии без ожидания доставки из-за границы.",
+      "badge": "В наличии",
+      "photos": [
+        "shop-media/buyeranastasiia88/9383-0.jpg",
+        "shop-media/buyeranastasiia88/9383-1.jpg",
+        "shop-media/buyeranastasiia88/9383-2.jpg"
+      ],
+      "source": "https://t.me/buyeranastasiia88/9383",
+      "sizes": [
+        "В наличии"
+      ],
+      "since": 9383,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "9407",
+      "name": "Сумка Coach из натуральной кожи",
+      "line": "Сумки",
+      "color": "Как на фото",
+      "sku": "",
+      "price": 29990,
+      "old": 0,
+      "description": "Оригинальные сумки Coach из натуральной кожи. В наличии, оформление через @Anastasiiabuyer88.",
+      "badge": "Кожа",
+      "photos": [
+        "shop-media/buyeranastasiia88/9407-0.jpg",
+        "shop-media/buyeranastasiia88/9407-1.jpg",
+        "shop-media/buyeranastasiia88/9407-2.jpg"
+      ],
+      "source": "https://t.me/buyeranastasiia88/9407",
+      "sizes": [
+        "В наличии"
+      ],
+      "since": 9407,
+      "hidden": false,
+      "preorder": false
+    }
+  ],
+  "optionLabel": "Формат заказа",
+  "logo": "shop-media/buyeranastasiia88/logo.jpg",
+  "accent": "#D4AF37",
+  "radius": 6
+}

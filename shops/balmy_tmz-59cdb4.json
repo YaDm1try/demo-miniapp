@@ -1,228 +1,267 @@
 {
   "slug": "balmy_tmz-59cdb4",
   "brand": "BALMY SHOP",
-  "subtitle": "ШОУРУМ · ТУЙМАЗЫ",
+  "subtitle": "ШОУРУМ ОДЕЖДЫ И ОБУВИ · ТУЙМАЗЫ",
   "title": "BALMY SHOP — витрина",
   "demoBanner": "Демо-витрина для BALMY SHOP · не официальный магазин",
   "lines": [
     "Верхняя одежда",
-    "Одежда",
-    "Обувь",
-    "Аксессуары"
+    "Костюмы и низ",
+    "Трикотаж и верх"
   ],
   "theme": "soft-showroom",
   "sizeSystem": "numeric",
   "manager": "balmy_tmz1",
   "vk": "",
-  "promo": "Скидка 10% подписчикам Telegram-канала",
+  "promo": "Скидка 10% на весь ассортимент для подписчиков Telegram-канала · примерка ежедневно 10:00–19:00",
   "layout": {
     "gridStyle": "2col",
-    "headerStyle": "centered",
-    "heroStyle": "editorial",
-    "cardAspect": "portrait",
-    "cover": "shop-media/balmy_tmz/78593-0.jpg",
+    "headerStyle": "left",
+    "heroStyle": "banner",
+    "cardAspect": "4:5",
+    "cover": "shop-media/balmy_tmz/78926-0.jpg",
     "city": "Туймазы"
   },
   "info": {
     "title": "BALMY SHOP",
-    "about": "Шоурум женской одежды, обуви и зимних аксессуаров в Туймазах. Актуальные образы на каждый день с ежедневной примеркой.",
-    "delivery": "Примерка в шоуруме в Туймазах ежедневно, отправка в другие города СДЭК и Почтой России.",
-    "showroom": "Ежедневно 10:00–19:00",
-    "address": "Туймазы, ул. 70 лет Октября, 1 (напротив автовокзала)",
-    "terms": "Для заказа и уточнения наличия оттенков и размеров напишите @balmy_tmz1.",
-    "trust": "Скидка 10% для подписчиков Telegram-канала и Max.",
+    "about": "Шоурум женской одежды и обуви BALMY SHOP в Туймазах: верхняя одежда, костюмы, базовый трикотаж, брюки, обувь и готовые сезонные образы.",
+    "delivery": "Примерка и самовывоз в шоуруме в Туймазах ежедневно с 10:00 до 19:00. Доставка в другие города Почтой России и СДЭК.",
+    "showroom": "г. Туймазы, ул. 70 лет Октября, 1 · ежедневно 10:00–19:00",
+    "address": "г. Туймазы, ул. 70 лет Октября, 1 (напротив автовокзала)",
+    "terms": "В каталоге указаны цены со скидкой 10% для подписчиков Telegram-канала и Max (рядом — базовая розничная цена). Вопросы и заказы: @balmy_tmz1.",
+    "trust": "Офлайн-шоурум напротив автовокзала в Туймазах · более 3 100 подписчиков в Telegram · регулярные новинки.",
     "telegram": "https://t.me/balmy_tmz",
     "channelLabel": "@balmy_tmz",
     "deliveryOptions": [
-      "Самовывоз из шоурума",
-      "СДЭК",
-      "Почта России"
+      "Примерка в шоуруме (70 лет Октября, 1)",
+      "Доставка СДЭК по РФ",
+      "Доставка Почтой России"
     ]
   },
   "products": [
     {
-      "id": "78593",
-      "name": "Зимняя куртка с мехом",
+      "id": "78938",
+      "name": "Утеплённая зимняя куртка",
       "line": "Верхняя одежда",
-      "color": "",
+      "color": "На фото",
       "sku": "",
       "price": 8999,
       "old": 9999,
-      "description": "Тёплая зимняя куртка с меховой отделкой. Указана цена для подписчиков Telegram-канала со скидкой 10% (обычная цена 9 999 ₽).",
-      "badge": "Скидка",
+      "description": "Тёплая зимняя куртка в размерах 42/44 и 44/46. Цена 8 999 ₽ действует для подписчиков Telegram-канала (обычная цена 9 999 ₽).",
+      "badge": "-10% ТГ",
       "photos": [
-        "shop-media/balmy_tmz/78593-0.jpg",
-        "shop-media/balmy_tmz/78593-1.jpg"
+        "shop-media/balmy_tmz/78938-0.jpg",
+        "shop-media/balmy_tmz/78938-1.jpg",
+        "shop-media/balmy_tmz/78938-2.jpg"
       ],
-      "source": "https://t.me/balmy_tmz/78593",
-      "sizes": [],
-      "since": 78593,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "78547",
-      "name": "Зимняя куртка 42–44",
-      "line": "Верхняя одежда",
-      "color": "",
-      "sku": "",
-      "price": 4499,
-      "old": 4999,
-      "description": "Зимняя куртка в последнем размере 42–44. Указана цена для подписчиков канала (обычная цена 4 999 ₽).",
-      "badge": "Последний",
-      "photos": [
-        "shop-media/balmy_tmz/78547-0.jpg",
-        "shop-media/balmy_tmz/78547-1.jpg"
-      ],
-      "source": "https://t.me/balmy_tmz/78547",
+      "source": "https://t.me/balmy_tmz/78938",
       "sizes": [
         42,
-        44
+        44,
+        46
       ],
-      "since": 78547,
+      "since": 78938,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "78569",
-      "name": "Классические брюки клёш от колена",
-      "line": "Одежда",
-      "color": "",
+      "id": "78926",
+      "name": "Зимняя шубка с капюшоном",
+      "line": "Верхняя одежда",
+      "color": "Шоколад / чёрный",
       "sku": "",
-      "price": 2421,
-      "old": 2690,
-      "description": "Классические брюки клёш от колена в размерах 40/42, 42/44 и 44/46. Цена 2 421 ₽ действует для подписчиков канала (обычная цена 2 690 ₽).",
-      "badge": "Скидка",
+      "price": 6300,
+      "old": 6999,
+      "description": "Тёплая зимняя шубка с капюшоном на сильные морозы в шоколадном и чёрном оттенках. Размеры 42, 44 и 46; 6 300 ₽ для подписчиков канала (базовая цена 6 999 ₽).",
+      "badge": "-10% ТГ",
       "photos": [
-        "shop-media/balmy_tmz/78569-0.jpg",
-        "shop-media/balmy_tmz/78569-1.jpg"
+        "shop-media/balmy_tmz/78926-0.jpg",
+        "shop-media/balmy_tmz/78926-1.jpg",
+        "shop-media/balmy_tmz/78926-2.jpg"
       ],
-      "source": "https://t.me/balmy_tmz/78569",
+      "source": "https://t.me/balmy_tmz/78926",
+      "sizes": [
+        42,
+        44,
+        46
+      ],
+      "since": 78926,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "78933",
+      "name": "Кожаный пиджак",
+      "line": "Верхняя одежда",
+      "color": "На фото",
+      "sku": "",
+      "price": 3861,
+      "old": 4290,
+      "description": "Стильный кожаный пиджак в размерах 40/42, 42/44 и 44/46. 3 861 ₽ для подписчиков канала (обычная цена 4 290 ₽). Доступна отправка Почтой и СДЭК.",
+      "badge": "-10% ТГ",
+      "photos": [
+        "shop-media/balmy_tmz/78933-0.jpg",
+        "shop-media/balmy_tmz/78933-1.jpg",
+        "shop-media/balmy_tmz/78933-2.jpg"
+      ],
+      "source": "https://t.me/balmy_tmz/78933",
       "sizes": [
         40,
         42,
         44,
         46
       ],
-      "since": 78569,
+      "since": 78933,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "78596",
-      "name": "Кружевной лонгслив",
-      "line": "Одежда",
-      "color": "Молочный, бежевый, графит",
+      "id": "78948",
+      "name": "Вечерний твидовый костюм",
+      "line": "Костюмы и низ",
+      "color": "На фото",
+      "sku": "",
+      "price": 3411,
+      "old": 3790,
+      "description": "Твидовый костюм для вечерних выходов — остался последний экземпляр в 42 размере. 3 411 ₽ для подписчиков канала (обычная цена 3 790 ₽).",
+      "badge": "Последний",
+      "photos": [
+        "shop-media/balmy_tmz/78948-0.jpg"
+      ],
+      "source": "https://t.me/balmy_tmz/78948",
+      "sizes": [
+        42
+      ],
+      "since": 78948,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "78907",
+      "name": "Тёплый вязаный костюм",
+      "line": "Костюмы и низ",
+      "color": "Серый / бежевый",
+      "sku": "",
+      "price": 3861,
+      "old": 4290,
+      "description": "Уютный вязаный комплект в сером и бежевом оттенках, размер 40–46. 3 861 ₽ для подписчиков канала (обычная цена 4 290 ₽).",
+      "badge": "-10% ТГ",
+      "photos": [
+        "shop-media/balmy_tmz/78907-0.jpg",
+        "shop-media/balmy_tmz/78907-1.jpg"
+      ],
+      "source": "https://t.me/balmy_tmz/78907",
+      "sizes": [
+        40,
+        42,
+        44,
+        46
+      ],
+      "since": 78907,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "78909",
+      "name": "Брюки на каждый день",
+      "line": "Костюмы и низ",
+      "color": "На фото",
+      "sku": "",
+      "price": 2601,
+      "old": 2890,
+      "description": "Универсальные брюки для мероприятий и повседневной носки в размерах 40–42 и 44–46. 2 601 ₽ для подписчиков канала (обычная цена 2 890 ₽).",
+      "badge": "-10% ТГ",
+      "photos": [
+        "shop-media/balmy_tmz/78909-0.jpg"
+      ],
+      "source": "https://t.me/balmy_tmz/78909",
+      "sizes": [
+        40,
+        42,
+        44,
+        46
+      ],
+      "since": 78909,
+      "hidden": false,
+      "preorder": false
+    },
+    {
+      "id": "78953",
+      "name": "Лонгслив «Бемби»",
+      "line": "Трикотаж и верх",
+      "color": "Анималистичный принт",
       "sku": "",
       "price": 1971,
       "old": 2190,
-      "description": "Кружевной лонгслив единого размера 40–46 в трёх оттенках: молочный, бежевый и графит. Цена 1 971 ₽ — для подписчиков канала (обычная цена 2 190 ₽).",
-      "badge": "Скидка",
+      "description": "Лонгслив с анималистичным принтом «бемби» в едином размере 40–46. 1 971 ₽ для подписчиков канала (обычная цена 2 190 ₽).",
+      "badge": "-10% ТГ",
       "photos": [
-        "shop-media/balmy_tmz/78596-0.jpg",
-        "shop-media/balmy_tmz/78596-1.jpg"
+        "shop-media/balmy_tmz/78953-0.jpg",
+        "shop-media/balmy_tmz/78953-1.jpg"
       ],
-      "source": "https://t.me/balmy_tmz/78596",
+      "source": "https://t.me/balmy_tmz/78953",
       "sizes": [
         40,
         42,
         44,
         46
       ],
-      "since": 78596,
+      "since": 78953,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "78567",
-      "name": "Кардиган «Паутинка»",
-      "line": "Одежда",
-      "color": "",
+      "id": "78942",
+      "name": "Базовый свитер",
+      "line": "Трикотаж и верх",
+      "color": "Белый / бордовый / чёрный",
       "sku": "",
-      "price": 1090,
-      "old": 0,
-      "description": "Лёгкий ажурный кардиган «паутинка» единого размера 40–44. Доступен в шоуруме и с доставкой СДЭК или Почтой России.",
-      "badge": "",
+      "price": 2061,
+      "old": 2290,
+      "description": "Базовый свитер комфортной посадки в белом, бордовом и чёрном цветах, единый размер 40–46. 2 061 ₽ для подписчиков канала (обычная цена 2 290 ₽).",
+      "badge": "База",
       "photos": [
-        "shop-media/balmy_tmz/78567-0.jpg",
-        "shop-media/balmy_tmz/78567-1.jpg"
+        "shop-media/balmy_tmz/78942-0.jpg"
       ],
-      "source": "https://t.me/balmy_tmz/78567",
+      "source": "https://t.me/balmy_tmz/78942",
       "sizes": [
         40,
         42,
-        44
+        44,
+        46
       ],
-      "since": 78567,
+      "since": 78942,
       "hidden": false,
       "preorder": false
     },
     {
-      "id": "78608",
-      "name": "Зимние ботинки",
-      "line": "Обувь",
-      "color": "",
+      "id": "78905",
+      "name": "Толстовка единого размера",
+      "line": "Трикотаж и верх",
+      "color": "На фото",
       "sku": "",
-      "price": 2190,
-      "old": 0,
-      "description": "Тёплые зимние ботинки — осталась последняя пара в 40 размере.",
-      "badge": "Последний",
+      "price": 3231,
+      "old": 3590,
+      "description": "Уютная толстовка в едином размере 40–46. 3 231 ₽ для подписчиков Telegram-канала и Max (обычная цена 3 590 ₽).",
+      "badge": "-10% ТГ",
       "photos": [
-        "shop-media/balmy_tmz/78608-0.jpg",
-        "shop-media/balmy_tmz/78608-1.jpg",
-        "shop-media/balmy_tmz/78608-2.jpg"
+        "shop-media/balmy_tmz/78905-0.jpg",
+        "shop-media/balmy_tmz/78905-1.jpg"
       ],
-      "source": "https://t.me/balmy_tmz/78608",
+      "source": "https://t.me/balmy_tmz/78905",
       "sizes": [
-        40
+        40,
+        42,
+        44,
+        46
       ],
-      "since": 78608,
+      "since": 78905,
       "hidden": false,
       "preorder": false
-    },
-    {
-      "id": "78590",
-      "name": "Тёплый капор",
-      "line": "Аксессуары",
-      "color": "Белый, бежевый, чёрный, серый, шоколад",
-      "sku": "",
-      "price": 1431,
-      "old": 1590,
-      "description": "Тёплый капор, заменяющий шапку и шарф, в пяти оттенках. Цена 1 431 ₽ — для подписчиков канала (обычная цена 1 590 ₽).",
-      "badge": "Скидка",
-      "photos": [
-        "shop-media/balmy_tmz/78590-0.jpg",
-        "shop-media/balmy_tmz/78590-1.jpg",
-        "shop-media/balmy_tmz/78590-2.jpg"
-      ],
-      "source": "https://t.me/balmy_tmz/78590",
-      "sizes": [],
-      "since": 78590,
-      "hidden": false,
-      "preorder": true
-    },
-    {
-      "id": "78606",
-      "name": "Меховая шапочка",
-      "line": "Аксессуары",
-      "color": "Белый, чёрный",
-      "sku": "",
-      "price": 1530,
-      "old": 1699,
-      "description": "Уютные меховые шапочки для морозов в белом и чёрном цвете. Цена 1 530 ₽ — для подписчиков канала (обычная цена 1 699 ₽).",
-      "badge": "Скидка",
-      "photos": [
-        "shop-media/balmy_tmz/78606-0.jpg",
-        "shop-media/balmy_tmz/78606-1.jpg"
-      ],
-      "source": "https://t.me/balmy_tmz/78606",
-      "sizes": [],
-      "since": 78606,
-      "hidden": false,
-      "preorder": true
     }
   ],
+  "optionLabel": "Размер RU",
   "logo": "shop-media/balmy_tmz/logo.jpg",
-  "accent": "#5B7C99",
-  "radius": 18
+  "accent": "#0369A1",
+  "radius": 16
 }
